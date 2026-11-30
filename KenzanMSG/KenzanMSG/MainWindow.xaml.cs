@@ -14,6 +14,13 @@ namespace KenzanMSG
     {
         private string _selectedFolderPath = string.Empty;
 
+        // true  = el .txt exportado conserva TODOS los caracteres (iconos como ⑮, japones, etc.): nada se pierde.
+        // false = comportamiento anterior: se borran los caracteres no ASCII al exportar.
+        private const bool KeepNonAsciiOnExport = true;
+
+        // false = "¿" y "¡" se descartan al importar.  true = se reemplazan por un espacio.
+        private const bool InvertedMarksAsSpace = false;
+
         // Nombres de hablantes que aparecen en la tabla final del MSG (se muestran como nombre del personaje).
         // Agrega aqui los que aparezcan en otros archivos. Las etiquetas internas (Talk_Yes, etc.) NO se traducen.
         private static readonly Dictionary<string, string> TailNameTranslations = new()
@@ -78,14 +85,14 @@ namespace KenzanMSG
                                 {
                                     if (!string.IsNullOrEmpty(sub.Text))
                                     {
-                                        string asciiOnly = CleanToAscii(sub.Text);
+                                        string asciiOnly = KeepNonAsciiOnExport ? sub.Text : CleanToAscii(sub.Text);
                                         writer.WriteLine($"# Offset: {sub.Offset}");
                                         writer.WriteLine(asciiOnly);
                                         writer.WriteLine("---");
                                         index++;
                                     }
                                 }
-                                Log($"[EXPORTADO] {Path.GetFileName(file)} -> {index} líneas extraídas.");
+                                Log($"[EXPORTADO] {Path.GetFileName(file)} ({msgFileObj.FormatName}) -> {index} líneas extraídas.");
                             }
                         }
                         catch (Exception ex)
@@ -131,7 +138,10 @@ namespace KenzanMSG
                             var correspondingMsg = Path.ChangeExtension(txtFile, ".msg");
                             if (!System.IO.File.Exists(correspondingMsg)) continue;
 
-                            var msgFileObj = new KenzanMSG.File("Kenzan", correspondingMsg, _selectedFolderPath, Encoding.GetEncoding(932));
+                            var msgFileObj = new KenzanMSG.File("Kenzan", correspondingMsg, _selectedFolderPath, Encoding.GetEncoding(932))
+                            {
+                                InvertedMarksAsSpace = InvertedMarksAsSpace
+                            };
                             var subtitles = msgFileObj.GetSubtitles();
 
                             if (subtitles != null && subtitles.Count > 0)
@@ -183,7 +193,7 @@ namespace KenzanMSG
 
                                 // Ejecutamos la reconstrucción limpia del MSG
                                 msgFileObj.RebuildWithSubtitles(_selectedFolderPath, subtitles, TailNameTranslations);
-                                Log($"[IMPORTADO] {Path.GetFileName(correspondingMsg)} -> {limit} líneas aplicadas.");
+                                Log($"[IMPORTADO] {Path.GetFileName(correspondingMsg)} ({msgFileObj.FormatName}) -> {limit} líneas aplicadas.");
                             }
                         }
                         catch (Exception ex)
