@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KenzanMSG")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ae0c6fbb25f0fe6fb9cbc3889a3875e31ef7cca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ac8512b791f88c30f2c1cd6669b97cc021e0c51")]
 [assembly: System.Reflection.AssemblyProductAttribute("KenzanMSG")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KenzanMSG")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

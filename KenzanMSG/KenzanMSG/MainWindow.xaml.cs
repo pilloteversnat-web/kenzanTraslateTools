@@ -75,6 +75,12 @@ namespace KenzanMSG
 
                             var subtitles = msgFileObj.GetSubtitles();
 
+                            if (subtitles == null || subtitles.Count == 0)
+                            {
+                                Log($"[OMITIDO] {Path.GetFileName(file)} ({msgFileObj.FormatName}) no contiene mensajes.");
+                                continue;
+                            }
+
                             var txtOutputPath = Path.ChangeExtension(file, ".txt");
                             using var writer = new StreamWriter(txtOutputPath, false, Encoding.UTF8);
 

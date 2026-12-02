@@ -12,7 +12,8 @@ namespace KenzanMSG
     ///
     /// Estructura comun (offsets absolutos):
     ///   cabecera   Kenzan: tail ptr en 0x3C, cantidad (u16) en 0x40, grupos en 0x50/0x54.
-    ///              Dead Souls (empieza con 20 F7 40 03): tail ptr en 0x10, cantidad (u32) en 0x0C.
+    ///              Dead Souls (empieza con 20 F7 xx xx, el resto varia): tail ptr en 0x10, cantidad (u16) en 0x0E,
+    ///              y opcionalmente (0x08 != 0) una tabla extra de datos entre los textos y la tabla final.
     ///   tabla1 (16 bytes c/u): [X u32][offset subtabla u32][cantidad u16][0x0664 u16][flags u32]
     ///   subtablas (12 bytes c/u): [largo texto u16][nº bloques u8][flag u8][offset texto u32][offset bloques u32]
     ///   bloques (16 bytes c/u) por mensaje: estilo, pausas, colores y marca de fin. La posicion (u16) esta en los
@@ -90,11 +91,11 @@ namespace KenzanMSG
         {
             Name = "DeadSouls",
             PauseSub = 0, ColorStartSub = 4, ColorEndSub = 5,
-            TailPtrOffset = 0x10, TailCountOffset = 0x0C, TailCountIsU32 = true,
+            TailPtrOffset = 0x10, TailCountOffset = 0x0E, TailCountIsU32 = false,
             PausePerChar = true, ForceFinalPause = false, TagEndsSentence = true
         };
 
-        private const uint DeadSoulsMagic = 0x20F74003;
+        private const int DeadSoulsMagicPrefix = 0x20F7;   // los 2 primeros bytes; los 2 siguientes cambian por archivo
 
         // ------------------------------------------------------------------
         //  Modelo interno
@@ -128,6 +129,7 @@ namespace KenzanMSG
             public int TailPtr;
             public List<byte[]> TailStrings = new();
             public bool UsesCrLf;           // el archivo usa "\r\n" para los saltos de linea
+            public byte[] Extra = Array.Empty<byte>();   // tabla extra (Dead Souls, header 0x08), se copia tal cual
         }
 
         // ------------------------------------------------------------------
@@ -169,7 +171,7 @@ namespace KenzanMSG
             if (d.Length < 0x30)
                 throw new InvalidDataException("El archivo es demasiado pequeño para ser un MSG de Yakuza.");
 
-            var profile = U32(d, 0) == DeadSoulsMagic ? DeadSoulsProfile : KenzanProfile;
+            var profile = U16(d, 0) == DeadSoulsMagicPrefix ? DeadSoulsProfile : KenzanProfile;
             var doc = new MsgDocument { Profile = profile };
 
             // --- localizar tabla1 ---
@@ -244,9 +246,9 @@ namespace KenzanMSG
                 p += 16;
             }
 
-            if (doc.Table1.Count == 0 || doc.Records.Count == 0 ||
-                (expectedTable1 >= 0 && doc.Table1.Count != expectedTable1))
-                throw new InvalidDataException("Estructura de tablas no reconocida (¿no es un MSG de Yakuza?).");
+            if (doc.Table1.Count == 0 || (expectedTable1 >= 0 && doc.Table1.Count != expectedTable1))
+                throw new InvalidDataException(
+                    $"Estructura de tablas no reconocida (formato {profile.Name}, cabecera {d[0]:X2} {d[1]:X2} {d[2]:X2} {d[3]:X2}).");
 
             doc.UsesCrLf = doc.Records.Any(r => HasCrLf(r.Text));
 
@@ -268,6 +270,19 @@ namespace KenzanMSG
                 int end = Array.IndexOf(d, (byte)0, ptr);
                 if (end < 0) throw new InvalidDataException("Cadena final sin terminador.");
                 doc.TailStrings.Add(Slice(d, ptr, end - ptr));
+            }
+
+            // --- tabla extra opcional (Dead Souls): bytes entre su puntero (0x08) y la tabla final ---
+            if (profile == DeadSoulsProfile)
+            {
+                int extraPtr = (int)U32(d, 0x08);
+                if (extraPtr != 0)
+                {
+                    int textEnd = doc.Records.Count > 0 ? doc.Records.Max(r => r.TextPtr + r.Text.Length + 1) : 0;
+                    if (extraPtr < textEnd || extraPtr > doc.TailPtr)
+                        throw new InvalidDataException("La tabla extra (0x08) no está entre los textos y la tabla final.");
+                    doc.Extra = Slice(d, extraPtr, doc.TailPtr - extraPtr);
+                }
             }
 
             return doc;
@@ -327,6 +342,11 @@ namespace KenzanMSG
             var doc = ParseDocument(original);
             var profile = doc.Profile;
             FormatName = profile.Name;
+            if (doc.Records.Count == 0)
+            {
+                if (!sameFile) System.IO.File.Copy(Path, outputPath, true);
+                return;
+            }
             var byPos = subtitles.GroupBy(s => s.HeaderPosition).ToDictionary(g => g.Key, g => g.First());
 
             // 1) Texto nuevo + bloques regenerados para cada mensaje modificado
@@ -381,6 +401,15 @@ namespace KenzanMSG
 
             while (ms.Position % 4 != 0) ms.WriteByte(0x00);
 
+            int extraPtr = 0;
+            if (doc.Extra.Length > 0)
+            {
+                while (ms.Position % 16 != 0) ms.WriteByte(0x00);   // la tabla extra son datos de 16 bytes: se alinea a 16
+                extraPtr = (int)ms.Position;
+                ms.Write(doc.Extra, 0, doc.Extra.Length);
+                while (ms.Position % 4 != 0) ms.WriteByte(0x00);
+            }
+
             int tailPtr = (int)ms.Position;
             var tailStrings = doc.TailStrings.Select(s =>
             {
@@ -421,6 +450,7 @@ namespace KenzanMSG
                 if (t.X != 0) W32(result, t.Pos, textStart);
             }
             W32(result, profile.TailPtrOffset, tailPtr);
+            if (extraPtr != 0) W32(result, 0x08, extraPtr);
 
             // 4) Escritura segura (con copia de respaldo la primera vez)
             if (sameFile)
@@ -486,6 +516,12 @@ namespace KenzanMSG
             return sb.ToString();
         }
 
+        private static bool AllDots(string v, int from, int to)
+        {
+            for (int k = from; k <= to; k++) if (v[k] != '.') return false;
+            return true;
+        }
+
         private static bool IsPunct(char c) => c == '.' || c == ',' || c == '?' || c == '!';
 
         private static readonly HashSet<string> Abbreviations = new()
@@ -507,7 +543,8 @@ namespace KenzanMSG
         /// Pausas segun el formato:
         ///  - signo (.,?!) seguido de espacio, salto de línea o fin de texto (en Dead Souls también si sigue
         ///    una etiqueta &lt;Color&gt;). Coma = 0x0A (corta), resto = 0x14 (larga).
-        ///  - Dead Souls: una pausa por CADA signo ("..." = 3 pausas); se omiten abreviaturas (Mr., Sr.).
+        ///  - Dead Souls: "..." = una pausa por cada punto (3); cualquier otro grupo ("?!", "!!") = una sola pausa
+        ///    al final del grupo; se omiten abreviaturas (Mr., Sr.).
         ///  - Kenzan: una pausa por grupo de signos y siempre una pausa final.
         /// (Verificado: reproduce exactamente los bloques del MSG inglés oficial de Dead Souls y 102 de 104
         ///  mensajes con pausas del MSG inglés de Kenzan.)
@@ -537,7 +574,7 @@ namespace KenzanMSG
                             continue;
                         }
 
-                        if (prof.PausePerChar)
+                        if (prof.PausePerChar && AllDots(v, i, j))
                         {
                             for (int k = i; k <= j; k++)
                                 res.Add((k + 1, v[k] == ',' ? (byte)0x0A : (byte)0x14));
