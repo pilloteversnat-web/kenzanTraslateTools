@@ -1,0 +1,9 @@
+﻿# Offset: 653
+Oh no, a drive over the lake... Talk about major stress.
+---
+# Offset: 710
+Relax. I'll get it onto the green.
+---
+# Offset: 745
+I can always count on you, Mr. Akiyama. You're the best!<Color:255,200,200,255>⑮<Color:Default>
+---

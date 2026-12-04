@@ -1,0 +1,97 @@
+﻿# Offset: 3984
+(She sure looks a helluva lot like Kaoru.)
+---
+# Offset: 4027
+Is something wrong?
+---
+# Offset: 4047
+Nah, ya just look like my little sister, that's all. Caught
+me off guard.
+---
+# Offset: 4122
+What were ya doin' in the quarantine zone?
+---
+# Offset: 4165
+I... Uh...
+---
+# Offset: 4176
+That's all right. Ya don't hafta tell me. But you're throwin'
+your life away, bein' in a place like that without a gun.
+---
+# Offset: 4297
+Ya musta had a pretty good reason.
+---
+# Offset: 4333
+I... I'm looking for my big brother.
+---
+# Offset: 4370
+What? That's why you were in there?
+---
+# Offset: 4406
+I hadn't heard from him in so long. And then, all of a sudden,
+I saw him! I saw him on this TV program I happened to be
+watching.
+---
+# Offset: 4538
+Huh? Ya saw your brother on TV?
+---
+# Offset: 4570
+I was watching a talk show, and they were reporting the
+news on Kamurocho.
+---
+# Offset: 4646
+That's when I thought I saw Isamu. He was one of the people
+they showed running around in a panic. I know it was him!
+---
+# Offset: 4765
+Okay, fine. But that's no reason to go riskin' your life. I bet
+Isamu is just fine.
+---
+# Offset: 4850
+What's your name?
+---
+# Offset: 4868
+Ryuji. Ryuji Goda.
+---
+# Offset: 4887
+Ryuji? I'm Kaori. Kaori Sonoya.
+---
+# Offset: 4919
+Ryuji, I need to find my brother. Do you think you could
+help me?
+---
+# Offset: 4986
+Ya need a bodyguard, is that it?
+---
+# Offset: 5019
+Yes. Please help me.
+---
+# Offset: 5040
+I still don't get why ya need to find him that bad that ya
+gotta put your life on the line.
+---
+# Offset: 5133
+All right. How about this? I'll tell you why.
+---
+# Offset: 5179
+Then I'll leave it up to you to decide whether or not you
+want to help me.
+---
+# Offset: 5255
+Fine. If I think it's a good enough reason, I'll consider
+helpin' ya out.
+---
+# Offset: 5330
+Thank you! I'll explain everything at Cafｲ Alps, on
+Nakamichi Street.
+---
+# Offset: 5401
+Cafｲ Alps, on Nakamichi Street? Got it. I'll be there as
+soon as I take care of a few things.
+---
+# Offset: 5496
+I'll be waiting for you!
+---
+# Offset: 5526
+You got 6ｽ000 experience points.
+---

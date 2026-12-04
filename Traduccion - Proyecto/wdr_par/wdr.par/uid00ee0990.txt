@@ -1,0 +1,27 @@
+﻿# Offset: 1141
+Huh? Er, can I help you?
+---
+# Offset: 1166
+I'm fishin' for bait. We got zombies in the Hills and I need
+you to help lure 'em out.
+---
+# Offset: 1254
+What? What are you saying?
+---
+# Offset: 1281
+Did I stutter? Hidden zombies. You're the bait. We clear now?
+---
+# Offset: 1343
+No way! Why should we have to go out there?!
+---
+# Offset: 1388
+Y-Yeah, it's too dangerous! Sorry, but you'll have to ask
+someone else.
+---
+# Offset: 1462
+Look, I'm sorry, but... You're really going to have to find
+someone else.
+---
+# Offset: 1537
+You're wasting your time asking!
+---

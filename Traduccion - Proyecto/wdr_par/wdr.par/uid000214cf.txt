@@ -1,0 +1,21 @@
+﻿# Offset: 1088
+Ready, Mr. Akiyama? Let's get outta here!
+---
+# Offset: 1130
+Not yet. Hold on a bit longer.
+---
+# Offset: 1161
+Just hit me up when you're good to go, then.
+---
+# Offset: 1206
+Yeah, follow me.
+---
+# Offset: 1223
+Sure.
+---
+# Offset: 1231
+Yeah.
+---
+# Offset: 1237
+Not yet.
+---

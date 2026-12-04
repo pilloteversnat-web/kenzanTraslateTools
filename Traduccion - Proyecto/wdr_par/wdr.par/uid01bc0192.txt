@@ -1,0 +1,48 @@
+﻿# Offset: 2400
+Boss!
+---
+# Offset: 2406
+You again, Higashiyama? What now?
+---
+# Offset: 2440
+I was grillin' Nojiri after you left, and he says he wasn't
+the only one who went in there.
+---
+# Offset: 2533
+Yer boys got more balls 'n brains, ain't they?
+---
+# Offset: 2580
+Sorry, sir...
+---
+# Offset: 2594
+Heh, that's how I like 'em. Yeah, I'll keep my eye out while
+I'm huntin'.
+---
+# Offset: 2669
+I can't thank you enoｷ
+---
+# Offset: 2692
+Sorry, it's a call from one of them!
+---
+# Offset: 2734
+He's alive! We may still be able to get him out!
+---
+# Offset: 2783
+Sir, I'm beggin' ya. Please, help him!
+---
+# Offset: 2822
+Yeah, fine. But if I get there and he's a zombie, I ain't
+holdin' back.
+---
+# Offset: 2895
+I appreciate it. You're lookin' for a big guy. Name's Nishimori.
+---
+# Offset: 2960
+Where's he at?
+---
+# Offset: 2975
+Tenkaichi Street, he says. They're chasin' him.
+---
+# Offset: 3023
+(The barricade right there'll get me to Tenkaichi Street.)
+---

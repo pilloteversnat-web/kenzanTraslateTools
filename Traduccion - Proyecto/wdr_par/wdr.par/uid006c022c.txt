@@ -1,0 +1,159 @@
+﻿# Offset: 12256
+Whew! We finally made it!
+---
+# Offset: 12283
+All right! It's on! Mr. %s, I won't go down without a
+fight, you know.
+---
+# Offset: 12355
+We'll see about that. Let's go in.
+---
+# Offset: 12391
+All right! It's on! Mr. %s, I won't go down without a
+fight, you know.
+---
+# Offset: 12463
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12534
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12606
+...
+---
+# Offset: 12610
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12662
+(Hmm. I should've brought more money.)
+---
+# Offset: 12706
+Hey, Mr. %s, you never told me how good you were at
+darts! It's not fair!
+---
+# Offset: 12781
+Heh. Sorry about that.
+---
+# Offset: 12804
+I'm really glad we got to play together today, Mr. %s.
+I had so much fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 12905
+Well, I guess I should be heading back.
+---
+# Offset: 12946
+A tie?! And here I was thinking I was going to win.
+---
+# Offset: 12998
+Sorry to burst your bubble.
+---
+# Offset: 13026
+I'm really glad we got to play together today, Mr. %s.
+I had so much fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 13127
+Well, I guess I should be heading back.
+---
+# Offset: 13168
+I won! I won! Mr. %s, You know, it looks like you
+could use some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 13275
+I guess you're right.
+---
+# Offset: 13297
+I'm really glad we got to play together today, Mr. %s.
+I had so much fun!
+---
+# Offset: 13372
+Well, I guess I should be heading back.
+---
+# Offset: 13413
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13462
+Whew! We finally made it!
+---
+# Offset: 13489
+All right! It's on! Mr. %s, I won't go down without a
+fight, you know.
+---
+# Offset: 13561
+We'll see about that. Let's go in.
+---
+# Offset: 13597
+All right! It's on! Mr. %s, I won't go down without a
+fight, you know.
+---
+# Offset: 13669
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13740
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13812
+...
+---
+# Offset: 13816
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13868
+(Hmm. I should've brought more money.)
+---
+# Offset: 13912
+Hey, Mr. %s, you never told me how good you were at
+darts! It's not fair!
+---
+# Offset: 13987
+Heh. Sorry about that.
+---
+# Offset: 14010
+I'm really glad we got to play together today, Mr. %s.
+I had so much fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 14111
+Anyway, shall we head to the club now?
+---
+# Offset: 14150
+That sounds good.
+---
+# Offset: 14169
+A tie?! And here I was thinking I was going to win.
+---
+# Offset: 14221
+Sorry to burst your bubble.
+---
+# Offset: 14249
+I'm really glad we got to play together today, Mr. %s.
+I had so much fun!
+---
+# Offset: 14324
+Anyway, shall we head to the club now?
+---
+# Offset: 14363
+That sounds good.
+---
+# Offset: 14382
+I won! I won! Mr. %s, You know, it looks like you
+could use some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 14489
+I guess you're right.
+---
+# Offset: 14511
+I'm really glad we got to play together today, Mr. %s.
+I had so much fun!
+---
+# Offset: 14586
+Anyway, shall we head to the club now?
+---
+# Offset: 14625
+That sounds good.
+---
+# Offset: 14644
+Critical error! Dialog selection flag not set.
+---

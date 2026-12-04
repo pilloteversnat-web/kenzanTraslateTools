@@ -1,0 +1,80 @@
+﻿# Offset: 4345
+(Theater Square. This is where that girl Kazumi said she was
+going to meet her boyfriend.)
+---
+# Offset: 4439
+Hey!
+---
+# Offset: 4444
+Huh?
+---
+# Offset: 4449
+What the hell you doing here? You lookin' to get chomped on
+by zombies?
+---
+# Offset: 4522
+Not if I can help it. What's your excuse?
+---
+# Offset: 4564
+I'm waiting for someone. Not that it's any of your business.
+---
+# Offset: 4625
+Waiting for someone? Is her name Kazumi by any chance?
+---
+# Offset: 4680
+Huh? How'd you know?
+---
+# Offset: 4701
+I'm a good guesser. So that makes you...
+---
+# Offset: 4742
+Kendo. Cut the bullshit and tell me what you know
+about Kazumi!
+---
+# Offset: 4807
+Whoa. That's no way to talk to someone you just met.
+---
+# Offset: 4860
+Whatever. So you saw her?
+---
+# Offset: 4886
+Yeah. She was back at the SDF wall, worried sick about you.
+---
+# Offset: 4946
+Man... She's safe, then?
+---
+# Offset: 4971
+Yeah. You've been here since last night, huh?
+---
+# Offset: 5017
+What else could I do? I had to be here in case she showed.
+---
+# Offset: 5076
+I'd wait for that gal as long as it takes.
+---
+# Offset: 5119
+Uh huh.
+---
+# Offset: 5127
+How do you know Kazumi, anyway?
+---
+# Offset: 5159
+The name's Akiyama. I just met Kazumi today.
+---
+# Offset: 5204
+She's outside the quarantine zone, so there's no need to
+hang around here anymore.
+---
+# Offset: 5288
+How am I gonna get out, though? Those SDF goons have the
+place shut up tight.
+---
+# Offset: 5367
+You have a point. I guess I'll have to get you out myself.
+---
+# Offset: 5426
+Yeah? You'd do that?
+---
+# Offset: 5447
+Just hit me up when you're good to go, then.
+---

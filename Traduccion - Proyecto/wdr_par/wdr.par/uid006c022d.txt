@@ -1,0 +1,146 @@
+﻿# Offset: 11956
+Whew! We finally made it!
+---
+# Offset: 11983
+Ooh, I get so nervous when it comes to karaoke! I wonder
+what I should sing?
+---
+# Offset: 12061
+Let's go in, shall we?
+---
+# Offset: 12085
+Ooh, I get so nervous when it comes to karaoke! I wonder
+what I should sing?
+---
+# Offset: 12163
+Anyway, Shall we go in?
+---
+# Offset: 12187
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12258
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12330
+...
+---
+# Offset: 12334
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12386
+(Hmm. I should've brought more money.)
+---
+# Offset: 12430
+Whew! That was great! You're really good at keeping the
+mood going, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 12536
+You sang well.
+---
+# Offset: 12551
+That was so much fun! So, do you think we could go out
+again sometime?
+---
+# Offset: 12623
+Yeah, absolutely.
+---
+# Offset: 12641
+Well, I guess I should be heading back.
+---
+# Offset: 12682
+Whew! That was fun! I think I like this karaoke thing.<Color:7>⑮<Color:Default>
+---
+# Offset: 12763
+Heh.
+---
+# Offset: 12768
+Well, I guess I should be heading back.
+---
+# Offset: 12809
+Darn. I just couldn't seem to find my voice.
+---
+# Offset: 12854
+Oh, I don't know about that.
+---
+# Offset: 12883
+Well, I guess I should be heading back.
+---
+# Offset: 12924
+Critical error! Dialog selection flag not set.
+---
+# Offset: 12973
+Whew! We finally made it!
+---
+# Offset: 13000
+Ooh, I get so nervous when it comes to karaoke! I wonder
+what I should sing?
+---
+# Offset: 13078
+Let's go in, shall we?
+---
+# Offset: 13102
+Ooh, I get so nervous when it comes to karaoke! I wonder
+what I should sing?
+---
+# Offset: 13180
+Anyway, Shall we go in?
+---
+# Offset: 13204
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13275
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13347
+...
+---
+# Offset: 13351
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13403
+(Hmm. I should've brought more money.)
+---
+# Offset: 13447
+Whew! That was great! You're really good at keeping the
+mood going, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 13553
+You sang well.
+---
+# Offset: 13568
+That was a blast! Anyway, shall we head to the club now?
+---
+# Offset: 13625
+That sounds good.
+---
+# Offset: 13644
+Whew! That was fun! I think I like this karaoke thing.<Color:7>⑮<Color:Default>
+---
+# Offset: 13725
+Heh.
+---
+# Offset: 13730
+Anyway, shall we head to the club now?
+---
+# Offset: 13769
+That sounds good.
+---
+# Offset: 13788
+Darn. I just couldn't seem to find my voice.
+---
+# Offset: 13833
+Oh, I don't know about that.
+---
+# Offset: 13862
+Anyway, shall we head to the club now?
+---
+# Offset: 13901
+That sounds good.
+---
+# Offset: 13920
+Critical error! Dialog selection flag not set.
+---

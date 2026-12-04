@@ -1,0 +1,1703 @@
+﻿# Offset: 86084
+I hope you had fun. Here is your prize.
+---
+# Offset: 86125
+Wow, Uncle Kaz! You were playing like a pro!
+---
+# Offset: 86172
+(Haruka looks happy.)
+---
+# Offset: 86196
+(Haruka looks happy.)
+---
+# Offset: 86223
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 86272
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 86326
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 86396
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 86471
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 86520
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 86571
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 86620
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 86679
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 86728
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 86776
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 86825
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 86877
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 86926
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 86981
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 87030
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 87083
+Thanks for being so nice to meｽ Uncle Kaz!
+---
+# Offset: 87126
+This is a super-special present just for youｽ Uncle Kaz!
+---
+# Offset: 87183
+You got a <Color:8>Sunshine Scarf<Color:Default>.
+---
+# Offset: 87235
+I hope you had fun. Here is your prize.
+---
+# Offset: 87276
+Too bad...
+---
+# Offset: 87291
+Hello there. What can I do for you today?
+---
+# Offset: 87334
+Uncle Kaz, see if you can get +2 or better in Competition
+Mode!
+---
+# Offset: 87399
+(+2 or better in Competition Mode, huh? Shall I give it a
+try?)
+---
+# Offset: 87464
+Maybe some other time.
+---
+# Offset: 87487
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 87553
+Aww, c'mon! Let's play some golf.
+---
+# Offset: 87587
+I'd like to take part in the competition.
+---
+# Offset: 87629
+Of course. The entry fee is \5,000.
+---
+# Offset: 87666
+Okay, that's fine.
+---
+# Offset: 87687
+Actually, I'm not ready yet.
+---
+# Offset: 87716
+Good luck out there.
+---
+# Offset: 87737
+Go get 'em, Uncle Kaz!
+---
+# Offset: 87761
+(I don't have enough money on me.)
+---
+# Offset: 87796
+Aww, c'mon! Let's play some golf.
+---
+# Offset: 87830
+Uncle Kaz, see if you can get 500 points in the closest-to-
+pin contest!
+---
+# Offset: 87904
+(500 points in the closest-to-pin contest, huh? Shall I give
+it a try?)
+---
+# Offset: 87977
+Maybe some other time.
+---
+# Offset: 88000
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 88066
+Aww, c'mon! Let's play some golf.
+---
+# Offset: 88100
+I'd like to try the closest-to-pin contest.
+---
+# Offset: 88144
+Of course. That will be \2,500.
+---
+# Offset: 88177
+Okay, that's fine.
+---
+# Offset: 88198
+Actually, I'm not ready yet.
+---
+# Offset: 88227
+Good luck out there.
+---
+# Offset: 88248
+Go get 'em, Uncle Kaz!
+---
+# Offset: 88272
+(I don't have enough money on me.)
+---
+# Offset: 88307
+Aww, c'mon! Let's play some golf.
+---
+# Offset: 88342
+Hello there. Just the two of you, is it?
+---
+# Offset: 88383
+Yes. We want to join the doubles competition.
+---
+# Offset: 88429
+Of course. The entry fee is \5,000.
+---
+# Offset: 88465
+Good luck out there.
+---
+# Offset: 88500
+You're not on a date with anyone!
+---
+# Offset: 88542
+Congratulations! Here is your prize money.
+---
+# Offset: 88585
+You got <Color:8>\150,000.<Color:Default>
+---
+# Offset: 88627
+Congratulations! Here is your prize money.
+---
+# Offset: 88670
+You got<Color:8>\100,000.<Color:Default>
+---
+# Offset: 88711
+Congratulations! Here is your prize money.
+---
+# Offset: 88754
+You got<Color:8>\50,000.<Color:Default>
+---
+# Offset: 88794
+Thank you. The golf course is open during daylight hours.
+Stop by again sometime.
+---
+# Offset: 88878
+I hope you had fun. The golf course is open during daylight
+hours. Stop by again sometime.
+---
+# Offset: 88971
+I hope you had fun. The golf course is open during daylight
+hours. Stop by again sometime.
+---
+# Offset: 89064
+Sorry. I got somewhere else to be. I gotta cancel.
+---
+# Offset: 89115
+Of course. I'll refund your money.
+---
+# Offset: 89150
+Stop by again sometime.
+---
+# Offset: 89175
+Sorry. I just remembered I have other business. I have to
+cancel.
+---
+# Offset: 89242
+Of course. I'll refund your money.
+---
+# Offset: 89277
+Stop by again sometime.
+---
+# Offset: 89302
+Sorry. I just remembered I have other business. I have to
+cancel.
+---
+# Offset: 89369
+Of course. I'll refund your money.
+---
+# Offset: 89404
+Stop by again sometime.
+---
+# Offset: 89429
+Sorry. I just remembered I have other business. I have to
+cancel.
+---
+# Offset: 89496
+Of course. I'll refund your money.
+---
+# Offset: 89531
+Stop by again sometime.
+---
+# Offset: 89556
+Sorry. I got somewhere else to be. I gotta cancel.
+---
+# Offset: 89607
+Of course. I'll refund your money.
+---
+# Offset: 89642
+Stop by again sometime.
+---
+# Offset: 89667
+Sorry. I just remembered I have other business. I have to
+cancel.
+---
+# Offset: 89734
+Of course. I'll refund your money.
+---
+# Offset: 89769
+Stop by again sometime.
+---
+# Offset: 89794
+Sorry. I got somewhere else to be. I gotta cancel.
+---
+# Offset: 89845
+Of course. Stop by again sometime.
+---
+# Offset: 89881
+Sorry. I just remembered I have other business. I have to
+cancel.
+---
+# Offset: 89948
+Of course. Stop by again sometime.
+---
+# Offset: 89984
+Congratulations! Here is your prize money.
+---
+# Offset: 90027
+You got ｼ<Color:8>\100ｽ000<Color:Default>.ｼ
+---
+# Offset: 90071
+Well played. You should come back sometime.
+---
+# Offset: 90116
+Congratulations! Here is your prize money.
+---
+# Offset: 90159
+You got ｼ<Color:8>\50ｽ000<Color:Default>.ｼ
+---
+# Offset: 90202
+Well played. You should come back sometime.
+---
+# Offset: 90247
+Congratulations! Here is your prize money.
+---
+# Offset: 90290
+You got ｼ<Color:8>\20ｽ000<Color:Default>.ｼ
+---
+# Offset: 90333
+Well played. You should come back sometime.
+---
+# Offset: 90378
+I hope you had fun. You should come back sometime.
+---
+# Offset: 90430
+Congratulations! Here is your prize money.
+---
+# Offset: 90473
+You got ｼ<Color:8>\150ｽ000<Color:Default>.ｼ
+---
+# Offset: 90517
+Well played. You should come back sometime.
+---
+# Offset: 90562
+Congratulations! Here is your prize money.
+---
+# Offset: 90605
+You got ｼ<Color:8>\100ｽ000<Color:Default>.ｼ
+---
+# Offset: 90649
+Well played. You should come back sometime.
+---
+# Offset: 90694
+Congratulations! Here is your prize money.
+---
+# Offset: 90737
+You got ｼ<Color:8>\50ｽ000<Color:Default>.ｼ
+---
+# Offset: 90780
+Well played. You should come back sometime.
+---
+# Offset: 90825
+I hope you had fun. You should come back sometime.
+---
+# Offset: 90877
+I hope you had fun. Here is your prize.
+---
+# Offset: 90918
+Well played. You should come back sometime.
+---
+# Offset: 90963
+I'm very sorry. I'm afraid business hours are over.
+---
+# Offset: 91015
+Hello there. What can I do for you today?
+---
+# Offset: 91057
+I'd like to take part in the competition.
+---
+# Offset: 91099
+Of course. The entry fee is \5,000.
+---
+# Offset: 91136
+Okay, that's fine.
+---
+# Offset: 91155
+Good luck out there.
+---
+# Offset: 91177
+(I don't have enough money on me.)
+---
+# Offset: 91212
+I think I'll invite someone to play with me.
+---
+# Offset: 91257
+Of course. There's the doubles competition and match play.
+Which will it be?
+---
+# Offset: 91335
+We'll join the doubles competition.
+---
+# Offset: 91371
+Of course. The entry fee is \5,000.
+---
+# Offset: 91408
+Okay, that's fine.
+---
+# Offset: 91427
+Good luck out there.
+---
+# Offset: 91449
+(I don't have enough money on me.)
+---
+# Offset: 91484
+Some match play sounds good.
+---
+# Offset: 91513
+Okay. The fee for match play is \3,000.
+---
+# Offset: 91554
+Okay, that's fine.
+---
+# Offset: 91573
+Good luck out there.
+---
+# Offset: 91595
+(I don't have enough money on me.)
+---
+# Offset: 91630
+I'd like to try the closest-to-pin contest.
+---
+# Offset: 91674
+Would you like an explanation of the closest-to-pin
+contest?
+---
+# Offset: 91736
+No need.
+---
+# Offset: 91745
+Of course. That will be \2,500.
+---
+# Offset: 91778
+Okay, that's fine.
+---
+# Offset: 91797
+Good luck out there.
+---
+# Offset: 91819
+Yeah, thanks.
+---
+# Offset: 91833
+For this competition, you tee-off 10 balls on the 2nd hole.
+---
+# Offset: 91893
+The closer each ball is to the hole, the more points you
+will get.
+---
+# Offset: 91961
+Each ball is worth 0 to 150 points. A hole-in-one is worth
+300 points.
+---
+# Offset: 92033
+You will be awarded prizes in accordance to how many points
+you earn, so always go for as many points as you can get.
+---
+# Offset: 92152
+That sums up the closest-to-pin contest. Would you like me
+to go over that again?
+---
+# Offset: 92235
+(I don't have enough money on me.)
+---
+# Offset: 92270
+I want to get some practice in.
+---
+# Offset: 92302
+Of course. You are free to practice at no cost.
+---
+# Offset: 92350
+Which hole do you want to practice on?
+---
+# Offset: 92389
+The 1st hole.
+---
+# Offset: 92403
+The 2nd hole.
+---
+# Offset: 92417
+The 3rd hole.
+---
+# Offset: 92431
+The 4th hole.
+---
+# Offset: 92445
+The 5th hole.
+---
+# Offset: 92459
+The 6th hole.
+---
+# Offset: 92473
+The 7th hole.
+---
+# Offset: 92487
+The 8th hole.
+---
+# Offset: 92501
+The 9th hole.
+---
+# Offset: 92515
+Have fun.
+---
+# Offset: 92526
+Show me my past results.
+---
+# Offset: 92551
+Of course. You can look over your records all you want.
+---
+# Offset: 92608
+Actually, I'm good.
+---
+# Offset: 92628
+I see. The golf course is open during daylight hours. Stop
+by again sometime.
+---
+# Offset: 92716
+Hello there. What can I do for you today?
+---
+# Offset: 92758
+I'd like to take part in the competition.
+---
+# Offset: 92800
+Of course. The entry fee is \5,000.
+---
+# Offset: 92837
+Okay, that's fine.
+---
+# Offset: 92856
+Good luck out there.
+---
+# Offset: 92878
+(I don't have enough money on me.)
+---
+# Offset: 92913
+I think I'll invite someone to play with me.
+---
+# Offset: 92958
+Of course. There's the doubles competition and match play.
+Which will it be?
+---
+# Offset: 93036
+We'll join the doubles competition.
+---
+# Offset: 93072
+Of course. The entry fee is \5,000.
+---
+# Offset: 93109
+Okay, that's fine.
+---
+# Offset: 93128
+Good luck out there.
+---
+# Offset: 93150
+(I don't have enough money on me.)
+---
+# Offset: 93185
+Some match play sounds good.
+---
+# Offset: 93214
+Okay. The fee for match play is \3,000.
+---
+# Offset: 93255
+Okay, that's fine.
+---
+# Offset: 93274
+Good luck out there.
+---
+# Offset: 93296
+(I don't have enough money on me.)
+---
+# Offset: 93331
+I'd like to try the closest-to-pin contest.
+---
+# Offset: 93375
+Would you like an explanation of the closest-to-pin
+contest?
+---
+# Offset: 93437
+No need.
+---
+# Offset: 93446
+Of course. That will be \2,500.
+---
+# Offset: 93479
+Okay, that's fine.
+---
+# Offset: 93498
+Good luck out there.
+---
+# Offset: 93520
+Yeah, thanks.
+---
+# Offset: 93534
+For this competition, you tee-off 10 balls on the 2nd hole.
+---
+# Offset: 93594
+The closer each ball is to the hole, the more points you
+will get.
+---
+# Offset: 93662
+Each ball is worth 0 to 150 points. A hole-in-one is worth
+300 points.
+---
+# Offset: 93734
+You will be awarded prizes in accordance to how many points
+you earn, so always go for as many points as you can get.
+---
+# Offset: 93853
+That sums up the closest-to-pin contest. Would you like me
+to go over that again?
+---
+# Offset: 93936
+(I don't have enough money on me.)
+---
+# Offset: 93971
+I want to get some practice in.
+---
+# Offset: 94003
+Of course. You are free to practice at no cost.
+---
+# Offset: 94051
+Which hole do you want to practice on?
+---
+# Offset: 94090
+The 1st hole.
+---
+# Offset: 94104
+The 2nd hole.
+---
+# Offset: 94118
+The 3rd hole.
+---
+# Offset: 94132
+The 4th hole.
+---
+# Offset: 94146
+The 5th hole.
+---
+# Offset: 94160
+The 6th hole.
+---
+# Offset: 94174
+The 7th hole.
+---
+# Offset: 94188
+The 8th hole.
+---
+# Offset: 94202
+The 9th hole.
+---
+# Offset: 94216
+Have fun.
+---
+# Offset: 94227
+Show me my past results.
+---
+# Offset: 94252
+Of course. You can look over your records all you want.
+---
+# Offset: 94309
+Actually, I'm good.
+---
+# Offset: 94329
+I see. The golf course is open during daylight hours. Stop
+by again sometime.
+---
+# Offset: 94417
+Hello there. What can I do for you today?
+---
+# Offset: 94459
+I'd like to take part in the competition.
+---
+# Offset: 94501
+Of course. The entry fee is \5,000.
+---
+# Offset: 94538
+Okay, that's fine.
+---
+# Offset: 94557
+Good luck out there.
+---
+# Offset: 94579
+(I don't have enough money on me.)
+---
+# Offset: 94614
+I think I'll invite someone to play with me.
+---
+# Offset: 94659
+Of course. There's the doubles competition and match play.
+Which will it be?
+---
+# Offset: 94737
+We'll join the doubles competition.
+---
+# Offset: 94773
+Of course. The entry fee is \5,000.
+---
+# Offset: 94810
+Okay, that's fine.
+---
+# Offset: 94829
+Good luck out there.
+---
+# Offset: 94851
+(I don't have enough money on me.)
+---
+# Offset: 94886
+Some match play sounds good.
+---
+# Offset: 94915
+Okay. The fee for match play is \3,000.
+---
+# Offset: 94956
+Okay, that's fine.
+---
+# Offset: 94975
+Good luck out there.
+---
+# Offset: 94997
+(I don't have enough money on me.)
+---
+# Offset: 95032
+I'd like to try the closest-to-pin contest.
+---
+# Offset: 95076
+Would you like an explanation of the closest-to-pin
+contest?
+---
+# Offset: 95138
+No need.
+---
+# Offset: 95147
+Of course. That will be \2,500.
+---
+# Offset: 95180
+Okay, that's fine.
+---
+# Offset: 95199
+Good luck out there.
+---
+# Offset: 95221
+Yeah, thanks.
+---
+# Offset: 95235
+For this competition, you tee-off 10 balls on the 2nd hole.
+---
+# Offset: 95295
+The closer each ball is to the hole, the more points you
+will get.
+---
+# Offset: 95363
+Each ball is worth 0 to 150 points. A hole-in-one is worth
+300 points.
+---
+# Offset: 95435
+You will be awarded prizes in accordance to how many points
+you earn, so always go for as many points as you can get.
+---
+# Offset: 95554
+That sums up the closest-to-pin contest. Would you like me
+to go over that again?
+---
+# Offset: 95637
+(I don't have enough money on me.)
+---
+# Offset: 95672
+I want to get some practice in.
+---
+# Offset: 95704
+Of course. You are free to practice at no cost.
+---
+# Offset: 95752
+Which hole do you want to practice on?
+---
+# Offset: 95791
+The 1st hole.
+---
+# Offset: 95805
+The 2nd hole.
+---
+# Offset: 95819
+The 3rd hole.
+---
+# Offset: 95833
+The 4th hole.
+---
+# Offset: 95847
+The 5th hole.
+---
+# Offset: 95861
+The 6th hole.
+---
+# Offset: 95875
+The 7th hole.
+---
+# Offset: 95889
+The 8th hole.
+---
+# Offset: 95903
+The 9th hole.
+---
+# Offset: 95917
+Have fun.
+---
+# Offset: 95928
+Show me my past results.
+---
+# Offset: 95953
+Of course. You can look over your records all you want.
+---
+# Offset: 96010
+Actually, I'm good.
+---
+# Offset: 96030
+I see. The golf course is open during daylight hours. Stop
+by again sometime.
+---
+# Offset: 96118
+Hello there. What can I do for you today?
+---
+# Offset: 96160
+I'd like to take part in the competition.
+---
+# Offset: 96202
+Of course. The entry fee is \5,000.
+---
+# Offset: 96239
+Okay, that's fine.
+---
+# Offset: 96258
+Good luck out there.
+---
+# Offset: 96280
+(I don't have enough money on me.)
+---
+# Offset: 96315
+I think I'll invite someone to play with me.
+---
+# Offset: 96360
+Of course. There's the doubles competition and match play.
+Which will it be?
+---
+# Offset: 96438
+We'll join the doubles competition.
+---
+# Offset: 96474
+Of course. The entry fee is \5,000.
+---
+# Offset: 96511
+Okay, that's fine.
+---
+# Offset: 96530
+Good luck out there.
+---
+# Offset: 96552
+(I don't have enough money on me.)
+---
+# Offset: 96587
+Some match play sounds good.
+---
+# Offset: 96616
+Okay. The fee for match play is \3,000.
+---
+# Offset: 96657
+Okay, that's fine.
+---
+# Offset: 96676
+Good luck out there.
+---
+# Offset: 96698
+(I don't have enough money on me.)
+---
+# Offset: 96733
+I'd like to try the closest-to-pin contest.
+---
+# Offset: 96777
+Would you like an explanation of the closest-to-pin
+contest?
+---
+# Offset: 96839
+No need.
+---
+# Offset: 96848
+Of course. That will be \2,500.
+---
+# Offset: 96881
+Okay, that's fine.
+---
+# Offset: 96900
+Good luck out there.
+---
+# Offset: 96922
+Yeah, thanks.
+---
+# Offset: 96936
+For this competition, you tee-off 10 balls on the 2nd hole.
+---
+# Offset: 96996
+The closer each ball is to the hole, the more points you
+will get.
+---
+# Offset: 97064
+Each ball is worth 0 to 150 points. A hole-in-one is worth
+300 points.
+---
+# Offset: 97136
+You will be awarded prizes in accordance to how many points
+you earn, so always go for as many points as you can get.
+---
+# Offset: 97255
+That sums up the closest-to-pin contest. Would you like me
+to go over that again?
+---
+# Offset: 97338
+(I don't have enough money on me.)
+---
+# Offset: 97373
+I want to get some practice in.
+---
+# Offset: 97405
+Of course. You are free to practice at no cost.
+---
+# Offset: 97453
+Which hole do you want to practice on?
+---
+# Offset: 97492
+The 1st hole.
+---
+# Offset: 97506
+The 2nd hole.
+---
+# Offset: 97520
+The 3rd hole.
+---
+# Offset: 97534
+The 4th hole.
+---
+# Offset: 97548
+The 5th hole.
+---
+# Offset: 97562
+The 6th hole.
+---
+# Offset: 97576
+The 7th hole.
+---
+# Offset: 97590
+The 8th hole.
+---
+# Offset: 97604
+The 9th hole.
+---
+# Offset: 97618
+Have fun.
+---
+# Offset: 97629
+Show me my past results.
+---
+# Offset: 97654
+Of course. You can look over your records all you want.
+---
+# Offset: 97711
+Actually, I'm good.
+---
+# Offset: 97731
+I see. The golf course is open during daylight hours. Stop
+by again sometime.
+---
+# Offset: 97819
+Hello there. What can I do for you today?
+---
+# Offset: 97861
+I wanna join the competition.
+---
+# Offset: 97891
+Of course. The entry fee is \5,000.
+---
+# Offset: 97928
+Okay, that's fine.
+---
+# Offset: 97947
+Good luck out there.
+---
+# Offset: 97969
+(I don't have enough money on me.)
+---
+# Offset: 98004
+I wanna try the closest-to-pin contest.
+---
+# Offset: 98044
+Would you like an explanation of the closest-to-pin
+contest?
+---
+# Offset: 98106
+Nah, I'm good.
+---
+# Offset: 98121
+Of course. That will be \2,500.
+---
+# Offset: 98154
+Okay, that's fine.
+---
+# Offset: 98173
+Good luck out there.
+---
+# Offset: 98195
+Yeah, thanks.
+---
+# Offset: 98209
+For this competition, you tee-off 10 balls on the 2nd hole.
+---
+# Offset: 98269
+The closer each ball is to the hole, the more points you
+will get.
+---
+# Offset: 98337
+Each ball is worth 0 to 150 points. A hole-in-one is worth
+300 points.
+---
+# Offset: 98409
+You will be awarded prizes in accordance to how many points
+you earn, so always go for as many points as you can get.
+---
+# Offset: 98528
+That sums up the closest-to-pin contest. Would you like me
+to go over that again?
+---
+# Offset: 98611
+(I don't have enough money on me.)
+---
+# Offset: 98646
+I wanna do some practice.
+---
+# Offset: 98672
+Of course. You are free to practice at no cost.
+---
+# Offset: 98720
+Which hole do you want to practice on?
+---
+# Offset: 98759
+The 1st hole.
+---
+# Offset: 98773
+The 2nd hole.
+---
+# Offset: 98787
+The 3rd hole.
+---
+# Offset: 98801
+The 4th hole.
+---
+# Offset: 98815
+The 5th hole.
+---
+# Offset: 98829
+The 6th hole.
+---
+# Offset: 98843
+The 7th hole.
+---
+# Offset: 98857
+The 8th hole.
+---
+# Offset: 98871
+The 9th hole.
+---
+# Offset: 98885
+Have fun.
+---
+# Offset: 98896
+Show me my past results.
+---
+# Offset: 98921
+Of course. You can look over your records all you want.
+---
+# Offset: 98978
+Nah, I'm good for now.
+---
+# Offset: 99001
+I see. The golf course is open during daylight hours. Stop
+by again sometime.
+---
+# Offset: 99085
+Hello there. What can I do for you today?
+---
+# Offset: 99127
+I'd like to take part in the competition.
+---
+# Offset: 99169
+Of course. The entry fee is \5,000.
+---
+# Offset: 99206
+Okay, that's fine.
+---
+# Offset: 99225
+Good luck out there.
+---
+# Offset: 99247
+(I don't have enough money on me.)
+---
+# Offset: 99282
+I'd like to try the closest-to-pin contest.
+---
+# Offset: 99326
+Would you like an explanation of the closest-to-pin
+contest?
+---
+# Offset: 99388
+No need.
+---
+# Offset: 99397
+Of course. That will be \2,500.
+---
+# Offset: 99430
+Okay, that's fine.
+---
+# Offset: 99449
+Good luck out there.
+---
+# Offset: 99471
+Yeah, thanks.
+---
+# Offset: 99485
+For this competition, you tee-off 10 balls on the 2nd hole.
+---
+# Offset: 99545
+The closer each ball is to the hole, the more points you
+will get.
+---
+# Offset: 99613
+Each ball is worth 0 to 150 points. A hole-in-one is worth
+300 points.
+---
+# Offset: 99685
+You will be awarded prizes in accordance to how many points
+you earn, so always go for as many points as you can get.
+---
+# Offset: 99804
+That sums up the closest-to-pin contest. Would you like me
+to go over that again?
+---
+# Offset: 99887
+(I don't have enough money on me.)
+---
+# Offset: 99922
+I want to get some practice in.
+---
+# Offset: 99954
+Of course. You are free to practice at no cost.
+---
+# Offset: 100002
+Which hole do you want to practice on?
+---
+# Offset: 100041
+The 1st hole.
+---
+# Offset: 100055
+The 2nd hole.
+---
+# Offset: 100069
+The 3rd hole.
+---
+# Offset: 100083
+The 4th hole.
+---
+# Offset: 100097
+The 5th hole.
+---
+# Offset: 100111
+The 6th hole.
+---
+# Offset: 100125
+The 7th hole.
+---
+# Offset: 100139
+The 8th hole.
+---
+# Offset: 100153
+The 9th hole.
+---
+# Offset: 100167
+Have fun.
+---
+# Offset: 100178
+Show me my past results.
+---
+# Offset: 100203
+Of course. You can look over your records all you want.
+---
+# Offset: 100260
+Actually, I'm good.
+---
+# Offset: 100280
+I see. The golf course is open during daylight hours. Stop
+by again sometime.
+---
+# Offset: 100364
+Give it a try.
+---
+# Offset: 100379
+Forget it.
+---
+# Offset: 100390
+Take part.
+---
+# Offset: 100401
+Never mind.
+---
+# Offset: 100413
+Give it a try.
+---
+# Offset: 100428
+Forget it.
+---
+# Offset: 100439
+Pay.
+---
+# Offset: 100444
+Never mind.
+---
+# Offset: 100456
+Take part in the competition.
+---
+# Offset: 100486
+Try the closest-to-pin contest.
+---
+# Offset: 100518
+Call a girl.
+---
+# Offset: 100531
+Practice.
+---
+# Offset: 100541
+View past results.
+---
+# Offset: 100560
+Do nothing.
+---
+# Offset: 100572
+Take part.
+---
+# Offset: 100583
+Never mind.
+---
+# Offset: 100595
+The Doubles Competition
+---
+# Offset: 100619
+Match Play
+---
+# Offset: 100630
+Take part.
+---
+# Offset: 100641
+Never mind.
+---
+# Offset: 100653
+Take part.
+---
+# Offset: 100664
+Never mind.
+---
+# Offset: 100676
+Yes
+---
+# Offset: 100680
+No
+---
+# Offset: 100683
+Pay.
+---
+# Offset: 100688
+Never mind.
+---
+# Offset: 100700
+Yes
+---
+# Offset: 100704
+No
+---
+# Offset: 100707
+1st Hole (Par 4)
+---
+# Offset: 100724
+2nd Hole (Par 3)
+---
+# Offset: 100741
+3rd Hole (Par 4)
+---
+# Offset: 100758
+4th Hole (Par 4)
+---
+# Offset: 100775
+5th Hole (Par 5)
+---
+# Offset: 100792
+6th Hole (Par 4)
+---
+# Offset: 100809
+7th Hole (Par 3)
+---
+# Offset: 100826
+8th Hole (Par 4)
+---
+# Offset: 100843
+9th Hole (Par 5)
+---
+# Offset: 100860
+Never mind.
+---
+# Offset: 100872
+Take part in the competition.
+---
+# Offset: 100902
+Try the closest-to-pin contest.
+---
+# Offset: 100934
+Call a girl.
+---
+# Offset: 100947
+Practice.
+---
+# Offset: 100957
+View past results.
+---
+# Offset: 100976
+Do nothing.
+---
+# Offset: 100988
+Take part.
+---
+# Offset: 100999
+Never mind.
+---
+# Offset: 101011
+The Doubles Competition
+---
+# Offset: 101035
+Match Play
+---
+# Offset: 101046
+Take part.
+---
+# Offset: 101057
+Never mind.
+---
+# Offset: 101069
+Take part.
+---
+# Offset: 101080
+Never mind.
+---
+# Offset: 101092
+Yes
+---
+# Offset: 101096
+No
+---
+# Offset: 101099
+Pay.
+---
+# Offset: 101104
+Never mind.
+---
+# Offset: 101116
+Yes
+---
+# Offset: 101120
+No
+---
+# Offset: 101123
+1st Hole (Par 4)
+---
+# Offset: 101140
+2nd Hole (Par 3)
+---
+# Offset: 101157
+3rd Hole (Par 4)
+---
+# Offset: 101174
+4th Hole (Par 4)
+---
+# Offset: 101191
+5th Hole (Par 5)
+---
+# Offset: 101208
+6th Hole (Par 4)
+---
+# Offset: 101225
+7th Hole (Par 3)
+---
+# Offset: 101242
+8th Hole (Par 4)
+---
+# Offset: 101259
+9th Hole (Par 5)
+---
+# Offset: 101276
+Never mind.
+---
+# Offset: 101288
+Take part in the competition.
+---
+# Offset: 101318
+Try the closest-to-pin contest.
+---
+# Offset: 101350
+Call a girl.
+---
+# Offset: 101363
+Practice.
+---
+# Offset: 101373
+View past results.
+---
+# Offset: 101392
+Do nothing.
+---
+# Offset: 101404
+Take part.
+---
+# Offset: 101415
+Never mind.
+---
+# Offset: 101427
+The Doubles Competition
+---
+# Offset: 101451
+Match Play
+---
+# Offset: 101462
+Take part.
+---
+# Offset: 101473
+Never mind.
+---
+# Offset: 101485
+Take part.
+---
+# Offset: 101496
+Never mind.
+---
+# Offset: 101508
+Yes
+---
+# Offset: 101512
+No
+---
+# Offset: 101515
+Pay.
+---
+# Offset: 101520
+Never mind.
+---
+# Offset: 101532
+Yes
+---
+# Offset: 101536
+No
+---
+# Offset: 101539
+1st Hole (Par 4)
+---
+# Offset: 101556
+2nd Hole (Par 3)
+---
+# Offset: 101573
+3rd Hole (Par 4)
+---
+# Offset: 101590
+4th Hole (Par 4)
+---
+# Offset: 101607
+5th Hole (Par 5)
+---
+# Offset: 101624
+6th Hole (Par 4)
+---
+# Offset: 101641
+7th Hole (Par 3)
+---
+# Offset: 101658
+8th Hole (Par 4)
+---
+# Offset: 101675
+9th Hole (Par 5)
+---
+# Offset: 101692
+Never mind.
+---
+# Offset: 101704
+Take part in the competition.
+---
+# Offset: 101734
+Try the closest-to-pin contest.
+---
+# Offset: 101766
+Call a girl.
+---
+# Offset: 101779
+Practice.
+---
+# Offset: 101789
+View past results.
+---
+# Offset: 101808
+Do nothing.
+---
+# Offset: 101820
+Take part.
+---
+# Offset: 101831
+Never mind.
+---
+# Offset: 101843
+The Doubles Competition
+---
+# Offset: 101867
+Match Play
+---
+# Offset: 101878
+Take part.
+---
+# Offset: 101889
+Never mind.
+---
+# Offset: 101901
+Take part.
+---
+# Offset: 101912
+Never mind.
+---
+# Offset: 101924
+Yes
+---
+# Offset: 101928
+No
+---
+# Offset: 101931
+Pay.
+---
+# Offset: 101936
+Never mind.
+---
+# Offset: 101948
+Yes
+---
+# Offset: 101952
+No
+---
+# Offset: 101955
+1st Hole (Par 4)
+---
+# Offset: 101972
+2nd Hole (Par 3)
+---
+# Offset: 101989
+3rd Hole (Par 4)
+---
+# Offset: 102006
+4th Hole (Par 4)
+---
+# Offset: 102023
+5th Hole (Par 5)
+---
+# Offset: 102040
+6th Hole (Par 4)
+---
+# Offset: 102057
+7th Hole (Par 3)
+---
+# Offset: 102074
+8th Hole (Par 4)
+---
+# Offset: 102091
+9th Hole (Par 5)
+---
+# Offset: 102108
+Never mind.
+---
+# Offset: 102120
+Take part in the competition.
+---
+# Offset: 102150
+Try the closest-to-pin contest.
+---
+# Offset: 102182
+Practice.
+---
+# Offset: 102192
+View past results.
+---
+# Offset: 102211
+Do nothing.
+---
+# Offset: 102223
+Take part.
+---
+# Offset: 102234
+Never mind.
+---
+# Offset: 102246
+Yes
+---
+# Offset: 102250
+No
+---
+# Offset: 102253
+Pay.
+---
+# Offset: 102258
+Never mind.
+---
+# Offset: 102270
+Yes
+---
+# Offset: 102274
+No
+---
+# Offset: 102277
+1st Hole (Par 4)
+---
+# Offset: 102294
+2nd Hole (Par 3)
+---
+# Offset: 102311
+3rd Hole (Par 4)
+---
+# Offset: 102328
+4th Hole (Par 4)
+---
+# Offset: 102345
+5th Hole (Par 5)
+---
+# Offset: 102362
+6th Hole (Par 4)
+---
+# Offset: 102379
+7th Hole (Par 3)
+---
+# Offset: 102396
+8th Hole (Par 4)
+---
+# Offset: 102413
+9th Hole (Par 5)
+---
+# Offset: 102430
+Never mind.
+---
+# Offset: 102442
+Take part in the competition.
+---
+# Offset: 102472
+Try the closest-to-pin contest.
+---
+# Offset: 102504
+Practice.
+---
+# Offset: 102514
+View past results.
+---
+# Offset: 102533
+Do nothing.
+---
+# Offset: 102545
+Take part.
+---
+# Offset: 102556
+Never mind.
+---
+# Offset: 102568
+Yes
+---
+# Offset: 102572
+No
+---
+# Offset: 102575
+Pay.
+---
+# Offset: 102580
+Never mind.
+---
+# Offset: 102592
+Yes
+---
+# Offset: 102596
+No
+---
+# Offset: 102599
+1st Hole (Par 4)
+---
+# Offset: 102616
+2nd Hole (Par 3)
+---
+# Offset: 102633
+3rd Hole (Par 4)
+---
+# Offset: 102650
+4th Hole (Par 4)
+---
+# Offset: 102667
+5th Hole (Par 5)
+---
+# Offset: 102684
+6th Hole (Par 4)
+---
+# Offset: 102701
+7th Hole (Par 3)
+---
+# Offset: 102718
+8th Hole (Par 4)
+---
+# Offset: 102735
+9th Hole (Par 5)
+---
+# Offset: 102752
+Never mind.
+---

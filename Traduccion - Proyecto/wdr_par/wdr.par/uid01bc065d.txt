@@ -1,0 +1,15 @@
+﻿# Offset: 940
+(He's inside. Do I go after him?)
+---
+# Offset: 974
+(He's on his own for now.)
+---
+# Offset: 1005
+(I'd better go after him.)
+---
+# Offset: 1033
+Leave him.
+---
+# Offset: 1044
+Follow him.
+---

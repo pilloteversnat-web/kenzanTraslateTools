@@ -1,0 +1,140 @@
+﻿# Offset: 12281
+Hee hee. Watch out! I'm not going to go easy on you!
+happens.
+---
+# Offset: 12344
+I love a good challenge. We'll just have to see what
+happens.
+---
+# Offset: 12407
+Shall we go in?
+---
+# Offset: 12424
+Hee hee. Watch out! I'm not going to go easy on you!
+---
+# Offset: 12477
+Shall we go in?
+---
+# Offset: 12493
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 12563
+What?! Really?!
+---
+# Offset: 12579
+Sorry.
+---
+# Offset: 12586
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 12687
+(No money, no date, huh?)
+---
+# Offset: 12721
+You're very good at darts, Mr. Akiyama.<Color:7>⑮<Color:Default>
+---
+# Offset: 12787
+Thanks.
+---
+# Offset: 12795
+That was really fun. Let's go out again sometime.<Color:7>⑮<Color:Default> Well,
+I'll be going now.
+---
+# Offset: 12898
+Ha ha ha! Our scores were tied!
+---
+# Offset: 12930
+I guess so.
+---
+# Offset: 12942
+That was fun. Be sure to come to the club again soon.
+---
+# Offset: 12997
+Hee hee. Too bad for you, Mr. Akiyama! I won today.<Color:7>⑮<Color:Default>
+---
+# Offset: 13075
+I guess it was your lucky day.
+---
+# Offset: 13106
+That was fun. Be sure to come to the club again soon.
+---
+# Offset: 13161
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13214
+Watch out! I'm not going to go easy on you!
+---
+# Offset: 13258
+I love a good challenge. We'll just have to see what
+happens.
+---
+# Offset: 13321
+Shall we go in?
+---
+# Offset: 13338
+Watch out! I'm not going to go easy on you!
+---
+# Offset: 13382
+Shall we go in?
+---
+# Offset: 13398
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 13468
+What?! Really?!
+---
+# Offset: 13484
+Sorry.
+---
+# Offset: 13491
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 13592
+(No money, no date, huh?)
+---
+# Offset: 13626
+You're very good at darts, Mr. Akiyama.<Color:7>⑮<Color:Default>
+---
+# Offset: 13692
+Thanks.
+---
+# Offset: 13700
+That was really fun. We should head to the club now for my
+shift, though.<Color:7>⑮<Color:Default>
+---
+# Offset: 13801
+Oh, you're right. Okay.
+---
+# Offset: 13826
+Ha ha ha! Our scores were tied!
+---
+# Offset: 13858
+I guess so.
+---
+# Offset: 13870
+That was fun. We should head to the club now for my shift,
+though.
+---
+# Offset: 13938
+Oh, you're right. Okay.
+---
+# Offset: 13963
+Hee hee. Too bad for you, Mr. Akiyama! I won today.<Color:7>⑮<Color:Default>
+---
+# Offset: 14041
+I guess it was your lucky day.
+---
+# Offset: 14072
+That was fun. We should head to the club now for my shift,
+though.
+---
+# Offset: 14140
+Oh, you're right. Okay.
+---
+# Offset: 14165
+Critical error! Dialog selection flag not set.
+---

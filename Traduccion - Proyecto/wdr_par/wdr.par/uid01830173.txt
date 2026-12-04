@@ -1,0 +1,85 @@
+﻿# Offset: 6660
+Yay! You got a big one!
+---
+# Offset: 6686
+(Haruka looks happy.)
+---
+# Offset: 6710
+(Haruka looks happy.)
+---
+# Offset: 6737
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6786
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 6840
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 6910
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 6985
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7034
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 7085
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7134
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 7193
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7242
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 7290
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7339
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 7391
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7440
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 7495
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7544
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 7595
+No good? Oh well, you win some, you lose some, Uncle Kaz!
+Better luck next time!
+---
+# Offset: 7681
+I hear you can catch <Color:8>Coelacanth<Color:Default> around here. It would make
+a great souvenir if you could catch one.
+---
+# Offset: 7806
+A <Color:8>Coelacanth<Color:Default>? Hmm... What's the best way to do that?
+---
+# Offset: 7883
+They say that <Color:8>Coelacanth<Color:Default> are usually found between 100m
+and 150m from the shore.
+---
+# Offset: 7989
+That's pretty far out. What sort of bait do they go for?
+---
+# Offset: 8046
+It sounds like a <Color:8>Worm<Color:Default> or <Color:8>Bento Lunch Set<Color:Default> would work well.
+Oh, they also like <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 8212
+You really know your stuff, Haruka. I think I might have a
+chance at catching a <Color:8>Coelacanth<Color:Default> now.
+---

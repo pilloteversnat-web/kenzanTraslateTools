@@ -1,0 +1,7 @@
+﻿# Offset: 640
+A p-panther pose?! Ugh... How embarrassing!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 724
+Oh well, if it's for you, Mr. %s, I guess it's
+worth it.<Color:255,200,200,255>⑮<Color:Default>
+---

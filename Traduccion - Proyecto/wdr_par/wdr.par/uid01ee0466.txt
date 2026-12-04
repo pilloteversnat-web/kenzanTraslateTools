@@ -1,0 +1,75 @@
+﻿# Offset: 3216
+Select how many controllers you will use.
+---
+# Offset: 3260
+Select the game to play.
+---
+# Offset: 3285
+Select the 01 target score.
+---
+# Offset: 3313
+Select the type of Cricket to play.
+---
+# Offset: 3357
+Play again?
+---
+# Offset: 3371
+Two controllers are required to play this game mode.
+---
+# Offset: 3424
+Do you want to view the tutorial?
+---
+# Offset: 3460
+1
+---
+# Offset: 3462
+2
+---
+# Offset: 3464
+01
+---
+# Offset: 3467
+Cricket
+---
+# Offset: 3475
+Count-Up
+---
+# Offset: 3484
+301
+---
+# Offset: 3488
+501
+---
+# Offset: 3492
+701
+---
+# Offset: 3496
+901
+---
+# Offset: 3500
+Back
+---
+# Offset: 3505
+Standard
+---
+# Offset: 3514
+Random
+---
+# Offset: 3521
+Hidden
+---
+# Offset: 3528
+Back
+---
+# Offset: 3533
+Yes
+---
+# Offset: 3537
+No
+---
+# Offset: 3540
+Yes
+---
+# Offset: 3544
+No
+---

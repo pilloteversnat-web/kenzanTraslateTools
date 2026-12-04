@@ -1,0 +1,31 @@
+﻿# Offset: 1304
+Oh! It's you!
+---
+# Offset: 1318
+It's because of you I'm alive right now. I can't thank you
+enough.
+---
+# Offset: 1386
+No problem. But I have a question for you. Did you see
+anybody else back there? Like a man, maybe?
+---
+# Offset: 1486
+Hmm. I saw you, and that man you saved...
+---
+# Offset: 1528
+And then there were those men who abducted the woman
+you were with.
+---
+# Offset: 1597
+Anybody else?
+---
+# Offset: 1611
+No. There weren't any others, as far as I know.
+---
+# Offset: 1659
+I see.
+---
+# Offset: 1670
+(If only I could find out who those men in black were,
+it'd make things a helluva lot easier.)
+---

@@ -1,0 +1,4 @@
+﻿# Offset: 120
+Adjust the camera angle to find the best
+possible shot angle.
+---

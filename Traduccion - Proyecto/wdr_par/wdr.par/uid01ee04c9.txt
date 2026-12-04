@@ -1,0 +1,19 @@
+﻿# Offset: 1664
+(It's CR Aladdin Destiny EX pachinko machine number 52.
+Give it a whirl?)
+---
+# Offset: 1739
+(I think I'll pass.)
+---
+# Offset: 1762
+(I don't have enough cash. I need at least \1,000.)
+---
+# Offset: 1822
+(I'll try my luck.)
+---
+# Offset: 1843
+Play.
+---
+# Offset: 1849
+Don't play.
+---

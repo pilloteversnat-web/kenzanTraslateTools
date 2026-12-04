@@ -1,0 +1,18 @@
+﻿# Offset: 1495
+(Is that the last of 'em?)
+---
+# Offset: 1523
+Huh?!
+---
+# Offset: 1529
+Akaishi, are you awake? You all right?
+---
+# Offset: 1568
+Mr. Kiryu?! What're youｷ
+---
+# Offset: 1593
+I couldn't leave you to die here. This town needs you.
+---
+# Offset: 1649
+Okay, we need to get out of here. Now!
+---

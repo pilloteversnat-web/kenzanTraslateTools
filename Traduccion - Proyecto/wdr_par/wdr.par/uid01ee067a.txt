@@ -1,0 +1,19 @@
+﻿# Offset: 1664
+(It's CR Virtua Fighter MVJC pachinko machine number 25.
+Give it a whirl?)
+---
+# Offset: 1740
+(I think I'll pass.)
+---
+# Offset: 1763
+(I don't have enough cash. I need at least \1,000.)
+---
+# Offset: 1823
+(I'll try my luck.)
+---
+# Offset: 1844
+Play.
+---
+# Offset: 1850
+Don't play.
+---

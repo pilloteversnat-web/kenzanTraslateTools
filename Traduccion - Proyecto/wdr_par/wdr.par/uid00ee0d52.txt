@@ -1,0 +1,19 @@
+﻿# Offset: 840
+Taking Haruka out, huh? Watch yer back outｷ eh, never
+mind, you'll be fine.
+---
+# Offset: 917
+What's up? Want me to switch with ya?
+---
+# Offset: 955
+No sweat. You have yourself a good break.
+---
+# Offset: 998
+Ah well. Talk to you later, then.
+---
+# Offset: 1032
+Switch.
+---
+# Offset: 1040
+Don't switch.
+---

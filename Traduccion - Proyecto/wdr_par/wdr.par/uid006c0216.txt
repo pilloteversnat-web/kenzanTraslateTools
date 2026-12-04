@@ -1,0 +1,130 @@
+﻿# Offset: 12577
+Ooh, I can't wait! What should I sing first?<Color:7>⑮<Color:Default>
+---
+# Offset: 12648
+C'mon, let's head inside!
+---
+# Offset: 12675
+Ooh, I can't wait! What should I sing first?<Color:7>⑮<Color:Default>
+---
+# Offset: 12746
+C'mon, let's head inside!
+---
+# Offset: 12772
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 12841
+Wait, you're broke?
+---
+# Offset: 12861
+Sorry...
+---
+# Offset: 12870
+Aww, I was real excited to belt out a few songs. Guess
+I'll be singin' solo.
+---
+# Offset: 12948
+(Should've made sure I had enough.)
+---
+# Offset: 12992
+That was awesome! Felt so good to let loose.<Color:7>⑮<Color:Default>
+---
+# Offset: 13063
+You've got a great voice.
+---
+# Offset: 13089
+Thanks for today! We'll hafta go out singin' again soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13173
+Phew! I sang myself hoarse!
+---
+# Offset: 13201
+You're pretty good.
+---
+# Offset: 13221
+Right?! Ha ha, you'll hafta take me out again soon!<Color:7>⑮<Color:Default>
+See ya later!
+---
+# Offset: 13315
+Hrm, I must be comin' down with somethin'. My singin' was
+all off...
+---
+# Offset: 13385
+Sorry to hear that.
+---
+# Offset: 13405
+I'm headin' home. See you at the club, yeah?
+---
+# Offset: 13451
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13517
+Ooh, I can't wait! What should I sing first?<Color:7>⑮<Color:Default>
+---
+# Offset: 13588
+C'mon, let's head inside!
+---
+# Offset: 13615
+Ooh, I can't wait! What should I sing first?<Color:7>⑮<Color:Default>
+---
+# Offset: 13686
+C'mon, let's head inside!
+---
+# Offset: 13712
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13781
+Wait, you're broke?
+---
+# Offset: 13801
+Sorry...
+---
+# Offset: 13810
+Aww, I was real excited to belt out a few songs. Guess
+I'll be singin' solo.
+---
+# Offset: 13888
+(Should've made sure I had enough.)
+---
+# Offset: 13932
+That was awesome! Felt so good to let loose.<Color:7>⑮<Color:Default>
+---
+# Offset: 14003
+You've got a great voice.
+---
+# Offset: 14029
+Thanks for takin' me out! Ready to head to the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 14108
+Sure, let's go.
+---
+# Offset: 14125
+Phew! I sang myself hoarse!
+---
+# Offset: 14153
+You're pretty good.
+---
+# Offset: 14173
+Right?! Ha ha, let's head to the club.<Color:7>⑮<Color:Default>
+---
+# Offset: 14238
+Sure, let's go.
+---
+# Offset: 14255
+Hrm, I must be comin' down with somethin'. My singin' was
+all off...
+---
+# Offset: 14325
+Sorry to hear that.
+---
+# Offset: 14345
+Well, let's head to the club.<Color:7>⑮<Color:Default>
+---
+# Offset: 14401
+Sure, let's go.
+---
+# Offset: 14418
+Serious error! No conversation selection flag has been set!
+---

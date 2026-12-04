@@ -1,0 +1,24 @@
+﻿# Offset: 1793
+You hear that, Majima?
+---
+# Offset: 1816
+Hear what?
+---
+# Offset: 1827
+Gunshots. Not far.
+---
+# Offset: 1846
+I didn't hear nothin'.
+---
+# Offset: 1869
+Well, I did. The theater, sounded like.
+---
+# Offset: 1909
+What of it? Plenty of bullets flyin' today.
+---
+# Offset: 1953
+You don't want to go, you don't have to. I'll be back in a minute.
+---
+# Offset: 2022
+Knock yerself out, buddy.
+---

@@ -1,0 +1,75 @@
+﻿# Offset: 13540
+Nice going! Here, this is for you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13615
+You got a ｼ<Color:8>Staminan X<Color:Default>.ｼ
+---
+# Offset: 13665
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13753
+Oh, that's right! I have a gift for you today, Mr. Goda.
+Here, this is for you.
+---
+# Offset: 13843
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 13901
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 13960
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14011
+Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14084
+Nice going! It was a draw, huh?
+---
+# Offset: 14117
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14205
+Oh, that's right! I have a gift for you today, Mr. Goda.
+Here, this is for you.
+---
+# Offset: 14295
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 14353
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14412
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14463
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14550
+Nice going! I'm pretty good, aren't I?
+---
+# Offset: 14590
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14678
+Oh, that's right! I have a gift for you today, Mr. Goda.
+Here, this is for you.
+---
+# Offset: 14768
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 14826
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14885
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14936
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15024
+I'll try my very best.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15088
+Sorry to keep ya waiting.<Color:255,200,200,255>⑮<Color:Default>
+---

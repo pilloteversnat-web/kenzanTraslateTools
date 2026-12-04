@@ -1,0 +1,35 @@
+﻿# Offset: 1200
+You can create clear data that carries over details from
+Premium Adventure mode.
+---
+# Offset: 1282
+Note that this differs from a regular save game.
+
+Be careful when overwriting existing save data.
+---
+# Offset: 1382
+<Color:255,255,0,255>The following are not carried over when starting<Color:Default>
+<Color:255,255,0,255>a Premium New Game with this data.<Color:Default>
+Substories, hostess clubs, mini games, shop liberation, and
+partners.
+
+When you meet a partner in the game again, however, their
+status is carried over from the cleared game.
+---
+# Offset: 1719
+Also note that when you select "Yes," Premium Adventure
+mode will end and <Color:255,255,0,255>you will return to the title screen.<Color:Default>
+
+
+If you start another Premium Adventure using the clear data
+created, all elements carry over.
+---
+# Offset: 1967
+Create clear data?
+---
+# Offset: 1988
+Yes
+---
+# Offset: 1992
+No
+---

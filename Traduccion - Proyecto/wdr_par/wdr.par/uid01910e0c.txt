@@ -1,0 +1,16 @@
+﻿# Offset: 948
+(Huh. It's a notebook. Some kind of register. Maybe one of
+Majima's boys knows what it's for.)
+---
+# Offset: 1044
+(May as well head for Majima's office for now.)
+---
+# Offset: 1092
+This has to be Nishida's notebook.
+---
+# Offset: 1131
+You got ｼ<Color:8>Nishida's Notebook<Color:Default>.ｼ
+---
+# Offset: 1186
+Time to head back to Majima's office and open that safe.
+---

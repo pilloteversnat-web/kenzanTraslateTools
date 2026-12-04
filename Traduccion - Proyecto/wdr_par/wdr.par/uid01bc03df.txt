@@ -1,0 +1,6 @@
+﻿# Offset: 936
+The sniper's in this building.
+---
+# Offset: 967
+...
+---

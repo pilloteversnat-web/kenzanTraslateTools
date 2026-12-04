@@ -1,0 +1,75 @@
+﻿# Offset: 2771
+I finally found your Aratani, boss.
+---
+# Offset: 2807
+Who is he?
+---
+# Offset: 2818
+Shuji Aratani.
+---
+# Offset: 2833
+You probably haven't heard the name. He came up from a
+third-tier family just recently.
+---
+# Offset: 2922
+Wasn't long since he'd joined them, either. Kid's been
+shootin' up in the ranks.
+---
+# Offset: 3004
+I didn't recognize the name 'cause he's so new.
+---
+# Offset: 3052
+Sounds like an innerestin' guy.
+---
+# Offset: 3084
+Dangerous is more like it. And ambitious as all hell.
+---
+# Offset: 3138
+This whole mess was his way of clearing out the competition.
+---
+# Offset: 3199
+Won't be long till he's after you, boss.
+---
+# Offset: 3240
+Bring it. I like a little fire in the belly.
+---
+# Offset: 3285
+I'll go have a little chat with him.
+---
+# Offset: 3322
+'Cept we don't know where he is.
+---
+# Offset: 3355
+He bailed soon as Kamurocho went to hell.
+---
+# Offset: 3397
+You're useless, you know that?
+---
+# Offset: 3428
+I do have a guess, though.
+---
+# Offset: 3455
+He was always in and out of Volcano.
+---
+# Offset: 3492
+On Theater Avenue?
+---
+# Offset: 3511
+That's the place. Did most of his deals there.
+---
+# Offset: 3558
+May still be there now.
+---
+# Offset: 3582
+I'll take a look.
+---
+# Offset: 3600
+If he ain't, well... Ya already spent yer one.
+---
+# Offset: 3647
+...
+---
+# Offset: 3655
+(Closest way's probably the barricade northwest of
+the theater.)
+---

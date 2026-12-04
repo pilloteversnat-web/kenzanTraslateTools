@@ -1,0 +1,12 @@
+﻿# Offset: 1032
+Go to Kamurocho Hills?
+---
+# Offset: 1058
+(The stairs are closed off. Looks like a dead end.)
+---
+# Offset: 1114
+Yes
+---
+# Offset: 1118
+No
+---

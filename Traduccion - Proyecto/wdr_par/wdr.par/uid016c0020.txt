@@ -1,0 +1,350 @@
+﻿# Offset: 13388
+Controls
+---
+# Offset: 13397
+Use <Sign:12> to control which part of her body you want to
+look at.
+---
+# Offset: 13467
+Press the <Sign:D> button to stare intently at a particular part.
+Hold the <Sign:D> button to zoom.
+---
+# Offset: 13568
+Her reaction will depend on what you focus on.
+---
+# Offset: 13616
+(She has beautiful eyes.)
+---
+# Offset: 13642
+(She can speak Chinese. Nice.)
+---
+# Offset: 13673
+(She has longｽ slender fingers.)
+---
+# Offset: 13706
+(She has longｽ slim legs.)
+---
+# Offset: 13733
+(What beautifulｽ black hair she has.)
+---
+# Offset: 13771
+(A man's got to lookｽ right?)
+---
+# Offset: 13801
+(This is kind of embarrassing...)
+---
+# Offset: 13835
+You've got beautiful eyes. If you looked a guy in the eyesｽ
+it'd bowl any man over.
+---
+# Offset: 13920
+You really think so?
+---
+# Offset: 13941
+Really. And he'd probably get embarrassed and look away.
+---
+# Offset: 13998
+Ha ha ha! Wellｽ my students had better be focusing on their
+studies! Looking me in the eyes while they talk is a basic
+requirement.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14172
+No wonder they're always falling for you.
+---
+# Offset: 14214
+Your mouth is probably the first thing a man notices. And
+when fluent Chinese comes flowing outｽ I bet your students
+are very impressed.
+---
+# Offset: 14353
+It's fine if they want to focus on my mouth. Chinese is
+much more complicated than Japaneseｽ so it's important to
+watch sound formations.
+---
+# Offset: 14493
+Okayｽ I get it. As a teacherｽ you want your students
+looking at your mouth.
+---
+# Offset: 14570
+But if they stare at itｽ I get kind of self-conscious.
+---
+# Offset: 14625
+Heh heh. That's pretty cute.
+---
+# Offset: 14654
+You have longｽ slender fingers. Your hands are very pretty.
+---
+# Offset: 14714
+Wellｽ I'm tallｽ so my hands are kind of big.
+---
+# Offset: 14759
+No way. You mentioned you like to cookｽ but your hands
+aren't rough at all. You must take good care of them.
+---
+# Offset: 14869
+How nice of you to notice! A girl mustn't neglect her
+hands.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14971
+Heh heh. Men do notice these things.
+---
+# Offset: 15008
+You have long legs. A perfect figure for a Chinese dress.
+---
+# Offset: 15066
+Hee hee. People tell me that all the time.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15149
+I love the way you can just catch a glimpse of the thigh
+every now and then through the slit. It's much more
+exciting than a mini skirt.
+---
+# Offset: 15288
+You're a real connoisseurｽ aren't you? In any caseｽ I never
+dress like that for my classes.
+---
+# Offset: 15381
+Heh heh.
+---
+# Offset: 15390
+You have beautifulｽ shiny black hair. You ever dye it or
+highlight it or anything?
+---
+# Offset: 15474
+Never. That wouldn't look right with a Chinese dressｽ nowｽ
+would it?
+---
+# Offset: 15544
+I guess you're right. I haven't seen too many blond Chinese
+women.
+---
+# Offset: 15612
+If I went blondｽ then my students would REALLY doubt I was
+Chinese!
+---
+# Offset: 15681
+True. You look great just the way you are.
+---
+# Offset: 15724
+Mr. Akiyama?! Exactly what are you looking atｽ anyway?
+---
+# Offset: 15779
+You're just so lovelyｽ that's all.
+---
+# Offset: 15814
+Hmph! If my students looked at me that way during my
+lessonsｽ I'd reprimand them immediately!
+---
+# Offset: 15909
+But what is a man supposed to think about when you dress so
+sexy?
+---
+# Offset: 15976
+I don't dress like this for my classes! And quite franklyｽ
+I didn't think you were that kind of person!
+---
+# Offset: 16081
+I-I'm sorry.
+---
+# Offset: 16094
+Is something wrong? Your eyes keep darting around.
+---
+# Offset: 16145
+Huh? Ohｽ uhｽ it's just hard to check a girl out when she
+knows you're looking.
+---
+# Offset: 16225
+Hee hee. Don't tell me you're embarrassed! Now THAT'S
+unexpected.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16332
+Heh heh. But when your attention is on something elseｽ I AM
+lookingｽ you know.
+---
+# Offset: 16412
+You are? I wonder what you're looking at? Ohｽ my goodness.
+Now I'm embarrassed.
+---
+# Offset: 16493
+Heh heh.
+---
+# Offset: 16502
+(I wonder if she'd like glasses?)
+---
+# Offset: 16536
+(Lipstick might be nice.)
+---
+# Offset: 16562
+(I bet she'd like a ring.)
+---
+# Offset: 16589
+(How about shoes?)
+---
+# Offset: 16608
+(Wonder if she'd be mad if I gave her shampoo?)
+---
+# Offset: 16656
+(Lingerie can be pretty pricey.)
+---
+# Offset: 16689
+(A birthday presentｽ huh? Hmm...)
+---
+# Offset: 16723
+How about glasses? You'd look nice in themｽ I bet.
+---
+# Offset: 16774
+Glasses? What kind?
+---
+# Offset: 16794
+Black-rimmed ones. Perfect for an intelligent girl like
+you.
+---
+# Offset: 16856
+Ohｽ you're a smooth talkerｽ aren't you? But they would make
+me look more like a teacher.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16986
+Heh heh. But you'd have to remember not to leave them
+anywhere.
+---
+# Offset: 17051
+How about lipstick? That's a niceｽ compact little gift.
+---
+# Offset: 17107
+Hmm. That's a difficult one. My skin tone is very fairｽ so
+bright colors tend to really stand out.
+---
+# Offset: 17207
+Then we can pick a color out together.
+---
+# Offset: 17246
+It's so much nicer when the man chooses something. It's
+nice to have someone buy you somethingｽ but I hate to feel
+like I'm begging.
+---
+# Offset: 17381
+Ohｽ okay.
+---
+# Offset: 17391
+A ring is a nice gift. We could even get matching rings to
+celebrate the occasion.
+---
+# Offset: 17475
+Rings?
+---
+# Offset: 17482
+Oops. You don't like the idea?
+---
+# Offset: 17513
+Noｽ it's very generous. It's just that rings are expensiveｽ
+and it seems a little too serious for a first present.
+---
+# Offset: 17629
+And it'll make me feel like I have to give you something
+just as expensive on your birthday.
+---
+# Offset: 17723
+Ohｽ okay. I get it.
+---
+# Offset: 17743
+What about shoes? Perfect for a cosmopolitan woman like
+yourself.
+---
+# Offset: 17810
+Shoes? What a sophisticated choice. What kind of shoes?
+---
+# Offset: 17866
+Hmm. How about high heels?
+---
+# Offset: 17893
+High heels? They look great with dresses. But I don't want
+to look too tall standing next to a man.
+---
+# Offset: 17994
+Being tall is a good thing. Men like a tall woman. You have
+a model's bodyｽ so you should use that to your advantage.
+---
+# Offset: 18113
+Really? I've been avoiding heels latelyｽ so I'm happy to
+hear you say that.
+---
+# Offset: 18190
+Heh heh. Looks like we have a winnerｽ then.
+---
+# Offset: 18234
+How about shampoo? It looks like you're very particular
+about your hair.
+---
+# Offset: 18308
+Ha ha! That's a great idea! There's a certain shampoo that
+I've been wantingｽ too.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 18432
+Really?
+---
+# Offset: 18440
+Yes. The regular shampoo I usually buy just isn't right for
+my hair. I've been wanting a better oneｽ but it's so
+expensive.
+---
+# Offset: 18566
+Ohｽ yeah? About how much?
+---
+# Offset: 18592
+It's about \10ｽ000 a bottle.
+---
+# Offset: 18621
+Are you serious?! I-I guess it would make a good presentｽ
+then.
+---
+# Offset: 18686
+It would! Ohｽ I can't wait! Thank you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 18765
+How about lingerie? I hear it's expensive.
+---
+# Offset: 18808
+Lingerie? Yesｽ it can be quite expensive. But are you sure?
+Would you really go pick it out?
+---
+# Offset: 18902
+I think it'd be fun to go shopping in a lingerie store.
+---
+# Offset: 18958
+I guess it might be novel for you. But I don't want to get
+lingerie from a man!
+---
+# Offset: 19039
+How about something sexyｽ in case you ever need something
+for a special occasion? A man knows what men likeｽ after
+all.
+---
+# Offset: 19161
+I don't need you worrying about things like that! Why is it
+that men's minds always run in that direction?
+---
+# Offset: 19269
+Uh oh. Now you're mad at me.
+---
+# Offset: 19298
+Soｽ are you thinking about a present for me?
+---
+# Offset: 19343
+Yesｽ of course. But what kind of thing do you want?
+---
+# Offset: 19395
+You're supposed to come up with your own idea!
+---
+# Offset: 19442
+But you don't want me to give you something you have no use
+forｽ right? I want to give you whatever it is you want the
+most.
+---
+# Offset: 19569
+That's no fun! What's exciting about a present is the
+thought that the person chose it just for you. You just
+don't understand women.
+---
+# Offset: 19705
+...
+---

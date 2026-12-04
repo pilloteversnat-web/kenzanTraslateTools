@@ -1,0 +1,256 @@
+﻿# Offset: 11957
+Hmm... What now?
+---
+# Offset: 11974
+What's yer problem?
+---
+# Offset: 11995
+Huh?! None of your fuｷ
+---
+# Offset: 12019
+Ah! Sorry, sorry! I didn't mean anything!
+---
+# Offset: 12061
+Get a grip, man. Shouldn't pick fights if ya can't handle
+the heat. Calm down.
+---
+# Offset: 12143
+You know what? You'd be perfect!
+---
+# Offset: 12176
+Huh? Say what?
+---
+# Offset: 12191
+Listen up. You've got to keep this between me and you,
+okay?
+---
+# Offset: 12253
+Don't tell a soul!
+---
+# Offset: 12272
+Uh-huh...
+---
+# Offset: 12282
+I'm a writer for an occult magazine looking into an urban
+legend about a manhole in Kamurocho.
+---
+# Offset: 12378
+And I really think I'm onto something!
+---
+# Offset: 12417
+Yeah? What's that?
+---
+# Offset: 12436
+There's a huge mine underneath Kamurocho!
+---
+# Offset: 12478
+Yeah, and pigs fly.
+---
+# Offset: 12498
+Heh heh, I know it sounds a little far-fetched. But I've
+got evidence.
+---
+# Offset: 12570
+Someone was digging down there a year ago, but they
+stopped digging all of a sudden.
+---
+# Offset: 12656
+For real?
+---
+# Offset: 12666
+It's the truth, I swear. Word is it was some guy they
+called "the Master."
+---
+# Offset: 12742
+Bet you want to know more, right? Who wouldn't want to get
+their hands on a find like that?
+---
+# Offset: 12835
+...
+---
+# Offset: 12839
+Oh, I didn't get your name.
+---
+# Offset: 12867
+It's Majima.
+---
+# Offset: 12880
+So, Mr. Majima, will you help me out? Let's work the mine
+and both become billionaires!
+---
+# Offset: 12969
+I think you're full of shit, son. Why not do it by
+yourself?
+---
+# Offset: 13031
+The thing is... this manhole is in the quarantine zone.
+---
+# Offset: 13087
+I'm skilled with the pen, not the sword. I wouldn't last
+five minutes in there.
+---
+# Offset: 13168
+You're a piece o' work, but maybe there's somethin' in
+this. I'll go check it out for ya.
+---
+# Offset: 13259
+Really? Thank you!
+---
+# Offset: 13278
+Gimme the down low on this manhole.
+---
+# Offset: 13314
+Of course. Here, take this.
+---
+# Offset: 13342
+I've narrowed its location down to <Color:255,200,200,255>Park Alley<Color:Default>.
+---
+# Offset: 13427
+I don't know exactly where it is yet.
+---
+# Offset: 13465
+No sweat. I'll go take a look.
+---
+# Offset: 13496
+Oh, and Mr. Majima! We'll split anything you find, 50/50.
+Deal?
+---
+# Offset: 13561
+You got a lotta nerve, pipsqueak.
+---
+# Offset: 13598
+The manhole is in <Color:255,200,200,255>Park Alley<Color:Default>, Mr. Majima. See if you can
+track it down!
+---
+# Offset: 13713
+How'd it go, Mr. Majima?
+---
+# Offset: 13738
+Nothin'. No sign of any mine down there.
+---
+# Offset: 13779
+That can't be right! Are you sure you were in the right
+place?
+---
+# Offset: 13843
+You think I'm stupid or somethin'?
+---
+# Offset: 13878
+N-No, it's just I... I'm certain there's something down
+there!
+---
+# Offset: 13942
+This is my last lead. If this doesn't pan out, I won't
+have anything to fall back on.
+---
+# Offset: 14029
+Quit yer gabbin'. You just lookin' for an excuse to chuck
+in the towel?
+---
+# Offset: 14102
+... You're right.
+---
+# Offset: 14120
+I have what it takes to be real writer. I know how to get
+to the bottom of a story.
+---
+# Offset: 14205
+I want to win big with the mine lead, and break away from
+this penniless writer's lifestyle.
+---
+# Offset: 14299
+Why didn't ya say so? You gotta be up front about what ya
+want.
+---
+# Offset: 14364
+Mr. Majima...
+---
+# Offset: 14378
+I get it. I'll do it one more time. Just so ya know, I
+don't do this stuff for just anyone.
+---
+# Offset: 14474
+Thank you, Mr. Majima.
+---
+# Offset: 14497
+Hey, I'm back.
+---
+# Offset: 14516
+Mr. Majima! How did it go?
+---
+# Offset: 14543
+No good. There ain't no mine down there.
+---
+# Offset: 14584
+I see...
+---
+# Offset: 14593
+But I got somethin' else for ya.
+---
+# Offset: 14626
+What?!
+---
+# Offset: 14633
+Some requisition order from during the war. Seems it was
+for the tunnels under the manhole.
+---
+# Offset: 14726
+You found that in Kamurocho? Down there?! Who would issue
+something like that?
+---
+# Offset: 14806
+The army ordered someone to do it. Couldn't read the name
+of who it was, though.
+---
+# Offset: 14888
+That's all this little scrap had on it. Nothin' 'bout no
+mine, neither.
+---
+# Offset: 14961
+Hmm...
+---
+# Offset: 14968
+Too bad, huh?
+---
+# Offset: 14982
+Well... I wouldn't say that.
+---
+# Offset: 15011
+Haw?
+---
+# Offset: 15016
+It's not bad at all, Mr. Majima!
+---
+# Offset: 15049
+What got into ya all of a sudden? You almost jumped outta
+yer pants.
+---
+# Offset: 15119
+Can you leave the requisition order and bead with me, Mr.
+Majima?
+---
+# Offset: 15186
+Mm?
+---
+# Offset: 15190
+That strange requisition order and bead. I can't help but
+be curious about them.
+---
+# Offset: 15273
+I can feel my inner journalist breaking out! I've got to
+follow up on this!
+---
+# Offset: 15350
+I'll be going now, Mr. Majima. I'll find out what this all
+means, no matter what!
+---
+# Offset: 15433
+All right. Good luck, I guess.
+---
+# Offset: 15465
+Never told him 'bout that guy on the floor and the spooky
+voice.
+---
+# Offset: 15531
+Ah well, it's his fault for runnin' off.
+---

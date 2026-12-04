@@ -1,0 +1,43 @@
+﻿# Offset: 2248
+You saved our lives, Akiyama.
+---
+# Offset: 2278
+I can't thank you enough! I owe you big time!
+---
+# Offset: 2324
+Here, take this. It's not much, but hopefully you can use
+it.
+---
+# Offset: 2387
+You got a ｼ<Color:8>Silver Plate<Color:Default>.ｼ
+---
+# Offset: 2438
+What are you going to do now, Doc?
+---
+# Offset: 2473
+I'm heading back to the clinic. We'll need as many surgeons
+on hand as possible.
+---
+# Offset: 2555
+I can't just sit back while this is happening. It's going
+to be a busy week.
+---
+# Offset: 2633
+Yeah, I thought you'd say that, Doc.
+---
+# Offset: 2670
+Keep safe, Akiyama. I'll buy you a drink once all this has
+blown over.
+---
+# Offset: 2742
+Ha! That's the first time a doctor has prescribed me liquor.
+---
+# Offset: 2803
+All things in moderation, of course. Be seeing you, then.
+---
+# Offset: 2861
+For sure. And next time, I'll bring my assistant.
+---
+# Offset: 2911
+I look forward to seeing you both.
+---

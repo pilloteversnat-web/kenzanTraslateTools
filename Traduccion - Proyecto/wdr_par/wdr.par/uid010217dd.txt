@@ -1,0 +1,34 @@
+﻿# Offset: 1997
+Th-That was amazing, Kiryu! You took those zombies out in
+no time.
+---
+# Offset: 2065
+You have enough footage yet?
+---
+# Offset: 2094
+Actually, there were a few places I wanted to see. Would
+you mind taking me to them?
+---
+# Offset: 2180
+Where you going?
+---
+# Offset: 2197
+The Kamuro Theater for starters. That was where my Majima
+Family contact was the last time he called me.
+---
+# Offset: 2303
+He said there were other survivors there, so I thought it
+would make for a great interview.
+---
+# Offset: 2396
+Kamuro Theater? That was across from Volcano...
+---
+# Offset: 2444
+Yes, that's it! I'm counting on you to get me there.
+---
+# Offset: 2498
+Zombies, K-Kiryu! Real live zombies!
+---
+# Offset: 2535
+This is amazing footage! Award-winning stuff!
+---

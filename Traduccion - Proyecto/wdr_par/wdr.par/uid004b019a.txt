@@ -1,0 +1,19 @@
+﻿# Offset: 805
+You were fine all along, Akiko!
+---
+# Offset: 837
+Yep! The SDF looked me over, but I only had a few
+scratches, so they say I don't have to worry about turning
+into a zombie. What a relief!
+---
+# Offset: 978
+You've been through so much.
+---
+# Offset: 1007
+Your emails helped a lot, Yukiko! They gave me the strength
+to keep going! Sorry I couldn't send you any replies. There
+was bad reception.
+---
+# Offset: 1148
+Oh, don't worry about that. I'm just happy you're safe!
+---

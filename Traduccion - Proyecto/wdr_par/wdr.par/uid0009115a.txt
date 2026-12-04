@@ -1,0 +1,41 @@
+﻿# Offset: 2313
+Sigh... I wish I were stronger.
+---
+# Offset: 2345
+(Ain't that one of the guys I helped out?)
+---
+# Offset: 2388
+M-Mr. Goda!
+---
+# Offset: 2400
+Hey. Looks like ya made it out okay.
+---
+# Offset: 2437
+Yes, sir. Thanks to you!
+---
+# Offset: 2462
+Please, take this. I only wish I had more to give you.
+---
+# Offset: 2517
+You got a ｼ<Color:8>Tauriner Maximum<Color:Default>.ｼ
+---
+# Offset: 2572
+Thanks.
+---
+# Offset: 2580
+Word of advice, friend. Be careful when ya go around talkin'
+about wantin' to get stronger. Ya never know who's gonna
+be listenin'.
+---
+# Offset: 2714
+Hm? How do you mean?
+---
+# Offset: 2738
+Ack!
+---
+# Offset: 2743
+I'll never forget this, Mr. Goda!
+---
+# Offset: 2777
+Farewell!
+---

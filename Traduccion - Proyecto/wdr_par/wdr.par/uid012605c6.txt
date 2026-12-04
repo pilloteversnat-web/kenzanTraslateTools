@@ -1,0 +1,13 @@
+﻿# Offset: 899
+Mr. Akiyama! Someone saw Alicia!
+---
+# Offset: 932
+She's at <Color:255,200,200,255>Children's Park<Color:Default>! That's her home turf.
+---
+# Offset: 1018
+Do you want to hear about the time she took down
+a stray there?
+---
+# Offset: 1083
+No, thanks. Children's Park, you say? I'm on my way.
+---

@@ -1,0 +1,38 @@
+﻿# Offset: 1592
+Akaishi was headed for Theater Square!
+---
+# Offset: 1631
+Mr. Kiryu!
+---
+# Offset: 1642
+Hm? You're one of the Crimson Shield guys.
+---
+# Offset: 1685
+Yes, I'm Murata! I'm so glad I found you!
+---
+# Offset: 1727
+It's Akaishi!
+---
+# Offset: 1741
+He... he went into the quarantine zone alone!
+---
+# Offset: 1787
+What? Why would heｷ?
+---
+# Offset: 1808
+We finally heard from our last member that had disappeared.
+---
+# Offset: 1868
+But he was attacked while we were talking to him! Akaishi
+jumped the barricade as soon as the call was cut off. We
+tried to stop him, but...
+---
+# Offset: 2011
+Where was he headed?!
+---
+# Offset: 2033
+<Color:255,200,200,255>Theater Square<Color:Default>, he said.
+---
+# Offset: 2096
+Got it. I'll head there now.
+---

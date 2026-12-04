@@ -1,0 +1,146 @@
+﻿# Offset: 6649
+Hello, sir. Welcome to Shine. We appreciate your coming
+despite the situation out there.
+---
+# Offset: 6739
+We make absolutely certain the zombies can't get in, so
+you can relax here and have a good time.
+---
+# Offset: 6837
+Would you like to enter our establishment?
+---
+# Offset: 6880
+Hello, sir.
+---
+# Offset: 6892
+(Uh oh. I don't have enough money.)
+---
+# Offset: 6928
+Um, hold on.
+---
+# Offset: 6941
+I-Is something wrong? Is it zombies?!
+---
+# Offset: 6979
+No. Relax. It's not zombies. Sorry, but I'll have to
+come back later.
+---
+# Offset: 7050
+(I'll need at least \20,000.)
+---
+# Offset: 7083
+I see you have a copy of Naimaga. Would you like to
+use it?
+---
+# Offset: 7144
+All right, sir. Using Naimaga will get you a discount
+of \1,000.
+---
+# Offset: 7210
+Very well, sir.
+---
+# Offset: 7226
+Would you like to request a specific hostess?
+---
+# Offset: 7277
+Error.
+---
+# Offset: 7286
+Let's see.
+---
+# Offset: 7297
+Let's see.
+---
+# Offset: 7308
+Hmm.
+---
+# Offset: 7313
+Hmm.
+---
+# Offset: 7318
+I see. Please come again. And please be careful out there.
+---
+# Offset: 7378
+No request? Certainly, sir. Right this way.
+---
+# Offset: 7423
+Erika? Certainly, sir.
+---
+# Offset: 7447
+I'm sorry. Erika isn't here at the moment.
+---
+# Offset: 7492
+Yuria? Certainly, sir.
+---
+# Offset: 7516
+I'm sorry. Yuria isn't here at the moment.
+---
+# Offset: 7561
+Ai? Certainly, sir.
+---
+# Offset: 7582
+I'm sorry. Ai isn't here at the moment.
+---
+# Offset: 7623
+Please come again.
+---
+# Offset: 7643
+Here is your bill.
+---
+# Offset: 7662
+Okay, thanks.
+---
+# Offset: 7676
+Thank you very much, sir.
+---
+# Offset: 7702
+We look forward to seeing you again.
+---
+# Offset: 7739
+Now, then...
+---
+# Offset: 7752
+Enter.
+---
+# Offset: 7759
+Don't enter.
+---
+# Offset: 7772
+Use it.
+---
+# Offset: 7780
+Don't use it.
+---
+# Offset: 7794
+Yuria Hayashida
+---
+# Offset: 7810
+No request.
+---
+# Offset: 7822
+Actually, I have to go.
+---
+# Offset: 7846
+Erika Mizushima
+---
+# Offset: 7862
+No request.
+---
+# Offset: 7874
+Actually, I gotta go.
+---
+# Offset: 7896
+No request
+---
+# Offset: 7907
+Actually, I gotta go.
+---
+# Offset: 7929
+Ai Sakura
+---
+# Offset: 7939
+No request.
+---
+# Offset: 7951
+Actually, I gotta go.
+---

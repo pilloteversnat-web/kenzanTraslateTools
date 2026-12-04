@@ -1,0 +1,319 @@
+﻿# Offset: 14048
+Controls
+---
+# Offset: 14057
+Use <Sign:12> to control which part of her body you want to
+look at.
+---
+# Offset: 14127
+Press <Sign:D> to stare intently at a particular part. Hold <Sign:D> to
+increase the intensity of your gaze.
+---
+# Offset: 14237
+Her reaction will depend on what you focus on.
+---
+# Offset: 14285
+(Are her eyes a little puffy?)
+---
+# Offset: 14316
+(Her lips might be a bit chapped.)
+---
+# Offset: 14351
+(Nice hands...)
+---
+# Offset: 14367
+(Legs look a little swollen.)
+---
+# Offset: 14397
+(Any split ends?)
+---
+# Offset: 14415
+(Might need a little help here.)
+---
+# Offset: 14448
+(Nothing jumps out at me...)
+---
+# Offset: 14477
+Your eyes look a little puffy. That can make your whole
+face look swollen.
+---
+# Offset: 14553
+Whoaｽ are you serious?! Ughｽ that sounds bad.
+---
+# Offset: 14599
+Think of it the other way around. Fix those eyesｽ and it'll
+slim down your whole face.
+---
+# Offset: 14687
+I hope so! I'm pretty petiteｽ so I'd hate to have a big fat
+face.
+---
+# Offset: 14754
+Thanksｽ Mr. Kiryu! I'll try to drop by the salon soon so
+they can take a look.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14874
+Hehｽ sounds good. I wouldn't lose any sleep over itｽ
+though.
+---
+# Offset: 14936
+Your lips are a little chapped. You might try some kind of
+moisturizer.
+---
+# Offset: 15009
+Whoaｽ are you serious?! Ughｽ that's so embarrassing.
+---
+# Offset: 15062
+Get them nice and moist and you won't even need lipstick.
+That'll help make you look youngerｽ too.
+---
+# Offset: 15162
+Thanksｽ Mr. Kiryu! I'll try to drop by the salon soon so
+they can take a look.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15282
+Hehｽ sounds good. I wouldn't lose any sleep over itｽ
+though.
+---
+# Offset: 15344
+I heard some women talking about how hands are the most
+overlooked part of a woman's body. Why not go in for a hand
+massage?
+---
+# Offset: 15471
+I'm actually pretty careful with my hands. I use them a lot
+at workｽ so I always keep moisturizer and stuff on hand.
+---
+# Offset: 15589
+Yeah? Then I guess you really don't need to worry about
+hitting a salon anytime soon.
+---
+# Offset: 15676
+That's goodｽ I guess. Just... Not very helpful.
+---
+# Offset: 15724
+Your legs look a little swollen. Probably from standing all
+day at work.
+---
+# Offset: 15798
+Ughｽ and we had a field trip last week where I think
+I walked five miles. My legs were dead!
+---
+# Offset: 15892
+Why not go in for a pedicure and a massageｽ then?
+---
+# Offset: 15942
+Oohｽ I like the sound of that! Thanks for the tip. And I'm
+impressed how observant you are!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16075
+Your hair might be a little damaged. Why not go in for some
+hair repair?
+---
+# Offset: 16149
+Oohｽ I just saw something about that on TV! It looked like
+it'd feel awesome.
+---
+# Offset: 16228
+It shouldn't be too expensiveｽ eitherｽ so you can give it a
+try without stressing too much.
+---
+# Offset: 16321
+Nice! If I do go inｽ I'll be sure to let you know how it
+goes!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16425
+Umｽ Mr. Kiryu? Where exactly do you think you're staring?
+---
+# Offset: 16483
+Erｽ I was just thinking thatｽ you know... It's important to
+keep things... perky.
+---
+# Offset: 16566
+I don't have big enough boobs to worry about them sagging.
+Thanks for noticingｽ by the way.
+---
+# Offset: 16659
+Noｽ I just meant... I know there are salon treatments for
+stuff like that. Firming... whatever you call it.
+---
+# Offset: 16768
+I'll keep it in mind. Thanks for the warning.
+---
+# Offset: 16814
+...
+---
+# Offset: 16818
+You don't need a thing. I'd be scared if you got any
+prettier than you already are.
+---
+# Offset: 16903
+I might buy that if you were actually looking at me. Hello?
+Over here!
+---
+# Offset: 16975
+Come onｽ you're whatｽ twenty? Twenty-one? You don't need to
+be worrying about this stuff.
+---
+# Offset: 17066
+And I'm telling youｽ you have to work to keep what you've
+got before you lose it. I'm serious!
+---
+# Offset: 17162
+Sorry...
+---
+# Offset: 17171
+(She's got kind eyes.)
+---
+# Offset: 17194
+(She smiles a lot.)
+---
+# Offset: 17214
+(Her hands are so delicate.)
+---
+# Offset: 17243
+(Nice legs.)
+---
+# Offset: 17256
+(Not a hair out of place.)
+---
+# Offset: 17283
+(Nice shape...)
+---
+# Offset: 17299
+(What do I likeｽ huh...?)
+---
+# Offset: 17325
+You've got kind eyes. I can just picture you watching over
+the kids in your class.
+---
+# Offset: 17409
+Hee heeｽ yeah?
+---
+# Offset: 17424
+If I ever settled down and started a familyｽ I'd want it to
+be with a woman like that.
+---
+# Offset: 17512
+Ohｽ stop! You're making me blush here!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17591
+Heh.
+---
+# Offset: 17596
+I love your smile. It keeps me coming back.
+---
+# Offset: 17640
+Ah ha ha! I can't believe you managed a line like that with
+a straight face!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17758
+You have to know you've got an adorable smileｽ though.
+Right? You should own it. Be proud.
+---
+# Offset: 17850
+Ya think? Hee heeｽ maybe I'll keep that in mind and try to
+smile more oftenｽ then.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17974
+Your hands are so delicate. You play pianoｽ right?
+---
+# Offset: 18025
+Yup! Although playing piano usually makes your fingers
+thicker. You build up muscles that help you play better.
+---
+# Offset: 18138
+Oh yeah? I'd have thought master pianists would all have
+hands like yours. I'd love to see you play sometime.
+---
+# Offset: 18249
+Ah ha haｽ you're so easy to please. I'm glad I was born
+with skinny fingersｽ then!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 18373
+Heh.
+---
+# Offset: 18378
+You've got great legs. Longｽ trimｽ nice shape. You don't
+see stems like that every day.
+---
+# Offset: 18467
+But you look for them every day?
+---
+# Offset: 18500
+Sureｽ I look. I'm an observant guy.
+---
+# Offset: 18536
+So you go around staring at other girls' legs? That's kind
+of creepy.
+---
+# Offset: 18607
+Heyｽ it's got to be better than guys who go around staring
+at women's breastsｽ right?
+---
+# Offset: 18694
+All guys are pigs when it comes to breasts. That's normal.
+Leg guys sketch me out...
+---
+# Offset: 18780
+Sorry?
+---
+# Offset: 18787
+I like your hair.
+---
+# Offset: 18805
+My hair? It's super normal...
+---
+# Offset: 18835
+I like that. It's much nicer than some of those
+over-the-top styles you see on girls.
+---
+# Offset: 18922
+Ya think? I'll admit there are some girls where even I'm
+like whoaｽ lady! That's just wrong!
+---
+# Offset: 19016
+I like your hairｽ tooｽ Mr. Kiryu. It's super manly!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 19108
+Hehｽ thanks.
+---
+# Offset: 19121
+Heyｽ now! Just where are you lookingｽ you perv?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 19209
+It's not my fault. They're the perfect shape. You've got a
+model's figure.
+---
+# Offset: 19285
+Yeah? I thought all guys just liked 'em big.
+---
+# Offset: 19330
+It's all personal preference. One isn't better than the
+other.
+---
+# Offset: 19394
+Huh. Wellｽ when you put it like thatｽ it's kind of a nice
+compliment. Hee heeｽ thanks for the boostｽ Mr. Kiryu.
+---
+# Offset: 19507
+Uhｽ Mr. Kiryu? Where are you looking?
+---
+# Offset: 19545
+Nh? Sorryｽ I...
+---
+# Offset: 19561
+You don't have to be that obvious about it. I get that
+there's nothing special about me.
+---
+# Offset: 19651
+That's not what I meant. It was just hard being put on the
+spot all of a sudden.
+---
+# Offset: 19733
+Whatever. I thought you really liked meｽ but I guess it was
+wishful thinking...
+---
+# Offset: 19814
+...
+---

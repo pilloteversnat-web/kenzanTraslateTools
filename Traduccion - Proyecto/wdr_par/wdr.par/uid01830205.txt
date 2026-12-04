@@ -1,0 +1,8 @@
+﻿# Offset: 212
+Pay attention to how far back you've drawn the
+cue stick, as it affects the power of the shot.
+---
+# Offset: 308
+Tilting it straight back towards you is the key
+to making accurate shots.
+---

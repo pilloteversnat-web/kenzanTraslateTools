@@ -1,0 +1,41 @@
+﻿# Offset: 3153
+Thanks, boss.
+---
+# Offset: 3167
+No problem. You're safe now.
+---
+# Offset: 3196
+...
+---
+# Offset: 3200
+What's wrong?
+---
+# Offset: 3214
+I saw so many people die...
+---
+# Offset: 3242
+I can imagine.
+---
+# Offset: 3257
+But I couldn't do anything. I just couldn't help them!
+---
+# Offset: 3312
+It was all I could do to get away myself!
+---
+# Offset: 3354
+We're all in the same boat here. There's no need to
+blame yourself.
+---
+# Offset: 3423
+Butｷ!
+---
+# Offset: 3429
+Let's talk later. We need to get out of the quarantine
+zone first. Can you walk?
+---
+# Offset: 3511
+Yeah, I think I'm all right.
+---
+# Offset: 3540
+Let's go, then. Everyone at Elise is worried sick about you.
+---

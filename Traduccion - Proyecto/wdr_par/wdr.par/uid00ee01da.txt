@@ -1,0 +1,153 @@
+﻿# Offset: 5420
+Thank you so much! Getting rid of those zombies really
+helped out.
+---
+# Offset: 5488
+Even at a time like this, we'll stay open to entertain our
+loyal customers! Come back again soon!
+---
+# Offset: 5587
+Hello, sir. Do you know the password you can get at 777
+Town?
+---
+# Offset: 5650
+No... I don't know the password.
+---
+# Offset: 5683
+I see. You should definitely check out www.777town.net/ryu/
+when you can.
+---
+# Offset: 5758
+Yeah, I know it.
+---
+# Offset: 5775
+I see. Go ahead and tell me, then. It's in 7 parts. What
+comes first?
+---
+# Offset: 5847
+Uh huh. What comes next?
+---
+# Offset: 5873
+Mm hmm. What comes after that?
+---
+# Offset: 5905
+All right. What's the next part?
+---
+# Offset: 5939
+Hmm, I see. 3 parts left! What's the next part?
+---
+# Offset: 5988
+Yes, down to 2 parts now! What's next?
+---
+# Offset: 6028
+And the final part, please!
+---
+# Offset: 6057
+Okay, then! Let's see how you did! If you got it right,
+you'll get a great prize!
+---
+# Offset: 6140
+...
+---
+# Offset: 6145
+Oh, too bad! Try again sometime!
+---
+# Offset: 6178
+Well done! That's correct! Congratulations!
+---
+# Offset: 6222
+Here's your prize! Enjoy.
+---
+# Offset: 6249
+You got a ｼ<Color:8>Pure Gold Manjiro<Color:Default>.ｼ
+---
+# Offset: 6306
+Say the password.
+---
+# Offset: 6324
+Don't know.
+---
+# Offset: 6336
+G
+---
+# Offset: 6338
+7
+---
+# Offset: 6340
+S
+---
+# Offset: 6342
+J
+---
+# Offset: 6344
+o
+---
+# Offset: 6346
+7
+---
+# Offset: 6348
+Y
+---
+# Offset: 6350
+C
+---
+# Offset: 6352
+1
+---
+# Offset: 6354
+7
+---
+# Offset: 6356
+S
+---
+# Offset: 6358
+N
+---
+# Offset: 6360
+d
+---
+# Offset: 6362
+T
+---
+# Offset: 6364
+M
+---
+# Offset: 6366
+T
+---
+# Offset: 6368
+Man
+---
+# Offset: 6372
+o
+---
+# Offset: 6374
+I
+---
+# Offset: 6376
+Dai
+---
+# Offset: 6380
+ji
+---
+# Offset: 6383
+w
+---
+# Offset: 6385
+H
+---
+# Offset: 6387
+su
+---
+# Offset: 6390
+ro
+---
+# Offset: 6393
+n
+---
+# Offset: 6395
+D
+---
+# Offset: 6397
+ki
+---

@@ -1,0 +1,99 @@
+﻿# Offset: 8724
+You hear a voice from out of nowhere.
+---
+# Offset: 8762
+This reward is yours for your trials...
+---
+# Offset: 8804
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 8857
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 8909
+You got some ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 8976
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9033
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9081
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 9134
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 9186
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 9242
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9290
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 9343
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 9395
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9443
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 9496
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9544
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9592
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 9647
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 9699
+You got some ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 9766
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9823
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9871
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 9926
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 9978
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 10034
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10080
+>
+---
+# Offset: 10083
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 10138
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 10190
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10238
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 10293
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10341
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---

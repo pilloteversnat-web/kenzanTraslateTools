@@ -1,0 +1,107 @@
+﻿# Offset: 4485
+It's you!
+---
+# Offset: 4495
+Hmm?
+---
+# Offset: 4500
+You're Mr. Kiryu, right? The legendary Dragon of Dojima!
+---
+# Offset: 4557
+...
+---
+# Offset: 4561
+You're him, aren't you? Please! I need you to take me to
+Purgatory!
+---
+# Offset: 4630
+Who are you? And how do you know about Purgatory?
+---
+# Offset: 4680
+I'm not looking for trouble, I swear! I'm just a freelance
+journalist!
+---
+# Offset: 4752
+I know a thing or two about the underworld, that's all.
+---
+# Offset: 4808
+So why Purgatory?
+---
+# Offset: 4826
+I found this secret document from the war...
+---
+# Offset: 4875
+Ah. So that's why you want to go to Purgatory.
+---
+# Offset: 4922
+Do you believe me? I know it sounds far-fetched.
+---
+# Offset: 4971
+Sure. But I like to give people the benefit of the doubt.
+---
+# Offset: 5029
+And I can usually sniff out a liar. The eyes give everything
+away.
+---
+# Offset: 5097
+Mr. Kiryu...
+---
+# Offset: 5110
+But the information's going to cost you. You good with
+that?
+---
+# Offset: 5172
+I... I can't turn back now.
+---
+# Offset: 5200
+I'm working for an occult magazine right now, but I always
+wanted to be a real journalist.
+---
+# Offset: 5292
+People have a right to know the truth, and I want to give
+it to them.
+---
+# Offset: 5363
+I'm no hero, of course. But I hate it when things get
+covered up.
+---
+# Offset: 5430
+I've always hated lying... Even though the truth can be
+hard to tell sometimes.
+---
+# Offset: 5511
+But when I set off out into the world, I became just
+another slave to society.
+---
+# Offset: 5591
+I lied to myself just to get by. I left my dreams by the
+wayside.
+---
+# Offset: 5658
+...
+---
+# Offset: 5662
+Now I'm following the biggest lead I ever found. It might
+be the only chance like this I get.
+---
+# Offset: 5757
+There's no doubt many have died in this mess. I want to
+give their loved ones some peace.
+---
+# Offset: 5848
+Mr. Kiryu. I want to get to the bottom of this, no matter
+what the stakes are.
+---
+# Offset: 5928
+I hear you. Okay, I'll take you to Purgatory.
+---
+# Offset: 5974
+You will?!
+---
+# Offset: 5985
+Yeah. But I'm just showing you the way. You're on your own
+once we get there.
+---
+# Offset: 6064
+It's a deal! Thank you!
+---

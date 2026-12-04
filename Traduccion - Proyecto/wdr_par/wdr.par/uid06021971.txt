@@ -1,0 +1,28 @@
+﻿# Offset: 1723
+(There's a manhole, but I'd better not take anyone else down
+with me.)
+---
+# Offset: 1796
+(It won't open.)
+---
+# Offset: 1813
+(No getting through this way.)
+---
+# Offset: 1844
+(Ain't gonna budge.)
+---
+# Offset: 1865
+(Guess it's shut tight.)
+---
+# Offset: 1891
+(Looks like I can't get in right now.)
+---
+# Offset: 1930
+(Guess I won't be going in right now.)
+---
+# Offset: 1969
+(Ain't gettin' in right now.)
+---
+# Offset: 1999
+(Ain't gettin' in there now.)
+---

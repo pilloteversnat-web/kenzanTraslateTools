@@ -1,0 +1,21 @@
+﻿# Offset: 1331
+Mr. Kiryu, are you all right?! Did everyone make it?!
+---
+# Offset: 1385
+Akaishi?! Everyone's fine. Are you okay?
+---
+# Offset: 1426
+Don't worry about me, I'll be all right.
+---
+# Offset: 1467
+I'm just relieved to hear you guys made it out alive.
+---
+# Offset: 1521
+Mr. Kiryu, please... Please keep Kamurocho safe!
+---
+# Offset: 1570
+Akaishi! Damn it!
+---
+# Offset: 1592
+(I might still be able to make it. Better hurry.)
+---

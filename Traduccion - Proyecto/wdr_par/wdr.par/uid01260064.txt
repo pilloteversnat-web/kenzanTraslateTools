@@ -1,0 +1,117 @@
+﻿# Offset: 2972
+Welcome to the baccarat table.
+---
+# Offset: 3003
+All right, let's begin. Good luck.
+---
+# Offset: 3038
+We look forward to seeing you again.
+---
+# Offset: 3075
+It seems that you're short on chips. Please come again soon.
+---
+# Offset: 3136
+Select whether you think the player or the banker will win,
+or if they will tie.
+---
+# Offset: 3218
+Refer to the bet limit to see how many chips you can bet
+between the minimum and maximum bets.
+---
+# Offset: 3314
+I will now deal the cards.
+---
+# Offset: 3341
+Let's open the player's first card.
+---
+# Offset: 3377
+Let's open the player's second card.
+---
+# Offset: 3414
+The player stands on 6.
+---
+# Offset: 3438
+The player stands on 7.
+---
+# Offset: 3462
+The banker has a natural 8.
+---
+# Offset: 3490
+The banker has a natural 9.
+---
+# Offset: 3518
+If the banker doesn't have 8 or 9, a third card will be
+dealt.
+---
+# Offset: 3582
+Let's open the banker's first card.
+---
+# Offset: 3618
+Let's open the banker's second card.
+---
+# Offset: 3655
+The banker stands on 6.
+---
+# Offset: 3679
+The banker stands on 6. The player will now be dealt a third
+card.
+---
+# Offset: 3747
+The banker stands on 7.
+---
+# Offset: 3771
+The banker stands on 7. The player will now be dealt a third
+card.
+---
+# Offset: 3839
+The banker has a natural 8.
+---
+# Offset: 3867
+The banker has a natural 9.
+---
+# Offset: 3895
+The player's third card will determine whether the banker
+draws a third card.
+---
+# Offset: 3974
+The player is standing. The banker will be dealt a third
+card.
+---
+# Offset: 4038
+Let's open the player's third card.
+---
+# Offset: 4074
+The banker will not be dealt a third card in accordance with
+the game's rules.
+---
+# Offset: 4154
+The banker will be dealt a third card in accordance with
+the game's rules.
+---
+# Offset: 4230
+Let's open the banker's third card.
+---
+# Offset: 4266
+The player won.
+---
+# Offset: 4282
+The banker won.
+---
+# Offset: 4298
+The game ended in a tie.
+---
+# Offset: 4323
+Congratulations.
+---
+# Offset: 4340
+Better luck next time.
+---
+# Offset: 4363
+Would you like to keep playing?
+---
+# Offset: 4395
+If you please.
+---
+# Offset: 4410
+The deck's running low. Time to shuffle.
+---

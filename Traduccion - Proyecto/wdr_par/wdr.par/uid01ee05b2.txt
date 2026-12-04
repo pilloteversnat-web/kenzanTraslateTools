@@ -1,0 +1,128 @@
+﻿# Offset: 5397
+(A shooting game called Boxcelios 2...)
+---
+# Offset: 5437
+Like the first game, in Boxcelios 2 you must try to destroy
+as many enemies as possible before time runs out.
+
+
+Terrestrial combat offers a new and exciting challenge.
+---
+# Offset: 5609
+Fly with <Sign:12> and use <Sign:D> to fire. Destroy
+enemies with your beam to progress.
+
+You can either target the glowing core of enemies or
+destroy the fuselage around it.
+---
+# Offset: 5788
+Time freezes for 2 seconds after enemies appear. Try to
+shoot for the core in this time frame.
+---
+# Offset: 5884
+(Boxcelios 2, huh? It's \100 a go. Worth a shot?)
+---
+# Offset: 5935
+(All right, let's try this out.)
+---
+# Offset: 5969
+(I haven't got the cash.)
+---
+# Offset: 5995
+(I'll pass.)
+---
+# Offset: 6009
+(A shooting game called Boxcelios 2...)
+---
+# Offset: 6049
+Like the first game, in Boxcelios 2 you must try to destroy
+as many enemies as possible before time runs out.
+
+
+Terrestrial combat offers a new and exciting challenge.
+---
+# Offset: 6221
+Fly with <Sign:12> and use <Sign:D> to fire. Destroy
+enemies with your beam to progress.
+
+You can either target the glowing core of enemies or
+destroy the fuselage around it.
+---
+# Offset: 6400
+Time freezes for 2 seconds after enemies appear. Try to
+shoot for the core in this time frame.
+
+If you down an enemy quickly, you can boost the time
+remaining by up to 1 second.
+---
+# Offset: 6583
+Uncle Kaz! See if you can get past level 20 in Boxcelios 2!
+---
+# Offset: 6643
+(Getting past level 20 in Boxcelios 2, huh? It's \100 a
+go. Shall I give it a shot?)
+---
+# Offset: 6730
+Sure thing, leave it to me.
+---
+# Offset: 6758
+Give it your best shot, Uncle Kaz!
+---
+# Offset: 6794
+(I haven't got the cash.)
+---
+# Offset: 6820
+(I'll pass.)
+---
+# Offset: 6833
+Aww, I wanted to see you pull it off...
+---
+# Offset: 6873
+Uncle Kaz! See if you can get past level 50 in Boxcelios 2!
+---
+# Offset: 6933
+(Getting past level 50 in Boxcelios 2, huh? It's \100 a
+ go. Shall I give it a shot?)
+---
+# Offset: 7021
+Sure thing, leave it to me.
+---
+# Offset: 7049
+Good luck, Uncle Kaz!
+---
+# Offset: 7072
+(I haven't got the cash.)
+---
+# Offset: 7098
+(I'll pass.)
+---
+# Offset: 7111
+That's a shame. I wanted to see you pull it off...
+---
+# Offset: 7162
+Play.
+---
+# Offset: 7168
+Read the instructions.
+---
+# Offset: 7191
+Never mind.
+---
+# Offset: 7203
+Accept the challenge.
+---
+# Offset: 7225
+Read the instructions.
+---
+# Offset: 7248
+Forget it.
+---
+# Offset: 7259
+Accept the challenge.
+---
+# Offset: 7281
+Read the instructions.
+---
+# Offset: 7304
+Forget it.
+---

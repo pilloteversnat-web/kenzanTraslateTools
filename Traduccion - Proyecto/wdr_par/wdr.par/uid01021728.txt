@@ -1,0 +1,53 @@
+﻿# Offset: 2780
+Goda?! This is Kono, of the Omi Alliance!
+---
+# Offset: 2822
+Kono?
+---
+# Offset: 2828
+It's me, man! Kono! What the hell? Did ya forget who I was?!
+---
+# Offset: 2889
+Yeah, I forgot. Who the hell are ya?
+---
+# Offset: 2926
+Tsk! The guy who told ya to look for Nikaido!
+---
+# Offset: 2972
+Oh, ya told me, eh? So whaddya want?
+---
+# Offset: 3009
+I found Nikaido!
+---
+# Offset: 3026
+What?! You did?
+---
+# Offset: 3042
+He wants to see you. I dunno what for.
+---
+# Offset: 3081
+He wants ya to come right now.
+---
+# Offset: 3112
+...
+---
+# Offset: 3116
+We're behind the SDF wall, in the quarantine zone. Come to
+the transformer room in basement level three of the theater!
+---
+# Offset: 3237
+And get right over here, ya hear? No fartin' around!
+---
+# Offset: 3294
+(The transformer room in basement level three of the
+theater.)
+---
+# Offset: 3358
+(So that's where Tetsu is, eh?)
+---
+# Offset: 3392
+Yeah, I forgot.
+---
+# Offset: 3408
+Nah, I remember you.
+---

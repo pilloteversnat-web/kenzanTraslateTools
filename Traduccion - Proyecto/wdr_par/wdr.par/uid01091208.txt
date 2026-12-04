@@ -1,0 +1,13 @@
+﻿# Offset: 496
+(Time to clear a path through these crates.)
+---
+# Offset: 541
+Press <Sign:3> to raise or lower the lift.
+
+Crates can be placed in areas marked in blue, or on top of
+another crate, up to a maximum height of two crates.
+---
+# Offset: 700
+(Awright, there's tank rounds waitin' on Pink Street. Time to
+clear a path!)
+---

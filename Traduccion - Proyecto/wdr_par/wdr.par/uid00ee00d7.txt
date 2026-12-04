@@ -1,0 +1,2029 @@
+﻿# Offset: 99472
+Thanks for all your help. Now we can open up again.
+---
+# Offset: 99524
+We'll hold down the fort here from now on, so just drop by
+whenever you want to bowl.
+---
+# Offset: 99611
+Hello there. What'll it be today, sir?
+---
+# Offset: 99650
+Let me see...
+---
+# Offset: 99665
+That bag... It couldn't be...
+---
+# Offset: 99695
+Do you know who this bag belongs to, sir? Someone left it
+there while I was out.
+---
+# Offset: 99782
+Argh!
+---
+# Offset: 99788
+You again!
+---
+# Offset: 99799
+Ooh, ahh, ooh.
+---
+# Offset: 99814
+You want to bowl, huh?
+---
+# Offset: 99837
+Oahh!
+---
+# Offset: 99843
+Heh. You're on, then.
+---
+# Offset: 99865
+A-Are you going to be okay, sir?
+---
+# Offset: 99898
+I'll take care of it if things get out of hand.
+---
+# Offset: 99946
+All right, let's do this!
+---
+# Offset: 99972
+Beat Esper Ito.
+---
+# Offset: 99989
+Hello there. What'll it be today, sir?
+---
+# Offset: 100028
+Let me see...
+---
+# Offset: 100043
+What's that bag?
+---
+# Offset: 100060
+Do you know who this bag belongs to, sir? Someone left it
+there while I was out.
+---
+# Offset: 100147
+Argh!
+---
+# Offset: 100153
+!!!
+---
+# Offset: 100157
+Ooh, ahh, ooh.
+---
+# Offset: 100172
+You want to bowl, huh?
+---
+# Offset: 100195
+Oahh!
+---
+# Offset: 100201
+Heh. You're on, then.
+---
+# Offset: 100223
+A-Are you going to be okay, sir?
+---
+# Offset: 100256
+I'll take care of it if things get out of hand.
+---
+# Offset: 100304
+All right, let's do this!
+---
+# Offset: 100330
+Beat Esper Ito.
+---
+# Offset: 100347
+Hello there.
+---
+# Offset: 100361
+Uncle Kaz! Let's bowl a game!
+---
+# Offset: 100391
+The two of you, is it? That will be \900.
+---
+# Offset: 100433
+(Shall I bowl with Haruka?)
+---
+# Offset: 100462
+(I don't have enough money on me.)
+---
+# Offset: 100497
+Aww... I really wanted to go bowling...
+---
+# Offset: 100537
+Okay, that's fine.
+---
+# Offset: 100556
+Have fun.
+---
+# Offset: 100566
+Yay! I'll beat you, wait and see!
+---
+# Offset: 100601
+No, not right now.
+---
+# Offset: 100620
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 100686
+Aww... I really wanted to go bowling...
+---
+# Offset: 100726
+Uncle Kaz! Let's bowl a game!
+---
+# Offset: 100756
+The two of you, is it? That will be \900.
+---
+# Offset: 100798
+(Shall I bowl with Haruka?)
+---
+# Offset: 100827
+(I don't have enough money on me.)
+---
+# Offset: 100862
+Aww... I really wanted to go bowling...
+---
+# Offset: 100902
+Okay, that's fine.
+---
+# Offset: 100921
+Have fun.
+---
+# Offset: 100931
+Yay! I'll beat you, wait and see!
+---
+# Offset: 100966
+No, not right now.
+---
+# Offset: 100985
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 101051
+Aww... I really wanted to go bowling...
+---
+# Offset: 101091
+Uncle Kaz! Let's bowl a game! You won't beat me today!
+---
+# Offset: 101146
+The two of you, is it? That will be \900.
+---
+# Offset: 101188
+(Shall I bowl with Haruka?)
+---
+# Offset: 101217
+(I don't have enough money on me.)
+---
+# Offset: 101252
+Aww... I really wanted to go bowling...
+---
+# Offset: 101292
+Okay, here goes.
+---
+# Offset: 101309
+Have fun.
+---
+# Offset: 101319
+Yay! I'll beat you, wait and see!
+---
+# Offset: 101354
+No, not right now.
+---
+# Offset: 101373
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 101439
+Aww... I really wanted to go bowling...
+---
+# Offset: 101480
+Hello there. Just the two of you?
+---
+# Offset: 101514
+That's right.
+---
+# Offset: 101528
+No problem. That'll be \1,000 for the two of you.
+---
+# Offset: 101578
+Have fun.
+---
+# Offset: 101602
+You're not on a date with anyone!
+---
+# Offset: 101644
+Thanks for coming. Hope to see you here again.
+---
+# Offset: 101691
+See you.
+---
+# Offset: 101703
+Stop by again sometime.
+---
+# Offset: 101727
+How'd things go?
+---
+# Offset: 101744
+What?! Y-You bowled a perfect game!
+---
+# Offset: 101780
+Congratulations! We give a prize to everyone who bowls a
+perfect game here!
+---
+# Offset: 101857
+Please accept this gift.
+---
+# Offset: 101882
+You got a ｼ<Color:8>Perfect Game Cup<Color:Default>.ｼ
+---
+# Offset: 101937
+I hope to see you back here again.
+---
+# Offset: 101972
+How'd things go?
+---
+# Offset: 101989
+Oh! It looks like you got a score of over 150. Please accept
+this as a souvenir for getting such a decent score.
+---
+# Offset: 102103
+You got a ｼ<Color:8>Staminan XX<Color:Default>.ｼ
+---
+# Offset: 102153
+We look forward to your next visit.
+---
+# Offset: 102189
+Stop by again sometime.
+---
+# Offset: 102213
+I hope you enjoyed your game. You have earned this prize.
+---
+# Offset: 102271
+You got a ｼ<Color:8>Toughness Z<Color:Default>.ｼ
+---
+# Offset: 102321
+Stop by again sometime.
+---
+# Offset: 102345
+I hope you enjoyed your game. You have earned this prize.
+---
+# Offset: 102403
+You got a ｼ<Color:8>Tauriner +<Color:Default>.ｼ
+---
+# Offset: 102452
+Stop by again sometime.
+---
+# Offset: 102476
+I hope you enjoyed your game. You have earned this prize.
+---
+# Offset: 102534
+You got a ｼ<Color:8>Toughness ZZ<Color:Default>.ｼ
+---
+# Offset: 102585
+Stop by again sometime.
+---
+# Offset: 102609
+I hope you enjoyed your game. You have earned this prize.
+---
+# Offset: 102667
+You got a ｼ<Color:8>Tauriner ++<Color:Default>.ｼ
+---
+# Offset: 102717
+Stop by again sometime.
+---
+# Offset: 102741
+I hope you enjoyed your game. You have earned this prize.
+---
+# Offset: 102799
+You got a ｼ<Color:8>Power Stone Bracelet<Color:Default>.ｼ
+---
+# Offset: 102858
+Stop by again sometime.
+---
+# Offset: 102882
+I hope you enjoyed your game. You have earned this prize.
+---
+# Offset: 102940
+You got a ｼ<Color:8>Silver Plate<Color:Default>.ｼ
+---
+# Offset: 102991
+Stop by again sometime.
+---
+# Offset: 103015
+Congratulations! You have earned this prize.
+---
+# Offset: 103060
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 103116
+Stop by again sometime.
+---
+# Offset: 103140
+Congratulations! You have earned this prize.
+---
+# Offset: 103185
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 103242
+Stop by again sometime.
+---
+# Offset: 103266
+You came so close! Here is your prize.
+---
+# Offset: 103305
+You got a ｼ<Color:8>Staminan Royale<Color:Default>.ｼ
+---
+# Offset: 103359
+Stop by again sometime.
+---
+# Offset: 103383
+Congratulations on completing everything! You have earned
+this prize.
+---
+# Offset: 103454
+You got a ｼ<Color:8>Platinum Plate<Color:Default>.ｼ
+---
+# Offset: 103507
+Stop by again sometime.
+---
+# Offset: 103531
+Hello there. What'll it be today, sir?
+---
+# Offset: 103570
+I'm good right now.
+---
+# Offset: 103590
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 103656
+I feel like playing by myself.
+---
+# Offset: 103687
+No problem. That will be \500.
+---
+# Offset: 103718
+No problem. That will be \500.
+---
+# Offset: 103751
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 103805
+Oh, you have a coupon, do you? Of course. How many frames
+will you play?
+---
+# Offset: 103879
+Okay, that's fine.
+---
+# Offset: 103898
+How many frames will you play?
+---
+# Offset: 103929
+Three frames.
+---
+# Offset: 103943
+Ten frames.
+---
+# Offset: 103955
+Have fun.
+---
+# Offset: 103966
+(I don't have enough money on me.)
+---
+# Offset: 104001
+I'd like to go up against someone.
+---
+# Offset: 104036
+No problem. I'll play you. That will be \500.
+---
+# Offset: 104082
+No problem. I'll play you. That will be \500.
+---
+# Offset: 104129
+Okay, that's fine.
+---
+# Offset: 104148
+All right, let's get started.
+---
+# Offset: 104180
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 104234
+Oh, you have a coupon, do you? All right, let's get
+started.
+---
+# Offset: 104297
+(I don't have enough money on me.)
+---
+# Offset: 104332
+We'd like to play a game.
+---
+# Offset: 104358
+No problem. That'll be \1,000 for the two of you.
+---
+# Offset: 104409
+Okay, that's fine.
+---
+# Offset: 104428
+Have fun.
+---
+# Offset: 104439
+(I don't have enough money on me.)
+---
+# Offset: 104474
+I'd like to play a split game.
+---
+# Offset: 104505
+No problem. That will be \500.
+---
+# Offset: 104536
+No problem. That will be \500.
+---
+# Offset: 104568
+Okay, that's fine.
+---
+# Offset: 104587
+Have fun.
+---
+# Offset: 104599
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 104653
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 104695
+(I don't have enough money on me.)
+---
+# Offset: 104730
+I'd like to play Strike King Ranking.
+---
+# Offset: 104768
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 104843
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 104919
+Okay, that's fine.
+---
+# Offset: 104938
+Have fun.
+---
+# Offset: 104950
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 105004
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 105046
+In this game you have to try to get as many strikes in a
+row as you can.
+---
+# Offset: 105120
+If you beat your personal best, you can register your score
+in the online rankings.
+
+Your score can't be registered if it falls outside the rankings,
+however.
+---
+# Offset: 105283
+Online registration takes a few seconds, but tabulation of
+registered data may take a few minutes depending on the
+server status. (Rankings are "Tabulating..." while doing
+this.)
+---
+# Offset: 105465
+Records are stored on the server after registering them, so
+data is kept even if you exit the rankings screen or end
+the game.
+---
+# Offset: 105594
+You can also view online rankings from your hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 105689
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 105883
+Scores are also recorded when saving the game.
+---
+# Offset: 105930
+(I don't have enough money on me.)
+---
+# Offset: 105966
+Hello there. What'll it be today, sir?
+---
+# Offset: 106005
+I'm good right now.
+---
+# Offset: 106025
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 106091
+I feel like playing solo.
+---
+# Offset: 106117
+No problem. That will be \500.
+---
+# Offset: 106148
+No problem. That will be \500.
+---
+# Offset: 106181
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 106235
+Oh, you have a coupon, do you? Of course. How many frames
+will you play?
+---
+# Offset: 106309
+Okay, that's fine.
+---
+# Offset: 106328
+How many frames will you play?
+---
+# Offset: 106359
+3 frames.
+---
+# Offset: 106369
+10 frames.
+---
+# Offset: 106380
+Have fun.
+---
+# Offset: 106391
+(I don't have enough money on me.)
+---
+# Offset: 106426
+I'd like to go up against someone.
+---
+# Offset: 106461
+No problem. I'll play you. That will be \500.
+---
+# Offset: 106507
+No problem. I'll play you. That will be \500.
+---
+# Offset: 106554
+Okay, that's fine.
+---
+# Offset: 106573
+All right, let's get started.
+---
+# Offset: 106605
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 106659
+Oh, you have a coupon, do you? All right, let's get
+started.
+---
+# Offset: 106722
+(I don't have enough money on me.)
+---
+# Offset: 106757
+We'd like to play a game.
+---
+# Offset: 106783
+No problem. That'll be \1,000 for the two of you.
+---
+# Offset: 106834
+Okay, that's fine.
+---
+# Offset: 106853
+Have fun.
+---
+# Offset: 106864
+(I don't have enough money on me.)
+---
+# Offset: 106899
+I'd like to play a split game.
+---
+# Offset: 106930
+No problem. That will be \500.
+---
+# Offset: 106961
+No problem. That will be \500.
+---
+# Offset: 106993
+Okay, that's fine.
+---
+# Offset: 107012
+Have fun.
+---
+# Offset: 107024
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 107078
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 107120
+(I don't have enough money on me.)
+---
+# Offset: 107155
+I'd like to play Strike King Ranking.
+---
+# Offset: 107193
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 107268
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 107344
+Okay, that's fine.
+---
+# Offset: 107363
+Have fun.
+---
+# Offset: 107375
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 107429
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 107471
+In this game you have to try to get as many strikes in a
+row as you can.
+---
+# Offset: 107545
+If you beat your personal best, you can register your score
+in the online rankings.
+
+Your score can't be registered if it falls outside the rankings,
+however.
+---
+# Offset: 107708
+Online registration takes a few seconds, but tabulation of
+registered data may take a few minutes depending on the
+server status. (Rankings are "Tabulating..." while doing
+this.)
+---
+# Offset: 107890
+Records are stored on the server after registering them, so
+data is kept even if you exit the rankings screen or end
+the game.
+---
+# Offset: 108019
+You can also view online rankings from your hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 108114
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 108308
+Scores are also recorded when saving the game.
+---
+# Offset: 108355
+(I don't have enough money on me.)
+---
+# Offset: 108391
+Hello there. What'll it be today, sir?
+---
+# Offset: 108430
+I'm good right now.
+---
+# Offset: 108450
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 108516
+I feel like playing solo.
+---
+# Offset: 108542
+No problem. That will be \500.
+---
+# Offset: 108573
+No problem. That will be \500.
+---
+# Offset: 108606
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 108660
+Oh, you have a coupon, do you? Of course. How many frames
+will you play?
+---
+# Offset: 108734
+Okay, that's fine.
+---
+# Offset: 108753
+How many frames will you play?
+---
+# Offset: 108784
+3 frames.
+---
+# Offset: 108794
+10 frames.
+---
+# Offset: 108805
+Have fun.
+---
+# Offset: 108816
+(I don't have enough money on me.)
+---
+# Offset: 108851
+I'd like to go up against someone.
+---
+# Offset: 108886
+No problem. I'll play you. That will be \500.
+---
+# Offset: 108932
+No problem. I'll play you. That will be \500.
+---
+# Offset: 108979
+Okay, that's fine.
+---
+# Offset: 108998
+All right, let's get started.
+---
+# Offset: 109030
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 109084
+Oh, you have a coupon, do you? All right, let's get
+started.
+---
+# Offset: 109147
+(I don't have enough money on me.)
+---
+# Offset: 109182
+We'd like to play a game.
+---
+# Offset: 109208
+No problem. That'll be \1,000 for the two of you.
+---
+# Offset: 109259
+Okay, that's fine.
+---
+# Offset: 109278
+Have fun.
+---
+# Offset: 109289
+(I don't have enough money on me.)
+---
+# Offset: 109324
+I'd like to play a split game.
+---
+# Offset: 109355
+No problem. That will be \500.
+---
+# Offset: 109386
+No problem. That will be \500.
+---
+# Offset: 109418
+Okay, that's fine.
+---
+# Offset: 109437
+Have fun.
+---
+# Offset: 109449
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 109503
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 109545
+(I don't have enough money on me.)
+---
+# Offset: 109580
+I'd like to play Strike King Ranking.
+---
+# Offset: 109618
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 109693
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 109769
+Okay, that's fine.
+---
+# Offset: 109788
+Have fun.
+---
+# Offset: 109800
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 109854
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 109896
+In this game you have to try to get as many strikes in a
+row as you can.
+---
+# Offset: 109970
+If you beat your personal best, you can register your score
+in the online rankings.
+
+Your score can't be registered if it falls outside the rankings,
+however.
+---
+# Offset: 110133
+Online registration takes a few seconds, but tabulation of
+registered data may take a few minutes depending on the
+server status. (Rankings are "Tabulating..." while doing
+this.)
+---
+# Offset: 110315
+Records are stored on the server after registering them, so
+data is kept even if you exit the rankings screen or end
+the game.
+---
+# Offset: 110444
+You can also view online rankings from your hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 110539
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 110733
+Scores are also recorded when saving the game.
+---
+# Offset: 110780
+(I don't have enough money on me.)
+---
+# Offset: 110816
+Hello there. What'll it be today, sir?
+---
+# Offset: 110855
+I'm good right now.
+---
+# Offset: 110875
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 110941
+I feel like playing solo.
+---
+# Offset: 110967
+No problem. That will be \500.
+---
+# Offset: 110998
+No problem. That will be \500.
+---
+# Offset: 111031
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 111085
+Oh, you have a coupon, do you? Of course. How many frames
+will you play?
+---
+# Offset: 111159
+Okay, that's fine.
+---
+# Offset: 111178
+How many frames will you play?
+---
+# Offset: 111209
+3 frames.
+---
+# Offset: 111219
+10 frames.
+---
+# Offset: 111230
+Have fun.
+---
+# Offset: 111241
+(I don't have enough money on me.)
+---
+# Offset: 111276
+I'd like to go up against someone.
+---
+# Offset: 111311
+No problem. I'll play you. That will be \500.
+---
+# Offset: 111357
+No problem. I'll play you. That will be \500.
+---
+# Offset: 111404
+Okay, that's fine.
+---
+# Offset: 111423
+All right, let's get started.
+---
+# Offset: 111455
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 111509
+Oh, you have a coupon, do you? All right, let's get
+started.
+---
+# Offset: 111572
+(I don't have enough money on me.)
+---
+# Offset: 111607
+We'd like to play a game.
+---
+# Offset: 111633
+No problem. That'll be \1,000 for the two of you.
+---
+# Offset: 111684
+Okay, that's fine.
+---
+# Offset: 111703
+Have fun.
+---
+# Offset: 111714
+(I don't have enough money on me.)
+---
+# Offset: 111749
+I'd like to play a split game.
+---
+# Offset: 111780
+No problem. That will be \500.
+---
+# Offset: 111811
+No problem. That will be \500.
+---
+# Offset: 111843
+Okay, that's fine.
+---
+# Offset: 111862
+Have fun.
+---
+# Offset: 111874
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 111928
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 111970
+(I don't have enough money on me.)
+---
+# Offset: 112005
+I'd like to play Strike King Ranking.
+---
+# Offset: 112043
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 112118
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 112194
+Okay, that's fine.
+---
+# Offset: 112213
+Have fun.
+---
+# Offset: 112225
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 112279
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 112321
+In this game you have to try to get as many strikes in a
+row as you can.
+---
+# Offset: 112395
+If you beat your personal best, you can register your score
+in the online rankings.
+
+Your score can't be registered if it falls outside the rankings,
+however.
+---
+# Offset: 112558
+Online registration takes a few seconds, but tabulation of
+registered data may take a few minutes depending on the
+server status. (Rankings are "Tabulating..." while doing
+this.)
+---
+# Offset: 112740
+Records are stored on the server after registering them, so
+data is kept even if you exit the rankings screen or end
+the game.
+---
+# Offset: 112869
+You can also view online rankings from your hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 112964
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 113158
+Scores are also recorded when saving the game.
+---
+# Offset: 113205
+(I don't have enough money on me.)
+---
+# Offset: 113241
+Hello there. What'll it be today, sir?
+---
+# Offset: 113280
+I'm good right now.
+---
+# Offset: 113300
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 113366
+I feel like playing solo.
+---
+# Offset: 113392
+No problem. That will be \500.
+---
+# Offset: 113423
+No problem. That will be \500.
+---
+# Offset: 113456
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 113510
+Oh, you have a coupon, do you? Of course. How many frames
+will you play?
+---
+# Offset: 113584
+Okay, that's fine.
+---
+# Offset: 113603
+How many frames will you play?
+---
+# Offset: 113634
+3 frames.
+---
+# Offset: 113644
+10 frames.
+---
+# Offset: 113655
+Have fun.
+---
+# Offset: 113666
+(I don't have enough money on me.)
+---
+# Offset: 113701
+We'd like to play a game.
+---
+# Offset: 113727
+No problem. 2 adults comes to \900.
+---
+# Offset: 113764
+Okay, that's fine.
+---
+# Offset: 113783
+Have fun.
+---
+# Offset: 113794
+(I don't have enough money on me.)
+---
+# Offset: 113829
+I'd like to go up against someone.
+---
+# Offset: 113864
+No problem. I'll play you. That will be \500.
+---
+# Offset: 113910
+No problem. I'll play you. That will be \500.
+---
+# Offset: 113957
+Okay, that's fine.
+---
+# Offset: 113976
+All right, let's get started.
+---
+# Offset: 114008
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 114062
+Oh, you have a coupon, do you? All right, let's get
+started.
+---
+# Offset: 114125
+(I don't have enough money on me.)
+---
+# Offset: 114160
+I'd like to play a split game.
+---
+# Offset: 114191
+No problem. That will be \500.
+---
+# Offset: 114222
+No problem. That will be \500.
+---
+# Offset: 114254
+Okay, that's fine.
+---
+# Offset: 114273
+Have fun.
+---
+# Offset: 114285
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 114339
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 114381
+(I don't have enough money on me.)
+---
+# Offset: 114416
+I'd like to play Strike King Ranking.
+---
+# Offset: 114454
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 114529
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 114605
+Okay, that's fine.
+---
+# Offset: 114624
+Have fun.
+---
+# Offset: 114636
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 114690
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 114732
+In this game you have to try to get as many strikes in a
+row as you can.
+---
+# Offset: 114806
+If you beat your personal best, you can register your score
+in the online rankings.
+
+Your score can't be registered if it falls outside the rankings,
+however.
+---
+# Offset: 114969
+Online registration takes a few seconds, but tabulation of
+registered data may take a few minutes depending on the
+server status. (Rankings are "Tabulating..." while doing
+this.)
+---
+# Offset: 115151
+Records are stored on the server after registering them, so
+data is kept even if you exit the rankings screen or end
+the game.
+---
+# Offset: 115280
+You can also view online rankings from your hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 115375
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 115569
+Scores are also recorded when saving the game.
+---
+# Offset: 115616
+(I don't have enough money on me.)
+---
+# Offset: 115652
+Hello there. What'll it be today, sir?
+---
+# Offset: 115691
+I'm good right now.
+---
+# Offset: 115711
+I see. Well, we hope to see you again. Stop by anytime you
+want.
+---
+# Offset: 115777
+I feel like playing solo.
+---
+# Offset: 115803
+No problem. That will be \500.
+---
+# Offset: 115834
+No problem. That will be \500.
+---
+# Offset: 115867
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 115921
+Oh, you have a coupon, do you? Of course. How many frames
+will you play?
+---
+# Offset: 115995
+Okay, that's fine.
+---
+# Offset: 116014
+How many frames will you play?
+---
+# Offset: 116045
+3 frames.
+---
+# Offset: 116055
+10 frames.
+---
+# Offset: 116066
+Have fun.
+---
+# Offset: 116077
+(I don't have enough money on me.)
+---
+# Offset: 116112
+I'd like to go up against someone.
+---
+# Offset: 116147
+No problem. I'll play you. That will be \500.
+---
+# Offset: 116193
+No problem. I'll play you. That will be \500.
+---
+# Offset: 116240
+Okay, that's fine.
+---
+# Offset: 116259
+All right, let's get started.
+---
+# Offset: 116291
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 116345
+Oh, you have a coupon, do you? All right, let's get
+started.
+---
+# Offset: 116408
+(I don't have enough money on me.)
+---
+# Offset: 116443
+I'd like to play a split game.
+---
+# Offset: 116474
+No problem. That will be \500.
+---
+# Offset: 116505
+No problem. That will be \500.
+---
+# Offset: 116537
+Okay, that's fine.
+---
+# Offset: 116556
+Have fun.
+---
+# Offset: 116568
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 116622
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 116664
+(I don't have enough money on me.)
+---
+# Offset: 116699
+I'd like to play Strike King Ranking.
+---
+# Offset: 116737
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 116812
+That's a network-enabled game. Are you okay with that? That
+will be \500.
+---
+# Offset: 116888
+Okay, that's fine.
+---
+# Offset: 116907
+Have fun.
+---
+# Offset: 116919
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 116973
+Oh, you have a coupon, do you? Have fun.
+---
+# Offset: 117015
+In this game you have to try to get as many strikes in a
+row as you can.
+---
+# Offset: 117089
+If you beat your personal best, you can register your score
+in the online rankings.
+
+Your score can't be registered if it falls outside the rankings,
+however.
+---
+# Offset: 117252
+Online registration takes a few seconds, but tabulation of
+registered data may take a few minutes depending on the
+server status. (Rankings are "Tabulating..." while doing
+this.)
+---
+# Offset: 117434
+Records are stored on the server after registering them, so
+data is kept even if you exit the rankings screen or end
+the game.
+---
+# Offset: 117563
+You can also view online rankings from your hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 117658
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 117852
+Scores are also recorded when saving the game.
+---
+# Offset: 117899
+(I don't have enough money on me.)
+---
+# Offset: 117934
+I'd like to bowl against a zombie.
+---
+# Offset: 117969
+No problem. I'll call it over. That will be \500.
+---
+# Offset: 118019
+No problem. I'll play you. That will be \500.
+---
+# Offset: 118066
+Okay, that's fine.
+---
+# Offset: 118085
+All right, let's get started.
+---
+# Offset: 118117
+You used a ｼ<Color:8>Bowling Coupon<Color:Default>.ｼ
+---
+# Offset: 118171
+Oh, you have a coupon, do you? All right, let's get
+started.
+---
+# Offset: 118234
+(I don't have enough money on me.)
+---
+# Offset: 118270
+Bowl with Haruka.
+---
+# Offset: 118288
+Forget it.
+---
+# Offset: 118299
+Bowl with Haruka.
+---
+# Offset: 118317
+Forget it.
+---
+# Offset: 118328
+Bowl a game.
+---
+# Offset: 118341
+Forget it.
+---
+# Offset: 118352
+Play alone.
+---
+# Offset: 118364
+Play against one of the staff.
+---
+# Offset: 118395
+Play against your date.
+---
+# Offset: 118419
+Play a split game.
+---
+# Offset: 118438
+Play Strike King Ranking.
+---
+# Offset: 118464
+Never mind.
+---
+# Offset: 118476
+Play.
+---
+# Offset: 118482
+Never mind.
+---
+# Offset: 118494
+Play.
+---
+# Offset: 118500
+Use a coupon.
+---
+# Offset: 118514
+Never mind.
+---
+# Offset: 118526
+3 frames
+---
+# Offset: 118535
+10 frames
+---
+# Offset: 118545
+3 frames
+---
+# Offset: 118554
+10 frames
+---
+# Offset: 118564
+Play.
+---
+# Offset: 118570
+Never mind.
+---
+# Offset: 118582
+Play.
+---
+# Offset: 118588
+Use a coupon.
+---
+# Offset: 118602
+Never mind.
+---
+# Offset: 118614
+Play.
+---
+# Offset: 118620
+Never mind.
+---
+# Offset: 118632
+Play.
+---
+# Offset: 118638
+Never mind.
+---
+# Offset: 118650
+Play.
+---
+# Offset: 118656
+Use a coupon.
+---
+# Offset: 118670
+Never mind.
+---
+# Offset: 118682
+Play.
+---
+# Offset: 118688
+Rules of the game.
+---
+# Offset: 118707
+Never mind.
+---
+# Offset: 118719
+Play.
+---
+# Offset: 118725
+Use a coupon.
+---
+# Offset: 118739
+Rules of the game.
+---
+# Offset: 118758
+Never mind.
+---
+# Offset: 118770
+Play alone.
+---
+# Offset: 118782
+Play against one of the staff.
+---
+# Offset: 118813
+Play against your date.
+---
+# Offset: 118837
+Play a split game.
+---
+# Offset: 118856
+Play Strike King Ranking.
+---
+# Offset: 118882
+Never mind.
+---
+# Offset: 118894
+Play.
+---
+# Offset: 118900
+Never mind.
+---
+# Offset: 118912
+Play.
+---
+# Offset: 118918
+Use a coupon.
+---
+# Offset: 118932
+Never mind.
+---
+# Offset: 118944
+3 frames
+---
+# Offset: 118953
+10 frames
+---
+# Offset: 118963
+3 frames
+---
+# Offset: 118972
+10 frames
+---
+# Offset: 118982
+Play.
+---
+# Offset: 118988
+Never mind.
+---
+# Offset: 119000
+Play.
+---
+# Offset: 119006
+Use a coupon.
+---
+# Offset: 119020
+Never mind.
+---
+# Offset: 119032
+Play.
+---
+# Offset: 119038
+Never mind.
+---
+# Offset: 119050
+Play.
+---
+# Offset: 119056
+Never mind.
+---
+# Offset: 119068
+Play.
+---
+# Offset: 119074
+Use a coupon.
+---
+# Offset: 119088
+Never mind.
+---
+# Offset: 119100
+Play.
+---
+# Offset: 119106
+Rules of the game.
+---
+# Offset: 119125
+Never mind.
+---
+# Offset: 119137
+Play.
+---
+# Offset: 119143
+Use a coupon.
+---
+# Offset: 119157
+Rules of the game.
+---
+# Offset: 119176
+Never mind.
+---
+# Offset: 119188
+Play alone.
+---
+# Offset: 119200
+Play against one of the staff.
+---
+# Offset: 119231
+Play against your date.
+---
+# Offset: 119255
+Play a split game.
+---
+# Offset: 119274
+Play Strike King Ranking.
+---
+# Offset: 119300
+Never mind.
+---
+# Offset: 119312
+Play.
+---
+# Offset: 119318
+Never mind.
+---
+# Offset: 119330
+Play.
+---
+# Offset: 119336
+Use a coupon.
+---
+# Offset: 119350
+Never mind.
+---
+# Offset: 119362
+3 frames
+---
+# Offset: 119371
+10 frames
+---
+# Offset: 119381
+3 frames
+---
+# Offset: 119390
+10 frames
+---
+# Offset: 119400
+Play.
+---
+# Offset: 119406
+Never mind.
+---
+# Offset: 119418
+Play.
+---
+# Offset: 119424
+Use a coupon.
+---
+# Offset: 119438
+Never mind.
+---
+# Offset: 119450
+Play.
+---
+# Offset: 119456
+Never mind.
+---
+# Offset: 119468
+Play.
+---
+# Offset: 119474
+Never mind.
+---
+# Offset: 119486
+Play.
+---
+# Offset: 119492
+Use a coupon.
+---
+# Offset: 119506
+Never mind.
+---
+# Offset: 119518
+Play.
+---
+# Offset: 119524
+Rules of the game.
+---
+# Offset: 119543
+Never mind.
+---
+# Offset: 119555
+Play.
+---
+# Offset: 119561
+Use a coupon.
+---
+# Offset: 119575
+Rules of the game.
+---
+# Offset: 119594
+Never mind.
+---
+# Offset: 119606
+Play alone.
+---
+# Offset: 119618
+Play against one of the staff.
+---
+# Offset: 119649
+Play against your date.
+---
+# Offset: 119673
+Play a split game.
+---
+# Offset: 119692
+Play Strike King Ranking.
+---
+# Offset: 119718
+Never mind.
+---
+# Offset: 119730
+Play.
+---
+# Offset: 119736
+Never mind.
+---
+# Offset: 119748
+Play.
+---
+# Offset: 119754
+Use a coupon.
+---
+# Offset: 119768
+Never mind.
+---
+# Offset: 119780
+3 frames
+---
+# Offset: 119789
+10 frames
+---
+# Offset: 119799
+3 frames
+---
+# Offset: 119808
+10 frames
+---
+# Offset: 119818
+Play.
+---
+# Offset: 119824
+Never mind.
+---
+# Offset: 119836
+Play.
+---
+# Offset: 119842
+Use a coupon.
+---
+# Offset: 119856
+Never mind.
+---
+# Offset: 119868
+Play.
+---
+# Offset: 119874
+Never mind.
+---
+# Offset: 119886
+Play.
+---
+# Offset: 119892
+Never mind.
+---
+# Offset: 119904
+Play.
+---
+# Offset: 119910
+Use a coupon.
+---
+# Offset: 119924
+Never mind.
+---
+# Offset: 119936
+Play.
+---
+# Offset: 119942
+Rules of the game.
+---
+# Offset: 119961
+Never mind.
+---
+# Offset: 119973
+Play.
+---
+# Offset: 119979
+Use a coupon.
+---
+# Offset: 119993
+Rules of the game.
+---
+# Offset: 120012
+Never mind.
+---
+# Offset: 120024
+Play alone.
+---
+# Offset: 120036
+Bowl with Haruka.
+---
+# Offset: 120054
+Play against one of the staff.
+---
+# Offset: 120085
+Play a split game.
+---
+# Offset: 120104
+Play Strike King Ranking.
+---
+# Offset: 120130
+Never mind.
+---
+# Offset: 120142
+Play.
+---
+# Offset: 120148
+Never mind.
+---
+# Offset: 120160
+Play.
+---
+# Offset: 120166
+Use a coupon.
+---
+# Offset: 120180
+Never mind.
+---
+# Offset: 120192
+3 frames
+---
+# Offset: 120201
+10 frames
+---
+# Offset: 120211
+3 frames
+---
+# Offset: 120220
+10 frames
+---
+# Offset: 120230
+Play.
+---
+# Offset: 120236
+Never mind.
+---
+# Offset: 120248
+Play.
+---
+# Offset: 120254
+Never mind.
+---
+# Offset: 120266
+Play.
+---
+# Offset: 120272
+Use a coupon.
+---
+# Offset: 120286
+Never mind.
+---
+# Offset: 120298
+Play.
+---
+# Offset: 120304
+Never mind.
+---
+# Offset: 120316
+Play.
+---
+# Offset: 120322
+Use a coupon.
+---
+# Offset: 120336
+Never mind.
+---
+# Offset: 120348
+Play.
+---
+# Offset: 120354
+Rules of the game.
+---
+# Offset: 120373
+Never mind.
+---
+# Offset: 120385
+Play.
+---
+# Offset: 120391
+Use a coupon.
+---
+# Offset: 120405
+Rules of the game.
+---
+# Offset: 120424
+Never mind.
+---
+# Offset: 120436
+Play alone.
+---
+# Offset: 120448
+Play against one of the staff.
+---
+# Offset: 120479
+Bowl against a zombie.
+---
+# Offset: 120502
+Play a split game.
+---
+# Offset: 120521
+Play Strike King Ranking.
+---
+# Offset: 120547
+Never mind.
+---
+# Offset: 120559
+Play.
+---
+# Offset: 120565
+Never mind.
+---
+# Offset: 120577
+Play.
+---
+# Offset: 120583
+Use a coupon.
+---
+# Offset: 120597
+Never mind.
+---
+# Offset: 120609
+3 frames
+---
+# Offset: 120618
+10 frames
+---
+# Offset: 120628
+3 frames
+---
+# Offset: 120637
+10 frames
+---
+# Offset: 120647
+Play.
+---
+# Offset: 120653
+Never mind.
+---
+# Offset: 120665
+Play.
+---
+# Offset: 120671
+Use a coupon.
+---
+# Offset: 120685
+Never mind.
+---
+# Offset: 120697
+Play.
+---
+# Offset: 120703
+Never mind.
+---
+# Offset: 120715
+Play.
+---
+# Offset: 120721
+Use a coupon.
+---
+# Offset: 120735
+Never mind.
+---
+# Offset: 120747
+Play.
+---
+# Offset: 120753
+Rules of the game.
+---
+# Offset: 120772
+Never mind.
+---
+# Offset: 120784
+Play.
+---
+# Offset: 120790
+Use a coupon.
+---
+# Offset: 120804
+Rules of the game.
+---
+# Offset: 120823
+Never mind.
+---
+# Offset: 120835
+Play.
+---
+# Offset: 120841
+Never mind.
+---
+# Offset: 120853
+Play.
+---
+# Offset: 120859
+Use a coupon.
+---
+# Offset: 120873
+Never mind.
+---

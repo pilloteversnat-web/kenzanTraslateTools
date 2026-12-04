@@ -1,0 +1,96 @@
+﻿# Offset: 8724
+You hear a voice from out of nowhere.
+---
+# Offset: 8762
+This reward is yours for your trials...
+---
+# Offset: 8804
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 8859
+You got a ｼ<Color:8>Plasma Battery<Color:Default>.ｼ
+---
+# Offset: 8912
+You got some ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 8979
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9036
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9084
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 9139
+You got some ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 9206
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 9262
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9310
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 9365
+You got a ｼ<Color:8>Plasma Battery<Color:Default>.ｼ
+---
+# Offset: 9418
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9466
+You got some ｼ<Color:8>Elastic Alloy<Color:Default>.ｼ
+---
+# Offset: 9521
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9569
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9617
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 9670
+You got a ｼ<Color:8>Plasma Battery<Color:Default>.ｼ
+---
+# Offset: 9723
+You got some ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 9790
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9847
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9895
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 9948
+You got some ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 10015
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 10071
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10119
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 10172
+You got a ｼ<Color:8>Plasma Battery<Color:Default>.ｼ
+---
+# Offset: 10225
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10273
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 10326
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10374
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---

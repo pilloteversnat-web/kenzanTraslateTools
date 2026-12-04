@@ -1,0 +1,39 @@
+﻿# Offset: 2067
+Yeah?
+---
+# Offset: 2073
+Hey, boss. Any word on Nishimori?
+---
+# Offset: 2107
+Found him alive. He's headed back your way.
+---
+# Offset: 2151
+Oh, thank you! I'm sure he was grateful, too.
+---
+# Offset: 2197
+Freakin' idiot's what he was.
+---
+# Offset: 2227
+Anyway, we got an Aratani in the family?
+---
+# Offset: 2268
+Aratani? Ain't sure... Why?
+---
+# Offset: 2296
+Nishimori said somethin' about bein' set up.
+---
+# Offset: 2341
+By a guy named Aratani?
+---
+# Offset: 2365
+Yeah. Get on it.
+---
+# Offset: 2382
+Will do, boss. I'll ring if I find anythin'.
+---
+# Offset: 2427
+You better.
+---
+# Offset: 2445
+You got 4ｽ000 experience points.
+---

@@ -1,0 +1,87 @@
+﻿# Offset: 2913
+Want to play some cho-han? You gotta get some points on you
+first. You can buy 'em at the front desk.
+---
+# Offset: 3016
+How about some cho-han? Feeling in the mood today?
+---
+# Offset: 3067
+How about some cho-han? Feeling in the mood today?
+---
+# Offset: 3118
+Yeah, I'll play.
+---
+# Offset: 3135
+All right! Let's get going, then!
+---
+# Offset: 3170
+Actually, I'll pass.
+---
+# Offset: 3191
+That's a shame. Maybe another time.
+---
+# Offset: 3227
+What do you wanna know about?
+---
+# Offset: 3257
+Cho-han is a game of chance where you bet on whether the
+total of 2 dice will be an even number or an odd number.
+---
+# Offset: 3372
+If you're right, you get a payout based on your bet and the
+total overall bets.
+---
+# Offset: 3453
+Guessing one roll is a bet on which of the numbers between
+1 and 6 will appear on one of the 2 dice thrown.
+
+
+If you're right, you can earn more points than a regular
+even-odd bet.
+---
+# Offset: 3639
+Guessing both rolls is a bet on which of the numbers
+between 1 and 6 will appear on each of the 2 dice thrown.
+
+
+If you're right, you collect all of the bets made.
+---
+# Offset: 3807
+A one-on-one game is a bet made with the dealer one-on-one,
+staking the winnings of a cho-han or a roll guess bet.
+
+
+The game is played with an even-odd bet. If you get it
+right, the winnings are doubled. You can keep betting to
+5 times.
+---
+# Offset: 4051
+Play.
+---
+# Offset: 4057
+Forget it.
+---
+# Offset: 4068
+Play.
+---
+# Offset: 4074
+Forget it.
+---
+# Offset: 4085
+Ask how to play.
+---
+# Offset: 4102
+About cho-han.
+---
+# Offset: 4117
+About guessing one roll.
+---
+# Offset: 4142
+About guessing both rolls.
+---
+# Offset: 4169
+About one-on-one games.
+---
+# Offset: 4193
+Never mind.
+---

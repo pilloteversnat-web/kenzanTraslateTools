@@ -1,0 +1,117 @@
+﻿# Offset: 5849
+Thanks for helping me out, boss.
+---
+# Offset: 5882
+It was nothing. I couldn't leave one of my best
+employees stranded.
+---
+# Offset: 5951
+You're a good man.
+---
+# Offset: 5970
+Huh?
+---
+# Offset: 5975
+The place was packed with zombies, and you still stopped
+to help someone else out.
+---
+# Offset: 6059
+I just happened to have a weapon on me.
+---
+# Offset: 6099
+...
+---
+# Offset: 6103
+What's the matter?
+---
+# Offset: 6122
+You know, boss. Back in school, I was part of the local
+lifesavers club.
+---
+# Offset: 6196
+No kidding?
+---
+# Offset: 6208
+I never told anyone at Elise before.
+---
+# Offset: 6245
+I was pretty good at it, you know?
+---
+# Offset: 6280
+But today, I couldn't save any of those people!
+---
+# Offset: 6328
+Don't let it get to you. I'm pretty sure lifesavers don't
+train for zombie invasions.
+---
+# Offset: 6415
+Boss, can I ask you a favor?
+---
+# Offset: 6444
+What?
+---
+# Offset: 6451
+Can you lend me your gun for a while?
+---
+# Offset: 6489
+Huh?
+---
+# Offset: 6494
+I want to fight like you did. I want to save lives.
+---
+# Offset: 6546
+I don't think that's such a good idea. What's got into
+you all of a sudden?
+---
+# Offset: 6623
+Please, boss! I know what's going on behind those walls!
+---
+# Offset: 6680
+I can't just get on with my life like nothing happened!
+---
+# Offset: 6736
+Still...
+---
+# Offset: 6745
+Akiyama-san, the woman is serious. She will go back alone
+if you leave her.
+---
+# Offset: 6823
+What?! Gary? I wish you'd stop showing up like that!
+---
+# Offset: 6876
+By herself, she is as good as dead. Are you going to let
+that happen, slime ball?
+---
+# Offset: 6959
+Please, boss!
+---
+# Offset: 6973
+What do you want me to do?
+---
+# Offset: 7000
+The girl is too green to fight just yet. I will train her
+in the basics at my facilities.
+---
+# Offset: 7091
+After that, you can show her the ropes.
+---
+# Offset: 7131
+Thank you, boss!
+---
+# Offset: 7148
+Hold on, I didn't agree to anything...
+---
+# Offset: 7187
+Come and get Marina whenever you want her assistance.
+---
+# Offset: 7241
+Once she has been trained, she'll be a strong ally!
+---
+# Offset: 7293
+Okay. It doesn't look like anything I say is going to stop
+you.
+---
+# Offset: 7358
+Ha ha. That is that, then. Be seeing you, Akiyama-san.
+---

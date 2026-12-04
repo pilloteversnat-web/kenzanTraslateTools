@@ -1,0 +1,39 @@
+﻿# Offset: 1744
+Hey, you two! What the hell are you doing here?! Come on,
+hurry up and get ready!
+---
+# Offset: 1827
+Boss?! So you're okay, then? We heard you got killed by
+zombies back behind the wall...
+---
+# Offset: 1916
+Y-You mean, he's a zombie?
+---
+# Offset: 1943
+Zombie? What the hell are you mumbling about? I was out of
+the office on a date.
+---
+# Offset: 2025
+Then I heard what went down. I feel bad for the ones that
+didn't make it, but I guess I got lucky.
+---
+# Offset: 2125
+Y-Yeah...
+---
+# Offset: 2135
+So, Boss... What did ya mean by get ready?
+---
+# Offset: 2178
+We can't do much with the office all trashed, can we? We
+need to get the family back on its feet right now!
+---
+# Offset: 2287
+What?! But what about the zombies?!
+---
+# Offset: 2323
+What are we gonna do?
+---
+# Offset: 2345
+We have to go, don't we?
+Shit, why the hell is this happening?
+---

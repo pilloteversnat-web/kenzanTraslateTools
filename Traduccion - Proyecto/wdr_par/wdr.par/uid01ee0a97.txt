@@ -1,0 +1,15 @@
+﻿# Offset: 1200
+Who do you want to call?
+---
+# Offset: 1225
+(Maybe I'll call Hina.)
+---
+# Offset: 1253
+(Maybe I'll call Ai.)
+---
+# Offset: 1279
+Hina Sakuragi
+---
+# Offset: 1293
+Ai Sakura
+---

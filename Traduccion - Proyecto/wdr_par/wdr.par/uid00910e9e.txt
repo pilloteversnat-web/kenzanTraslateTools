@@ -1,0 +1,10 @@
+﻿# Offset: 412
+Help yourself to anything from the storage room, sir. The
+boss would want you to.
+---
+# Offset: 495
+I'm glad you're okay, sir.
+---
+# Offset: 522
+Stay safe, sir.
+---

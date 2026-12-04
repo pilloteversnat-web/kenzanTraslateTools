@@ -1,0 +1,21 @@
+﻿# Offset: 916
+Okay, you guys seem like you're willin' to put in the work.
+Right? I'll tell the boss you're ready to meet.
+---
+# Offset: 1025
+Yeah? We know Kamurocho like the back of our hands! We'll
+be good earners, just wait and see!
+---
+# Offset: 1120
+The Tojo Clan is finished! It's time for the Omi to take over!
+---
+# Offset: 1183
+Ha ha, good. The boss likes soldiers with a bit of fight in
+em. Come on, I'll take you to him.
+---
+# Offset: 1279
+Okay!
+---
+# Offset: 1285
+Thanks!
+---

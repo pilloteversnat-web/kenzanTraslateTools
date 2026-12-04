@@ -1,0 +1,47 @@
+﻿# Offset: 2099
+Mr. Kiryu, this is Akaishi! I heard from our members again!
+---
+# Offset: 2159
+Where are they?
+---
+# Offset: 2175
+<Color:255,200,200,255>By the Gelateria<Color:Default>!
+---
+# Offset: 2231
+Mr. Kiryu!
+---
+# Offset: 2242
+Yeah? What is it?
+---
+# Offset: 2260
+Please, let me go this time! I can't stand waiting around
+doing nothing!
+---
+# Offset: 2334
+Akaishi...
+---
+# Offset: 2345
+Sorry, but I can't take you with me.
+---
+# Offset: 2382
+B-But!
+---
+# Offset: 2389
+What about the members you haven't yet heard from? You have
+to wait and see if they contact you.
+---
+# Offset: 2487
+You worry about that, not about me.
+---
+# Offset: 2523
+...
+---
+# Offset: 2527
+All right. I really appreciate you helping me like this.
+---
+# Offset: 2584
+No problem.
+---
+# Offset: 2600
+(I'll head for the Gelateria as soon as I'm ready.)
+---

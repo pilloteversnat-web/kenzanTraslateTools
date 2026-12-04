@@ -1,0 +1,3188 @@
+﻿# Offset: 151000
+Mr. Goda?!
+---
+# Offset: 151011
+Hey. Sorry for the wait.
+---
+# Offset: 151036
+Huh? What's going on? Who is this person?
+---
+# Offset: 151078
+I thought we were going to have a date, just the two of us?
+---
+# Offset: 151138
+...
+---
+# Offset: 151142
+I'll wait here. When you come back, I hope you'll be alone.
+---
+# Offset: 151203
+Huh? I wonder who it could be?
+---
+# Offset: 151234
+Hey. What'sa matter?
+---
+# Offset: 151255
+Oh, Mr. Goda! The doorman just emailed me to say someone is
+looking for me on Nakamichi Street.
+---
+# Offset: 151352
+Oh yeah? Who is it?
+---
+# Offset: 151372
+I have no idea. Apparently, he has a picture of me from
+when I was in high school. Maybe he was a classmate of
+mine?
+---
+# Offset: 151491
+Huh. That's kinda weird, though.
+---
+# Offset: 151524
+Yes...
+---
+# Offset: 151531
+More importantly, you're late! What if I'd been eaten by
+zombies or something?!
+---
+# Offset: 151612
+Oh. Sorry.
+---
+# Offset: 151623
+Hmph! Well, you'd better show me a fabulous time to make up
+for it!
+---
+# Offset: 151692
+Fine.
+---
+# Offset: 151698
+So where are you going to take me today?
+---
+# Offset: 151739
+(What should we do?)
+---
+# Offset: 151762
+(We could go hang out somewhere.)
+---
+# Offset: 151796
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 151840
+(We could go shopping.)
+---
+# Offset: 151864
+(We could go out to eat.)
+---
+# Offset: 151891
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 151929
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 151964
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 152010
+Shall we go?
+---
+# Offset: 152024
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 152062
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 152119
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 152182
+Shall we go?
+---
+# Offset: 152197
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 152235
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 152304
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 152368
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 152406
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 152484
+What?! 'Course not!
+---
+# Offset: 152504
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 152576
+Let's go shopping at Le Marche.
+---
+# Offset: 152608
+Wow! Are you going to buy me a present?
+---
+# Offset: 152648
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 152695
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 152729
+Let's go shopping at Le Marche.
+---
+# Offset: 152761
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 152820
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 152867
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 152902
+How about some food at Watami?
+---
+# Offset: 152933
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 152967
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 153020
+Shall we go?
+---
+# Offset: 153034
+How about some food at Watami?
+---
+# Offset: 153065
+Watami again?
+---
+# Offset: 153079
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 153120
+Shall we go?
+---
+# Offset: 153135
+Let's go bowling.
+---
+# Offset: 153153
+Hmm. I don't really like bowling.
+---
+# Offset: 153187
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 153244
+Let's go bowling.
+---
+# Offset: 153262
+Bowling again? But I don't really like it...
+---
+# Offset: 153307
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 153353
+Anywayｽ shall we head over there?
+---
+# Offset: 153389
+Let's go play darts at Bantam.
+---
+# Offset: 153420
+Darts? I didn't know you played.
+---
+# Offset: 153453
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 153524
+Shall we go?
+---
+# Offset: 153538
+Let's go play darts at Bantam.
+---
+# Offset: 153569
+Darts again? I'd rather do something different this time...
+---
+# Offset: 153629
+But if that's what you want to do...
+---
+# Offset: 153666
+Anywayｽ shall we head over there?
+---
+# Offset: 153702
+Let's go do some karaoke.
+---
+# Offset: 153728
+Really? I love karaoke!
+---
+# Offset: 153752
+I'm going to sing my head off!
+---
+# Offset: 153783
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 153816
+Let's go do some karaoke.
+---
+# Offset: 153842
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 153911
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 153979
+Let's go shoot some pool.
+---
+# Offset: 154005
+Pool? You can play?
+---
+# Offset: 154025
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 154096
+Shall we go?
+---
+# Offset: 154110
+Let's go shoot some pool.
+---
+# Offset: 154136
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 154205
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 154251
+Anywayｽ shall we head over there?
+---
+# Offset: 154287
+Let's go play some golf.
+---
+# Offset: 154312
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 154343
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 154453
+Shall we go?
+---
+# Offset: 154467
+Let's go play some golf.
+---
+# Offset: 154492
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 154582
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 154628
+Anywayｽ shall we head over there?
+---
+# Offset: 154664
+Let's go to the hot springs.
+---
+# Offset: 154693
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 154750
+But it might be fun to play table tennis with you.
+---
+# Offset: 154801
+Shall we go?
+---
+# Offset: 154815
+Let's go to the hot springs.
+---
+# Offset: 154844
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 154901
+All right. Shall we go?
+---
+# Offset: 154928
+Huh? I wonder who it could be?
+---
+# Offset: 154959
+Hey. What'sa matter?
+---
+# Offset: 154980
+Oh, Mr. Goda! The doorman just emailed me to say someone is
+looking for me on Nakamichi Street.
+---
+# Offset: 155077
+Oh yeah? Who is it?
+---
+# Offset: 155097
+I have no idea. Apparently, he has a picture of me from
+when I was in high school. Maybe he was a classmate of
+mine?
+---
+# Offset: 155216
+Huh. That's kinda weird, though.
+---
+# Offset: 155249
+Yes...
+---
+# Offset: 155256
+But anyway, you're right on time!
+---
+# Offset: 155290
+I was worried the zombies would get here before you did.
+---
+# Offset: 155347
+Heh.
+---
+# Offset: 155352
+So where are you going to take me today?
+---
+# Offset: 155393
+(What should we do?)
+---
+# Offset: 155416
+(We could go hang out somewhere.)
+---
+# Offset: 155450
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 155494
+(We could go shopping.)
+---
+# Offset: 155518
+(We could go out to eat.)
+---
+# Offset: 155545
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 155583
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 155618
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 155664
+Shall we go?
+---
+# Offset: 155678
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 155716
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 155773
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 155836
+Shall we go?
+---
+# Offset: 155851
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 155889
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 155958
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 156022
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 156060
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 156138
+What?! 'Course not!
+---
+# Offset: 156158
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 156230
+Let's go shopping at Le Marche.
+---
+# Offset: 156262
+Wow! Are you going to buy me a present?
+---
+# Offset: 156302
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 156349
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 156383
+Let's go shopping at Le Marche.
+---
+# Offset: 156415
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 156474
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 156521
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 156556
+How about some food at Watami?
+---
+# Offset: 156587
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 156621
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 156674
+Shall we go?
+---
+# Offset: 156688
+How about some food at Watami?
+---
+# Offset: 156719
+Watami again?
+---
+# Offset: 156733
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 156774
+Shall we go?
+---
+# Offset: 156789
+Let's go bowling.
+---
+# Offset: 156807
+Hmm. I don't really like bowling.
+---
+# Offset: 156841
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 156898
+Let's go bowling.
+---
+# Offset: 156916
+Bowling again? But I don't really like it...
+---
+# Offset: 156961
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 157007
+Anywayｽ shall we head over there?
+---
+# Offset: 157043
+Let's go play darts at Bantam.
+---
+# Offset: 157074
+Darts? I didn't know you played.
+---
+# Offset: 157107
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 157178
+Shall we go?
+---
+# Offset: 157192
+Let's go play darts at Bantam.
+---
+# Offset: 157223
+Darts again? I'd rather do something different this time...
+---
+# Offset: 157283
+But if that's what you want to do...
+---
+# Offset: 157320
+Anywayｽ shall we head over there?
+---
+# Offset: 157356
+Let's go do some karaoke.
+---
+# Offset: 157382
+Really? I love karaoke!
+---
+# Offset: 157406
+I'm going to sing my head off!
+---
+# Offset: 157437
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 157470
+Let's go do some karaoke.
+---
+# Offset: 157496
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 157565
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 157633
+Let's go shoot some pool.
+---
+# Offset: 157659
+Pool? You can play?
+---
+# Offset: 157679
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 157750
+Shall we go?
+---
+# Offset: 157764
+Let's go shoot some pool.
+---
+# Offset: 157790
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 157859
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 157905
+Anywayｽ shall we head over there?
+---
+# Offset: 157941
+Let's go play some golf.
+---
+# Offset: 157966
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 157997
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 158107
+Shall we go?
+---
+# Offset: 158121
+Let's go play some golf.
+---
+# Offset: 158146
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 158236
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 158282
+Anywayｽ shall we head over there?
+---
+# Offset: 158318
+Let's go to the hot springs.
+---
+# Offset: 158347
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 158404
+But it might be fun to play table tennis with you.
+---
+# Offset: 158455
+Shall we go?
+---
+# Offset: 158469
+Let's go to the hot springs.
+---
+# Offset: 158498
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 158555
+All right. Shall we go?
+---
+# Offset: 158582
+Huh? I wonder who it could be?
+---
+# Offset: 158613
+Hey. What'sa matter?
+---
+# Offset: 158634
+Oh, Mr. Goda! The doorman just emailed me to say someone is
+looking for me on Nakamichi Street.
+---
+# Offset: 158731
+Oh yeah? Who is it?
+---
+# Offset: 158751
+I have no idea. Apparently, he has a picture of me from
+when I was in high school. Maybe he was a classmate of
+mine?
+---
+# Offset: 158870
+Huh. That's kinda weird, though.
+---
+# Offset: 158903
+Yes...
+---
+# Offset: 158910
+But hey, I'm really glad you showed up so early!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 158999
+I was early, too. At first, I thought you might be the
+zombies coming to get me! I didn't know what I was going to
+do!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 159160
+Heh.
+---
+# Offset: 159165
+So where are you going to take me today?
+---
+# Offset: 159206
+(What should we do?)
+---
+# Offset: 159229
+(We could go hang out somewhere.)
+---
+# Offset: 159263
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 159307
+(We could go shopping.)
+---
+# Offset: 159331
+(We could go out to eat.)
+---
+# Offset: 159358
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 159396
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 159431
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 159477
+Shall we go?
+---
+# Offset: 159491
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 159529
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 159586
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 159649
+Shall we go?
+---
+# Offset: 159664
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 159702
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 159771
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 159835
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 159873
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 159951
+What?! 'Course not!
+---
+# Offset: 159971
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 160043
+Let's go shopping at Le Marche.
+---
+# Offset: 160075
+Wow! Are you going to buy me a present?
+---
+# Offset: 160115
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 160162
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 160196
+Let's go shopping at Le Marche.
+---
+# Offset: 160228
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 160287
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 160334
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 160369
+How about some food at Watami?
+---
+# Offset: 160400
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 160434
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 160487
+Shall we go?
+---
+# Offset: 160501
+How about some food at Watami?
+---
+# Offset: 160532
+Watami again?
+---
+# Offset: 160546
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 160587
+Shall we go?
+---
+# Offset: 160602
+Let's go bowling.
+---
+# Offset: 160620
+Hmm. I don't really like bowling.
+---
+# Offset: 160654
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 160711
+Let's go bowling.
+---
+# Offset: 160729
+Bowling again? But I don't really like it...
+---
+# Offset: 160774
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 160820
+Anywayｽ shall we head over there?
+---
+# Offset: 160856
+Let's go play darts at Bantam.
+---
+# Offset: 160887
+Darts? I didn't know you played.
+---
+# Offset: 160920
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 160991
+Shall we go?
+---
+# Offset: 161005
+Let's go play darts at Bantam.
+---
+# Offset: 161036
+Darts again? I'd rather do something different this time...
+---
+# Offset: 161096
+But if that's what you want to do...
+---
+# Offset: 161133
+Anywayｽ shall we head over there?
+---
+# Offset: 161169
+Let's go do some karaoke.
+---
+# Offset: 161195
+Really? I love karaoke!
+---
+# Offset: 161219
+I'm going to sing my head off!
+---
+# Offset: 161250
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 161283
+Let's go do some karaoke.
+---
+# Offset: 161309
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 161378
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 161446
+Let's go shoot some pool.
+---
+# Offset: 161472
+Pool? You can play?
+---
+# Offset: 161492
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 161563
+Shall we go?
+---
+# Offset: 161577
+Let's go shoot some pool.
+---
+# Offset: 161603
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 161672
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 161718
+Anywayｽ shall we head over there?
+---
+# Offset: 161754
+Let's go play some golf.
+---
+# Offset: 161779
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 161810
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 161920
+Shall we go?
+---
+# Offset: 161934
+Let's go play some golf.
+---
+# Offset: 161959
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 162049
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 162095
+Anywayｽ shall we head over there?
+---
+# Offset: 162131
+Let's go to the hot springs.
+---
+# Offset: 162160
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 162217
+But it might be fun to play table tennis with you.
+---
+# Offset: 162268
+Shall we go?
+---
+# Offset: 162282
+Let's go to the hot springs.
+---
+# Offset: 162311
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 162368
+All right. Shall we go?
+---
+# Offset: 162396
+Sorry for the wait. What are ya doin'? Email again?
+---
+# Offset: 162448
+Oh, Mr. Goda! Remember how the doorman sent me a message
+about someone looking for me? Well, I just asked him what
+kind of person it was.
+---
+# Offset: 162588
+He said it was a man, about fifty years old. Maybe it's one
+of the club customers?
+---
+# Offset: 162672
+Huh. So it wasn't a classmate after all. Didn't he have a
+high school photo of you?
+---
+# Offset: 162757
+Yes, that's what the doorman said.
+---
+# Offset: 162792
+...
+---
+# Offset: 162796
+Well, I guess we won't figure it out standing around here.
+Shall we get going?
+---
+# Offset: 162876
+Yeah, sure.
+---
+# Offset: 162889
+So where are you going to take me today?
+---
+# Offset: 162930
+(What should we do?)
+---
+# Offset: 162953
+(We could go hang out somewhere.)
+---
+# Offset: 162987
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 163031
+(We could go shopping.)
+---
+# Offset: 163055
+(We could go out to eat.)
+---
+# Offset: 163082
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 163120
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 163155
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 163201
+Shall we go?
+---
+# Offset: 163215
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 163253
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 163310
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 163373
+Shall we go?
+---
+# Offset: 163388
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 163426
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 163495
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 163559
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 163597
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 163675
+What?! 'Course not!
+---
+# Offset: 163695
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 163767
+Let's go shopping at Le Marche.
+---
+# Offset: 163799
+Wow! Are you going to buy me a present?
+---
+# Offset: 163839
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 163886
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 163920
+Let's go shopping at Le Marche.
+---
+# Offset: 163952
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 164011
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 164058
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 164093
+How about some food at Watami?
+---
+# Offset: 164124
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 164158
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 164211
+Shall we go?
+---
+# Offset: 164225
+How about some food at Watami?
+---
+# Offset: 164256
+Watami again?
+---
+# Offset: 164270
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 164311
+Shall we go?
+---
+# Offset: 164326
+Let's go bowling.
+---
+# Offset: 164344
+Hmm. I don't really like bowling.
+---
+# Offset: 164378
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 164435
+Let's go bowling.
+---
+# Offset: 164453
+Bowling again? But I don't really like it...
+---
+# Offset: 164498
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 164544
+Anywayｽ shall we head over there?
+---
+# Offset: 164580
+Let's go play darts at Bantam.
+---
+# Offset: 164611
+Darts? I didn't know you played.
+---
+# Offset: 164644
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 164715
+Shall we go?
+---
+# Offset: 164729
+Let's go play darts at Bantam.
+---
+# Offset: 164760
+Darts again? I'd rather do something different this time...
+---
+# Offset: 164820
+But if that's what you want to do...
+---
+# Offset: 164857
+Anywayｽ shall we head over there?
+---
+# Offset: 164893
+Let's go do some karaoke.
+---
+# Offset: 164919
+Really? I love karaoke!
+---
+# Offset: 164943
+I'm going to sing my head off!
+---
+# Offset: 164974
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 165007
+Let's go do some karaoke.
+---
+# Offset: 165033
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 165102
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 165170
+Let's go shoot some pool.
+---
+# Offset: 165196
+Pool? You can play?
+---
+# Offset: 165216
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 165287
+Shall we go?
+---
+# Offset: 165301
+Let's go shoot some pool.
+---
+# Offset: 165327
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 165396
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 165442
+Anywayｽ shall we head over there?
+---
+# Offset: 165478
+Let's go play some golf.
+---
+# Offset: 165503
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 165534
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 165644
+Shall we go?
+---
+# Offset: 165658
+Let's go play some golf.
+---
+# Offset: 165683
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 165773
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 165819
+Anywayｽ shall we head over there?
+---
+# Offset: 165855
+Let's go to the hot springs.
+---
+# Offset: 165884
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 165941
+But it might be fun to play table tennis with you.
+---
+# Offset: 165992
+Shall we go?
+---
+# Offset: 166006
+Let's go to the hot springs.
+---
+# Offset: 166035
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 166092
+All right. Shall we go?
+---
+# Offset: 166120
+Sorry for the wait. What are ya doin'? Email again?
+---
+# Offset: 166172
+Oh, Mr. Goda! Remember how the doorman sent me a message
+about someone looking for me? Well, I just asked him what
+kind of person it was.
+---
+# Offset: 166312
+He said it was a man, about fifty years old. Maybe it's one
+of the club customers?
+---
+# Offset: 166396
+Huh. So it wasn't a classmate after all. Didn't he have a
+high school photo of you?
+---
+# Offset: 166481
+Yes, that's what the doorman said.
+---
+# Offset: 166516
+...
+---
+# Offset: 166520
+Well, I guess we won't figure it out standing around here.
+Shall we get going?
+---
+# Offset: 166600
+Yeah, sure.
+---
+# Offset: 166613
+So where are you going to take me today?
+---
+# Offset: 166654
+(What should we do?)
+---
+# Offset: 166677
+(We could go hang out somewhere.)
+---
+# Offset: 166711
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 166755
+(We could go shopping.)
+---
+# Offset: 166779
+(We could go out to eat.)
+---
+# Offset: 166806
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 166844
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 166879
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 166925
+Shall we go?
+---
+# Offset: 166939
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 166977
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 167034
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 167097
+Shall we go?
+---
+# Offset: 167112
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 167150
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 167219
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 167283
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 167321
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 167399
+What?! 'Course not!
+---
+# Offset: 167419
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 167491
+Let's go shopping at Le Marche.
+---
+# Offset: 167523
+Wow! Are you going to buy me a present?
+---
+# Offset: 167563
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 167610
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 167644
+Let's go shopping at Le Marche.
+---
+# Offset: 167676
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 167735
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 167782
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 167817
+How about some food at Watami?
+---
+# Offset: 167848
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 167882
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 167935
+Shall we go?
+---
+# Offset: 167949
+How about some food at Watami?
+---
+# Offset: 167980
+Watami again?
+---
+# Offset: 167994
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 168035
+Shall we go?
+---
+# Offset: 168050
+Let's go bowling.
+---
+# Offset: 168068
+Hmm. I don't really like bowling.
+---
+# Offset: 168102
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 168159
+Let's go bowling.
+---
+# Offset: 168177
+Bowling again? But I don't really like it...
+---
+# Offset: 168222
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 168268
+Anywayｽ shall we head over there?
+---
+# Offset: 168304
+Let's go play darts at Bantam.
+---
+# Offset: 168335
+Darts? I didn't know you played.
+---
+# Offset: 168368
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 168439
+Shall we go?
+---
+# Offset: 168453
+Let's go play darts at Bantam.
+---
+# Offset: 168484
+Darts again? I'd rather do something different this time...
+---
+# Offset: 168544
+But if that's what you want to do...
+---
+# Offset: 168581
+Anywayｽ shall we head over there?
+---
+# Offset: 168617
+Let's go do some karaoke.
+---
+# Offset: 168643
+Really? I love karaoke!
+---
+# Offset: 168667
+I'm going to sing my head off!
+---
+# Offset: 168698
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 168731
+Let's go do some karaoke.
+---
+# Offset: 168757
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 168826
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 168894
+Let's go shoot some pool.
+---
+# Offset: 168920
+Pool? You can play?
+---
+# Offset: 168940
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 169011
+Shall we go?
+---
+# Offset: 169025
+Let's go shoot some pool.
+---
+# Offset: 169051
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 169120
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 169166
+Anywayｽ shall we head over there?
+---
+# Offset: 169202
+Let's go play some golf.
+---
+# Offset: 169227
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 169258
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 169368
+Shall we go?
+---
+# Offset: 169382
+Let's go play some golf.
+---
+# Offset: 169407
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 169497
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 169543
+Anywayｽ shall we head over there?
+---
+# Offset: 169579
+Let's go to the hot springs.
+---
+# Offset: 169608
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 169665
+But it might be fun to play table tennis with you.
+---
+# Offset: 169716
+Shall we go?
+---
+# Offset: 169730
+Let's go to the hot springs.
+---
+# Offset: 169759
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 169816
+All right. Shall we go?
+---
+# Offset: 169844
+Sorry for the wait. What are ya doin'? Email again?
+---
+# Offset: 169896
+Oh, Mr. Goda! Remember how the doorman sent me a message
+about someone looking for me? Well, I just asked him what
+kind of person it was.
+---
+# Offset: 170036
+He said it was a man, about fifty years old. Maybe it's one
+of the club customers?
+---
+# Offset: 170120
+Huh. So it wasn't a classmate after all. Didn't he have a
+high school photo of you?
+---
+# Offset: 170205
+Yes, that's what the doorman said.
+---
+# Offset: 170240
+...
+---
+# Offset: 170244
+Well, I guess we won't figure it out standing around here.
+Shall we get going?
+---
+# Offset: 170324
+Yeah, sure.
+---
+# Offset: 170337
+So where are you going to take me today?
+---
+# Offset: 170378
+(What should we do?)
+---
+# Offset: 170401
+(We could go hang out somewhere.)
+---
+# Offset: 170435
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 170479
+(We could go shopping.)
+---
+# Offset: 170503
+(We could go out to eat.)
+---
+# Offset: 170530
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 170568
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 170603
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 170649
+Shall we go?
+---
+# Offset: 170663
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 170701
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 170758
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 170821
+Shall we go?
+---
+# Offset: 170836
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 170874
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 170943
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 171007
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 171045
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 171123
+What?! 'Course not!
+---
+# Offset: 171143
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 171215
+Let's go shopping at Le Marche.
+---
+# Offset: 171247
+Wow! Are you going to buy me a present?
+---
+# Offset: 171287
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 171334
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 171368
+Let's go shopping at Le Marche.
+---
+# Offset: 171400
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 171459
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 171506
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 171541
+How about some food at Watami?
+---
+# Offset: 171572
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 171606
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 171659
+Shall we go?
+---
+# Offset: 171673
+How about some food at Watami?
+---
+# Offset: 171704
+Watami again?
+---
+# Offset: 171718
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 171759
+Shall we go?
+---
+# Offset: 171774
+Let's go bowling.
+---
+# Offset: 171792
+Hmm. I don't really like bowling.
+---
+# Offset: 171826
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 171883
+Let's go bowling.
+---
+# Offset: 171901
+Bowling again? But I don't really like it...
+---
+# Offset: 171946
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 171992
+Anywayｽ shall we head over there?
+---
+# Offset: 172028
+Let's go play darts at Bantam.
+---
+# Offset: 172059
+Darts? I didn't know you played.
+---
+# Offset: 172092
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 172163
+Shall we go?
+---
+# Offset: 172177
+Let's go play darts at Bantam.
+---
+# Offset: 172208
+Darts again? I'd rather do something different this time...
+---
+# Offset: 172268
+But if that's what you want to do...
+---
+# Offset: 172305
+Anywayｽ shall we head over there?
+---
+# Offset: 172341
+Let's go do some karaoke.
+---
+# Offset: 172367
+Really? I love karaoke!
+---
+# Offset: 172391
+I'm going to sing my head off!
+---
+# Offset: 172422
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 172455
+Let's go do some karaoke.
+---
+# Offset: 172481
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 172550
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 172618
+Let's go shoot some pool.
+---
+# Offset: 172644
+Pool? You can play?
+---
+# Offset: 172664
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 172735
+Shall we go?
+---
+# Offset: 172749
+Let's go shoot some pool.
+---
+# Offset: 172775
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 172844
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 172890
+Anywayｽ shall we head over there?
+---
+# Offset: 172926
+Let's go play some golf.
+---
+# Offset: 172951
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 172982
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 173092
+Shall we go?
+---
+# Offset: 173106
+Let's go play some golf.
+---
+# Offset: 173131
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 173221
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 173267
+Anywayｽ shall we head over there?
+---
+# Offset: 173303
+Let's go to the hot springs.
+---
+# Offset: 173332
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 173389
+But it might be fun to play table tennis with you.
+---
+# Offset: 173440
+Shall we go?
+---
+# Offset: 173454
+Let's go to the hot springs.
+---
+# Offset: 173483
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 173540
+All right. Shall we go?
+---
+# Offset: 173566
+You're late, Mr. Goda! What if I'd been eaten by zombies or
+something?!
+---
+# Offset: 173639
+Oh. Sorry.
+---
+# Offset: 173650
+Hmph! Well, you'd better show me a fabulous time to make up
+for it!
+---
+# Offset: 173719
+Fine.
+---
+# Offset: 173725
+So where are you going to take me today?
+---
+# Offset: 173766
+(What should we do?)
+---
+# Offset: 173789
+(We could go hang out somewhere.)
+---
+# Offset: 173823
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 173867
+(We could go shopping.)
+---
+# Offset: 173891
+(We could go out to eat.)
+---
+# Offset: 173918
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 173956
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 173991
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 174037
+Shall we go?
+---
+# Offset: 174051
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 174089
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 174146
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 174209
+Shall we go?
+---
+# Offset: 174224
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 174262
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 174331
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 174395
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 174433
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 174511
+What?! 'Course not!
+---
+# Offset: 174531
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 174603
+Let's go shopping at Le Marche.
+---
+# Offset: 174635
+Wow! Are you going to buy me a present?
+---
+# Offset: 174675
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 174722
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 174756
+Let's go shopping at Le Marche.
+---
+# Offset: 174788
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 174847
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 174894
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 174929
+How about some food at Watami?
+---
+# Offset: 174960
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 174994
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 175047
+Shall we go?
+---
+# Offset: 175061
+How about some food at Watami?
+---
+# Offset: 175092
+Watami again?
+---
+# Offset: 175106
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 175147
+Shall we go?
+---
+# Offset: 175162
+Let's go bowling.
+---
+# Offset: 175180
+Hmm. I don't really like bowling.
+---
+# Offset: 175214
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 175271
+Let's go bowling.
+---
+# Offset: 175289
+Bowling again? But I don't really like it...
+---
+# Offset: 175334
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 175380
+Anywayｽ shall we head over there?
+---
+# Offset: 175416
+Let's go play darts at Bantam.
+---
+# Offset: 175447
+Darts? I didn't know you played.
+---
+# Offset: 175480
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 175551
+Shall we go?
+---
+# Offset: 175565
+Let's go play darts at Bantam.
+---
+# Offset: 175596
+Darts again? I'd rather do something different this time...
+---
+# Offset: 175656
+But if that's what you want to do...
+---
+# Offset: 175693
+Anywayｽ shall we head over there?
+---
+# Offset: 175729
+Let's go do some karaoke.
+---
+# Offset: 175755
+Really? I love karaoke!
+---
+# Offset: 175779
+I'm going to sing my head off!
+---
+# Offset: 175810
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 175843
+Let's go do some karaoke.
+---
+# Offset: 175869
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 175938
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 176006
+Let's go shoot some pool.
+---
+# Offset: 176032
+Pool? You can play?
+---
+# Offset: 176052
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 176123
+Shall we go?
+---
+# Offset: 176137
+Let's go shoot some pool.
+---
+# Offset: 176163
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 176232
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 176278
+Anywayｽ shall we head over there?
+---
+# Offset: 176314
+Let's go play some golf.
+---
+# Offset: 176339
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 176370
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 176480
+Shall we go?
+---
+# Offset: 176494
+Let's go play some golf.
+---
+# Offset: 176519
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 176609
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 176655
+Anywayｽ shall we head over there?
+---
+# Offset: 176691
+Let's go to the hot springs.
+---
+# Offset: 176720
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 176777
+But it might be fun to play table tennis with you.
+---
+# Offset: 176828
+Shall we go?
+---
+# Offset: 176842
+Let's go to the hot springs.
+---
+# Offset: 176871
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 176928
+All right. Shall we go?
+---
+# Offset: 176954
+You're right on time, Mr. Goda!
+---
+# Offset: 176986
+I was worried the zombies would get here before you did.
+---
+# Offset: 177043
+Heh.
+---
+# Offset: 177048
+So where are you going to take me today?
+---
+# Offset: 177089
+(What should we do?)
+---
+# Offset: 177112
+(We could go hang out somewhere.)
+---
+# Offset: 177146
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 177190
+(We could go shopping.)
+---
+# Offset: 177214
+(We could go out to eat.)
+---
+# Offset: 177241
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 177279
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 177314
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 177360
+Shall we go?
+---
+# Offset: 177374
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 177412
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 177469
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 177532
+Shall we go?
+---
+# Offset: 177547
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 177585
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 177654
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 177718
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 177756
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 177834
+What?! 'Course not!
+---
+# Offset: 177854
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 177926
+Let's go shopping at Le Marche.
+---
+# Offset: 177958
+Wow! Are you going to buy me a present?
+---
+# Offset: 177998
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 178045
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 178079
+Let's go shopping at Le Marche.
+---
+# Offset: 178111
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 178170
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 178217
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 178252
+How about some food at Watami?
+---
+# Offset: 178283
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 178317
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 178370
+Shall we go?
+---
+# Offset: 178384
+How about some food at Watami?
+---
+# Offset: 178415
+Watami again?
+---
+# Offset: 178429
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 178470
+Shall we go?
+---
+# Offset: 178485
+Let's go bowling.
+---
+# Offset: 178503
+Hmm. I don't really like bowling.
+---
+# Offset: 178537
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 178594
+Let's go bowling.
+---
+# Offset: 178612
+Bowling again? But I don't really like it...
+---
+# Offset: 178657
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 178703
+Anywayｽ shall we head over there?
+---
+# Offset: 178739
+Let's go play darts at Bantam.
+---
+# Offset: 178770
+Darts? I didn't know you played.
+---
+# Offset: 178803
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 178874
+Shall we go?
+---
+# Offset: 178888
+Let's go play darts at Bantam.
+---
+# Offset: 178919
+Darts again? I'd rather do something different this time...
+---
+# Offset: 178979
+But if that's what you want to do...
+---
+# Offset: 179016
+Anywayｽ shall we head over there?
+---
+# Offset: 179052
+Let's go do some karaoke.
+---
+# Offset: 179078
+Really? I love karaoke!
+---
+# Offset: 179102
+I'm going to sing my head off!
+---
+# Offset: 179133
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 179166
+Let's go do some karaoke.
+---
+# Offset: 179192
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 179261
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 179329
+Let's go shoot some pool.
+---
+# Offset: 179355
+Pool? You can play?
+---
+# Offset: 179375
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 179446
+Shall we go?
+---
+# Offset: 179460
+Let's go shoot some pool.
+---
+# Offset: 179486
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 179555
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 179601
+Anywayｽ shall we head over there?
+---
+# Offset: 179637
+Let's go play some golf.
+---
+# Offset: 179662
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 179693
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 179803
+Shall we go?
+---
+# Offset: 179817
+Let's go play some golf.
+---
+# Offset: 179842
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 179932
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 179978
+Anywayｽ shall we head over there?
+---
+# Offset: 180014
+Let's go to the hot springs.
+---
+# Offset: 180043
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 180100
+But it might be fun to play table tennis with you.
+---
+# Offset: 180151
+Shall we go?
+---
+# Offset: 180165
+Let's go to the hot springs.
+---
+# Offset: 180194
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 180251
+All right. Shall we go?
+---
+# Offset: 180277
+Oh, Mr. Goda! I'm really glad you showed up so early!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 180371
+I was early, too. At first, I thought you might be the
+zombies coming to get me! I didn't know what I was going to
+do!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 180532
+Heh.
+---
+# Offset: 180537
+So where are you going to take me today?
+---
+# Offset: 180578
+(What should we do?)
+---
+# Offset: 180601
+(We could go hang out somewhere.)
+---
+# Offset: 180635
+(Could go hang out and have fun somewhere.)
+---
+# Offset: 180679
+(We could go shopping.)
+---
+# Offset: 180703
+(We could go out to eat.)
+---
+# Offset: 180730
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 180768
+Yakiniku?! But I don't eat meat...
+---
+# Offset: 180803
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 180849
+Shall we go?
+---
+# Offset: 180863
+Let's go to Kanrai for some yakiniku.
+---
+# Offset: 180901
+What? Yakiniku again? But I told you I don't eat meat...
+---
+# Offset: 180958
+Are you trying to make me gain weight? Wellｽ if you
+insist...
+---
+# Offset: 181021
+Shall we go?
+---
+# Offset: 181036
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 181074
+You know what a girl likesｽ don't you? I haven't had sushi
+in ages!
+---
+# Offset: 181143
+I'm starting to get pretty hungryｽ too! Come on!
+Shall we go?
+---
+# Offset: 181207
+Let's go to Sushi Gin for some sushi.
+---
+# Offset: 181245
+You're a sushi fanｽ aren't you? Are you trying to marry
+into a sushi family?
+---
+# Offset: 181323
+What?! 'Course not!
+---
+# Offset: 181343
+That's all right. You don't have to try to pretend. Soｽ
+Shall we go?
+---
+# Offset: 181415
+Let's go shopping at Le Marche.
+---
+# Offset: 181447
+Wow! Are you going to buy me a present?
+---
+# Offset: 181487
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 181534
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 181568
+Let's go shopping at Le Marche.
+---
+# Offset: 181600
+You're going to buy me a present? Oohｽ you're so generous!
+---
+# Offset: 181659
+Hee hee! I wonder what you're going to buy me?
+---
+# Offset: 181706
+Oohｽ I can't wait! Shall we go?!
+---
+# Offset: 181741
+How about some food at Watami?
+---
+# Offset: 181772
+Oohｽ I'm so happy! I love Watami!
+---
+# Offset: 181806
+Ohｽ boy! I can't wait! I wonder what I should order?
+---
+# Offset: 181859
+Shall we go?
+---
+# Offset: 181873
+How about some food at Watami?
+---
+# Offset: 181904
+Watami again?
+---
+# Offset: 181918
+Hee hee! I know! Watami is greatｽ right?
+---
+# Offset: 181959
+Shall we go?
+---
+# Offset: 181974
+Let's go bowling.
+---
+# Offset: 181992
+Hmm. I don't really like bowling.
+---
+# Offset: 182026
+But it might be fun with you. Shall we head over there?
+---
+# Offset: 182083
+Let's go bowling.
+---
+# Offset: 182101
+Bowling again? But I don't really like it...
+---
+# Offset: 182146
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 182192
+Anywayｽ shall we head over there?
+---
+# Offset: 182228
+Let's go play darts at Bantam.
+---
+# Offset: 182259
+Darts? I didn't know you played.
+---
+# Offset: 182292
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 182363
+Shall we go?
+---
+# Offset: 182377
+Let's go play darts at Bantam.
+---
+# Offset: 182408
+Darts again? I'd rather do something different this time...
+---
+# Offset: 182468
+But if that's what you want to do...
+---
+# Offset: 182505
+Anywayｽ shall we head over there?
+---
+# Offset: 182541
+Let's go do some karaoke.
+---
+# Offset: 182567
+Really? I love karaoke!
+---
+# Offset: 182591
+I'm going to sing my head off!
+---
+# Offset: 182622
+Oohｽ I can't wait! Shall we go?
+---
+# Offset: 182655
+Let's go do some karaoke.
+---
+# Offset: 182681
+So you want to hear me sing againｽ is that it? Hee hee!
+Fine by me!
+---
+# Offset: 182750
+I'm going to sing a whole bunch of songs. Come on! 
+Shall we go?
+---
+# Offset: 182818
+Let's go shoot some pool.
+---
+# Offset: 182844
+Pool? You can play?
+---
+# Offset: 182864
+I just started playing recentlyｽ myself. Hee hee! This
+should be fun!
+---
+# Offset: 182935
+Shall we go?
+---
+# Offset: 182949
+Let's go shoot some pool.
+---
+# Offset: 182975
+Pool again? But don't you want to do something different
+this time?
+---
+# Offset: 183044
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 183090
+Anywayｽ shall we head over there?
+---
+# Offset: 183126
+Let's go play some golf.
+---
+# Offset: 183151
+What? You play golfｽ Mr. Goda?
+---
+# Offset: 183182
+I was just thinkingｽ if I want to be a CEOｽ I'd better
+learn to play golf! You'll show me what to doｽ right?
+---
+# Offset: 183292
+Shall we go?
+---
+# Offset: 183306
+Let's go play some golf.
+---
+# Offset: 183331
+I do want to practice some moreｽ but don't you want to
+do something different this time?
+---
+# Offset: 183421
+But if you want to goｽ I guess it'll be okay.
+---
+# Offset: 183467
+Anywayｽ shall we head over there?
+---
+# Offset: 183503
+Let's go to the hot springs.
+---
+# Offset: 183532
+The hot springs? I'm not really a big fan of sweating...
+---
+# Offset: 183589
+But it might be fun to play table tennis with you.
+---
+# Offset: 183640
+Shall we go?
+---
+# Offset: 183654
+Let's go to the hot springs.
+---
+# Offset: 183683
+The hot springs again? You really like bathsｽ don't you?
+---
+# Offset: 183740
+All right. Shall we go?
+---
+# Offset: 183766
+Go hang out.
+---
+# Offset: 183779
+Go shopping.
+---
+# Offset: 183792
+Go out to eat.
+---
+# Offset: 183807
+Go hang out.
+---
+# Offset: 183820
+Go shopping.
+---
+# Offset: 183833
+Go out to eat.
+---
+# Offset: 183848
+Could go bowling.
+---
+# Offset: 183866
+Could go do karaoke.
+---
+# Offset: 183887
+Could shoot some pool.
+---
+# Offset: 183910
+Could go to the hot springs.
+---
+# Offset: 183939
+Let's do somethin' else.
+---
+# Offset: 183964
+Could go bowling.
+---
+# Offset: 183982
+Could go do karaoke.
+---
+# Offset: 184003
+Could shoot some pool.
+---
+# Offset: 184026
+Could go play golf.
+---
+# Offset: 184046
+Could go to the hot springs.
+---
+# Offset: 184075
+Let's do somethin' else.
+---
+# Offset: 184100
+Could go to Le Marche.
+---
+# Offset: 184123
+Let's do somethin' else.
+---
+# Offset: 184148
+Could go have some yakiniku.
+---
+# Offset: 184177
+Could go have some sushi.
+---
+# Offset: 184203
+Could go to Watami.
+---
+# Offset: 184223
+Let's do somethin' else.
+---
+# Offset: 184248
+Go hang out.
+---
+# Offset: 184261
+Go shopping.
+---
+# Offset: 184274
+Go out to eat.
+---
+# Offset: 184289
+Go hang out.
+---
+# Offset: 184302
+Go shopping.
+---
+# Offset: 184315
+Go out to eat.
+---
+# Offset: 184330
+Could go bowling.
+---
+# Offset: 184348
+Could go do karaoke.
+---
+# Offset: 184369
+Could shoot some pool.
+---
+# Offset: 184392
+Could go to the hot springs.
+---
+# Offset: 184421
+Let's do somethin' else.
+---
+# Offset: 184446
+Could go bowling.
+---
+# Offset: 184464
+Could go do karaoke.
+---
+# Offset: 184485
+Could shoot some pool.
+---
+# Offset: 184508
+Could go play golf.
+---
+# Offset: 184528
+Could go to the hot springs.
+---
+# Offset: 184557
+Let's do somethin' else.
+---
+# Offset: 184582
+Could go to Le Marche.
+---
+# Offset: 184605
+Let's do somethin' else.
+---
+# Offset: 184630
+Could go have some yakiniku.
+---
+# Offset: 184659
+Could go have some sushi.
+---
+# Offset: 184685
+Could go to Watami.
+---
+# Offset: 184705
+Let's do somethin' else.
+---
+# Offset: 184730
+Go hang out.
+---
+# Offset: 184743
+Go shopping.
+---
+# Offset: 184756
+Go out to eat.
+---
+# Offset: 184771
+Go hang out.
+---
+# Offset: 184784
+Go shopping.
+---
+# Offset: 184797
+Go out to eat.
+---
+# Offset: 184812
+Could go bowling.
+---
+# Offset: 184830
+Could go do karaoke.
+---
+# Offset: 184851
+Could shoot some pool.
+---
+# Offset: 184874
+Could go to the hot springs.
+---
+# Offset: 184903
+Let's do somethin' else.
+---
+# Offset: 184928
+Could go bowling.
+---
+# Offset: 184946
+Could go do karaoke.
+---
+# Offset: 184967
+Could shoot some pool.
+---
+# Offset: 184990
+Could go play golf.
+---
+# Offset: 185010
+Could go to the hot springs.
+---
+# Offset: 185039
+Let's do somethin' else.
+---
+# Offset: 185064
+Could go to Le Marche.
+---
+# Offset: 185087
+Let's do somethin' else.
+---
+# Offset: 185112
+Could go have some yakiniku.
+---
+# Offset: 185141
+Could go have some sushi.
+---
+# Offset: 185167
+Could go to Watami.
+---
+# Offset: 185187
+Let's do somethin' else.
+---
+# Offset: 185212
+Go hang out.
+---
+# Offset: 185225
+Go shopping.
+---
+# Offset: 185238
+Go out to eat.
+---
+# Offset: 185253
+Go hang out.
+---
+# Offset: 185266
+Go shopping.
+---
+# Offset: 185279
+Go out to eat.
+---
+# Offset: 185294
+Could go bowling.
+---
+# Offset: 185312
+Could go do karaoke.
+---
+# Offset: 185333
+Could shoot some pool.
+---
+# Offset: 185356
+Could go to the hot springs.
+---
+# Offset: 185385
+Let's do somethin' else.
+---
+# Offset: 185410
+Could go bowling.
+---
+# Offset: 185428
+Could go do karaoke.
+---
+# Offset: 185449
+Could shoot some pool.
+---
+# Offset: 185472
+Could go play golf.
+---
+# Offset: 185492
+Could go to the hot springs.
+---
+# Offset: 185521
+Let's do somethin' else.
+---
+# Offset: 185546
+Could go to Le Marche.
+---
+# Offset: 185569
+Let's do somethin' else.
+---
+# Offset: 185594
+Could go have some yakiniku.
+---
+# Offset: 185623
+Could go have some sushi.
+---
+# Offset: 185649
+Could go to Watami.
+---
+# Offset: 185669
+Let's do somethin' else.
+---
+# Offset: 185694
+Go hang out.
+---
+# Offset: 185707
+Go shopping.
+---
+# Offset: 185720
+Go out to eat.
+---
+# Offset: 185735
+Go hang out.
+---
+# Offset: 185748
+Go shopping.
+---
+# Offset: 185761
+Go out to eat.
+---
+# Offset: 185776
+Could go bowling.
+---
+# Offset: 185794
+Could go do karaoke.
+---
+# Offset: 185815
+Could shoot some pool.
+---
+# Offset: 185838
+Could go to the hot springs.
+---
+# Offset: 185867
+Let's do somethin' else.
+---
+# Offset: 185892
+Could go bowling.
+---
+# Offset: 185910
+Could go do karaoke.
+---
+# Offset: 185931
+Could shoot some pool.
+---
+# Offset: 185954
+Could go play golf.
+---
+# Offset: 185974
+Could go to the hot springs.
+---
+# Offset: 186003
+Let's do somethin' else.
+---
+# Offset: 186028
+Could go to Le Marche.
+---
+# Offset: 186051
+Let's do somethin' else.
+---
+# Offset: 186076
+Could go have some yakiniku.
+---
+# Offset: 186105
+Could go have some sushi.
+---
+# Offset: 186131
+Could go to Watami.
+---
+# Offset: 186151
+Let's do somethin' else.
+---
+# Offset: 186176
+Go hang out.
+---
+# Offset: 186189
+Go shopping.
+---
+# Offset: 186202
+Go out to eat.
+---
+# Offset: 186217
+Go hang out.
+---
+# Offset: 186230
+Go shopping.
+---
+# Offset: 186243
+Go out to eat.
+---
+# Offset: 186258
+Could go bowling.
+---
+# Offset: 186276
+Could go do karaoke.
+---
+# Offset: 186297
+Could shoot some pool.
+---
+# Offset: 186320
+Could go to the hot springs.
+---
+# Offset: 186349
+Let's do somethin' else.
+---
+# Offset: 186374
+Could go bowling.
+---
+# Offset: 186392
+Could go do karaoke.
+---
+# Offset: 186413
+Could shoot some pool.
+---
+# Offset: 186436
+Could go play golf.
+---
+# Offset: 186456
+Could go to the hot springs.
+---
+# Offset: 186485
+Let's do somethin' else.
+---
+# Offset: 186510
+Could go to Le Marche.
+---
+# Offset: 186533
+Let's do somethin' else.
+---
+# Offset: 186558
+Could go have some yakiniku.
+---
+# Offset: 186587
+Could go have some sushi.
+---
+# Offset: 186613
+Could go to Watami.
+---
+# Offset: 186633
+Let's do somethin' else.
+---
+# Offset: 186658
+Go hang out.
+---
+# Offset: 186671
+Go shopping.
+---
+# Offset: 186684
+Go out to eat.
+---
+# Offset: 186699
+Go hang out.
+---
+# Offset: 186712
+Go shopping.
+---
+# Offset: 186725
+Go out to eat.
+---
+# Offset: 186740
+Could go bowling.
+---
+# Offset: 186758
+Could go do karaoke.
+---
+# Offset: 186779
+Could shoot some pool.
+---
+# Offset: 186802
+Could go to the hot springs.
+---
+# Offset: 186831
+Let's do somethin' else.
+---
+# Offset: 186856
+Could go bowling.
+---
+# Offset: 186874
+Could go do karaoke.
+---
+# Offset: 186895
+Could shoot some pool.
+---
+# Offset: 186918
+Could go play golf.
+---
+# Offset: 186938
+Could go to the hot springs.
+---
+# Offset: 186967
+Let's do somethin' else.
+---
+# Offset: 186992
+Could go to Le Marche.
+---
+# Offset: 187015
+Let's do somethin' else.
+---
+# Offset: 187040
+Could go have some yakiniku.
+---
+# Offset: 187069
+Could go have some sushi.
+---
+# Offset: 187095
+Could go to Watami.
+---
+# Offset: 187115
+Let's do somethin' else.
+---
+# Offset: 187140
+Go hang out.
+---
+# Offset: 187153
+Go shopping.
+---
+# Offset: 187166
+Go out to eat.
+---
+# Offset: 187181
+Go hang out.
+---
+# Offset: 187194
+Go shopping.
+---
+# Offset: 187207
+Go out to eat.
+---
+# Offset: 187222
+Could go bowling.
+---
+# Offset: 187240
+Could go do karaoke.
+---
+# Offset: 187261
+Could shoot some pool.
+---
+# Offset: 187284
+Could go to the hot springs.
+---
+# Offset: 187313
+Let's do somethin' else.
+---
+# Offset: 187338
+Could go bowling.
+---
+# Offset: 187356
+Could go do karaoke.
+---
+# Offset: 187377
+Could shoot some pool.
+---
+# Offset: 187400
+Could go play golf.
+---
+# Offset: 187420
+Could go to the hot springs.
+---
+# Offset: 187449
+Let's do somethin' else.
+---
+# Offset: 187474
+Could go to Le Marche.
+---
+# Offset: 187497
+Let's do somethin' else.
+---
+# Offset: 187522
+Could go have some yakiniku.
+---
+# Offset: 187551
+Could go have some sushi.
+---
+# Offset: 187577
+Could go to Watami.
+---
+# Offset: 187597
+Let's do somethin' else.
+---
+# Offset: 187622
+Go hang out.
+---
+# Offset: 187635
+Go shopping.
+---
+# Offset: 187648
+Go out to eat.
+---
+# Offset: 187663
+Go hang out.
+---
+# Offset: 187676
+Go shopping.
+---
+# Offset: 187689
+Go out to eat.
+---
+# Offset: 187704
+Could go bowling.
+---
+# Offset: 187722
+Could go do karaoke.
+---
+# Offset: 187743
+Could shoot some pool.
+---
+# Offset: 187766
+Could go to the hot springs.
+---
+# Offset: 187795
+Let's do somethin' else.
+---
+# Offset: 187820
+Could go bowling.
+---
+# Offset: 187838
+Could go do karaoke.
+---
+# Offset: 187859
+Could shoot some pool.
+---
+# Offset: 187882
+Could go play golf.
+---
+# Offset: 187902
+Could go to the hot springs.
+---
+# Offset: 187931
+Let's do somethin' else.
+---
+# Offset: 187956
+Could go to Le Marche.
+---
+# Offset: 187979
+Let's do somethin' else.
+---
+# Offset: 188004
+Could go have some yakiniku.
+---
+# Offset: 188033
+Could go have some sushi.
+---
+# Offset: 188059
+Could go to Watami.
+---
+# Offset: 188079
+Let's do somethin' else.
+---

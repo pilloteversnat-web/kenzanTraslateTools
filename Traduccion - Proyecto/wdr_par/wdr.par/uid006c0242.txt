@@ -1,0 +1,167 @@
+﻿# Offset: 12348
+Phew! We finally made it!
+---
+# Offset: 12375
+What are you going to buy me, Mr. Goda?
+---
+# Offset: 12415
+You'll find out. Let's just go in.
+---
+# Offset: 12450
+All right.
+---
+# Offset: 12462
+What are you going to buy me, Mr. Goda?
+---
+# Offset: 12502
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12569
+Huh? You're kidding, right?
+---
+# Offset: 12597
+Nope. Sorry.
+---
+# Offset: 12610
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 12707
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 12756
+Thank you, Mr. Goda! I've been wanting this for a long
+time.<Color:7>⑮<Color:Default>
+---
+# Offset: 12844
+Oh yeah? I'm glad.
+---
+# Offset: 12863
+I'll always treasure it.<Color:7>⑮<Color:Default>
+---
+# Offset: 12914
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13004
+Thank you, Mr. Goda.
+---
+# Offset: 13025
+Hope ya like it.
+---
+# Offset: 13042
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13132
+...
+---
+# Offset: 13136
+What'sa matter?
+---
+# Offset: 13152
+Just what exactly am I supposed to do with this, anyway?
+---
+# Offset: 13209
+Ya don't have to be so serious about it. Just take it.
+---
+# Offset: 13264
+Fine.
+---
+# Offset: 13270
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13359
+(Maybe I shoulda picked somethin' better.)
+---
+# Offset: 13403
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13452
+Phew! We finally made it!
+---
+# Offset: 13479
+What are you going to buy me, Mr. Goda?
+---
+# Offset: 13519
+You'll find out. Let's just go in.
+---
+# Offset: 13554
+All right.
+---
+# Offset: 13566
+What are you going to buy me, Mr. Goda?
+---
+# Offset: 13606
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13673
+Huh? You're kidding, right?
+---
+# Offset: 13701
+Nope. Sorry.
+---
+# Offset: 13714
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13811
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13860
+Thank you, Mr. Goda! I've been wanting this for a long
+time.<Color:7>⑮<Color:Default>
+---
+# Offset: 13948
+Oh yeah? I'm glad.
+---
+# Offset: 13967
+I'll always treasure it.<Color:7>⑮<Color:Default>
+---
+# Offset: 14018
+Thank you for a wonderful time today! Well, shall we head
+to Jewel now?
+---
+# Offset: 14091
+Okay, yeah.
+---
+# Offset: 14104
+Thank you, Mr. Goda.
+---
+# Offset: 14125
+Hope ya like it.
+---
+# Offset: 14142
+Thank you for a wonderful time today! Well, shall we head
+to Jewel now?
+---
+# Offset: 14215
+Okay, yeah.
+---
+# Offset: 14228
+...
+---
+# Offset: 14232
+What'sa matter?
+---
+# Offset: 14248
+Just what exactly am I supposed to do with this, anyway?
+---
+# Offset: 14305
+Ya don't have to be so serious about it. Just take it.
+---
+# Offset: 14360
+Fine.
+---
+# Offset: 14366
+Anyway, shall we head to Jewel now?
+---
+# Offset: 14402
+(Maybe I shoulda picked somethin' better.)
+---
+# Offset: 14446
+Critical error! Dialog selection flag not set.
+---

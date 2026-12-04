@@ -1,0 +1,63 @@
+﻿# Offset: 2632
+Snake eyes, even!
+---
+# Offset: 2650
+1-2, odd!
+---
+# Offset: 2660
+3-1, even!
+---
+# Offset: 2671
+4-1, odd!
+---
+# Offset: 2681
+5-1, even!
+---
+# Offset: 2692
+6-1, odd!
+---
+# Offset: 2702
+2-2, even!
+---
+# Offset: 2713
+3-2, odd!
+---
+# Offset: 2723
+4-2, even!
+---
+# Offset: 2734
+5-2, odd!
+---
+# Offset: 2744
+6-2, even!
+---
+# Offset: 2755
+3-3, even!
+---
+# Offset: 2766
+4-3, odd!
+---
+# Offset: 2776
+5-3, even!
+---
+# Offset: 2787
+6-3, odd!
+---
+# Offset: 2797
+4-4, even!
+---
+# Offset: 2808
+5-4, odd!
+---
+# Offset: 2818
+6-4, even!
+---
+# Offset: 2829
+5-5, even!
+---
+# Offset: 2840
+6-5, odd!
+---
+# Offset: 2850
+6-6, even!
+---

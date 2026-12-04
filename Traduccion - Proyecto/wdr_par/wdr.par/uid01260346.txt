@@ -1,0 +1,18 @@
+﻿# Offset: 1340
+Who do you want to call?
+---
+# Offset: 1365
+(Maybe I'll call Miyabi.)
+---
+# Offset: 1395
+(Maybe I'll call Yuria.)
+---
+# Offset: 1424
+...
+---
+# Offset: 1428
+Yuria Hayashida
+---
+# Offset: 1444
+Miyabi Tateishi
+---

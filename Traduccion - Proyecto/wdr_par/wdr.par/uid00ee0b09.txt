@@ -1,0 +1,45 @@
+﻿# Offset: 2179
+That was a close one.
+---
+# Offset: 2201
+Ooh.
+---
+# Offset: 2206
+You got some ｼ<Color:8>Pocket Tissues<Color:Default>.ｼ
+---
+# Offset: 2262
+You want to go again? Heh, maybe another time.
+---
+# Offset: 2309
+Damn...
+---
+# Offset: 2317
+Ooh, ooh.
+---
+# Offset: 2327
+I'll get you next time!
+---
+# Offset: 2351
+Ooh.
+---
+# Offset: 2356
+(Should I take on this zombie?)
+---
+# Offset: 2388
+Okay, you're on.
+---
+# Offset: 2405
+Beat Esper Ito at nine-ball.
+---
+# Offset: 2435
+No, never mind.
+---
+# Offset: 2451
+Ooh.
+---
+# Offset: 2457
+Play.
+---
+# Offset: 2463
+Forget it.
+---

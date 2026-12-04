@@ -1,0 +1,18 @@
+﻿# Offset: 920
+(Something's there.)
+---
+# Offset: 941
+Take the <Color:8>Worm (Bait)<Color:Default>?
+---
+# Offset: 987
+You got a <Color:8>Worm (Bait)<Color:Default>.
+---
+# Offset: 1035
+(Maybe another day.)
+---
+# Offset: 1056
+Take it.
+---
+# Offset: 1065
+Leave it.
+---

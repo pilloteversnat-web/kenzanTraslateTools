@@ -1,0 +1,21 @@
+﻿# Offset: 1413
+I had no idea you had such an incredible history! You're
+really amazing, you know that?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 1542
+Heh. I'm just an ordinary takoyaki chef now.
+---
+# Offset: 1587
+That's fine with me. Oh, that reminds me! I'd love to see
+you make some takoyaki!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 1710
+Okay, sure. Guess I better clean up these zombies fast,
+then.
+---
+# Offset: 1773
+Good luck! I can't wait for that takoyaki!
+---
+# Offset: 1816
+I love you, Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---

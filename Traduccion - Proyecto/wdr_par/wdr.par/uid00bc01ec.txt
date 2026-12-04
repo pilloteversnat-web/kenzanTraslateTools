@@ -1,0 +1,25 @@
+﻿# Offset: 1082
+Aight, take me to your boss.
+---
+# Offset: 1111
+The office is across from the Red Brick Hotel in Hotel
+District. You ready?
+---
+# Offset: 1188
+Nah. Wait while I do a few things first.
+---
+# Offset: 1229
+All right. I'll be here when you're ready.
+---
+# Offset: 1272
+Yeah. Let's get goin'.
+---
+# Offset: 1295
+All right.
+---
+# Offset: 1307
+Nah. Wait while I do a few things first.
+---
+# Offset: 1348
+Yeah. Let's get goin'.
+---

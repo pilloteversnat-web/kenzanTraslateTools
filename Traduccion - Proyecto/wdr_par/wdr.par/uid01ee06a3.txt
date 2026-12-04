@@ -1,0 +1,9 @@
+﻿# Offset: 460
+Hello, sir. I can exchange your chips for prizes.
+---
+# Offset: 511
+Thank you. Come back whenever you like.
+---
+# Offset: 551
+All right. We hope you stop by again sometime.
+---

@@ -1,0 +1,39 @@
+﻿# Offset: 1660
+Hmm. If I remember right, Kazami was working at <Color:255,200,200,255>Lilith,
+on Suppon Street<Color:Default>.
+---
+# Offset: 1773
+Naoya Kazami (50)
+
+Loan amount:
+  \3,000,000
+
+Reason for loan:
+  His daughter's school fees. Kazami split up with his wife right
+  after she was born. He stayed away, but kept helping with
+  their living expenses.
+---
+# Offset: 1995
+Reason for loan (continued):
+  When he heard his daughter had given up on university because
+  of the cost, he came to borrow the money.
+
+
+Loan condition:
+  He must hand the money to his daughter in person.
+---
+# Offset: 2208
+(He might've gotten left behind. Better check.)
+---
+# Offset: 2256
+(But maybe not right now.)
+---
+# Offset: 2287
+(All right, let's take a look.)
+---
+# Offset: 2321
+Not right now.
+---
+# Offset: 2336
+I'm ready.
+---

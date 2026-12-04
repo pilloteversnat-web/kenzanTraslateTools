@@ -1,0 +1,63 @@
+﻿# Offset: 5109
+More of you?!
+---
+# Offset: 5123
+Eep! S-Stop it! I'm human!
+---
+# Offset: 5151
+Aw, zombie tease.
+---
+# Offset: 5169
+Wait... Boss?
+---
+# Offset: 5183
+Miyao?
+---
+# Offset: 5190
+Yes, sir! Wow, I'm surprised you came to help me!
+---
+# Offset: 5240
+I'm surprised ya ain't dead.
+---
+# Offset: 5269
+Me too, frankly. For some reason, they haven't attacked me.
+---
+# Offset: 5329
+(They probably couldn't tell you from a fat-ass zombie, either...)
+---
+# Offset: 5397
+Man, there's perks to bein' a lardo.
+---
+# Offset: 5434
+H-Hey! I'm really self-conscious about my weight!
+---
+# Offset: 5484
+Shut yer hole! And get the hell back home!
+---
+# Offset: 5528
+Eep! Y-Yes, sir!
+---
+# Offset: 5550
+(That Miyao?)
+---
+# Offset: 5564
+Naw, doubt it.
+---
+# Offset: 5587
+Ohhh! Fatties galore! Jackpot.
+---
+# Offset: 5621
+Hey, you Miyaｷ Oh.
+---
+# Offset: 5646
+...
+---
+# Offset: 5650
+This's gonna suck.
+---
+# Offset: 5670
+Doubt it.
+---
+# Offset: 5680
+Fattie jackpot!
+---

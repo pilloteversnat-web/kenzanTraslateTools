@@ -1,0 +1,103 @@
+﻿# Offset: 5724
+(That's an odd pair. What should I do?)
+---
+# Offset: 5764
+(They look fine enough to me.)
+---
+# Offset: 5795
+(May as well take a look.)
+---
+# Offset: 5823
+Excuse me!
+---
+# Offset: 5834
+Could ya help us out here?
+---
+# Offset: 5861
+It's just the two of ya? Yer lucky to be alive without a gun.
+---
+# Offset: 5923
+You can say that again.
+---
+# Offset: 5947
+If we knew what we were in for, we woulda stayed as far
+away from Kamurocho as we could get!
+---
+# Offset: 6041
+Hey, aren't you two...?
+---
+# Offset: 6065
+Uh oh. He recognized us, Minamizawa.
+---
+# Offset: 6102
+Ha ha. Whadda we do now, Kitagawa?
+---
+# Offset: 6137
+Yeah, I knew it! You're the Mars Fighters. I used to see yer
+comedy act on TV all the time.
+---
+# Offset: 6230
+Used to see? Past tense, huh?
+---
+# Offset: 6260
+Yeah, well, we don't get as many TV gigs as we used to.
+---
+# Offset: 6316
+Ya gotta work on your ad libbing. Comics can't get by on just
+jokey jokes no more.
+---
+# Offset: 6400
+Ouch, that hurts, brother.
+---
+# Offset: 6427
+Anyway, 'nuff talk. I got places to be.
+---
+# Offset: 6469
+H-Hey! You aren't just gonna leave us here, are ya?!
+---
+# Offset: 6522
+Leave us here all alone, without a gun or anything? I thought
+you were a fan!
+---
+# Offset: 6601
+I never said nothin' about being no fan.
+---
+# Offset: 6642
+Now, now. Don't be that way. C'mon! Ya gotta rescue us
+proper, here!
+---
+# Offset: 6712
+That's right! Bring us somewhere safe! Whaddya say, friend?
+---
+# Offset: 6772
+Oh, all right. Fine.
+---
+# Offset: 6793
+Really? Thanks, man!
+---
+# Offset: 6814
+Oh, and hey! We haven't even asked your name yet.
+---
+# Offset: 6864
+It's Goda.
+---
+# Offset: 6875
+Mr. Goda, eh? Tell you what. Get us somewhere safe, and
+we'll give ya a nice reward.
+---
+# Offset: 6961
+But first, ya have to help us retrieve something important.
+It won't take but a minute!
+---
+# Offset: 7050
+Something important?
+---
+# Offset: 7071
+That's right. It's right this way. Come along, now!
+---
+# Offset: 7130
+Ignore them.
+---
+# Offset: 7143
+Approach them.
+---

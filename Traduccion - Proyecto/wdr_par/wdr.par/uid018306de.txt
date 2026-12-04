@@ -1,0 +1,18 @@
+﻿# Offset: 440
+How to Play Count-Up
+---
+# Offset: 461
+In this game, the numbers you hit are added to
+your score.
+---
+# Offset: 521
+The player with the highest score at the end of
+the designated number of rounds wins.
+---
+# Offset: 608
+In Count-Up, both the single bull and the double bull are
+worth 50 points.
+---
+# Offset: 684
+Best of luck!
+---

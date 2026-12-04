@@ -1,0 +1,6 @@
+﻿# Offset: 608
+Pose like a panther?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 669
+Tsk, fine... But just for you, Mr. %s.<Color:255,200,200,255>⑮<Color:Default>
+---

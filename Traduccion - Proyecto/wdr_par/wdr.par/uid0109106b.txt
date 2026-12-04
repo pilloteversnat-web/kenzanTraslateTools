@@ -1,0 +1,126 @@
+﻿# Offset: 4877
+Good to see you looking so well.
+---
+# Offset: 4910
+Who are you?
+---
+# Offset: 4924
+The name's Hasegawa. You don't know me, but I know plenty
+about you, Kazuma Kiryu.
+---
+# Offset: 5009
+...
+---
+# Offset: 5013
+Hey, don't look so nervous. I won't bite.
+---
+# Offset: 5055
+What do you want?
+---
+# Offset: 5073
+I need someone capable to help me gather data on the
+zombies.
+---
+# Offset: 5136
+Of course, I'm willing to reward that work.
+---
+# Offset: 5180
+I've been watching you fight. You know how to handle
+yourself, and I'd appreciate your help.
+---
+# Offset: 5274
+No pressure at all. Just keep killing those zombies, and
+come see me when it suits you.
+---
+# Offset: 5363
+I'll think about it.
+---
+# Offset: 5384
+Of course. I hope you see how this could benefit us both.
+---
+# Offset: 5442
+I've got to say, I expected the Legendary Yakuza to be a
+harder man.
+---
+# Offset: 5512
+How so?
+---
+# Offset: 5520
+I've seen you fighting, and it looked to me like you were
+going easy on them.
+---
+# Offset: 5599
+...
+---
+# Offset: 5603
+What makes you hold back? Do you know how many people
+those things have slaughtered?
+---
+# Offset: 5689
+...
+---
+# Offset: 5693
+You shouldn't think twice about killing them. Those who've
+become zombies are nothing more than a plague upon
+Kamurocho now.
+---
+# Offset: 5820
+Don't say that.
+---
+# Offset: 5836
+...
+---
+# Offset: 5840
+The zombies may be nothing more than a research project
+for you.
+---
+# Offset: 5906
+But the creatures on the other side of that wall used to
+be the people of Kamurocho.
+---
+# Offset: 5992
+They can't help what they've become.
+---
+# Offset: 6029
+I don't want to hear you badmouth them again.
+---
+# Offset: 6075
+Ha! Who do you think you are?!
+---
+# Offset: 6106
+I know full well what those things are! I know how much
+pain people have been put through!
+---
+# Offset: 6198
+I feel that pain more than you ever could!
+---
+# Offset: 6241
+...
+---
+# Offset: 6245
+I don't want to argue with you about this. I just need
+data for the work I'm doing.
+---
+# Offset: 6330
+If you don't want to help me, fine. You'll end up fighting
+the zombies either way.
+---
+# Offset: 6414
+With the gear you have now, you'll be zombie fodder before
+too long.
+---
+# Offset: 6484
+There's an arms dealer called Kamiyama in that truck over
+there. You should at least gear up.
+---
+# Offset: 6579
+I'll take care of putting together some rewards. The rest
+is up to you.
+---
+# Offset: 6652
+Now I have to go.
+---
+# Offset: 6671
+(Something's up. I guess I'll talk to Hasegawa when I find
+her.)
+---

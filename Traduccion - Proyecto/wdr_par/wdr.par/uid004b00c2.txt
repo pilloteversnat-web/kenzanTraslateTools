@@ -1,0 +1,37 @@
+﻿# Offset: 2560
+Ya done good, Someya.
+---
+# Offset: 2583
+We'll never forget all you've done for us!
+---
+# Offset: 2626
+Nor you, sir. The deal went through.
+---
+# Offset: 2663
+The Someya Family will come back from all this.
+---
+# Offset: 2711
+Heh, ya better.
+---
+# Offset: 2727
+It's not much, but I'm sure the boss would want you to have it.
+---
+# Offset: 2792
+You got ｼ<Color:8>\150ｽ000<Color:Default>.ｼ
+---
+# Offset: 2836
+What're you boys gonna do now that he's gone?
+---
+# Offset: 2882
+Rebuild, I suppose. Even without him here, we're still the
+Someya Family.
+---
+# Offset: 2957
+That won't change, no matter what.
+---
+# Offset: 2992
+Heh, I s'pose not.
+---
+# Offset: 3017
+You got 6ｽ000 experience points.
+---

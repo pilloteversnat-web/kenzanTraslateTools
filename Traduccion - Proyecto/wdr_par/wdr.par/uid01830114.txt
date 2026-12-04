@@ -1,0 +1,97 @@
+﻿# Offset: 5024
+Select how many controllers you will use.
+---
+# Offset: 5068
+Select the game to play.
+---
+# Offset: 5097
+Play again?
+---
+# Offset: 5112
+It costs \800 to play again.
+---
+# Offset: 5143
+Hope to see you again.
+---
+# Offset: 5166
+Two controllers are required to play this game mode.
+---
+# Offset: 5219
+Do you want to view the tutorial?
+---
+# Offset: 5256
+It costs \1,600 to play again.
+---
+# Offset: 5289
+Hope to see you again.
+---
+# Offset: 5312
+Select your opponent.
+---
+# Offset: 5339
+Show the trajectory of the cue ball after it hits the
+target ball? (This makes the game easier.)
+---
+# Offset: 5439
+1
+---
+# Offset: 5441
+2
+---
+# Offset: 5443
+Nine-Ball
+---
+# Offset: 5453
+Rotation
+---
+# Offset: 5462
+Eight-Ball
+---
+# Offset: 5473
+Four-Ball
+---
+# Offset: 5483
+Yes
+---
+# Offset: 5487
+No
+---
+# Offset: 5490
+Pay \800.
+---
+# Offset: 5500
+Never mind.
+---
+# Offset: 5512
+Yes
+---
+# Offset: 5516
+No
+---
+# Offset: 5519
+Pay \1,600.
+---
+# Offset: 5531
+Never mind.
+---
+# Offset: 5543
+Makoto Kano (Beginner)
+---
+# Offset: 5566
+Shunichi Arahama (Intermediate)
+---
+# Offset: 5598
+Kiko Hirakawa (Advanced)
+---
+# Offset: 5623
+Seiji Nakazato (Expert)
+---
+# Offset: 5647
+Play by yourself
+---
+# Offset: 5664
+Show
+---
+# Offset: 5669
+Hide
+---

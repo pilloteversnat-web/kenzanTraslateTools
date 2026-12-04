@@ -1,0 +1,15 @@
+﻿# Offset: 792
+(Who knows what's waitin' up ahead? Am I ready for this?)
+---
+# Offset: 850
+(Yeah. Let's do this.)
+---
+# Offset: 874
+(No, I still got a few things left I could do.)
+---
+# Offset: 923
+Maybe not.
+---
+# Offset: 934
+Yeah.
+---

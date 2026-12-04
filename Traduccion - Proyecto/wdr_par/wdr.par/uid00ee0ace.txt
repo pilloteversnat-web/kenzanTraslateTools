@@ -1,0 +1,33 @@
+﻿# Offset: 1244
+You ready?
+---
+# Offset: 1255
+Not quite. Just a few loose ends to tie up.
+---
+# Offset: 1299
+Awright. Go do what ya gotta do. I'll be here.
+---
+# Offset: 1346
+Yeah, I'm ready.
+---
+# Offset: 1363
+You sure about that?
+---
+# Offset: 1384
+I'm sure. Let's go.
+---
+# Offset: 1404
+Awright, then. Let's go!
+---
+# Offset: 1430
+Not quite.
+---
+# Offset: 1441
+Yeah, I'm ready.
+---
+# Offset: 1458
+Maybe not.
+---
+# Offset: 1469
+I'm sure.
+---

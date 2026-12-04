@@ -1,0 +1,9 @@
+﻿# Offset: 645
+Thanks, Uncle Kaz!
+---
+# Offset: 665
+I really wanted to eat there.
+---
+# Offset: 696
+Uncle Kaz! Can you buy me some <Color:8>Special Tonkotsu Ramen<Color:Default>?
+---

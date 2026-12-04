@@ -1,0 +1,37 @@
+﻿# Offset: 2011
+Hey, those things outside are all gone now. You can rest
+easy.
+---
+# Offset: 2075
+Really? You took care of them all for me?
+---
+# Offset: 2117
+Yeah.
+---
+# Offset: 2123
+Thank you so much! Won't you come inside for a bit?
+---
+# Offset: 2180
+Can anyone hear me?!
+---
+# Offset: 2201
+Hey, is somebody in there? You okay?
+---
+# Offset: 2238
+Oh, please, sir! Get rid of the monsters outside the store!
+---
+# Offset: 2298
+Monsters? These things, huh?
+---
+# Offset: 2328
+All right. I'll see what I can do.
+---
+# Offset: 2363
+Sure, I'll give it a shot!
+---
+# Offset: 2390
+All right, I'll have a stab!
+---
+# Offset: 2419
+Okay, I'll see what I can do!
+---

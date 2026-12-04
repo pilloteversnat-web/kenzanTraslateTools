@@ -1,0 +1,252 @@
+﻿# Offset: 10256
+(I guess I'll hear Haruka out.)
+---
+# Offset: 10289
+Uncle Kaz, see if you can get 2,500 points on the Hard
+Game!
+---
+# Offset: 10351
+(2,500 points on the Hard Game, huh? It's \300 a try.
+Worth a shot?)
+---
+# Offset: 10421
+(All right, let's do this.)
+---
+# Offset: 10449
+Give it your best shot, Uncle Kaz!
+---
+# Offset: 10485
+(Not now.)
+---
+# Offset: 10496
+What?! Oh, c'mon!
+---
+# Offset: 10514
+(The Hard Game is \300 a try, but I don't have enough
+cash on me.)
+---
+# Offset: 10582
+What?! Oh, c'mon!
+---
+# Offset: 10600
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 10765
+There are 9 targets for the Hard Game.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 10942
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 3 at once
+and earn triple points with that ball. This is the key to
+getting a high score. The middle target has a frame, so it
+can't be hit together with other targets.
+---
+# Offset: 11200
+You get a bonus for knocking out 3 horizontal, vertical, or
+diagonal targets for the Hard Game.
+
+The multiple hit bonus also applies to this bingo bonus.
+Keep this in mind when choosing your targets.
+---
+# Offset: 11404
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+---
+# Offset: 11523
+(The Hard Game is \300 a go. And you can play for free
+with a coupon, huh?)
+---
+# Offset: 11600
+(The Hard Game is \300 a go. Maybe I'll give it a try.)
+---
+# Offset: 11656
+(The Hard Game is \300 a go. And you can play for free
+with a coupon, huh?)
+---
+# Offset: 11733
+(All right, here goes.)
+---
+# Offset: 11758
+(All right, here goes.)
+---
+# Offset: 11782
+You used a ｼ<Color:8>Batting Coupon<Color:Default>.ｼ
+---
+# Offset: 11837
+(Nah, not today.)
+---
+# Offset: 11856
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 12021
+There are 9 targets for the Hard Game.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 12198
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 3 at once
+and earn triple points with that ball. This is the key to
+getting a high score. The middle target has a frame, so it
+can't be hit together with other targets.
+---
+# Offset: 12456
+You get a bonus for knocking out 3 horizontal, vertical, or
+diagonal targets for the Hard Game.
+
+The multiple hit bonus also applies to this bingo bonus.
+Keep this in mind when choosing your targets.
+---
+# Offset: 12660
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+---
+# Offset: 12776
+(The Hard Game is \300 a go, but I ain't got that much
+on me.)
+---
+# Offset: 12844
+(The Hard Game is \300 a try. Seems you can play for
+free with a coupon.)
+---
+# Offset: 12919
+(The Hard Game is \300 a try. Might be fun.)
+---
+# Offset: 12964
+(The Hard Game is \300 a try. Seems you can play for
+free with a coupon.)
+---
+# Offset: 13039
+(All right, let's do this.)
+---
+# Offset: 13068
+(All right, let's do this.)
+---
+# Offset: 13096
+You used a ｼ<Color:8>Batting Coupon<Color:Default>.ｼ
+---
+# Offset: 13151
+(No, not now.)
+---
+# Offset: 13167
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 13332
+There are 9 targets for the Hard Game.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 13509
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 3 at once
+and earn triple points with that ball. This is the key to
+getting a high score. The middle target has a frame, so it
+can't be hit together with other targets.
+---
+# Offset: 13767
+You get a bonus for knocking out 3 horizontal, vertical, or
+diagonal targets for the Hard Game.
+
+The multiple hit bonus also applies to this bingo bonus.
+Keep this in mind when choosing your targets.
+---
+# Offset: 13971
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+---
+# Offset: 14087
+(The Hard Game is \300 a try, but I don't have enough
+cash on me.)
+---
+# Offset: 14156
+Try it out.
+---
+# Offset: 14168
+Read the rules.
+---
+# Offset: 14184
+Never mind.
+---
+# Offset: 14196
+Pay \300.
+---
+# Offset: 14206
+Use a coupon.
+---
+# Offset: 14220
+Read the rules.
+---
+# Offset: 14236
+Never mind.
+---
+# Offset: 14248
+Play.
+---
+# Offset: 14254
+Read the rules.
+---
+# Offset: 14270
+Never mind.
+---
+# Offset: 14282
+Use a coupon.
+---
+# Offset: 14296
+Read the rules.
+---
+# Offset: 14312
+Never mind.
+---
+# Offset: 14324
+Pay \300.
+---
+# Offset: 14334
+Use a coupon.
+---
+# Offset: 14348
+Read the rules.
+---
+# Offset: 14364
+Never mind.
+---
+# Offset: 14376
+Play.
+---
+# Offset: 14382
+Read the rules.
+---
+# Offset: 14398
+Never mind.
+---
+# Offset: 14410
+Use a coupon.
+---
+# Offset: 14424
+Read the rules.
+---
+# Offset: 14440
+Never mind.
+---

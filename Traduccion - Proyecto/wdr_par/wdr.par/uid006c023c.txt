@@ -1,0 +1,145 @@
+﻿# Offset: 12881
+This ought to be fun! I'm going to beat you, you know!
+---
+# Offset: 12936
+Oh, yeah? Don't be too sure of that, girl!
+---
+# Offset: 12979
+Shall we go in?
+---
+# Offset: 12996
+This ought to be fun! I'm going to beat you, you know!
+---
+# Offset: 13051
+Shall we go in?
+---
+# Offset: 13067
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 13106
+What? Are you serious?
+---
+# Offset: 13129
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 13213
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 13276
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 13345
+I'm impressed! You're even good at darts!<Color:7>⑮<Color:Default>
+---
+# Offset: 13413
+Yeah, I know, right? Heh heh.
+---
+# Offset: 13443
+I'm really glad we got a chance to play together.<Color:7>⑮<Color:Default>
+---
+# Offset: 13519
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 13610
+Oh, so close! It was a tie, wasn't it?
+---
+# Offset: 13649
+You were pretty damn good, though.
+---
+# Offset: 13684
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 13775
+Ha ha ha! I win! I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 13825
+What are ya, five years old?
+---
+# Offset: 13854
+You have to get up early in the morning if you want to beat
+Saaya! Anyway, I'll be going now.
+---
+# Offset: 13950
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14003
+This ought to be fun! I'm going to beat you, you know!
+---
+# Offset: 14058
+Oh, yeah? Don't be too sure of that, girl!
+---
+# Offset: 14101
+Shall we go in?
+---
+# Offset: 14118
+This ought to be fun! I'm going to beat you, you know!
+---
+# Offset: 14173
+Shall we go in?
+---
+# Offset: 14189
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 14228
+What? Are you serious?
+---
+# Offset: 14251
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 14335
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 14398
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 14467
+I'm impressed! You're even good at darts!<Color:7>⑮<Color:Default>
+---
+# Offset: 14535
+Yeah, I know, right? Heh heh.
+---
+# Offset: 14565
+I'm really glad we got a chance to play together.<Color:7>⑮<Color:Default>
+---
+# Offset: 14641
+I hope you'll take me out again sometime! Well, shall we
+head to the club now?
+---
+# Offset: 14721
+Yeah, okay.
+---
+# Offset: 14734
+Oh, so close! It was a tie, wasn't it?
+---
+# Offset: 14773
+You were pretty damn good, though.
+---
+# Offset: 14808
+I hope you'll take me out again sometime! Well, shall we
+head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14914
+Yeah, okay.
+---
+# Offset: 14927
+Ha ha ha! I win! I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 14977
+What are ya, five years old?
+---
+# Offset: 15006
+You have to get up early in the morning if you want to beat
+Saaya! Well, shall we head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 15137
+Yeah, okay.
+---
+# Offset: 15150
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,51 @@
+﻿# Offset: 11760
+(I'll look around Kamurocho with Haruka.)
+---
+# Offset: 11802
+In Premium Free Adventure mode you are free to explore
+Kamurocho with Haruka. Substory events will not be
+triggered.
+---
+# Offset: 11921
+What time of day will you visit Kamurocho?
+---
+# Offset: 11964
+(I think I'll take a rain check.)
+---
+# Offset: 12001
+(Time to check out Kamurocho.)
+---
+# Offset: 12032
+In Premium Free Adventure mode you are free to roam
+Kamurocho. Substory events will not be triggered.
+---
+# Offset: 12135
+What time of day will you visit Kamurocho?
+---
+# Offset: 12178
+(I think I'll take a rain check.)
+---
+# Offset: 12216
+Daytime
+---
+# Offset: 12224
+Evening
+---
+# Offset: 12232
+Night
+---
+# Offset: 12238
+Forget it.
+---
+# Offset: 12249
+Daytime
+---
+# Offset: 12257
+Evening
+---
+# Offset: 12265
+Night
+---
+# Offset: 12271
+Forget it.
+---

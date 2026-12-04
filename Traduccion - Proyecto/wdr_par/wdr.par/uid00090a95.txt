@@ -1,0 +1,66 @@
+﻿# Offset: 3281
+See all those zombies down there?
+---
+# Offset: 3316
+I want you to jump down from here and land smack-dab in the
+middle of them.
+---
+# Offset: 3393
+And then, from the center of the pack, your gatling gun blazes!
+---
+# Offset: 3457
+Dat-dat-dat-dat! Mayhem everywhere! Well, you get the picture.
+---
+# Offset: 3520
+I don't think I've got it yet.
+---
+# Offset: 3551
+Well, you jump down and land. Make it look real cool, okay?
+---
+# Offset: 3611
+And then you wipe out the zombies.
+---
+# Offset: 3646
+Kudo is ready to catch it all on film, so just fire
+wherever you like.
+---
+# Offset: 3718
+But how am I supposed to jump down?
+---
+# Offset: 3754
+I'm afraid we can't provide a stunt mat for you, and there's
+no budget for a wire or special graphical effects.
+---
+# Offset: 3867
+So how am I gonna land without killin' myself?
+---
+# Offset: 3914
+Could you just sort of wing it? You know, grit your teeth
+and make it work somehow?
+---
+# Offset: 3999
+Huh?
+---
+# Offset: 4004
+Of course, we'd never dream of asking an ordinary man
+to do anything like this.
+---
+# Offset: 4085
+But we've seen what you're made of. You can do this!
+It isn't that high up.
+---
+# Offset: 4162
+...
+---
+# Offset: 4166
+Don't tell me you don't think you can do this?
+---
+# Offset: 4213
+Hmph. I do like a little challenge. Awright, I'll do it!
+---
+# Offset: 4270
+Yes! We knew you'd come through for us! Let's get started.
+---
+# Offset: 4329
+And... Action!
+---

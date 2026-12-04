@@ -1,0 +1,182 @@
+﻿# Offset: 6001
+(I could get out through here, I think. But the quarantine
+zone is full of zombies.
+---
+# Offset: 6086
+(I guess I'll stay for now.)
+---
+# Offset: 6116
+Should I call someone?
+---
+# Offset: 6140
+Who should I call?
+---
+# Offset: 6159
+Who should I call?
+---
+# Offset: 6178
+(All right. Let's do this.)
+---
+# Offset: 6206
+(All right. Let's do this.)
+---
+# Offset: 6235
+(I could get out through here, I think. But the quarantine
+zone is full of zombies. What should I do?)
+---
+# Offset: 6339
+(I guess I'll stay for now.)
+---
+# Offset: 6369
+Should I call someone?
+---
+# Offset: 6393
+Who should I call?
+---
+# Offset: 6412
+Who should I call?
+---
+# Offset: 6431
+(Okay, here goes.)
+---
+# Offset: 6450
+(Okay, here goes.)
+---
+# Offset: 6470
+Stay here.
+---
+# Offset: 6481
+Go in.
+---
+# Offset: 6488
+Go in alone.
+---
+# Offset: 6501
+Partner up with someone.
+---
+# Offset: 6526
+Forget it.
+---
+# Offset: 6537
+Kazuto Arase
+---
+# Offset: 6550
+Guy Kendo
+---
+# Offset: 6560
+Makoto Date
+---
+# Offset: 6572
+Junya
+---
+# Offset: 6578
+Kurotaka
+---
+# Offset: 6587
+Marina
+---
+# Offset: 6594
+Bob Utsunomiya
+---
+# Offset: 6609
+A hostess
+---
+# Offset: 6619
+Go in alone after all.
+---
+# Offset: 6642
+Yuna
+---
+# Offset: 6647
+Saaya Kawai
+---
+# Offset: 6659
+Hina Sakuragi
+---
+# Offset: 6673
+Miyabi Tateishi
+---
+# Offset: 6689
+Erika Mizushima
+---
+# Offset: 6705
+Ai Sakura
+---
+# Offset: 6715
+Yuria Hayashida
+---
+# Offset: 6731
+Back.
+---
+# Offset: 6737
+Go in alone after all.
+---
+# Offset: 6760
+Stay here.
+---
+# Offset: 6771
+Go in.
+---
+# Offset: 6778
+Go in alone.
+---
+# Offset: 6791
+Partner up with someone.
+---
+# Offset: 6816
+Forget it.
+---
+# Offset: 6827
+Kazuto Arase
+---
+# Offset: 6840
+Guy Kendo
+---
+# Offset: 6850
+Makoto Date
+---
+# Offset: 6862
+Junya
+---
+# Offset: 6868
+Kurotaka
+---
+# Offset: 6877
+Marina
+---
+# Offset: 6884
+Bob Utsunomiya
+---
+# Offset: 6899
+A hostess
+---
+# Offset: 6909
+Go in alone after all.
+---
+# Offset: 6932
+Yuna
+---
+# Offset: 6937
+Saaya Kawai
+---
+# Offset: 6949
+Hina Sakuragi
+---
+# Offset: 6963
+Miyabi Tateishi
+---
+# Offset: 6979
+Erika Mizushima
+---
+# Offset: 6995
+Ai Sakura
+---
+# Offset: 7005
+Yuria Hayashida
+---
+# Offset: 7021
+Back.
+---
+# Offset: 7027
+Go in alone after all.
+---

@@ -1,0 +1,285 @@
+﻿# Offset: 14956
+You're a life saver! Thanks for getting rid of those things.
+---
+# Offset: 15017
+Even though we're quarantined, we'll stay open as long as
+the customers keep coming!
+---
+# Offset: 15103
+We hope to see you back here again!
+---
+# Offset: 15141
+What am I going to do? This is bad... We're going to lose
+all our regulars...
+---
+# Offset: 15221
+What's the matter?
+---
+# Offset: 15240
+Something up?
+---
+# Offset: 15254
+What's up?
+---
+# Offset: 15265
+What's wrong?
+---
+# Offset: 15279
+Yeargh! Where did you come from? Don't jump out at people
+like that!
+---
+# Offset: 15349
+So you heard me complaining just now, huh? I guess I'd
+better give it to you straight.
+---
+# Offset: 15437
+You see, we got a new therapist here. And, well, I get the
+feeling she may not really be the best person for the job.
+---
+# Offset: 15556
+I guess you could say she's a bit moody, like a lot of
+young people these days.
+---
+# Offset: 15637
+If she doesn't get on well with a customer, she really
+slacks off.
+---
+# Offset: 15705
+I can't get anyone to replace her right away. It's not like
+she's a bad person or anything...
+---
+# Offset: 15801
+(What's this girl's story?)
+---
+# Offset: 15829
+(What's this girl's story?)
+---
+# Offset: 15857
+(What's the story with this chick?)
+---
+# Offset: 15893
+(What's up with this girl?)
+---
+# Offset: 15921
+Oh, sorry. It's your first time here, right? Let me explain
+how this works.
+---
+# Offset: 15998
+In the oil massage minigame, you must press buttons
+to stay within the gauge. The game ends if you go too high
+or too low.
+---
+# Offset: 16123
+The gauge is divided into 5 areas, with higher areas worth
+more points.
+
+To earn a high score, keep the gauge level as high as
+possible while trying not to let it go too high or fall too
+low.
+---
+# Offset: 16320
+If you reach the end without going outside the gauge,
+a final gauge is displayed on screen.
+
+Fill this gauge before time runs out to complete the game.
+The lower your score is, the harder the gauge is to fill.
+---
+# Offset: 16534
+Which type of massage would you like, then?
+---
+# Offset: 16579
+Hello, sir. Which type of massage would you like?
+---
+# Offset: 16631
+I'll have the Standard Massage Course.
+---
+# Offset: 16672
+I'll have the Deluxe Massage Course.
+---
+# Offset: 16711
+I'll have the VIP Oil Massage Course.
+---
+# Offset: 16751
+I'll have the Super VIP Massage Course.
+---
+# Offset: 16793
+Very well, sir. As it's your first time here, I'll make you
+up a membership card.
+---
+# Offset: 16877
+We'll stamp it each time you use our services. When you
+have enough stamps, courses reserved for our best patrons
+will become available.
+---
+# Offset: 17016
+Please relax in the waiting area while your room is
+prepared.
+---
+# Offset: 17080
+Very well, sir. I'll stamp your membership card for you.
+---
+# Offset: 17140
+Please relax in the waiting area while your room is
+prepared.
+---
+# Offset: 17203
+Congratulations! You have 4 stamps now, which makes you a
+VIP customer.
+---
+# Offset: 17276
+You can select the VIP-only course when you next visit.
+I think you'll find it most pleasant. I can't recommend it
+enough, in fact.
+---
+# Offset: 17410
+Please relax in the waiting area while your room is
+prepared.
+---
+# Offset: 17473
+Congratulations! You have 6 stamps now, which makes you a
+Super VIP customer.
+---
+# Offset: 17552
+You can select the Super VIP-only course when you next
+visit. As you might expect, Super VIP service is out of
+this world. Enjoy.
+---
+# Offset: 17684
+Please relax in the waiting area while your room is
+prepared.
+---
+# Offset: 17752
+(...)
+---
+# Offset: 17758
+Sorry to keep you waiting!
+---
+# Offset: 17786
+It's me! Your massage therapist, Jun! Welcome!
+---
+# Offset: 17833
+This way, please!
+---
+# Offset: 17853
+It's me, Jun! I see you came back for more! I guess I have
+you under my spell!
+---
+# Offset: 17933
+Shall we begin?
+---
+# Offset: 17949
+You came to see me again? That's great! I'll use all my
+best tricks!
+---
+# Offset: 18019
+Let's get started!
+---
+# Offset: 18038
+I've been waiting for you to show up! I was worried you
+wouldn't come back.
+---
+# Offset: 18115
+Let's go in.
+---
+# Offset: 18129
+(I don't have that kind of money.)
+---
+# Offset: 18165
+I, uh, just remembered I have to be somewhere.
+---
+# Offset: 18212
+I see. Well, we hope to see you again.
+---
+# Offset: 18253
+Very well, sir. Jun sure has got herself a following now!
+And it's all thanks to you!
+---
+# Offset: 18340
+Really?
+---
+# Offset: 18348
+Jun has prepared a special course for you. I'm sure you'll
+enjoy it!
+---
+# Offset: 18423
+(...)
+---
+# Offset: 18429
+Sorry to keep you waiting!
+---
+# Offset: 18457
+Today I'm going to work you from head to toe. I know all
+your sensitive spots now. Ready?
+---
+# Offset: 18548
+Let's get started!
+---
+# Offset: 18567
+Very well, sir. Please relax in the waiting area while your
+room is prepared.
+---
+# Offset: 18651
+(...)
+---
+# Offset: 18657
+Sorry to keep you waiting!
+---
+# Offset: 18685
+Today I'm going to work you from head to toe. I know all
+your sensitive spots now. Ready?
+---
+# Offset: 18776
+Let's get started!
+---
+# Offset: 18795
+Tell me about the rules of this place.
+---
+# Offset: 18834
+Very well, sir. Allow me to go over our rules.
+---
+# Offset: 18881
+In the oil massage minigame, you must press buttons
+to stay within the gauge. The game ends if you go too high
+or too low.
+---
+# Offset: 19006
+The gauge is divided into 5 areas, with higher areas worth
+more points.
+
+To earn a high score, keep the gauge level as high as
+possible while trying not to let it go too high or fall too
+low.
+---
+# Offset: 19203
+If you reach the end without going outside the gauge,
+a final gauge is displayed on screen.
+
+Fill this gauge before time runs out to complete the game.
+The lower your score is, the harder the gauge is to fill.
+---
+# Offset: 19418
+Tell me about the rules of this place.
+---
+# Offset: 19457
+Very well, sir. Allow me to go over our rules.
+---
+# Offset: 19504
+In the oil massage minigame, you must press buttons
+to stay within the gauge. The game ends if you go too high
+or too low.
+---
+# Offset: 19629
+The gauge is divided into 5 areas, with higher areas worth
+more points.
+
+To earn a high score, keep the gauge level as high as
+possible while trying not to let it go too high or fall too
+low.
+---
+# Offset: 19826
+If you reach the end without going outside the gauge,
+a final gauge is displayed on screen.
+
+Fill this gauge before time runs out to complete the game.
+The lower your score is, the harder the gauge is to fill.
+---

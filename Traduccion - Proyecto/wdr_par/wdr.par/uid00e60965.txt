@@ -1,0 +1,40 @@
+﻿# Offset: 1544
+That eager to leave, huh?
+---
+# Offset: 1570
+This may be our last chance to rest. Let's make good use
+of it.
+---
+# Offset: 1635
+Ready? We probably won't find another spot to stop before
+the Hills.
+---
+# Offset: 1705
+I just need another minute.
+---
+# Offset: 1733
+No problem. Better to be thorough.
+---
+# Offset: 1768
+Yeah. Let's go.
+---
+# Offset: 1785
+The lot's too dangerous to leave open, so I went ahead and
+sealed the entrances.
+---
+# Offset: 1868
+I get the feeling things will only get tougher from here on.
+Let's be sure we're prepared.
+---
+# Offset: 1960
+Right.
+---
+# Offset: 1967
+Just let me know when you're ready.
+---
+# Offset: 2004
+Just a minute.
+---
+# Offset: 2019
+Yeah, let's go.
+---

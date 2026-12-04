@@ -1,0 +1,29 @@
+﻿# Offset: 804
+You can go to Gary's Boot Camp to visit any partners he is taking
+care of for you.
+
+Partners are strong allies that can accompany you when you enter the
+quarantine zone through a back door.
+---
+# Offset: 998
+To fight together with one of your partners, select them when
+entering a back door.
+---
+# Offset: 1083
+Each of your partners have affinity with your character, which
+increases the more you fight alongside them.
+---
+# Offset: 1192
+Raising your affinity with partners increases the chance of
+triggering a Heat Sniping assist and helps suppress the negative
+reactions of partners, such as freezing up or getting angry.
+---
+# Offset: 1380
+When your partners fall in combat, their affinity with your character
+will drop, making it less likely a Heat Sniping assist will be
+triggered.
+---
+# Offset: 1526
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---

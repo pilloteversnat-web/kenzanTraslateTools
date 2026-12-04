@@ -1,0 +1,24 @@
+﻿# Offset: 1360
+Uncle Kaz, are you going in here?
+---
+# Offset: 1394
+(Haruka's with me. What should I do?)
+---
+# Offset: 1432
+Yeah. Sorry, but can you wait for me here?
+---
+# Offset: 1475
+Okay, I'll be waiting right here then.
+---
+# Offset: 1514
+No, never mind.
+---
+# Offset: 1530
+Are you sure? You don't have to worry about me.
+---
+# Offset: 1583
+Enter.
+---
+# Offset: 1590
+Don't enter.
+---

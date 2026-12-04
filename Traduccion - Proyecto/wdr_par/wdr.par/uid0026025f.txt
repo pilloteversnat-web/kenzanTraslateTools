@@ -1,0 +1,9 @@
+﻿# Offset: 653
+Oh no, a drive over the lake... Talk about major stress.
+---
+# Offset: 710
+No problemo. I'm gonna park that puppy right on the green.
+---
+# Offset: 769
+I can always count on you, Mr. Majima. You're best!<Color:255,200,200,255>⑮<Color:Default>
+---

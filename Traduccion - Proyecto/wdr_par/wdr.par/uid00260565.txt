@@ -1,0 +1,19 @@
+﻿# Offset: 1417
+(Is that... Marina the hostess?)
+---
+# Offset: 1450
+(Looks pretty bad. Better make one last check before
+jumping in.)
+---
+# Offset: 1517
+(Better hurry up and get ready!)
+---
+# Offset: 1554
+(Here goes!)
+---
+# Offset: 1571
+I'm not quite ready.
+---
+# Offset: 1592
+Here goes!
+---

@@ -1,0 +1,233 @@
+﻿# Offset: 8420
+Have you ever heard of 777 Town?
+---
+# Offset: 8453
+No. What is it?
+---
+# Offset: 8469
+It's a website that lets you play pachinko or slots on your
+PC or cell phone whenever you wantｽ 24/7.
+---
+# Offset: 8572
+And you can play over 150 pachinko and slot machines from
+over thirty different makers. I think it's popular with
+hostessesｽ too.
+---
+# Offset: 8704
+Ohｽ I see. I've never actually played pachinko. I've just
+never been very interested in it.
+---
+# Offset: 8797
+Ohｽ okay.
+---
+# Offset: 8807
+Have you ever heard of the legendary Japanese huchen? It's
+this really huge fish in the salmon family.
+---
+# Offset: 8911
+Wowｽ I've never heard of it. It kind of sounds like
+something out of a fairy tale.
+---
+# Offset: 8995
+There are lots of legends in China about monstrous
+creatures like that. Sometimes TV crews come from Japan to
+do reports on them.
+---
+# Offset: 9127
+The Japanese huchen usually lives up northｽ but I heard one
+was spotted around this areaｽ too.
+---
+# Offset: 9223
+Really? If you ever catch oneｽ take a picture and show meｽ
+okay?
+---
+# Offset: 9289
+Sureｽ will do.
+---
+# Offset: 9304
+Yunaｽ do you like that chunky Chinese chili oil? I heard
+it's all the rage now.
+---
+# Offset: 9385
+Of course. I love spicy foods!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9456
+Being from Chinaｽ what do you think when you see something
+like that? Does it strike you as an odd way to eat chili
+oil?
+---
+# Offset: 9579
+Noｽ chili oil with other ingredients in it has been around
+in China foreverｽ so I didn't think it was odd at all.
+---
+# Offset: 9694
+Ohｽ wow. I didn't know that. I guess I shouldn't be
+surprisedｽ though.
+---
+# Offset: 9766
+Have you heard of wrapping-band weight loss? They say you
+can lose weight just by wrapping a band around yourself.
+It's really popular.
+---
+# Offset: 9904
+Yesｽ I've heard about that! It's been on TV and in all the
+magazines. But I wonder if people really keep those kinds
+of programs up?
+---
+# Offset: 10039
+I'm guessing you haven't tried it? I hear it's great for
+staying in shapeｽ too.
+---
+# Offset: 10120
+Honestlyｽ I really don't think about that kind of thing all
+that much.
+---
+# Offset: 10192
+With a great figure like yoursｽ I guess it's not surprising
+you're not all that interested in it.
+---
+# Offset: 10291
+Yunaｽ have you tried those new creamy dessertsｽ like creamy
+sponge cakeｽ or creamy donuts?
+---
+# Offset: 10383
+Ohｽ yesｽ I have! They're so soft and creamy inside! They're
+really good! Do you like things like that too?
+---
+# Offset: 10491
+Yeah. And these daysｽ you can buy high-quality desserts at
+the convenience storesｽ without having to wait in long
+lines at specialty shops.
+---
+# Offset: 10633
+It's so easy to pick upｽ I end up buying that kind of thing
+a lot.
+---
+# Offset: 10701
+Meｽ too. I love a man who likes desserts. Let me know if
+you ever discover a great find.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 10831
+I hear softｽ cozy loungewear is really popular now for
+wearing around the house.
+---
+# Offset: 10913
+Cozy loungewear? What's it like?
+---
+# Offset: 10946
+It's made out of really softｽ fluffy material that feels
+great against the skin. Perfect for people who get cold
+easily.
+---
+# Offset: 11069
+Oohｽ it sounds really nice. Maybe I'll pick some up.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 11162
+But I wish you'd told me about it earlier in the season. If
+I buy some nowｽ I won't be able to wear it for very much
+longer.
+---
+# Offset: 11289
+Ha ha. You've got a point there.
+---
+# Offset: 11327
+Have you ever heard of 777 Town? It's a website that lets
+you play pachinko or slots whenever you want.
+---
+# Offset: 11432
+Didn't you tell me about that before? You're really
+interested in thatｽ aren't you? I'm not
+really big on that kind of thing myself.
+---
+# Offset: 11567
+Ohｽ okay. We can talk about something else.
+---
+# Offset: 11611
+Sorry.
+---
+# Offset: 11618
+Remember that Japanese huchen I told you about before?
+Wellｽ all I hear is rumors. I've never heard from anybody
+who's actually caught one.
+---
+# Offset: 11760
+Ohｽ what a shame.
+---
+# Offset: 11778
+But I guess they wouldn't call it ｼlegendaryｼ if it wasn't
+rare. It just makes me want to catch one all the more.
+---
+# Offset: 11893
+A man's hunter instinctｽ is that it? I hope you catch one
+sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12002
+Yunaｽ do you like that chunky Chinese chili oil? I can't
+seem to get enough of it.
+---
+# Offset: 12086
+Hee hee. You really love that stuffｽ don't you? You talked
+about it beforeｽ too.
+---
+# Offset: 12168
+I did? Wellｽ I told you I can't get enough of it. Ha ha ha.
+---
+# Offset: 12228
+I wonder whether we'd get more customers if my parents
+served it at our restaurant?
+---
+# Offset: 12313
+Remember that wrapping-band weight loss fad I talked about
+before?
+---
+# Offset: 12381
+Mr. Akiyamaｽ are you trying to tell me I need to lose
+weight?
+---
+# Offset: 12444
+Huh?
+---
+# Offset: 12449
+If you have something to sayｽ just come right out and say
+it! I look chubby to youｽ is that it?!
+---
+# Offset: 12547
+No! Godｽ no! That's not why I brought it up. It's just
+something to talk about.
+---
+# Offset: 12628
+I didn't think I was overweightｽ so I was kind of shocked.
+---
+# Offset: 12687
+Remember those creamy desserts we were talking about?
+They're still super popular. They sell out at the
+convenience store in no time.
+---
+# Offset: 12823
+I heard that more men than women buy desserts at
+convenience stores. I think the men are buying them all up.
+---
+# Offset: 12933
+If I ever come across anyｽ I'll buy themｽ and then we can
+eat them together.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13051
+You'd do that? I'd really like that.
+---
+# Offset: 13088
+Remember that cozy loungewear we were talking about?
+---
+# Offset: 13141
+Ohｽ I bought a set!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13201
+You did? How do you like it?
+---
+# Offset: 13230
+Oohｽ it's so soft and cuddly! I doubt I can wear it in the
+middle of summerｽ but I bet I can wear it all the way
+through spring!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13401
+Heh heh. That's nice.
+---

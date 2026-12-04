@@ -1,0 +1,151 @@
+﻿# Offset: 11964
+Phew, finally!
+---
+# Offset: 11980
+I'm excited to try golfin' with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 12054
+Let's head in.
+---
+# Offset: 12070
+I'm excited to try golfin' with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 12144
+Ready to head in?
+---
+# Offset: 12162
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12218
+Mm? Wait, seriously?!
+---
+# Offset: 12240
+Sorry.
+---
+# Offset: 12247
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12309
+(I better be sure I've got enough next time.)
+---
+# Offset: 12360
+You're handy with a club, huh? I should've guessed!<Color:7>⑮<Color:Default>
+---
+# Offset: 12438
+Heh, I play a few rounds now and then with friends back
+home.
+---
+# Offset: 12501
+It shows! That was super fun.<Color:7>⑮<Color:Default> Think we could do this
+again sometime?
+---
+# Offset: 12597
+Of course.
+---
+# Offset: 12608
+Awesome! I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12706
+Looks like we're an even match!
+---
+# Offset: 12738
+Looks like it.
+---
+# Offset: 12753
+Even without a clear winner, this was super fun! I should
+be heading back, but I'll see you at the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12891
+That was a disaster!
+---
+# Offset: 12912
+Sorry.
+---
+# Offset: 12919
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13014
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13076
+Phew, finally!
+---
+# Offset: 13092
+I'm excited to try golfin' with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 13166
+Let's head in.
+---
+# Offset: 13182
+I'm excited to try golfin' with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 13256
+Ready to head in?
+---
+# Offset: 13274
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13330
+Mm? Wait, seriously?!
+---
+# Offset: 13352
+Sorry.
+---
+# Offset: 13359
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13421
+(I better be sure I've got enough next time.)
+---
+# Offset: 13472
+You're handy with a club, huh? I should've guessed!<Color:7>⑮<Color:Default>
+---
+# Offset: 13550
+Heh, I play a few rounds now and then with friends back
+home.
+---
+# Offset: 13613
+It shows! That was super fun.<Color:7>⑮<Color:Default>
+Think we could do this again sometime?
+---
+# Offset: 13709
+Of course.
+---
+# Offset: 13720
+Ready to hit the club?
+---
+# Offset: 13743
+Sure, let's go.
+---
+# Offset: 13760
+Looks like we're an even match!
+---
+# Offset: 13792
+Looks like it.
+---
+# Offset: 13807
+Even without a clear winner, this was super fun! Ready to
+hit the club?
+---
+# Offset: 13880
+Sure, let's go.
+---
+# Offset: 13897
+That was a disaster!
+---
+# Offset: 13918
+Sorry.
+---
+# Offset: 13925
+It's fine. Let's just head to the club.
+---
+# Offset: 13965
+Sure, let's go.
+---
+# Offset: 13982
+Serious error! No conversation selection flag has been set!
+---

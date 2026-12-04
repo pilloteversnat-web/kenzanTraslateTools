@@ -1,0 +1,75 @@
+﻿# Offset: 4680
+Just sit right there, and I'll call your hostess over! Have
+fun!
+---
+# Offset: 4746
+(Heh, got talked into this again. Kamurocho sure is a tough
+little town.)
+---
+# Offset: 4821
+This is Kotomi!
+---
+# Offset: 4838
+Ha ha, we startle you?
+---
+# Offset: 4861
+She's in handcuffs!
+---
+# Offset: 4881
+Handcuffs? You've got it all wrong. This is her fashion
+sense.
+---
+# Offset: 4945
+Well, what do you think? A real babe, huh?
+---
+# Offset: 4989
+Hm? Why's it look like her makeup's cracking?
+---
+# Offset: 5035
+Ha ha, she must've got a little carried away.
+---
+# Offset: 5082
+And what's with her teeth? They're huge.
+---
+# Offset: 5123
+Oh, don't worry about stuff like that. Look, you're
+embarrassing her.
+---
+# Offset: 5195
+Hm? One of her contacts slipped out of place. That eye
+looks pretty red to me.
+---
+# Offset: 5277
+...
+---
+# Offset: 5282
+In short, she's zombie, isn't she?
+---
+# Offset: 5317
+Oh well. Thought I almost had you there.
+---
+# Offset: 5358
+Don't flatter yourself.
+---
+# Offset: 5382
+Uh oh! That face of yours could frighten a zombie.
+---
+# Offset: 5433
+Listen, you've already wasted enough of my time.
+---
+# Offset: 5482
+So, let's hear how you'll make it up to me. Well?
+---
+# Offset: 5532
+S-Sorry, chief! What would you like me to do?! I know,
+how about this?
+---
+# Offset: 5605
+You got a ｼ<Color:8>Ruby<Color:Default>.ｼ
+---
+# Offset: 5648
+P-Please, forgive me!
+---
+# Offset: 5673
+You got 13ｽ000 experience points.
+---

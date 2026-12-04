@@ -1,0 +1,18 @@
+﻿# Offset: 2488
+Do you want to go back to Kamurocho?
+---
+# Offset: 2546
+Go back to Nakamichi St. Entrance.
+---
+# Offset: 2581
+Go back to Park Blvd. East.
+---
+# Offset: 2609
+Go back to Hotel District.
+---
+# Offset: 2636
+Go back to Shichifuku St. West.
+---
+# Offset: 2668
+Stay here.
+---

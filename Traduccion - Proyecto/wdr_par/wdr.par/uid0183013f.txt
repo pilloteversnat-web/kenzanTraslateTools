@@ -1,0 +1,15 @@
+﻿# Offset: 781
+Thanks, Uncle Kaz!
+---
+# Offset: 800
+It's so sweet and tasty!
+---
+# Offset: 825
+I think I'm getting an ice cream headache!
+---
+# Offset: 869
+Aww, I was looking forward to that.
+---
+# Offset: 906
+Uncle Kaz! I'd really like a <Color:8>Triple Scoop<Color:Default>.
+---

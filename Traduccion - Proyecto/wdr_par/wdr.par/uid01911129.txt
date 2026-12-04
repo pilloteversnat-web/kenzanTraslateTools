@@ -1,0 +1,132 @@
+﻿# Offset: 14356
+(No zombies in here by the looks of it. Should be safe to
+go in.)
+---
+# Offset: 14423
+(Maybe some other time.)
+---
+# Offset: 14448
+(Let's go, then.)
+---
+# Offset: 14472
+Maybe we'll do this again if I get bored. Later.
+---
+# Offset: 14524
+Call me anytime! I'll come running.
+---
+# Offset: 14563
+This sucksｽ but you're worth it. Just let me know if you
+need me again.
+---
+# Offset: 14639
+Can I go home? No? Oh...
+---
+# Offset: 14667
+This was good. If you ever want to go another roundｽ
+call me.
+---
+# Offset: 14733
+Good workｽ sir. Let me know if I can ever help.
+---
+# Offset: 14784
+...Later.
+---
+# Offset: 14797
+Nicely done. I'm always happy to helpｽ if you'll have me.
+---
+# Offset: 14858
+Yay! That was awesome. I'll see you again soonｽ all right?
+Call me!
+---
+# Offset: 14930
+You're really good at this! I'm happy to tag along any
+time you want. Let me know!
+---
+# Offset: 15017
+Whewｽ that was a wild ride! A little bit out-thereｽ sureｽ
+but I'm game for more if you need me.
+---
+# Offset: 15117
+That was super fun! Give me a buzz if you ever want to
+go again.
+---
+# Offset: 15186
+Nice work in there. I feel like the heroine in an anime or
+something! Just let me know if you need me again.
+---
+# Offset: 15299
+Yayｽ we're done! I think I'm getting better at thisｽ
+don't you? Anywayｽ call me!
+---
+# Offset: 15383
+(No zombies in here by the looks of it. I might check it
+out.)
+---
+# Offset: 15447
+(Maybe some other time.)
+---
+# Offset: 15472
+(All right, let's go.)
+---
+# Offset: 15501
+Maybe we'll do this again if I get bored. Later.
+---
+# Offset: 15553
+Call me anytime! I'll come running.
+---
+# Offset: 15592
+This sucksｽ but you're worth it. Just let me know if you
+need me again.
+---
+# Offset: 15668
+Can I go home? No? Oh...
+---
+# Offset: 15696
+This was good. If you ever want to go another roundｽ
+call me.
+---
+# Offset: 15762
+Good workｽ sir. Let me know if I can ever help.
+---
+# Offset: 15813
+...Later.
+---
+# Offset: 15826
+Nicely done. I'm always happy to helpｽ if you'll have me.
+---
+# Offset: 15887
+Yay! That was awesome. I'll see you again soonｽ all right?
+Call me!
+---
+# Offset: 15959
+You're really good at this! I'm happy to tag along any
+time you want. Let me know!
+---
+# Offset: 16046
+Whewｽ that was a wild ride! A little bit out-thereｽ sureｽ
+but I'm game for more if you need me.
+---
+# Offset: 16146
+That was super fun! Give me a buzz if you ever want to
+go again.
+---
+# Offset: 16215
+Nice work in there. I feel like the heroine in an anime or
+something! Just let me know if you need me again.
+---
+# Offset: 16328
+Yayｽ we're done! I think I'm getting better at thisｽ
+don't you? Anywayｽ call me!
+---
+# Offset: 16414
+Go in.
+---
+# Offset: 16421
+Stay here.
+---
+# Offset: 16432
+Go in.
+---
+# Offset: 16439
+Stay here.
+---

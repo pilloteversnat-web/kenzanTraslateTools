@@ -1,0 +1,25 @@
+﻿# Offset: 2357
+N-No! Get away!
+---
+# Offset: 2373
+Hold it right there!
+---
+# Offset: 2401
+(I thought I heard screams comin' from this area. Could it
+be Kaoru?!)
+---
+# Offset: 2473
+(Kaoru could be in trouble! What do I do?!)
+---
+# Offset: 2517
+(Nah. I'm just imaginin' things.)
+---
+# Offset: 2555
+(Hold on, Kaoru! I'm comin'!)
+---
+# Offset: 2586
+I'm just imaginin' things.
+---
+# Offset: 2613
+Hold on, Kaoru! I'm comin'!
+---

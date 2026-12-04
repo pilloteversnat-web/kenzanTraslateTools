@@ -1,0 +1,205 @@
+﻿# Offset: 5036
+Want to know about darts? I'm your man.
+---
+# Offset: 5076
+Yeah? Well, I'm here if you have any questions.
+---
+# Offset: 5124
+What do you want to know about awards?
+---
+# Offset: 5163
+Awards are basically just proof of the things you've been
+able to pull off.
+---
+# Offset: 5240
+You earn awards by getting certain results during a game.
+---
+# Offset: 5298
+When you can earn awards without even breaking a sweat,
+you're a first-class darts player.
+---
+# Offset: 5390
+You can see how many of each award you've earned in a game
+on the results screen after you finish.
+---
+# Offset: 5490
+There are several different types of awards. Which do you
+want to know about?
+---
+# Offset: 5569
+Low Ton is an award for earning between 101 and 150 points
+in one round.
+---
+# Offset: 5643
+If you get a Hat Trick or Three in the Black, it won't
+count as a Low Ton, though.
+---
+# Offset: 5727
+You can earn it in 01 and Count-Up. See if you can pull it
+off.
+---
+# Offset: 5792
+High Ton is an award for getting between 151 and 180 points
+in one round.
+---
+# Offset: 5867
+You can earn it in 01 and Count-Up. If you can pull this
+off, you're doing pretty well.
+---
+# Offset: 5956
+A Hat Trick is an award for hitting the bull's-eye with all
+3 darts in a round.
+---
+# Offset: 6037
+You can earn it in all games of 01, Cricket, or Count-Up.
+You have to be precise, though.
+---
+# Offset: 6128
+Three in a Bed is a complicated award to explain. The name
+is pretty cryptic, too.
+---
+# Offset: 6212
+You can earn it by hitting the double of a certain number
+with all 3 darts, or the triple of a certain number with
+all 3 darts.
+---
+# Offset: 6342
+You can earn it in all games of 01, Cricket, or Count-Up.
+You'd be an amazing player if you got it on purpose.
+---
+# Offset: 6454
+White Horse is an award you can only earn while playing
+Cricket.
+---
+# Offset: 6520
+You get it by hitting the triple of 3 different numbers
+with your darts in a round.
+---
+# Offset: 6605
+In Cricket, that means the numbers between 15 and 20 and
+the bull's-eye.
+---
+# Offset: 6679
+Ton 80 is an award for hitting triple 20 with all 3 darts
+in a round.
+---
+# Offset: 6750
+You can earn it in all games of 01, Cricket, or Count-Up.
+No shame in boasting if you can pull that off.
+---
+# Offset: 6856
+Three in the Black is like an advanced version of a Hat
+Trick.
+---
+# Offset: 6920
+You can earn it by hitting the double bull's-eye with all
+3 darts in a round.
+---
+# Offset: 6999
+You can earn it in all games of 01, Cricket, or Count-Up.
+I'd be impressed if you could pull it off.
+---
+# Offset: 7101
+What do you want to know about the Darts Live Membership
+Card?
+---
+# Offset: 7165
+This place is pretty generous. They give free Darts Live
+Membership Cards to new players.
+---
+# Offset: 7256
+The card records your name, your 01, Cricket, and Count-Up
+results, and your overall ranking.
+---
+# Offset: 7351
+Several types of information are recorded on the card.
+Which do you want to know about?
+---
+# Offset: 7440
+Stats basically show your average score. The higher it is,
+the better a player you are.
+---
+# Offset: 7529
+Stats are recorded on your card for 01 and Cricket.
+---
+# Offset: 7581
+Your highest score for Count-Up is also recorded on the
+card, so see if you can beat your personal best.
+---
+# Offset: 7687
+Your rating is a value between 1 and 18 based on your
+overall stats for 01 and Cricket.
+---
+# Offset: 7776
+18 is the highest level, so see if you can get there.
+---
+# Offset: 7830
+Flight shows your ranking based on your rating.
+---
+# Offset: 7878
+The 6 ranks are C, CC, B, BB, A, and AA. AA is the highest
+rank, of course.
+---
+# Offset: 7955
+Ask about awards.
+---
+# Offset: 7973
+Ask about the Darts Live Membership Card.
+---
+# Offset: 8015
+No.
+---
+# Offset: 8019
+What are awards?
+---
+# Offset: 8036
+What types of awards are there?
+---
+# Offset: 8068
+Never mind.
+---
+# Offset: 8080
+Low Ton
+---
+# Offset: 8088
+High Ton
+---
+# Offset: 8097
+Hat Trick
+---
+# Offset: 8107
+Three in a Bed
+---
+# Offset: 8122
+White Horse
+---
+# Offset: 8134
+Ton 80
+---
+# Offset: 8141
+Three in the Black
+---
+# Offset: 8160
+Never mind.
+---
+# Offset: 8172
+What is it?
+---
+# Offset: 8184
+What gets recorded?
+---
+# Offset: 8204
+Never mind.
+---
+# Offset: 8216
+Stats
+---
+# Offset: 8222
+Rating
+---
+# Offset: 8229
+Flight
+---
+# Offset: 8236
+Never mind.
+---

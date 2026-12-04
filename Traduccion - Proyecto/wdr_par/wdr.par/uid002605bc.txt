@@ -1,0 +1,31 @@
+﻿# Offset: 1429
+A cat just ran in there. I wonder what's happening on
+the other side.
+---
+# Offset: 1500
+Did you say a cat ran inside?
+---
+# Offset: 1530
+Huh?
+---
+# Offset: 1535
+Yeah, it ran through this gap just now.
+---
+# Offset: 1575
+(That's not good. I'd better find her quick.)
+---
+# Offset: 1621
+(Should I head in now?)
+---
+# Offset: 1645
+(No, not just yet.)
+---
+# Offset: 1665
+(All right. Next stop, the barricade.)
+---
+# Offset: 1705
+No, not yet.
+---
+# Offset: 1718
+Yeah, I'd better.
+---

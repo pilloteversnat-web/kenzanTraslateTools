@@ -1,0 +1,87 @@
+﻿# Offset: 3916
+Let's have a good time together!
+---
+# Offset: 3949
+What should I sing? Maybe "Where Has Your Touch Gone?" or
+another good one like that?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4076
+You sure are a lot of fun, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4156
+Umm... I want to hear you sing, too, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4246
+I know! How about singing a duet with me?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4328
+Sure, I suppose I could sing one.
+---
+# Offset: 4362
+I can't wait to hear you sing, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4446
+No thanks, I think I'll pass.
+---
+# Offset: 4476
+Oh, but I really wanted to hear you sing.
+---
+# Offset: 4518
+That was really hard to sing.
+---
+# Offset: 4548
+Sorry about that.
+---
+# Offset: 4566
+That felt great!<Color:255,200,200,255>⑮<Color:Default> You really know how to get
+the party going!
+---
+# Offset: 4668
+Umm... I want to hear you sing, too, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4758
+I know! How about singing a duet with me?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4840
+Sure, I suppose I could sing one.
+---
+# Offset: 4874
+I can't wait to hear you sing, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4958
+No thanks, I think I'll pass.
+---
+# Offset: 4988
+Oh, but I really wanted to hear you sing...
+---
+# Offset: 5032
+Was I harmonizing okay?
+---
+# Offset: 5056
+Like a pro.
+---
+# Offset: 5068
+That was supposed to have been a duet!
+---
+# Offset: 5107
+Sorry about that.
+---
+# Offset: 5125
+You were great with the harmonies! It's like we were made
+for each other, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 5253
+Heh heh heh...
+---
+# Offset: 5268
+Sure.
+---
+# Offset: 5274
+No thanks.
+---
+# Offset: 5285
+Sure.
+---
+# Offset: 5291
+No thanks.
+---

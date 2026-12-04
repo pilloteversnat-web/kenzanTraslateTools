@@ -1,0 +1,56 @@
+﻿# Offset: 4201
+You... You have interfered again...
+---
+# Offset: 4247
+Are you okay?
+---
+# Offset: 4261
+Kazuma... Kiryu...
+---
+# Offset: 4284
+I guess returning the sacred treasures broke the curse.
+The menace I felt here is fading.
+---
+# Offset: 4375
+As a blood relative, I must have felt the effects of the
+curse stronger than others.
+---
+# Offset: 4461
+Amon, blind pursuit of power is only going to lead to a
+vicious cycle.
+---
+# Offset: 4533
+You've been given a chance here. End this nonsense about
+trying to defeat me.
+---
+# Offset: 4612
+Surely you jest, Kazuma Kiryu.
+---
+# Offset: 4643
+I was put on this earth to defeat you. It is all I live to
+do.
+---
+# Offset: 4707
+I have no other purpose.
+---
+# Offset: 4732
+...
+---
+# Offset: 4736
+But you have come to my aid this day. You have my thanks
+for breaking the curse on my people.
+---
+# Offset: 4831
+Amon...
+---
+# Offset: 4839
+You may use this place as you like. I'll add a few
+features to increase the challenge.
+---
+# Offset: 4927
+Now I must find a new place to build my strength and
+defeat you.
+---
+# Offset: 4995
+(Amon... Will our battle never end?)
+---

@@ -1,0 +1,39 @@
+﻿# Offset: 1816
+Select how many controllers you will use.
+---
+# Offset: 1860
+Select the number of frames to play.
+---
+# Offset: 1899
+Play again?
+---
+# Offset: 1913
+Two controllers are required to play this game mode.
+---
+# Offset: 1966
+Do you want to view the tutorial?
+---
+# Offset: 2002
+1
+---
+# Offset: 2004
+2
+---
+# Offset: 2006
+3 frames
+---
+# Offset: 2015
+10 frames
+---
+# Offset: 2025
+Yes
+---
+# Offset: 2029
+No
+---
+# Offset: 2032
+Yes
+---
+# Offset: 2036
+No
+---

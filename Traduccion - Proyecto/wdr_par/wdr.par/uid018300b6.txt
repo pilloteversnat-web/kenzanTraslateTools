@@ -1,0 +1,430 @@
+﻿# Offset: 30537
+That bath was so relaxing!<Color:255,200,200,255>⑮<Color:Default> Now let's play some table
+tennis!
+---
+# Offset: 30639
+Heh, no handicap, okay?
+---
+# Offset: 30663
+Better watch out, I might beat you!
+---
+# Offset: 30699
+Ready to get thrashed?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30762
+Let's have some fun!
+---
+# Offset: 30783
+Don't worry, I'll go easy on you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30867
+I win!<Color:255,200,200,255>⑮<Color:Default> You need to exercise more, Mr. Akiyama.
+---
+# Offset: 30954
+You got me. I better start jogging or something. Shall we
+get going?
+---
+# Offset: 31024
+You're pretty good, Mr. Akiyama!<Color:255,200,200,255>⑮<Color:Default> Did you play in school
+or something?
+---
+# Offset: 31135
+Heh, I played a little. Nothing special. Shall we get
+going?
+---
+# Offset: 31197
+Sure.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31246
+That bath was so relaxing!<Color:255,200,200,255>⑮<Color:Default> Now let's play some table
+tennis!
+---
+# Offset: 31348
+I play to win, y'know.
+---
+# Offset: 31371
+I don't give up easy, either!
+---
+# Offset: 31401
+Let's get started, then!
+---
+# Offset: 31426
+Let's have some fun!
+---
+# Offset: 31447
+Huh? That's not like you, Mr. Majima. I guess I can go easy
+on you, though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31574
+I win!<Color:255,200,200,255>⑮<Color:Default> You're out of shape, Mr. Majima.
+---
+# Offset: 31654
+Ya got me. I better start joggin' or something. So, we
+outta here?
+---
+# Offset: 31722
+You're pretty good, Mr. Majima!<Color:255,200,200,255>⑮<Color:Default> Did you play in school?
+---
+# Offset: 31818
+Hell no. You're an easy win. So, we outta here?
+---
+# Offset: 31866
+Sure.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31915
+That was like heaven!<Color:255,200,200,255>⑮<Color:Default> Now let's play some table tennis!
+---
+# Offset: 32011
+I play for keeps, y'know.
+---
+# Offset: 32037
+I won't hold back either!
+---
+# Offset: 32063
+All right, here goes!
+---
+# Offset: 32085
+Let's have some fun!
+---
+# Offset: 32106
+Heh heh.<Color:255,200,200,255>⑮<Color:Default> I won't hit it too hard for you.
+---
+# Offset: 32198
+I win!<Color:255,200,200,255>⑮<Color:Default> You need to exercise more, Mr. Goda.
+---
+# Offset: 32282
+Damn. I guess I'm off my game. Let's go, huh?
+---
+# Offset: 32328
+You're pretty good, Mr. Goda!<Color:255,200,200,255>⑮<Color:Default> Did you play in school or
+something?
+---
+# Offset: 32436
+Hmph, that was nothing. Let's go, huh?
+---
+# Offset: 32475
+Okay!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32524
+That was like heaven!<Color:255,200,200,255>⑮<Color:Default> Now let's play some table tennis!
+---
+# Offset: 32620
+Heh. I play to win, you know.
+---
+# Offset: 32650
+Better watch out, I might beat you!
+---
+# Offset: 32686
+Okay, here goes!
+---
+# Offset: 32703
+Let's have some fun!
+---
+# Offset: 32724
+Okay, I'll go easy on you, then.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32807
+I win!<Color:255,200,200,255>⑮<Color:Default> You need to exercise more, Mr. Kiryu.
+---
+# Offset: 32892
+Ha. You got me. Shall we get going?
+---
+# Offset: 32928
+You're pretty good, Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default> Did you play in school or
+something?
+---
+# Offset: 33037
+I played my fair share. Shall we get going?
+---
+# Offset: 33081
+Yeah.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33130
+I feel so relaxed now!<Color:255,200,200,255>⑮<Color:Default> Let's play some table tennis!
+---
+# Offset: 33223
+Heh, no handicap, okay?
+---
+# Offset: 33247
+No sweat. I'll give ya a run for your money!
+---
+# Offset: 33292
+Let's get started!
+---
+# Offset: 33311
+Let's have some fun!
+---
+# Offset: 33332
+That's pretty pathetic, ya know?<Color:255,200,200,255>⑮<Color:Default> I guess I can go easy on
+you.
+---
+# Offset: 33446
+I win!<Color:255,200,200,255>⑮<Color:Default> Tee hee, you need more practice.
+---
+# Offset: 33526
+You got me. I better start jogging or something. Shall we
+get going?
+---
+# Offset: 33596
+You're pretty good, Mr. Akiyama!<Color:255,200,200,255>⑮<Color:Default> Did you play in school
+at all?
+---
+# Offset: 33701
+Heh, I played a little. Nothing special. Shall we get
+going?
+---
+# Offset: 33763
+Yeah.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33812
+That bath was so relaxing!<Color:255,200,200,255>⑮<Color:Default> Now let's play some table
+tennis!
+---
+# Offset: 33914
+I play for keeps, y'know.
+---
+# Offset: 33940
+Better watch out, I might beat you!
+---
+# Offset: 33976
+Here goes, then!
+---
+# Offset: 33993
+Let's have some fun!
+---
+# Offset: 34014
+That's pretty pathetic.<Color:255,200,200,255>⑮<Color:Default> Don't worry, I'll go easy on you.
+---
+# Offset: 34122
+I win!<Color:255,200,200,255>⑮<Color:Default> Are you getting enough exercise, Mr. Goda?
+---
+# Offset: 34212
+Man, I'm just not with it today. Let's go, huh?
+---
+# Offset: 34260
+You're pretty good, Mr. Goda!<Color:255,200,200,255>⑮<Color:Default> Just as I expected!
+---
+# Offset: 34350
+Hmph, that was nothing. So, we outta here?
+---
+# Offset: 34393
+Sure.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 34442
+I feel so relaxed after that!<Color:255,200,200,255>⑮<Color:Default> Now I feel like some table
+tennis!
+---
+# Offset: 34548
+Heh. I play to win, you know.
+---
+# Offset: 34578
+I'll show you what I've got!
+---
+# Offset: 34607
+Let's get started!
+---
+# Offset: 34626
+Let's have some fun!
+---
+# Offset: 34647
+Tee hee.<Color:255,200,200,255>⑮<Color:Default> I'll give you a fighting chance.
+---
+# Offset: 34739
+I win!<Color:255,200,200,255>⑮<Color:Default> Have you been working out properly, Mr. Kiryu?
+---
+# Offset: 34833
+Ha. You got me. Shall we get going?
+---
+# Offset: 34869
+You're awesome at this, Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default> Did you play in school?
+---
+# Offset: 34968
+I played my fair share. Shall we get going?
+---
+# Offset: 35012
+Yeah.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 35061
+Damn.
+---
+# Offset: 35067
+Aah, aah!
+---
+# Offset: 35077
+Heh. You got a ways to go yet.
+---
+# Offset: 35108
+Ooh...
+---
+# Offset: 35115
+You got some ｼ<Color:8>Pocket Tissues<Color:Default>.ｼ
+---
+# Offset: 35179
+Ooh ooh.
+---
+# Offset: 35189
+Heh. I'm gonna go all out, okay?
+---
+# Offset: 35222
+All right, time to take the gloves off.
+---
+# Offset: 35262
+You better be ready for this.
+---
+# Offset: 35292
+You better be ready for this.
+---
+# Offset: 35322
+Aah!
+---
+# Offset: 35327
+Beat Esper Ito.
+---
+# Offset: 35346
+Nice going! Want another game? I could play you if you
+want.
+---
+# Offset: 35408
+Okay! Let's go, then!
+---
+# Offset: 35431
+All right... Maybe another time?
+---
+# Offset: 35464
+Not bad! I hope we can play again.
+---
+# Offset: 35499
+Heh heh. I win. I hope we can play again.
+---
+# Offset: 35548
+Hello there. How about some table tennis?
+---
+# Offset: 35591
+Go easy on me.
+---
+# Offset: 35606
+Don't be too hard on me.
+---
+# Offset: 35631
+Take it easy on me.
+---
+# Offset: 35651
+Take it easy on me.
+---
+# Offset: 35671
+Heh, same goes for you. Okay, I'm ready!
+---
+# Offset: 35714
+All right, here goes.
+---
+# Offset: 35736
+All right, let's play.
+---
+# Offset: 35759
+Good, let's play.
+---
+# Offset: 35777
+Good, let's play.
+---
+# Offset: 35795
+I'm ready! Let's get started, then!
+---
+# Offset: 35833
+Heh. I'm going all out.
+---
+# Offset: 35857
+All right, time to take the gloves off.
+---
+# Offset: 35897
+You better be ready for this.
+---
+# Offset: 35927
+You better be ready for this.
+---
+# Offset: 35957
+Ha ha. Them's fightin' words. All right, you're on!
+---
+# Offset: 36010
+Okay! Let's go!
+---
+# Offset: 36028
+Take it easy.
+---
+# Offset: 36042
+Play normally.
+---
+# Offset: 36057
+Go all out.
+---
+# Offset: 36069
+Take it easy.
+---
+# Offset: 36083
+Play normally.
+---
+# Offset: 36098
+Go all out.
+---
+# Offset: 36110
+Take it easy.
+---
+# Offset: 36124
+Play normally.
+---
+# Offset: 36139
+Go all out.
+---
+# Offset: 36151
+Take it easy.
+---
+# Offset: 36165
+Play normally.
+---
+# Offset: 36180
+Go all out.
+---
+# Offset: 36192
+Take it easy.
+---
+# Offset: 36206
+Play normally.
+---
+# Offset: 36221
+Go all out.
+---
+# Offset: 36233
+Take it easy.
+---
+# Offset: 36247
+Play normally.
+---
+# Offset: 36262
+Go all out.
+---
+# Offset: 36274
+Take it easy.
+---
+# Offset: 36288
+Play normally.
+---
+# Offset: 36303
+Go all out.
+---
+# Offset: 36315
+Play again.
+---
+# Offset: 36327
+Forget it.
+---
+# Offset: 36338
+Take it easy.
+---
+# Offset: 36352
+Play normally.
+---
+# Offset: 36367
+Go all out.
+---
+# Offset: 36379
+Try Steamy Table Tennis Ranking mode.
+---

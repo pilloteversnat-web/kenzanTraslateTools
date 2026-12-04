@@ -1,0 +1,26 @@
+﻿# Offset: 1280
+Hanada went off toward the north! Please help him, Mr. Goda!
+---
+# Offset: 1341
+Yeah, soon as I'm ready.
+---
+# Offset: 1366
+Understood, sir. Do try to hurry, though. I'm worried for
+Hanada's safety!
+---
+# Offset: 1442
+I'll go now.
+---
+# Offset: 1455
+I already said I'd help ya, so I'll see this
+through to the end.
+---
+# Offset: 1521
+Oh, thank you!
+---
+# Offset: 1537
+Yeah, later.
+---
+# Offset: 1550
+I'll go now.
+---

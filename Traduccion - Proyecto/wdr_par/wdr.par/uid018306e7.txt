@@ -1,0 +1,6 @@
+﻿# Offset: 368
+Congratulations! You've won some <Color:8>Toughness Emperor<Color:Default>.
+---
+# Offset: 444
+You got some <Color:8>Toughness Emperor<Color:Default>.
+---

@@ -1,0 +1,72 @@
+﻿# Offset: 3885
+You showed up after all, Kazuma Kiryu.
+---
+# Offset: 3924
+Amon...
+---
+# Offset: 3932
+What do you think of this place? The perfect arena to
+defeat you in!
+---
+# Offset: 4002
+...
+---
+# Offset: 4006
+But right now I have other things on my mind. It seems you
+have killed my students, Kiryu.
+---
+# Offset: 4098
+What's this?
+---
+# Offset: 4111
+Don't feign ignorance. It was you who killed my three
+students, was it not?
+---
+# Offset: 4188
+What do you mean? Didn't they make it back to you?
+---
+# Offset: 4239
+Oh, they made it back. As corpses.
+---
+# Offset: 4274
+What?! Wait, I think I might know what happened.
+---
+# Offset: 4323
+What are you talking about?
+---
+# Offset: 4351
+Listen, Amon. I didn't kill your students. It was your
+ancestor, Rasetsu Amon.
+---
+# Offset: 4431
+Hah! Are you out of your mind? Rasetsu Amon has been dead
+for decades.
+---
+# Offset: 4503
+Are you saying he's been reborn in this world?
+---
+# Offset: 4550
+Yeah, pretty much.
+---
+# Offset: 4569
+What nonsense. I won't have you speak of my blood like
+that!
+---
+# Offset: 4631
+Get ready, Kazuma Kiryu!
+---
+# Offset: 4656
+?!
+---
+# Offset: 4659
+Those are our sacred treasures, Nojima.
+---
+# Offset: 4699
+Who are you?! Ngh!
+---
+# Offset: 4721
+Amon!
+---
+# Offset: 4728
+Give them back... those are our sacred treasures.
+---

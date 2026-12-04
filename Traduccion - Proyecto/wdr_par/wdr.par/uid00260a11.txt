@@ -1,0 +1,96 @@
+﻿# Offset: 4936
+I'm so sorry for worrying you!
+---
+# Offset: 4967
+Ai! You're okay! Where have you been? We've been worried
+sick!
+---
+# Offset: 5031
+Where do I even begin? I took a job at a hostess club on
+Pink Street...
+---
+# Offset: 5107
+That must have been tough, working two jobs.
+---
+# Offset: 5152
+Not at all! I'm more stressed at having caused trouble for
+the cafｲ, what with all that nonsense on the message
+board!
+---
+# Offset: 5273
+What, that? Don't sweat it! One of the regulars here heard
+you'd taken on another job and didn't want you to leave
+the cafｲ, so he wrote that.
+---
+# Offset: 5418
+He wanted you to come back just like the rest of us. He
+just didn't really know how to express it properly, and
+it turned into flaming.
+---
+# Offset: 5556
+I had no idea... It was never my intention to leave. I
+love both of my jobs!
+---
+# Offset: 5634
+We'll help patch everything up. Come on back to work here
+any time you want!
+---
+# Offset: 5712
+I will, thank you!<Color:255,200,200,255>⑮<Color:Default> But here, don't let me keep you out
+here. I'm sure you're busy!
+---
+# Offset: 5840
+Sounds like it all worked out. Worth comin' out here for?
+---
+# Offset: 5898
+Absolutely. And it's all thanks to you, Mr. Goda! I can't
+thank you enough!
+---
+# Offset: 5975
+But... I suppose it isn't over yet.
+---
+# Offset: 6011
+Nh?
+---
+# Offset: 6015
+Everyone is still fighting to survive back at Shine.
+---
+# Offset: 6068
+Don't tell me ya wanna go back and save them next?
+---
+# Offset: 6119
+You know me so well!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 6180
+What about that offer to go abroad? Sure ya don't wanna
+grab that while ya can?
+---
+# Offset: 6261
+Never know when the next time you'll be outside the
+quarantine'll be.
+---
+# Offset: 6332
+I understand that. But I can't abandon my friends in their
+hour of need. Even for my dreams.
+---
+# Offset: 6426
+Plus, the heroine from my favorite anime would totally go
+back in. I can't let her down, now can I?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 6567
+Hah hah! You're somethin' else, ya know that? Keep livin'
+life on yer own terms like that and I'm bound to fall for
+ya.
+---
+# Offset: 6689
+Really?!
+---
+# Offset: 6698
+No lie.
+---
+# Offset: 6706
+Hmm, can I have a down payment on that?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 6786
+Heh, sure.
+---

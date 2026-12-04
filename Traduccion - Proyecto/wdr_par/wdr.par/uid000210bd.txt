@@ -1,0 +1,9 @@
+﻿# Offset: 553
+Hey! You okay?!
+---
+# Offset: 569
+Hngh... Monsters...
+---
+# Offset: 589
+...
+---

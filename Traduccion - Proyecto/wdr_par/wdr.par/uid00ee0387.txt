@@ -1,0 +1,1145 @@
+﻿# Offset: 65708
+Thank you so much! Thanks to you, we can open up our doors
+again.
+---
+# Offset: 65775
+We're still under quarantine, but you're welcome to stop by
+for a break anytime.
+---
+# Offset: 65860
+Hello, sir. Use of our facilities is \1,000 per person.
+---
+# Offset: 65916
+I think I'll soak in the bath first.
+---
+# Offset: 65954
+All right. This way, sir.
+---
+# Offset: 65982
+Which style of play would you like to review?
+---
+# Offset: 66028
+Table tennis is played in eleven-point rounds. The first
+player to win two rounds wins. When both players have ten
+pointsｽ it's called a ｼdeuce.ｼ The first player to lead by
+two points wins.
+---
+# Offset: 66222
+Hit the ball by pressing <Sign:D>. This ｼ<Color:255,200,200,255>shot<Color:Default>ｼ is the key
+game element.
+---
+# Offset: 66333
+During a rallyｽ <Color:255,200,200,255>the ball will glow<Color:Default> at the best time
+for a shot.
+
+When that happensｽ press <Sign:D>.
+
+You'll need to get a feel for the ideal timing.
+---
+# Offset: 66525
+Tilt <Sign:12> when making a shot to control the shot's
+direction and power.
+
+Make your opponent run back and forthｽ or use up/down to
+mix up strong and weak shots.
+
+Howeverｽ the ball may move unpredictably if your timing is
+off.
+---
+# Offset: 66762
+You build up <Color:220,255,255,255>heat<Color:Default> by keeping a rally going and
+hitting <Color:255,200,200,255>shots<Color:Default>.
+
+Once you are in <Color:220,255,255,255>Heat mode<Color:Default>ｽ you'll be able to
+unleash powerful smashes. Use this to your advantage.
+---
+# Offset: 67042
+Press <Sign:7> while playing to enter <Color:255,200,200,255>Stare mode<Color:Default>ｽ and steal a good
+look at your opponent.
+
+Time slows down for a while in <Color:255,200,200,255>Stare mode<Color:Default>ｽ but be carefulｷ
+it doesn't last long.
+
+You build up <Color:220,255,255,255>Heat<Color:Default> in <Color:255,200,200,255>Stare mode<Color:Default>ｽ so use it to
+your advantage.
+---
+# Offset: 67436
+The rules of this game are simple: see how long you can
+keep a rally going.
+---
+# Offset: 67513
+You can register in the online rankings if you score your
+personal best. Howeverｽ even if you score your personal
+bestｽ it must be high enough to place in the rankings
+before you can register.
+---
+# Offset: 67709
+Registering takes just a matter of secondsｽ but depending
+on server loadｽ it may take a few minutes to tabulate the
+data. (Your ranking will be displayed as ｼTabulating...ｼ)
+---
+# Offset: 67885
+Once you have registered your scoreｽ it will remain on the
+server even after you quit the game or leave the ranking
+screen.
+---
+# Offset: 68011
+You can also view all online rankings at your hideout.
+
+We hope you will give it a try.
+---
+# Offset: 68101
+You must be signed into PlayStationNetwork to
+submit/receive scores. Howeverｽ your score will be retained
+even after you finish playing in Online Ranking Mode.
+The next time you sign inｽ only your personal best will be
+submitted.
+---
+# Offset: 68336
+In additionｽ your score will be included in your save data
+whenever you save a game.
+---
+# Offset: 68422
+I want to play table tennis.
+---
+# Offset: 68452
+All right. This way, sir.
+---
+# Offset: 68480
+I want to play table tennis with that zombie.
+---
+# Offset: 68527
+All right. This way, sir.
+---
+# Offset: 68555
+(I haven't got enough cash.)
+---
+# Offset: 68584
+Actually, I think I'll pass.
+---
+# Offset: 68613
+All right. We hope you stop by again sometime.
+---
+# Offset: 68661
+I've got someone else coming.
+---
+# Offset: 68691
+Oh, I see. It'll be \2,000 for two of you.
+---
+# Offset: 68735
+Got it. Just a sec.
+---
+# Offset: 68755
+Who will you call?
+---
+# Offset: 68774
+(I think I'll invite Erika.)
+---
+# Offset: 68803
+(...)
+---
+# Offset: 68813
+Sorry to keep ya waiting.<Color:7>⑮<Color:Default> Let's have some fun!
+---
+# Offset: 68886
+Thanks for coming.
+---
+# Offset: 68905
+Yeah, like I'd turn down a date with you, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 68986
+This way, sir.
+---
+# Offset: 69004
+(I'm here with Yuria, after all.)
+---
+# Offset: 69042
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 69088
+That's good.
+---
+# Offset: 69101
+(I think I'll invite Yuria.)
+---
+# Offset: 69130
+(...)
+---
+# Offset: 69140
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 69193
+Thanks for coming.
+---
+# Offset: 69212
+No problem, Mr. Kiryu. I'm always in the mood to go out
+with you.<Color:7>⑮<Color:Default>
+---
+# Offset: 69305
+This way, sir.
+---
+# Offset: 69323
+(I'm here with Ai, after all.)
+---
+# Offset: 69358
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 69404
+Heh.
+---
+# Offset: 69409
+(I think I'll invite Ai.)
+---
+# Offset: 69435
+(...)
+---
+# Offset: 69445
+Sorry to keep you waiting. You could have given me some
+notice, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 69546
+Will the club be okay without ya?
+---
+# Offset: 69580
+Ha ha.<Color:7>⑮<Color:Default> They won't miss me for a little while.
+Everyone's pulling their weight these days.
+---
+# Offset: 69697
+Gotcha.
+---
+# Offset: 69705
+This way, sir.
+---
+# Offset: 69723
+(I'm here with Miyabi, after all.)
+---
+# Offset: 69762
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 69808
+That's good.
+---
+# Offset: 69821
+(I think I'll invite Miyabi.)
+---
+# Offset: 69851
+(...)
+---
+# Offset: 69861
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> I wasn't expecting to hear
+from you, Mr. Kiryu.
+---
+# Offset: 69963
+Thanks for coming.
+---
+# Offset: 69982
+Ha ha. You can call me anytime.
+---
+# Offset: 70014
+I haven't been out much lately, and I couldn't turn down a
+date with you, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 70126
+This way, sir.
+---
+# Offset: 70143
+(Should I try calling Yuna?)
+---
+# Offset: 70172
+(...)
+---
+# Offset: 70182
+Thanks for waiting! This is unexpected, Mr. Akiyama.<Color:7>⑮<Color:Default>
+---
+# Offset: 70261
+Thanks for coming.
+---
+# Offset: 70280
+It's my pleasure! Let's have some fun, then.<Color:7>⑮<Color:Default>
+---
+# Offset: 70351
+This way, sir.
+---
+# Offset: 70368
+(I think I'll invite Saaya.)
+---
+# Offset: 70397
+(...)
+---
+# Offset: 70407
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> That sure was out of the blue,
+Mr. Majima! It's not like I'm hanging around doing nothing.
+---
+# Offset: 70552
+Ya showed up quick enough. Bet you were just loungin'
+around anyway.
+---
+# Offset: 70622
+Ha ha, I'll never tell!<Color:7>⑮<Color:Default> Well, let's get going.
+---
+# Offset: 70695
+This way, sir.
+---
+# Offset: 70713
+(I'm here with Hina, after all.)
+---
+# Offset: 70750
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 70796
+Heh.
+---
+# Offset: 70801
+(I think I'll invite Hina.)
+---
+# Offset: 70829
+(...)
+---
+# Offset: 70839
+Sorry to keep you waiting!<Color:7>⑮<Color:Default>
+---
+# Offset: 70892
+Thanks for coming.
+---
+# Offset: 70911
+Tee hee. I find you very hard to turn down, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 70991
+Let's have some fun, then!
+---
+# Offset: 71018
+This way, sir.
+---
+# Offset: 71038
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 71088
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 71137
+That was awesome! See ya around.
+---
+# Offset: 71170
+Yeah.
+---
+# Offset: 71178
+That was cool!<Color:7>⑮<Color:Default> Take me out again, 'kay?
+---
+# Offset: 71244
+Yeah.
+---
+# Offset: 71252
+I had lots of fun! We should do this again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 71331
+Yeah.
+---
+# Offset: 71339
+That was really good fun!<Color:7>⑮<Color:Default> Let's go out again sometime.
+---
+# Offset: 71420
+Yeah.
+---
+# Offset: 71428
+I had lots of fun!<Color:7>⑮<Color:Default> Call me again sometime.
+---
+# Offset: 71497
+Later, then.
+---
+# Offset: 71512
+That was a blast!<Color:7>⑮<Color:Default> We should go out again, Mr. Majima.
+---
+# Offset: 71592
+Yeah.
+---
+# Offset: 71600
+That was really fun!<Color:7>⑮<Color:Default> Let's go out again sometime.
+---
+# Offset: 71676
+Yeah.
+---
+# Offset: 71684
+Hello, sir. Just the two of you, is it? That will be \2,000.
+---
+# Offset: 71745
+Okay, that's fine.
+---
+# Offset: 71764
+All right. This way, sir.
+---
+# Offset: 71792
+Hello, sir. By yourself today, then?
+---
+# Offset: 71829
+Yeah.
+---
+# Offset: 71836
+That bag... Uh oh.
+---
+# Offset: 71855
+Do you know who this bag belongs to, sir? Someone left it
+there while I was out.
+---
+# Offset: 71942
+Argh!
+---
+# Offset: 71948
+You again.
+---
+# Offset: 71959
+Ooh, ahh, ooh.
+---
+# Offset: 71974
+Don't tell me you want to play table tennis.
+---
+# Offset: 72019
+Oahh!
+---
+# Offset: 72025
+Heh. You're on, then.
+---
+# Offset: 72047
+A-Are you going to be okay, sir?
+---
+# Offset: 72080
+I'll take care of it if things get out of hand.
+---
+# Offset: 72128
+Let's hit the tables.
+---
+# Offset: 72152
+Hello, sir. By yourself today, then?
+---
+# Offset: 72189
+Yeah.
+---
+# Offset: 72196
+What's in that big bag over there?
+---
+# Offset: 72231
+Do you know who this bag belongs to, sir? Someone left it
+there while I was out.
+---
+# Offset: 72318
+Argh!
+---
+# Offset: 72324
+!!!
+---
+# Offset: 72328
+Ooh, ahh, ooh.
+---
+# Offset: 72343
+Don't tell me you want to play table tennis.
+---
+# Offset: 72388
+Oahh!
+---
+# Offset: 72394
+Heh. You're on, then.
+---
+# Offset: 72416
+A-Are you going to be okay, sir?
+---
+# Offset: 72449
+I'll take care of it if things get out of hand.
+---
+# Offset: 72497
+Let's hit the tables.
+---
+# Offset: 72524
+Hello, sir. Use of our facilities is \1,000 per person.
+---
+# Offset: 72580
+I think I'll soak in the bath first.
+---
+# Offset: 72618
+All right. This way, sir.
+---
+# Offset: 72646
+Which style of play would you like to review?
+---
+# Offset: 72692
+Table tennis is played in eleven-point rounds. The first
+player to win two rounds wins. When both players have ten
+pointsｽ it's called a ｼdeuce.ｼ The first player to lead by
+two points wins.
+---
+# Offset: 72886
+Hit the ball by pressing <Sign:D>. This ｼ<Color:255,200,200,255>shot<Color:Default>ｼ is the key
+game element.
+---
+# Offset: 72997
+During a rallyｽ <Color:255,200,200,255>the ball will glow<Color:Default> at the best time
+for a shot.
+
+When that happensｽ press <Sign:D>.
+
+You'll need to get a feel for the ideal timing.
+---
+# Offset: 73189
+Tilt <Sign:12> when making a shot to control the shot's
+direction and power.
+
+Make your opponent run back and forthｽ or use up/down to
+mix up strong and weak shots.
+
+Howeverｽ the ball may move unpredictably if your timing is
+off.
+---
+# Offset: 73426
+You build up <Color:220,255,255,255>heat<Color:Default> by keeping a rally going and
+hitting <Color:255,200,200,255>shots<Color:Default>.
+
+Once you are in <Color:220,255,255,255>Heat mode<Color:Default>ｽ you'll be able to
+unleash powerful smashes. Use this to your advantage.
+---
+# Offset: 73706
+Press <Sign:7> while playing to enter <Color:255,200,200,255>Stare mode<Color:Default>ｽ and steal a good
+look at your opponent.
+
+Time slows down for a while in <Color:255,200,200,255>Stare mode<Color:Default>ｽ but be carefulｷ
+it doesn't last long.
+
+You build up <Color:220,255,255,255>Heat<Color:Default> in <Color:255,200,200,255>Stare mode<Color:Default>ｽ so use it to
+your advantage.
+---
+# Offset: 74100
+The rules of this game are simple: see how long you can
+keep a rally going.
+---
+# Offset: 74177
+You can register in the online rankings if you score your
+personal best. Howeverｽ even if you score your personal
+bestｽ it must be high enough to place in the rankings
+before you can register.
+---
+# Offset: 74373
+Registering takes just a matter of secondsｽ but depending
+on server loadｽ it may take a few minutes to tabulate the
+data. (Your ranking will be displayed as ｼTabulating...ｼ)
+---
+# Offset: 74549
+Once you have registered your scoreｽ it will remain on the
+server even after you quit the game or leave the ranking
+screen.
+---
+# Offset: 74675
+You can also view all online rankings at your hideout.
+
+We hope you will give it a try.
+---
+# Offset: 74765
+You must be signed into PlayStationNetwork to
+submit/receive scores. Howeverｽ your score will be retained
+even after you finish playing in Online Ranking Mode.
+The next time you sign inｽ only your personal best will be
+submitted.
+---
+# Offset: 75000
+In additionｽ your score will be included in your save data
+whenever you save a game.
+---
+# Offset: 75086
+I want to play table tennis.
+---
+# Offset: 75116
+All right. This way, sir.
+---
+# Offset: 75144
+I want to play table tennis with that zombie.
+---
+# Offset: 75190
+All right. This way, sir.
+---
+# Offset: 75218
+(I haven't got enough cash.)
+---
+# Offset: 75247
+Actually, I think I'll pass.
+---
+# Offset: 75276
+All right. We hope you stop by again sometime.
+---
+# Offset: 75324
+I've got someone else coming.
+---
+# Offset: 75354
+Oh, I see. It'll be \2,000 for two of you.
+---
+# Offset: 75398
+Got it. Just a sec.
+---
+# Offset: 75418
+Who will you call?
+---
+# Offset: 75437
+(I think I'll invite Erika.)
+---
+# Offset: 75466
+(...)
+---
+# Offset: 75476
+Sorry to keep ya waiting.<Color:7>⑮<Color:Default> Let's have some fun!
+---
+# Offset: 75549
+Thanks for coming.
+---
+# Offset: 75568
+Yeah, like I'd turn down a date with you, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 75649
+This way, sir.
+---
+# Offset: 75667
+(I'm here with Yuria, after all.)
+---
+# Offset: 75705
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 75751
+That's good.
+---
+# Offset: 75764
+(I think I'll invite Yuria.)
+---
+# Offset: 75793
+(...)
+---
+# Offset: 75803
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 75856
+Thanks for coming.
+---
+# Offset: 75875
+No problem, Mr. Kiryu. I'm always in the mood to go out
+with you.<Color:7>⑮<Color:Default>
+---
+# Offset: 75968
+This way, sir.
+---
+# Offset: 75986
+(I'm here with Ai, after all.)
+---
+# Offset: 76021
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 76067
+Heh.
+---
+# Offset: 76072
+(I think I'll invite Ai.)
+---
+# Offset: 76098
+(...)
+---
+# Offset: 76108
+Sorry to keep you waiting. You could have given me some
+notice, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 76209
+Will the club be okay without ya?
+---
+# Offset: 76243
+Ha ha.<Color:7>⑮<Color:Default> They won't miss me for a little while.
+Everyone's pulling their weight these days.
+---
+# Offset: 76360
+Gotcha.
+---
+# Offset: 76368
+This way, sir.
+---
+# Offset: 76386
+(I'm here with Miyabi, after all.)
+---
+# Offset: 76425
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 76471
+Heh.
+---
+# Offset: 76476
+(I think I'll invite Miyabi.)
+---
+# Offset: 76506
+(...)
+---
+# Offset: 76516
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> I wasn't expecting to hear
+from you, Mr. Kiryu.
+---
+# Offset: 76618
+Thanks for coming.
+---
+# Offset: 76637
+Ha ha. You can call me anytime.
+---
+# Offset: 76669
+I haven't been out much lately, and I couldn't turn down a
+date with you, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 76781
+This way, sir.
+---
+# Offset: 76798
+(Should I try calling Yuna?)
+---
+# Offset: 76827
+(...)
+---
+# Offset: 76837
+Thanks for waiting! This is unexpected, Mr. Akiyama.<Color:7>⑮<Color:Default>
+---
+# Offset: 76916
+Thanks for coming.
+---
+# Offset: 76935
+It's my pleasure! Let's have some fun, then.<Color:7>⑮<Color:Default>
+---
+# Offset: 77006
+This way, sir.
+---
+# Offset: 77023
+(I think I'll invite Saaya.)
+---
+# Offset: 77052
+(...)
+---
+# Offset: 77062
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> That sure was out of the blue,
+Mr. Majima! It's not like I'm hanging around doing nothing.
+---
+# Offset: 77207
+Ya showed up quick enough. Bet you were just loungin'
+around anyway.
+---
+# Offset: 77277
+I'll never tell!<Color:7>⑮<Color:Default> Well, let's get going.
+---
+# Offset: 77343
+This way, sir.
+---
+# Offset: 77361
+(I'm here with Hina, after all.)
+---
+# Offset: 77398
+I love hot springs!<Color:7>⑮<Color:Default>
+---
+# Offset: 77444
+Heh.
+---
+# Offset: 77449
+(I think I'll invite Hina.)
+---
+# Offset: 77477
+(...)
+---
+# Offset: 77487
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 77540
+Thanks for coming.
+---
+# Offset: 77559
+Tee hee. I find you very hard to turn down, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 77639
+Let's have some fun, then!
+---
+# Offset: 77666
+This way, sir.
+---
+# Offset: 77683
+Hello, sir. Use of our facilities is \1,000 per person.
+---
+# Offset: 77739
+I think I'll soak in the bath first.
+---
+# Offset: 77777
+All right. This way, sir.
+---
+# Offset: 77805
+I want to play table tennis.
+---
+# Offset: 77835
+All right. This way, sir.
+---
+# Offset: 77863
+I want to play table tennis with that zombie.
+---
+# Offset: 77909
+All right. This time it's on the house.
+---
+# Offset: 77951
+(I haven't got enough cash.)
+---
+# Offset: 77980
+Actually, I think I'll pass.
+---
+# Offset: 78009
+All right. We hope you stop by again sometime.
+---
+# Offset: 78057
+Which style of play would you like to review?
+---
+# Offset: 78103
+Table tennis is played in eleven-point rounds. The first
+player to win two rounds wins. When both players have ten
+pointsｽ it's called a ｼdeuce.ｼ The first player to lead by
+two points wins.
+---
+# Offset: 78297
+Hit the ball by pressing <Sign:D>. This ｼ<Color:255,200,200,255>shot<Color:Default>ｼ is the key
+game element.
+---
+# Offset: 78408
+During a rallyｽ <Color:255,200,200,255>the ball will glow<Color:Default> at the best time
+for a shot.
+
+When that happensｽ press <Sign:D>.
+
+You'll need to get a feel for the ideal timing.
+---
+# Offset: 78600
+Tilt <Sign:12> when making a shot to control the shot's
+direction and power.
+
+Make your opponent run back and forthｽ or use up/down to
+mix up strong and weak shots.
+
+Howeverｽ the ball may move unpredictably if your timing is
+off.
+---
+# Offset: 78837
+You build up <Color:220,255,255,255>heat<Color:Default> by keeping a rally going and
+hitting <Color:255,200,200,255>shots<Color:Default>.
+
+Once you are in <Color:220,255,255,255>Heat mode<Color:Default>ｽ you'll be able to
+unleash powerful smashes. Use this to your advantage.
+---
+# Offset: 79117
+Press <Sign:7> while playing to enter <Color:255,200,200,255>Stare mode<Color:Default>ｽ and steal a good
+look at your opponent.
+
+Time slows down for a while in <Color:255,200,200,255>Stare mode<Color:Default>ｽ but be carefulｷ
+it doesn't last long.
+
+You build up <Color:220,255,255,255>Heat<Color:Default> in <Color:255,200,200,255>Stare mode<Color:Default>ｽ so use it to
+your advantage.
+---
+# Offset: 79511
+The rules of this game are simple: see how long you can
+keep a rally going.
+---
+# Offset: 79588
+You can register in the online rankings if you score your
+personal best. Howeverｽ even if you score your personal
+bestｽ it must be high enough to place in the rankings
+before you can register.
+---
+# Offset: 79784
+Registering takes just a matter of secondsｽ but depending
+on server loadｽ it may take a few minutes to tabulate the
+data. (Your ranking will be displayed as ｼTabulating...ｼ)
+---
+# Offset: 79960
+Once you have registered your scoreｽ it will remain on the
+server even after you quit the game or leave the ranking
+screen.
+---
+# Offset: 80086
+You can also view all online rankings at your hideout.
+
+We hope you will give it a try.
+---
+# Offset: 80176
+You must be signed into PlayStationNetwork to
+submit/receive scores. Howeverｽ your score will be retained
+even after you finish playing in Online Ranking Mode.
+The next time you sign inｽ only your personal best will be
+submitted.
+---
+# Offset: 80411
+In additionｽ your score will be included in your save data
+whenever you save a game.
+---
+# Offset: 80497
+Thank you so much! Thanks to you, we can open up our doors
+again.
+---
+# Offset: 80564
+We're still under quarantine, but you're welcome to stop by
+for a break anytime.
+---
+# Offset: 80646
+Hello, sir. Use of our facilities is \1,000 per person.
+---
+# Offset: 80702
+Hello, sir. Use of our facilities is \1,000 per person.
+---
+# Offset: 80758
+I think I'll soak in the bath first.
+---
+# Offset: 80796
+All right. This way, sir.
+---
+# Offset: 80824
+I want to play table tennis.
+---
+# Offset: 80854
+All right. This way, sir.
+---
+# Offset: 80882
+(I haven't got enough cash.)
+---
+# Offset: 80911
+Actually, I think I'll pass.
+---
+# Offset: 80940
+All right. We hope you stop by again sometime.
+---
+# Offset: 80988
+Which style of play would you like to review?
+---
+# Offset: 81034
+Table tennis is played in eleven-point rounds. The first
+player to win two rounds wins. When both players have ten
+pointsｽ it's called a ｼdeuce.ｼ The first player to lead by
+two points wins.
+---
+# Offset: 81228
+Hit the ball by pressing <Sign:D>. This ｼ<Color:255,200,200,255>shot<Color:Default>ｼ is the key
+game element.
+---
+# Offset: 81339
+During a rallyｽ <Color:255,200,200,255>the ball will glow<Color:Default> at the best time
+for a shot.
+
+When that happensｽ press <Sign:D>.
+
+You'll need to get a feel for the ideal timing.
+---
+# Offset: 81531
+Tilt <Sign:12> when making a shot to control the shot's
+direction and power.
+
+Make your opponent run back and forthｽ or use up/down to
+mix up strong and weak shots.
+
+Howeverｽ the ball may move unpredictably if your timing is
+off.
+---
+# Offset: 81768
+You build up <Color:220,255,255,255>heat<Color:Default> by keeping a rally going and
+hitting <Color:255,200,200,255>shots<Color:Default>.
+
+Once you are in <Color:220,255,255,255>Heat mode<Color:Default>ｽ you'll be able to
+unleash powerful smashes. Use this to your advantage.
+---
+# Offset: 82048
+Press <Sign:7> while playing to enter <Color:255,200,200,255>Stare mode<Color:Default>ｽ and steal a good
+look at your opponent.
+
+Time slows down for a while in <Color:255,200,200,255>Stare mode<Color:Default>ｽ but be carefulｷ
+it doesn't last long.
+
+You build up <Color:220,255,255,255>Heat<Color:Default> in <Color:255,200,200,255>Stare mode<Color:Default>ｽ so use it to
+your advantage.
+---
+# Offset: 82442
+The rules of this game are simple: see how long you can
+keep a rally going.
+---
+# Offset: 82519
+You can register in the online rankings if you score your
+personal best. Howeverｽ even if you score your personal
+bestｽ it must be high enough to place in the rankings
+before you can register.
+---
+# Offset: 82715
+Registering takes just a matter of secondsｽ but depending
+on server loadｽ it may take a few minutes to tabulate the
+data. (Your ranking will be displayed as ｼTabulating...ｼ)
+---
+# Offset: 82891
+Once you have registered your scoreｽ it will remain on the
+server even after you quit the game or leave the ranking
+screen.
+---
+# Offset: 83017
+You can also view all online rankings at your hideout.
+
+We hope you will give it a try.
+---
+# Offset: 83107
+You must be signed into PlayStationNetwork to
+submit/receive scores. Howeverｽ your score will be retained
+even after you finish playing in Online Ranking Mode.
+The next time you sign inｽ only your personal best will be
+submitted.
+---
+# Offset: 83342
+In additionｽ your score will be included in your save data
+whenever you save a game.
+---
+# Offset: 83428
+Bath and table tennis.
+---
+# Offset: 83451
+Just table tennis.
+---
+# Offset: 83470
+Play table tennis with zombie.
+---
+# Offset: 83501
+Call a girl.
+---
+# Offset: 83514
+Ask how to play table tennis.
+---
+# Offset: 83544
+Never mind.
+---
+# Offset: 83556
+Normal Table Tennis
+---
+# Offset: 83576
+Steamy Table Tennis Ranking Mode
+---
+# Offset: 83609
+Back
+---
+# Offset: 83614
+Erika Mizushima
+---
+# Offset: 83630
+Ai Sakura
+---
+# Offset: 83640
+Yuria Hayashida
+---
+# Offset: 83656
+Yuna
+---
+# Offset: 83661
+Saaya Kawai
+---
+# Offset: 83673
+Hina Sakuragi
+---
+# Offset: 83687
+Miyabi Tateishi
+---
+# Offset: 83703
+Never mind.
+---
+# Offset: 83715
+Bath and table tennis.
+---
+# Offset: 83738
+Just table tennis.
+---
+# Offset: 83757
+Play table tennis with zombie.
+---
+# Offset: 83788
+Call a girl.
+---
+# Offset: 83801
+Ask how to play table tennis.
+---
+# Offset: 83831
+Never mind.
+---
+# Offset: 83843
+Normal Table Tennis
+---
+# Offset: 83863
+Steamy Table Tennis Ranking Mode
+---
+# Offset: 83896
+Back
+---
+# Offset: 83901
+Erika Mizushima
+---
+# Offset: 83917
+Ai Sakura
+---
+# Offset: 83927
+Yuria Hayashida
+---
+# Offset: 83943
+Yuna
+---
+# Offset: 83948
+Saaya Kawai
+---
+# Offset: 83960
+Hina Sakuragi
+---
+# Offset: 83974
+Miyabi Tateishi
+---
+# Offset: 83990
+Never mind.
+---
+# Offset: 84002
+Bath and table tennis.
+---
+# Offset: 84025
+Just table tennis.
+---
+# Offset: 84044
+Play table tennis with zombie.
+---
+# Offset: 84075
+Ask how to play table tennis.
+---
+# Offset: 84105
+Never mind.
+---
+# Offset: 84117
+Normal Table Tennis
+---
+# Offset: 84137
+Steamy Table Tennis Ranking Mode
+---
+# Offset: 84170
+Back
+---
+# Offset: 84175
+Bath and table tennis.
+---
+# Offset: 84198
+Just table tennis.
+---
+# Offset: 84217
+Ask how to play table tennis.
+---
+# Offset: 84247
+Never mind.
+---
+# Offset: 84259
+Bath and table tennis.
+---
+# Offset: 84282
+Just table tennis.
+---
+# Offset: 84301
+Ask how to play table tennis.
+---
+# Offset: 84331
+Never mind.
+---
+# Offset: 84343
+Normal Table Tennis
+---
+# Offset: 84363
+Steamy Table Tennis Ranking Mode
+---
+# Offset: 84396
+Back
+---

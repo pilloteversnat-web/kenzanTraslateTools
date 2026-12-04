@@ -1,0 +1,8 @@
+﻿# Offset: 228
+As before, the <Sign:13> can be used to adjust the power
+of the shot.
+---
+# Offset: 299
+Tilting it straight back towards you is the key to
+making accurate shots.
+---

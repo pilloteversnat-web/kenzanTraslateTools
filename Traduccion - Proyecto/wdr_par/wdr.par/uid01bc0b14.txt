@@ -1,0 +1,152 @@
+﻿# Offset: 6716
+You're back, huh, Kiryu? So?
+---
+# Offset: 6745
+Well...
+---
+# Offset: 6757
+Hmm... Now everything's falling into place.
+---
+# Offset: 6801
+What do you mean?
+---
+# Offset: 6819
+The tunnels are the Amon Clan's training grounds. They've
+been there since the beginning.
+---
+# Offset: 6910
+So the Amon were the ones attacked for defying the
+requisition order mentioned in that diary.
+---
+# Offset: 7005
+You think so?! That means the guy Nojima attacked for
+rejecting the requisition...
+---
+# Offset: 7089
+That was the Rasetsu Amon that Mr. Kiryu fought?
+---
+# Offset: 7138
+What about the sword Kiryu brought back?
+---
+# Offset: 7179
+Sword... The sword?! That's right! It was mentioned in the
+diary of one of Nojima's men!
+---
+# Offset: 7269
+It said Nojima disappeared on the way back from
+the attack, and he was carrying an old sword.
+---
+# Offset: 7364
+What do you think? Does this wrap it up?
+---
+# Offset: 7405
+Satisfied, Kine?
+---
+# Offset: 7422
+Yes, I think I've learned enough. What a tragedy this
+turned out to be.
+---
+# Offset: 7495
+...
+---
+# Offset: 7499
+Rasetsu Amon was overconfident, flaunting his power too
+much, and for that he died.
+---
+# Offset: 7584
+Nojima was a coward who did the unthinkable, pushed over
+the edge by wartime hysteria.
+---
+# Offset: 7672
+So now the descendants of the Amon Clan continue to train
+in this blood-soaked battleground...
+---
+# Offset: 7768
+Mr. Kiryu, why does war make people crazy like this?
+---
+# Offset: 7821
+Or are wars just the doing of crazy people? Does power
+only lead to despair?
+---
+# Offset: 7899
+...
+---
+# Offset: 7903
+Those are tough questions. All I can say isｷ
+---
+# Offset: 7948
+the power you're given should only be used to protect
+others, not for your own gain.
+---
+# Offset: 8034
+Even if that causes more tragedy?
+---
+# Offset: 8068
+I guess it's not always that clear cut, but nothing's
+going to change my mind on the matter.
+---
+# Offset: 8162
+Some things you have to protect with your life.
+---
+# Offset: 8210
+I see...
+---
+# Offset: 8219
+Heh.
+---
+# Offset: 8224
+Something funny?
+---
+# Offset: 8241
+No, it's a good answer.
+---
+# Offset: 8269
+So, Kine. You all set now?
+---
+# Offset: 8296
+I still have to take all this in. I need some time to
+organize my thoughts.
+---
+# Offset: 8373
+I hear that.
+---
+# Offset: 8386
+Mr. Kiryu, can you leave that sword with me?
+---
+# Offset: 8431
+Yeah, but will you be okay with it? That guy might show up
+again.
+---
+# Offset: 8498
+Rasetsu Amon, you mean? The one you fought?
+---
+# Offset: 8542
+I'm a writer for an occult magazine! I'll be fine!
+---
+# Offset: 8593
+Whatever you say.
+---
+# Offset: 8611
+I'll go get these treasures blessed again. This curse has
+gone on long enough.
+---
+# Offset: 8691
+Well, I'll have this article ready before too long. I'll
+make sure it's the best I've written!
+---
+# Offset: 8787
+I look forward to reading it.
+---
+# Offset: 8817
+I couldn't have done it without you two. Thank you!
+---
+# Offset: 8874
+There he goes. You know this isn't the end of it, right,
+Kiryu?
+---
+# Offset: 8939
+Yeah, I know.
+---
+# Offset: 8953
+(Amon's still thirsting for power...)
+---

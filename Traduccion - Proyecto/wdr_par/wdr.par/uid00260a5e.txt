@@ -1,0 +1,38 @@
+﻿# Offset: 2361
+Y-You there! Hey! I'm begging you here, will you take
+this? Please?!
+---
+# Offset: 2433
+You got a  ｼ<Color:8>Lucky Mahjong Marker<Color:Default>.ｼ
+---
+# Offset: 2493
+What is it?
+---
+# Offset: 2505
+Th-They told me I'd win at mahjong if I used it but I...
+I never thought...!
+---
+# Offset: 2583
+Whoa, whoa. What are you talking about? It's not
+dangerous, is it?
+---
+# Offset: 2651
+That kind of luck ain't right! It's not humanly possible!
+So I started getting scared... I'm off to get an exorcism
+right now!
+---
+# Offset: 2780
+Seriously? What, did you land a Nine Gates or something?
+---
+# Offset: 2837
+Ha ha, that's not the half of it! Look, I want nothing to
+do with that thing. If you want to win, use it. It's your
+problem now!
+---
+# Offset: 2969
+H-Hey, just a minute!
+---
+# Offset: 2991
+(Sounds pretty potent. Maybe I'll give it a try if I'm
+worried about losing.)
+---

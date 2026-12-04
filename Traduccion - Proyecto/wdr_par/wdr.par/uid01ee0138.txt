@@ -1,0 +1,275 @@
+﻿# Offset: 10780
+(I guess I'll hear Haruka out.)
+---
+# Offset: 10813
+Uncle Kaz, see if you can get 4,000 points on the Extra
+Hard Game!
+---
+# Offset: 10881
+(4,000 points on the Extra Hard Game, huh? It's \300 a
+try. Worth a shot?)
+---
+# Offset: 10957
+Okay, here goes.
+---
+# Offset: 10974
+Give it your best shot, Uncle Kaz!
+---
+# Offset: 11010
+(No, not now.)
+---
+# Offset: 11025
+What?! Oh, c'mon!
+---
+# Offset: 11043
+(The Extra Hard Game is \300 a try, but I don't have
+enough cash on me.)
+---
+# Offset: 11117
+What?! Oh, c'mon!
+---
+# Offset: 11135
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 11300
+There are 25 targets on this course.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 11475
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 4 at once
+and earn quadruple points. This is the key to getting a
+high score.
+---
+# Offset: 11641
+You get a bonus for knocking out 5 horizontal, vertical, or
+diagonal targets on this course.
+
+The multiple hit bonus also applies to this bingo bonus.
+Keep this in mind when choosing your targets.
+---
+# Offset: 11842
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+
+This course also has a unique special reward. Use the skill
+you've gained to score high!
+---
+# Offset: 12054
+(The Extra Hard Game is \300 a go. And you can play for
+free with a coupon, huh?)
+---
+# Offset: 12137
+(The Extra Hard Game is \300 a go. Maybe I'll give it a
+try.)
+---
+# Offset: 12200
+(The Extra Hard Game is \300 a go. And you can play for
+free with a coupon, huh?)
+---
+# Offset: 12283
+(All right, here goes.)
+---
+# Offset: 12308
+(All right, here goes.)
+---
+# Offset: 12332
+You used a ｼ<Color:8>Batting Coupon<Color:Default>.ｼ
+---
+# Offset: 12387
+(Nah, not today.)
+---
+# Offset: 12406
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 12571
+There are 25 targets on this course.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 12746
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 4 at once
+and earn quadruple points. This is the key to getting a
+high score.
+---
+# Offset: 12912
+You get a bonus for knocking out 5 horizontal, vertical, or
+diagonal targets on this course.
+
+The multiple hit bonus also applies to this bingo bonus.
+Keep this in mind when choosing your targets.
+---
+# Offset: 13113
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+
+This course also has a unique special reward. Use the skill
+you've gained to score high!
+---
+# Offset: 13322
+(The Extra Hard Game is \300 a go, but I ain't got that
+much on me.)
+---
+# Offset: 13396
+(The Extra Hard Game is \300 a try. Seems you can play
+for free with a coupon.)
+---
+# Offset: 13477
+(The Extra Hard Game is \300 a try. Might be fun.)
+---
+# Offset: 13528
+(The Extra Hard Game is 300 a try. Seems you can play
+for free with a coupon.)
+---
+# Offset: 13608
+(All right, let's do this.)
+---
+# Offset: 13637
+(All right, let's do this.)
+---
+# Offset: 13665
+You used a ｼ<Color:8>Batting Coupon<Color:Default>.ｼ
+---
+# Offset: 13720
+(Nah, not now.)
+---
+# Offset: 13737
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 13902
+There are 25 targets on this course.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 14077
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 4 at once
+and earn quadruple points. This is the key to getting a
+high score.
+---
+# Offset: 14243
+You get a bonus for knocking out 5 horizontal, vertical, or
+diagonal targets on this course.
+
+The multiple hit bonus also applies to this bingo bonus.
+Keep this in mind when choosing your targets.
+---
+# Offset: 14444
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+
+This course also has a unique special reward. Use the skill
+you've gained to score high!
+---
+# Offset: 14653
+(The Extra Hard Game is \300 a try, but I don't have
+enough cash on me.)
+---
+# Offset: 14729
+(The Extra Hard Game is \300 a go, but it looks like
+it's not open right now.)
+---
+# Offset: 14809
+(The Extra Hard Game is \300 a go, but it looks like
+it's not open right now.)
+---
+# Offset: 14889
+(The Extra Hard Game is \300 a go. Guess it ain't open
+right now, though.)
+---
+# Offset: 14965
+(The Extra Hard Game is \300 a go. Guess it ain't open
+right now, though.)
+---
+# Offset: 15041
+Accept the challenge.
+---
+# Offset: 15063
+Read the rules.
+---
+# Offset: 15079
+Forget it.
+---
+# Offset: 15090
+Pay \300.
+---
+# Offset: 15100
+Use a coupon.
+---
+# Offset: 15114
+Read the rules.
+---
+# Offset: 15130
+Never mind.
+---
+# Offset: 15142
+Play.
+---
+# Offset: 15148
+Read the rules.
+---
+# Offset: 15164
+Never mind.
+---
+# Offset: 15176
+Use a coupon.
+---
+# Offset: 15190
+Read the rules.
+---
+# Offset: 15206
+Never mind.
+---
+# Offset: 15218
+Pay \300.
+---
+# Offset: 15228
+Use a coupon.
+---
+# Offset: 15242
+Read the rules.
+---
+# Offset: 15258
+Never mind.
+---
+# Offset: 15270
+Play.
+---
+# Offset: 15276
+Read the rules.
+---
+# Offset: 15292
+Never mind.
+---
+# Offset: 15304
+Use a coupon.
+---
+# Offset: 15318
+Read the rules.
+---
+# Offset: 15334
+Never mind.
+---

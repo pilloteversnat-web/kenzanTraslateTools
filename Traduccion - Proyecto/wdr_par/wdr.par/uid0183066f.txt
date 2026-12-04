@@ -1,0 +1,4 @@
+﻿# Offset: 136
+Pay attention to how far back you've drawn the cue
+stick, as it affects the power of the shot.
+---

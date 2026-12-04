@@ -1,0 +1,51 @@
+﻿# Offset: 2464
+Hello there. Welcome to SEGA! What can I do for you?
+---
+# Offset: 2517
+(Let me see...)
+---
+# Offset: 2533
+(Let me see...)
+---
+# Offset: 2549
+Can you change the prizes in that UFO catcher?
+---
+# Offset: 2596
+The UFO catcher, got it. No problem. It'll just take a minute.
+---
+# Offset: 2662
+Okay, all done.
+---
+# Offset: 2678
+Can you change the prizes in that UFO catcher?
+---
+# Offset: 2725
+The UFO catcher, got it. No problem. It'll just take a minute.
+---
+# Offset: 2791
+Okay, all done.
+---
+# Offset: 2807
+I'm all right, actually.
+---
+# Offset: 2832
+Well, just say the word if there's anything you need.
+---
+# Offset: 2886
+Change the prizes in the right-hand UFO catcher.
+---
+# Offset: 2935
+Change the prizes in the left-hand UFO catcher.
+---
+# Offset: 2983
+Nothing in particular.
+---
+# Offset: 3006
+Change the prizes in the right-hand UFO catcher.
+---
+# Offset: 3055
+Change the prizes in the left-hand UFO catcher.
+---
+# Offset: 3103
+Nothing in particular.
+---

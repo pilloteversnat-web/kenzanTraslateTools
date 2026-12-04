@@ -1,0 +1,35 @@
+﻿# Offset: 2658
+Kendo?
+---
+# Offset: 2665
+Mitani!
+---
+# Offset: 2673
+What the hell happened here? The whole place is crawling
+with zombies!
+---
+# Offset: 2745
+You're lucky to be alive.
+---
+# Offset: 2771
+Hey, give me a piece! I'm not going down without a fight!
+---
+# Offset: 2829
+Sorry, man. No gun for you.
+---
+# Offset: 2857
+Who the hell are you, anyway?! What's with this guy, Kendo?!
+---
+# Offset: 2918
+Shut it, Mitani. You want more of those things to join the
+party?
+---
+# Offset: 2987
+Eyaaaagh!
+---
+# Offset: 2997
+Time for a clean-up, huh, Kendo?
+---
+# Offset: 3030
+You read my mind, Mr. Akiyama. Let's do this!
+---

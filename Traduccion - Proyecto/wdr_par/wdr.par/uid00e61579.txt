@@ -1,0 +1,274 @@
+﻿# Offset: 9225
+(I'll come back when I'm by myself.)
+---
+# Offset: 9262
+Mr. Kiryu, is it? Ms. Hasegawa told me about you.
+---
+# Offset: 9312
+You're with the Crimson Shield? Right, you're working with
+Hasegawa.
+---
+# Offset: 9382
+Yes. In fact, she's the whole reason we can carry on the
+fight.
+---
+# Offset: 9447
+Hasegawa? What exactly is she up to?
+---
+# Offset: 9484
+Who knows? We don't talk about details much.
+---
+# Offset: 9529
+But I think she wants to get Kamurocho back to normal just
+as bad as we do.
+---
+# Offset: 9606
+What makes you think that?
+---
+# Offset: 9633
+She hides it well, but I get the feeling she feels responsible
+for this somehow.
+---
+# Offset: 9715
+If you're right I guess I'd better help out. We all want the
+same thing, after all.
+---
+# Offset: 9800
+Thank you.
+---
+# Offset: 9811
+This is a back door into the quarantine zone. You can get
+in and out whenever you want.
+---
+# Offset: 9900
+Most of Kamurocho has already been quarantined.
+---
+# Offset: 9948
+I hope you can find time to help those left stranded when
+the barriers went up.
+---
+# Offset: 10029
+Okay. Got it.
+---
+# Offset: 10043
+You're Kamurocho's last hope, Mr. Kiryu. It may not be much,
+but we'll do all we can to help you do your job.
+---
+# Offset: 10154
+Will you be going into the quarantine zone now?
+---
+# Offset: 10202
+No. No plans to go in now.
+---
+# Offset: 10229
+I see. Well, when you want to go into the quarantine zone,
+just say the word.
+---
+# Offset: 10308
+Yeah. Let me through here.
+---
+# Offset: 10335
+Of course. Will you be taking anyone with you?
+---
+# Offset: 10382
+(Should I get some help?)
+---
+# Offset: 10409
+(Who should I call?)
+---
+# Offset: 10430
+(Who should I call?)
+---
+# Offset: 10451
+No, this time I'll go it alone.
+---
+# Offset: 10483
+I see. Well, be careful in there.
+---
+# Offset: 10517
+All right. I'll send word, and they can meet you in there.
+---
+# Offset: 10576
+Okay. Thanks.
+---
+# Offset: 10590
+Watch your back in there.
+---
+# Offset: 10617
+Oh, Mr. Kiryu. Are you headed into the quarantine zone?
+---
+# Offset: 10673
+No. No plans to go in now.
+---
+# Offset: 10700
+I see. Well, when you want to go into the quarantine zone,
+just say the word.
+---
+# Offset: 10779
+Yeah. Let me through here.
+---
+# Offset: 10806
+Of course. Will you be taking anyone with you?
+---
+# Offset: 10853
+(Should I get some help?)
+---
+# Offset: 10880
+(Who should I call?)
+---
+# Offset: 10901
+(Who should I call?)
+---
+# Offset: 10922
+No, this time I'll go it alone.
+---
+# Offset: 10954
+I see. Well, be careful in there.
+---
+# Offset: 10988
+All right. I'll send word, and they can meet you in there.
+---
+# Offset: 11047
+Okay. Thanks.
+---
+# Offset: 11061
+Watch your back in there.
+---
+# Offset: 11088
+Go in.
+---
+# Offset: 11095
+Stay here.
+---
+# Offset: 11106
+Go in alone.
+---
+# Offset: 11119
+Partner up with someone.
+---
+# Offset: 11144
+Forget it.
+---
+# Offset: 11155
+Kazuto Arase
+---
+# Offset: 11168
+Guy Kendo
+---
+# Offset: 11178
+Makoto Date
+---
+# Offset: 11190
+Junya
+---
+# Offset: 11196
+Kurotaka
+---
+# Offset: 11205
+Marina
+---
+# Offset: 11212
+Bob Utsunomiya
+---
+# Offset: 11227
+A hostess
+---
+# Offset: 11237
+Go in alone after all.
+---
+# Offset: 11260
+Yuna
+---
+# Offset: 11265
+Saaya Kawai
+---
+# Offset: 11277
+Hina Sakuragi
+---
+# Offset: 11291
+Miyabi Tateishi
+---
+# Offset: 11307
+Erika Mizushima
+---
+# Offset: 11323
+Ai Sakura
+---
+# Offset: 11333
+Yuria Hayashida
+---
+# Offset: 11349
+Back.
+---
+# Offset: 11355
+Go in alone after all.
+---
+# Offset: 11378
+Go in.
+---
+# Offset: 11385
+Stay here.
+---
+# Offset: 11396
+Go in alone.
+---
+# Offset: 11409
+Partner up with someone.
+---
+# Offset: 11434
+Forget it.
+---
+# Offset: 11445
+Kazuto Arase
+---
+# Offset: 11458
+Guy Kendo
+---
+# Offset: 11468
+Makoto Date
+---
+# Offset: 11480
+Junya
+---
+# Offset: 11486
+Kurotaka
+---
+# Offset: 11495
+Marina
+---
+# Offset: 11502
+Bob Utsunomiya
+---
+# Offset: 11517
+A hostess
+---
+# Offset: 11527
+Go in alone after all.
+---
+# Offset: 11550
+Yuna
+---
+# Offset: 11555
+Saaya Kawai
+---
+# Offset: 11567
+Hina Sakuragi
+---
+# Offset: 11581
+Miyabi Tateishi
+---
+# Offset: 11597
+Erika Mizushima
+---
+# Offset: 11613
+Ai Sakura
+---
+# Offset: 11623
+Yuria Hayashida
+---
+# Offset: 11639
+Back.
+---
+# Offset: 11645
+Go in alone after all.
+---

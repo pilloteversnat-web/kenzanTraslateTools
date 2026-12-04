@@ -1,0 +1,68 @@
+﻿# Offset: 4725
+Ah, Majima-san! Good. I have a man for you to meet.
+---
+# Offset: 4777
+Yeah?
+---
+# Offset: 4788
+Kurotaka. I take it you're Majima?
+---
+# Offset: 4823
+What's his deal?
+---
+# Offset: 4840
+He is a sniper. In the underworld he is called Kurotaka!
+---
+# Offset: 4897
+Never heard of him.
+---
+# Offset: 4917
+That's 'cause Japan's a backwater. They'll catch up eventually.
+---
+# Offset: 4981
+Let's talk business. I hear if I roll with you, I'll get to plug
+as many zombies as I like.
+---
+# Offset: 5074
+Which is a lot. 'Cause I freaking love it. Just thinking about
+it now's... Mmm.
+---
+# Offset: 5155
+Yer friend's a real freak, Gary.
+---
+# Offset: 5188
+Hah hah! You are both freaks. Go have fun!
+---
+# Offset: 5232
+Gotta be kiddin' me. You wanna set me up, make it a chick.
+---
+# Offset: 5291
+He's very good at what he does.
+---
+# Offset: 5323
+He can go with you right now? Yes?
+---
+# Offset: 5358
+Maybe next time.
+---
+# Offset: 5375
+Whatever you say, boss.
+---
+# Offset: 5399
+Come back any time, freak!
+---
+# Offset: 5430
+Yeah, fine, I'll try him out. Let's see how good you are.
+---
+# Offset: 5489
+Heh, we'll get along just fine, you and me.
+---
+# Offset: 5538
+You got 4ｽ000 experience points.
+---
+# Offset: 5572
+Maybe next time.
+---
+# Offset: 5589
+Fine, I'll try him out.
+---

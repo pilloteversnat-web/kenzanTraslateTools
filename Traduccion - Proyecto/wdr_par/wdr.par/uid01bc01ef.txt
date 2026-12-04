@@ -1,0 +1,91 @@
+﻿# Offset: 3424
+Hi, boss.
+---
+# Offset: 3434
+Huh? Hey, where the hell you been? And where's the money?!
+---
+# Offset: 3493
+I, uh...
+---
+# Offset: 3502
+So you're Ryurei Clan, eh?
+---
+# Offset: 3529
+Huh? Who areｷ
+---
+# Offset: 3544
+Somethin' wrong?
+---
+# Offset: 3561
+Y-You're Ryuji Goda, of the Go-Ryu Clan!
+---
+# Offset: 3603
+What? WHAT?!
+---
+# Offset: 3616
+You recognize me? Goes to show what kinda solid bond our
+organizations had.
+---
+# Offset: 3693
+What are you doing here?
+---
+# Offset: 3718
+You know that woman you were usin'? Kaori Sonoya? I want ya
+to forgive her debt.
+---
+# Offset: 3800
+What?! You may be Ryuji Goda, but you can't ask me to do that!
+---
+# Offset: 3863
+We're having money problems of our own! Ever since you
+disappeared, Omi's opinion of Ryurei has really gone down
+the crapper.
+---
+# Offset: 3991
+That's why we've been desperately trying to raise money!
+---
+# Offset: 4048
+Hold up. Have ya forgotten who I am?
+---
+# Offset: 4085
+...
+---
+# Offset: 4089
+Shit. I give up. I'm no match for you.
+---
+# Offset: 4128
+That's more like it. So what are ya gonna do for me?
+---
+# Offset: 4181
+L-Look, how about this? It's crawling with creepies
+outside, right?
+---
+# Offset: 4250
+If you get us somewhere safe, I'll forgive the girl's debt.
+---
+# Offset: 4310
+Heh. That oughta be easy enough. Glad you're such a
+reasonable man. Oh, and one more thing.
+---
+# Offset: 4403
+As I recall, one of Ryurei's old tricks was to threaten debtors
+into doin' some pretty shady work for them, ain't that right?
+---
+# Offset: 4530
+What are you driving at?
+---
+# Offset: 4555
+I'm bettin' you can tell me where Kaori Sonoya's brother
+Isamu is.
+---
+# Offset: 4624
+You sure do know a helluva lot about our clan and its
+workings.
+---
+# Offset: 4689
+All right, fine. I'll tell you. But not until you hold up
+your end of the bargain.
+---
+# Offset: 4773
+I can live with that.
+---

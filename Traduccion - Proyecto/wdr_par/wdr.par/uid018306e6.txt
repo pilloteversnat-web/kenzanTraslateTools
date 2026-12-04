@@ -1,0 +1,6 @@
+﻿# Offset: 368
+Congratulations! You've won an <Color:8>Italian Wallet<Color:Default>.
+---
+# Offset: 439
+You got an <Color:8>Italian Wallet<Color:Default>.
+---

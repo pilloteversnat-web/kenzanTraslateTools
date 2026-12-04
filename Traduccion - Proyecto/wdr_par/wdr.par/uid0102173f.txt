@@ -1,0 +1,179 @@
+﻿# Offset: 9492
+What the hell? You wiped 'em all out, all by yourself?
+---
+# Offset: 9547
+I get it now. The Dragon of Kansai...
+---
+# Offset: 9586
+Never call me that again.
+---
+# Offset: 9612
+Huh?!
+---
+# Offset: 9618
+I don't like it.
+---
+# Offset: 9635
+Got it, sir!
+---
+# Offset: 9648
+Sounds like a certain little birdie changed his tune.
+---
+# Offset: 9702
+Please forgive all my rudeness! I was an arrogant
+little snot!
+---
+# Offset: 9766
+I only ever heard about you from rumors, ya see.
+---
+# Offset: 9815
+But you're even stronger and tougher than they said!
+---
+# Offset: 9868
+It's like I'm seein' a real yakuza for the first time!
+---
+# Offset: 9923
+I told ya I quit the biz a long time ago. How many times I
+gotta say it?
+---
+# Offset: 9997
+I don't have much say, but I'll do whatever I can. Just,
+please!
+---
+# Offset: 10063
+Ya gotta come back to Omi!
+---
+# Offset: 10090
+Ya gotta give the younger generation a yakuza to look up to!
+---
+# Offset: 10151
+Idiot. There's nothin' about a yakuza that's worth lookin'
+up to.
+---
+# Offset: 10218
+Please reconsider!
+---
+# Offset: 10237
+I have no intention of goin' back to Omi. I doubt we'll ever
+cross paths again, you and me.
+---
+# Offset: 10330
+Mr. Goda...
+---
+# Offset: 10342
+Well, try not to get caught anymore, kid.
+---
+# Offset: 10384
+Wait! I want you to have this.
+---
+# Offset: 10415
+Hmm?
+---
+# Offset: 10421
+You got some ｼ<Color:8>SSS Gunpowder<Color:Default>.ｼ
+---
+# Offset: 10476
+That's about the only thing I can do to thank you for savin'
+my sorry ass.
+---
+# Offset: 10552
+Hmph. Thanks, kid. Take care of yourself.
+---
+# Offset: 10597
+Kono?! What's goin' on here?!
+---
+# Offset: 10627
+...
+---
+# Offset: 10631
+They messed ya up pretty bad.
+---
+# Offset: 10661
+Ungh...
+---
+# Offset: 10669
+Well, well. Ryuji Goda, the Dragon of Kansai. You're
+getting careless, wandering around by yourself.
+---
+# Offset: 10771
+Who are you guys?
+---
+# Offset: 10789
+Tojo Clan. I'm sorry. You were expecting Nikaido,
+weren't you?
+---
+# Offset: 10853
+I quit the biz a long time ago. I got no beef with you.
+---
+# Offset: 10909
+You expect us to believe that?
+---
+# Offset: 10940
+...
+---
+# Offset: 10944
+They say it was Omi who unleashed the zombies on Kamurocho,
+and then we find out a former Omi officer is hanging around.
+---
+# Offset: 11066
+You want us to believe there's no connection?
+---
+# Offset: 11112
+I guess I can see where yer comin' from.
+---
+# Offset: 11153
+Dumbshits, both of you. Especially this kid.
+---
+# Offset: 11198
+We're in the middle of a war here, and he admits he's with
+the Omi Alliance that started this whole mess!
+---
+# Offset: 11305
+We barely laid a hand on him before he spilled his guts and
+gave you up.
+---
+# Offset: 11379
+So what now? Or are ya plannin' on borin' us to death with
+useless chatter?
+---
+# Offset: 11456
+Nah. The only thing I have left to say is good-bye.
+---
+# Offset: 11509
+Gaaagh!
+---
+# Offset: 11519
+Now you're gonna experience firsthand the pain you
+caused Kamurocho.
+---
+# Offset: 11590
+Hmm?
+---
+# Offset: 11595
+Goddamn Tojo! I'm gonna rip 'em all a new one!
+---
+# Offset: 11642
+Hmph. NOW you're makin' threats?
+---
+# Offset: 11675
+And screw you, too!
+---
+# Offset: 11696
+Aaagh! What the hell?!
+---
+# Offset: 11719
+Goda, ya gotta help me! Keep me safe, and I'll make you
+an Omi officer again!
+---
+# Offset: 11798
+Idiot. As if you could.
+---
+# Offset: 11822
+Just h-help me, man!
+---
+# Offset: 11843
+Hmph. That's more like it.
+---
+# Offset: 11870
+Come 'n' get some of this, boys!
+---

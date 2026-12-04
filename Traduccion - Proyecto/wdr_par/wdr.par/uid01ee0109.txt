@@ -1,0 +1,128 @@
+﻿# Offset: 6072
+(The sign says "Open for business: Premium Last Adventure.
+Closed for Premium Free Adventure.")
+---
+# Offset: 6170
+(For Premium Last Adventure mode, I need to talk to Asagi
+at the Prosthesis Shop.)
+---
+# Offset: 6254
+(For Premium Last Adventure mode, I need to talk to Asagi
+at the Prosthesis Shop.)
+---
+# Offset: 6338
+(For Premium Last Adventure mode, I need to talk to that
+girl Asagi at the Prosthesis Shop.)
+---
+# Offset: 6432
+(For Premium Last Adventure mode, I need to talk to that
+SDF officer Asagi at the Prosthesis Shop.)
+---
+# Offset: 6533
+(I have Kendo with me right now...
+I guess I should head to Shichifuku Parking
+Lot before anything else.)
+---
+# Offset: 6642
+(Why should I pay money just to have a few drinks with some
+girls?)
+---
+# Offset: 6719
+(I guess I should come back when I'm by myself.)
+---
+# Offset: 6770
+Uncle Kazｽ what took you so long?!
+I was getting tired of waiting!
+---
+# Offset: 6839
+Ohｽ you're backｽ Mr. Akiyama.
+Shall we goｽ then?
+---
+# Offset: 6889
+Ohｽ Mr. Kiryuｽ I've been waiting for you.
+Shall we goｽ then?
+---
+# Offset: 6953
+Uncle Kazｽ are you going in here?
+---
+# Offset: 6987
+(Haruka's with me. What should I do?)
+---
+# Offset: 7025
+Yeah. Sorryｽ but can you wait for me here?
+---
+# Offset: 7068
+Okayｽ I'll be waiting right here then.
+---
+# Offset: 7107
+Noｽ never mind.
+---
+# Offset: 7123
+Are you sure? You don't have to worry about me.
+---
+# Offset: 7172
+Are you stopping by here?
+---
+# Offset: 7198
+(Lily's with me. What should I do?)
+---
+# Offset: 7234
+Yeah. Sorryｽ but could you wait here for a second?
+---
+# Offset: 7285
+Sure. No problem.
+---
+# Offset: 7303
+Nahｽ I'll go next time.
+---
+# Offset: 7327
+Ohｽ are you sure? Don't mind meｽ okay?
+---
+# Offset: 7366
+Are you going in here?
+---
+# Offset: 7389
+(Yasuko's with me. What should I do?)
+---
+# Offset: 7427
+Sorry. You okay with waiting for a bit?
+---
+# Offset: 7467
+Sure. I'll wait hereｽ then.
+---
+# Offset: 7495
+Noｽ never mind.
+---
+# Offset: 7511
+Ohｽ are you sure? Don't mind meｽ okay?
+---
+# Offset: 7554
+(Looks like I can't get in right now.)
+---
+# Offset: 7593
+(Guess I won't be going in right now.)
+---
+# Offset: 7632
+(Ain't gettin' in right now.)
+---
+# Offset: 7662
+(Ain't gettin' in there now.)
+---
+# Offset: 7692
+Enter.
+---
+# Offset: 7699
+Don't enter.
+---
+# Offset: 7712
+Enter.
+---
+# Offset: 7719
+Don't enter.
+---
+# Offset: 7732
+Enter.
+---
+# Offset: 7739
+Don't enter.
+---

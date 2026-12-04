@@ -1,0 +1,9 @@
+﻿# Offset: 750
+(Hm? What's this?)
+---
+# Offset: 770
+You got the <Color:8>key to New Serena<Color:Default>.
+---
+# Offset: 827
+(How long has this been lying here?)
+---

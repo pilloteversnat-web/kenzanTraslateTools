@@ -1,0 +1,19 @@
+﻿# Offset: 852
+Hello, sir. I can exchange your balls and tokens for prizes.
+Which would you like to exchange?
+---
+# Offset: 950
+Thank you. Come back whenever you like.
+---
+# Offset: 990
+All right. We hope you stop by again sometime.
+---
+# Offset: 1037
+Pachinko balls
+---
+# Offset: 1052
+Tokens
+---
+# Offset: 1059
+Never Mind
+---

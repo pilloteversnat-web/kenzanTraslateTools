@@ -1,0 +1,609 @@
+﻿# Offset: 24505
+Thank you for waiting!
+---
+# Offset: 24529
+Here's Erika!
+---
+# Offset: 24544
+Hey there!
+---
+# Offset: 24557
+Thank you for waiting!
+---
+# Offset: 24581
+Here's Erika!
+---
+# Offset: 24596
+Hey there!
+---
+# Offset: 24609
+Thank you for waiting!
+---
+# Offset: 24633
+Here's Erika!
+---
+# Offset: 24648
+Hey there!
+---
+# Offset: 24660
+Hey there.
+---
+# Offset: 24672
+I'm Erika.
+---
+# Offset: 24683
+Hey there.
+---
+# Offset: 24695
+I'm Erika.
+---
+# Offset: 24706
+Hey there.
+---
+# Offset: 24718
+I'm Erika.
+---
+# Offset: 24729
+Hey there.
+---
+# Offset: 24740
+I'm Erika.
+---
+# Offset: 24753
+Hey there!
+---
+# Offset: 24764
+Ya came!
+---
+# Offset: 24775
+Hey there.
+---
+# Offset: 24786
+Ohｽ Mr. Akiyama. Ya didn't request me?
+---
+# Offset: 24825
+Oohｽ somebody's askin' for me!
+---
+# Offset: 24856
+You have fun now!
+---
+# Offset: 24874
+See ya!
+---
+# Offset: 24882
+You must be tired. How were things outside?
+---
+# Offset: 24926
+Pretty bad. What about in here? How are you holding up?
+---
+# Offset: 24982
+It's crazy!
+---
+# Offset: 24994
+One customer said he didn't feel too hot and headed for
+the bathroom. Like a half hour later I go check on him
+and he's a zombie!
+---
+# Offset: 25126
+Another guy met me for an after hours dateｽ but the guy was
+undead! I guess I should be impressed he remembered.
+---
+# Offset: 25240
+Ha haｽ that sounds pretty rough.
+---
+# Offset: 25273
+Seriously. I'm so over it.
+---
+# Offset: 25300
+What brought ya to Kamurochoｽ Mr. Kiryu? Did ya come here
+to drink and get trapped?
+---
+# Offset: 25385
+Noｽ I've got family hereｽ so I came to get them out.
+---
+# Offset: 25438
+Whoaｽ ya came on your own free will?!
+---
+# Offset: 25476
+Yeah. I had the SDF open the door for me.
+---
+# Offset: 25518
+Speakin' a willsｽ I hope you wrote yours before ya came.
+---
+# Offset: 25575
+No. I'm always ready to put my life on the lineｽ but nobody
+ever won a fight he went into intending to die.
+---
+# Offset: 25684
+I'm going home alive.
+---
+# Offset: 25706
+Oohｽ listen to that! I wish a knight in shinin' armor'd
+come rescue meｽ too!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25824
+Oohｽ ya came backｽ Mr. Kiryu!
+---
+# Offset: 25854
+This place helps me unwind. It feels like the same old
+Kamurocho as before.
+---
+# Offset: 25931
+Yeah? Wellｽ as long as we got customers like youｽ we're
+happy to tough it out!
+---
+# Offset: 26011
+Heh. Then I'd better work twice as hard to keep this
+place safe.
+---
+# Offset: 26077
+A perfect partnership! Just don't go doin' nothin' too
+crazyｽ okay?
+---
+# Offset: 26146
+I'll be careful.
+---
+# Offset: 26163
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 26258
+Kiryu can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26345
+Kiryu can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26432
+Erika Mizushima can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26523
+Erika Mizushima can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26614
+Erika Mizushima can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26705
+Erika Mizushima can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26796
+Kiryu can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26883
+Kiryu can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 26970
+I'm Erika Mizushima. Nice to meet ya!
+---
+# Offset: 27008
+Oohｽ we've got a live one here! Erikaｽ huh? Wellｽ let's
+have some funｽ Erika.
+---
+# Offset: 27087
+What's your name?
+---
+# Offset: 27105
+Shun Akiyama. Pleasure to meet you.
+---
+# Offset: 27141
+Ya seem like an old pro at the night lifeｽ Mr. Akiyama.
+I better be careful!
+---
+# Offset: 27219
+That just means I'm a pro at having fun. Sit back and let
+the master work.
+---
+# Offset: 27295
+Oohｽ the assertive type! Just how many women have ya
+burned through with that kinda charm?
+---
+# Offset: 27387
+Quite a fewｽ I'll bet. A wolf in gentleman's clothin'ｽ
+that's you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27495
+Heyｽ now. I'm the type who gets gobbled up by
+womenｽ not the other way around.
+---
+# Offset: 27575
+Really? Hmmｽ I'm not sure I believe ya.
+---
+# Offset: 27615
+You think I'm lying?!
+---
+# Offset: 27637
+Hee heeｽ you're fun to teaseｽ anyway. I'll give ya that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27734
+Not at all! I'm actually terrified of talking to women.
+I came here to work past that.
+---
+# Offset: 27822
+What?! No way! You're scared of womenｽ so you come to a
+hostess club?
+---
+# Offset: 27893
+So go easy on meｽ would you?
+---
+# Offset: 27922
+Wowｽ sounds pretty rough...
+---
+# Offset: 27950
+But it's true that this's a good spot to come and practice.
+No gettin' around talking to women here.
+---
+# Offset: 28052
+Ha ha! You guys are so gullible.
+---
+# Offset: 28085
+You were lyin'?!
+---
+# Offset: 28102
+I totally bought itｽ too...
+---
+# Offset: 28130
+You're a funny guyｽ Mr. Akiyama!
+---
+# Offset: 28163
+Soｽ ready to swap email addresses?
+---
+# Offset: 28198
+What?! Already? Ain't it a little soon for that?
+---
+# Offset: 28247
+Ah ha ha! You're so forward!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 28316
+We're going to do it eventually anywayｽ right? Why not nowｽ
+while we're thinking of it?
+---
+# Offset: 28405
+I suppose... Just hope you're not already busy thinkin'
+about plans for after hours.
+---
+# Offset: 28491
+We're here for nowｽ so let's have some drinks and
+chatｽ yeah?
+---
+# Offset: 28554
+Heh hehｽ nice dodgeｽ ladies.
+---
+# Offset: 28583
+Wowｽ where has the time gone? Do you guys need to
+close shop?
+---
+# Offset: 28646
+That went super fast! You're fun to talk toｽ Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 28744
+Hehｽ you too.
+---
+# Offset: 28758
+I wish we had more time to keep chattin'...
+---
+# Offset: 28802
+I bet you say that to all the boys.
+---
+# Offset: 28838
+Ain't that a little harsh?
+---
+# Offset: 28865
+I'm not just sayin' that. I mean itｽ and you go and
+doubt me...
+---
+# Offset: 28930
+Sorryｽ I was just kidding.
+---
+# Offset: 28957
+Make it up to me by askin' for me next time!
+---
+# Offset: 29002
+I knew it was an act!
+---
+# Offset: 29024
+Ah ha ha! Can ya blame me? It's my job!
+---
+# Offset: 29064
+And here I was starting to believe.
+---
+# Offset: 29100
+Really? Wowｽ maybe I should look into bein' an actress!
+---
+# Offset: 29156
+Ha haｽ you're a riot. I think I like youｽ Erika.
+---
+# Offset: 29205
+Yay! I'll see ya next timeｽ then!
+---
+# Offset: 29239
+Count on it. I think we've really got somethingｽ too.
+---
+# Offset: 29293
+Yeah?! Yay!
+---
+# Offset: 29305
+...Snrk.
+---
+# Offset: 29314
+What?! You were just BS-in' me?
+---
+# Offset: 29346
+Heh hehｽ turnabout's fair play. And customers lie just as
+bad as the hostesses they come in to see. Better keep your
+guard up.
+---
+# Offset: 29475
+Ha haｽ that's so true. I knew you were an old pro at this!
+---
+# Offset: 29534
+If I make it in here again.
+---
+# Offset: 29562
+Busy with work?
+---
+# Offset: 29578
+Yeahｽ I guess you could say that. Things are...
+complicated. And there's no guarantee this place will still
+be standing.
+---
+# Offset: 29701
+Hm? What was that?
+---
+# Offset: 29720
+Ohｽ just thinking out loudｽ sorry. I'll be back. I promise.
+---
+# Offset: 29780
+Ohｽ good! Wellｽ don't push yourself too hard. Ya got
+nothin' if ya don't got your healthｽ right?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 29918
+Right. And thanks.
+---
+# Offset: 29937
+Oohｽ Mr. Akiyama! You're back!
+---
+# Offset: 29968
+Of course. It's that accent of yours. I think I'm hooked.
+---
+# Offset: 30026
+Seriously? Big on the Kansai girlsｽ are ya?
+---
+# Offset: 30070
+Big on oneｽ anyway.
+---
+# Offset: 30090
+Ha haｽ listen to you! Better watch out I don't let ya talk
+me into all kinds of trouble.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30220
+Heh heh.
+---
+# Offset: 30229
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 30324
+I'm Erika Mizushima. What's your name?
+---
+# Offset: 30363
+Waitｽ is this a joke? We've met a bunch of
+times. It's Akiyama.
+---
+# Offset: 30428
+Ohｽ really? Pretty sure the Akiyama I know
+woulda requested me.
+---
+# Offset: 30493
+Oh. Sorry.
+---
+# Offset: 30504
+Hee hee. I'll forgive yaｽ just this once.
+---
+# Offset: 30546
+Won't happen againｽ I promise.
+---
+# Offset: 30577
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 30672
+Erika Mizushima can't be Akiyama's second. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 30765
+Erika Mizushima can't be Akiyama's second. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 30858
+Erika Mizushima can't be Akiyama's second. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 30951
+Erika Mizushima can't be Akiyama's second. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 31044
+Erika Mizushima can't be Akiyama's second. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 31137
+Erika Mizushima can't be Akiyama's second. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 31230
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31318
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31406
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31494
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31582
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31670
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31758
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31846
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31934
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 32022
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 32110
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 32198
+Majima can't request Erika Mizushima. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 32286
+Erika Mizushima can't be Goda's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 32384
+Erika Mizushima can't be Goda's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 32482
+Erika Mizushima can't be Goda's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 32580
+Erika Mizushima can't be Goda's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 32678
+Erika Mizushima can't be Goda's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 32776
+Erika Mizushima can't be Goda's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 32874
+Ha haｽ listenin' to you and Yuria talkｽ I half forgot this
+was Tokyo.
+---
+# Offset: 32945
+You from Kansaiｽ too? Whereabouts?
+---
+# Offset: 32980
+Osaka. 'Bout six months since I moved up here.
+---
+# Offset: 33027
+Zat so? Ain't been too long for meｽ either. Used to do my
+drinkin' in Sotenbori.
+---
+# Offset: 33109
+Sotenbori's funｽ yeah? If I hadn't moved hereｽ I'd probably
+be workin' there right about now.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33244
+So what do ya doｽ Mr. Goda?
+---
+# Offset: 33272
+Takoyaki.
+---
+# Offset: 33282
+Whoaｽ really?! Osaka styleｽ then?
+---
+# Offset: 33316
+Nh? How ya mean?
+---
+# Offset: 33333
+Ehｽ takoyaki tastes different up hereｽ ya know?
+---
+# Offset: 33381
+True. Kanto's got different tastes for a lot of things. But
+yeahｽ mine taste like they do back home.
+---
+# Offset: 33483
+I ain't skilled enough to go makin' everybody the exact
+kind they likeｽ so it's mine or bust.
+---
+# Offset: 33578
+Wellｽ ya sold me. Talkin' about it's got me to missin' the
+taste of home.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33693
+How're the zombies lookin' out there?
+---
+# Offset: 33731
+I won't lieｽ it ain't good. Quarantine keeps spreadin'.
+---
+# Offset: 33787
+I see... This area was safe just a day or two ago. Maybe I
+oughta have bailed then.
+---
+# Offset: 33872
+Don't worry yerself. I'm fightin' back. Lot a' folks areｽ
+actually. We'll have the city back to normal in no time.
+---
+# Offset: 33988
+Right! Just be careful out thereｽ yeah?
+---
+# Offset: 34028
+Will do. And thanks.
+---
+# Offset: 34049
+If this message is shownｽ report it to the devs.
+---
+# Offset: 34098
+If this message is shownｽ report it to the devs.
+---
+# Offset: 34147
+If this message is shownｽ report it to the devs.
+---
+# Offset: 34196
+Bottoms up!
+---
+# Offset: 34208
+Cheers!
+---
+# Offset: 34216
+That means I'm a pro at having fun.
+---
+# Offset: 34252
+Not at all!
+---
+# Offset: 34264
+Ready to swap email addresses?
+---
+# Offset: 34295
+I knew it was an act!
+---
+# Offset: 34317
+Count on it.
+---
+# Offset: 34330
+If I make it in here again.
+---

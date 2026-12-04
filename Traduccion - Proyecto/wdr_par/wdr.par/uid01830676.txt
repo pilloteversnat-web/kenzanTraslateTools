@@ -1,0 +1,5 @@
+﻿# Offset: 152
+Shooting
+After adjusting the angle of your shot, press
+<Sign:D> to enter shot mode.
+---

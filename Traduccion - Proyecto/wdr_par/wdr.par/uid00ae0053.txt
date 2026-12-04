@@ -1,0 +1,28 @@
+﻿# Offset: 864
+----Change e----.
+----Change e----.
+---
+# Offset: 901
+----Change e----.
+---
+# Offset: 919
+----Change e----.
+---
+# Offset: 937
+----Change e----.
+---
+# Offset: 955
+----Change e----.
+---
+# Offset: 973
+----Change e----.
+---
+# Offset: 991
+----Change e----.
+---
+# Offset: 1009
+----Change e----.
+---
+# Offset: 1027
+----Change e----.
+---

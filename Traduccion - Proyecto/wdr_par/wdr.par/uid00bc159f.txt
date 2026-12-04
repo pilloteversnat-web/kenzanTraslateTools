@@ -1,0 +1,43 @@
+﻿# Offset: 2632
+Oh, M-Mr. Kiryu. You have a guest.
+---
+# Offset: 2668
+Kine?
+---
+# Offset: 2678
+I got the treasures blessed. Do you think you could return
+them to the shrine?
+---
+# Offset: 2758
+No problem. What are you going to do?
+---
+# Offset: 2796
+I have to go and submit my article. It's all ready for
+publication.
+---
+# Offset: 2865
+You finished it already? You work fast.
+---
+# Offset: 2905
+Heh, thanks. I'd better get going. See you later, Mr.
+Kiryu.
+---
+# Offset: 2971
+(I guess I'd better take these treasures back.)
+---
+# Offset: 3019
+W-Wait, Mr. Kiryu! There's a fax for you!
+---
+# Offset: 3061
+For me? A fax?
+---
+# Offset: 3076
+What?
+---
+# Offset: 3082
+S-Something wrong?
+---
+# Offset: 3101
+(It says to come to the Amon Clan's training grounds. What
+are you up to, Amon?)
+---

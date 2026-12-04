@@ -1,0 +1,34 @@
+﻿# Offset: 1750
+Hey, those things that were outside are all gone now.
+---
+# Offset: 1804
+Really? That's such a relief...
+---
+# Offset: 1836
+Thank you so much! Now we can open up again!
+---
+# Offset: 1881
+Our girls will be ready and waiting. Come visit whenever
+you want.
+---
+# Offset: 1953
+Please help! There are monsters outside.
+---
+# Offset: 1994
+Monsters? These things?
+---
+# Offset: 2018
+Can you clear them out for me? I'd really appreciate it.
+---
+# Offset: 2076
+Sure, I can do that. Leave it to me.
+---
+# Offset: 2113
+Okay, I got it. Leave it to me.
+---
+# Offset: 2145
+Yeah, no problem. I got this.
+---
+# Offset: 2175
+No sweat. Gimme a minute.
+---

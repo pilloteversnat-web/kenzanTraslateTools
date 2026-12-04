@@ -1,0 +1,135 @@
+﻿# Offset: 11432
+Wh-What in the world was that thing?! I had no idea this
+was what the quarantine zone was like.
+---
+# Offset: 11529
+You're all right now. Let's just forget about it and go in.
+---
+# Offset: 11590
+All right.
+---
+# Offset: 11602
+All right.
+---
+# Offset: 11613
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 11683
+What?! Really?!
+---
+# Offset: 11699
+Sorry.
+---
+# Offset: 11706
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 11807
+(No money, no date, huh?)
+---
+# Offset: 11838
+What a good pool player you are, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 11910
+Thanks.
+---
+# Offset: 11918
+That was really fun. Let's go out again sometime!<Color:7>⑮<Color:Default> Well,
+I'll be going now.
+---
+# Offset: 12021
+Ha ha ha! It ended in a tie!
+---
+# Offset: 12050
+I guess so.
+---
+# Offset: 12062
+That was fun. Be sure to come to the club again soon.
+---
+# Offset: 12117
+Hee hee. Poor Mr. Akiyama! Looks like I'm the winner
+today.<Color:7>⑮<Color:Default>
+---
+# Offset: 12204
+I guess it was your lucky day.
+---
+# Offset: 12235
+That was fun. Be sure to come to the club again soon.
+---
+# Offset: 12290
+Critical error! Dialog selection flag not set.
+---
+# Offset: 12339
+Wh-What in the world was that thing?! I had no idea this
+was what the quarantine zone was like.
+---
+# Offset: 12436
+You're all right now. Let's just forget about it and go in.
+---
+# Offset: 12497
+All right.
+---
+# Offset: 12509
+All right.
+---
+# Offset: 12520
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 12590
+What?! Really?!
+---
+# Offset: 12606
+Sorry.
+---
+# Offset: 12613
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 12714
+(No money, no date, huh?)
+---
+# Offset: 12745
+What a good pool player you are, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 12817
+Thanks.
+---
+# Offset: 12825
+That was really fun! We should head to the club now for my
+shift, though.<Color:7>⑮<Color:Default>
+---
+# Offset: 12926
+Oh, you're right. Okay.
+---
+# Offset: 12951
+Ha ha ha! It ended in a tie!
+---
+# Offset: 12980
+I guess so.
+---
+# Offset: 12992
+That was really fun. We should head to the club now for my
+shift, though.<Color:7>⑮<Color:Default>
+---
+# Offset: 13093
+Oh, you're right. Okay.
+---
+# Offset: 13118
+Hee hee. Poor Mr. Akiyama! Looks like I'm the winner
+today.<Color:7>⑮<Color:Default>
+---
+# Offset: 13205
+I guess it was your lucky day.
+---
+# Offset: 13236
+That was fun. We should head to the club now for my shift,
+though.
+---
+# Offset: 13304
+Oh, you're right. Okay.
+---
+# Offset: 13329
+Critical error! Dialog selection flag not set.
+---

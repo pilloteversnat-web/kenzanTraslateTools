@@ -1,0 +1,90 @@
+﻿# Offset: 3517
+(There's Tsukimura.)
+---
+# Offset: 3538
+Hajime Tsukimura (27)
+
+Loan amount:
+  \5,000,000
+
+Reason for loan:
+  To repay other debt he built up gambling.
+---
+# Offset: 3655
+Loan condition:
+  To turn \100,000 into \500,000 within two days.
+
+
+Notes:
+  Tsukimura went straight back to gambling and hit a bad losing streak,
+  but put his last \10,000 on a horse and won \500,000.
+---
+# Offset: 3864
+(Collect from Tsukimura?)
+---
+# Offset: 3890
+(No, I'll leave it for now.)
+---
+# Offset: 3919
+(Time to get paid.)
+---
+# Offset: 3939
+Hi, Tsukimura. I've come to collect.
+---
+# Offset: 3976
+Yeah, I know. There's just one problem.
+---
+# Offset: 4016
+Problem?
+---
+# Offset: 4025
+Uh huh. I don't actually have your money with me. Don't
+worry though, I do have it.
+---
+# Offset: 4110
+Well, hurry up and bring it, then.
+---
+# Offset: 4145
+That's the problem. I can't. You know about those things
+behind the wall, don't you?
+---
+# Offset: 4231
+That's where the money is. But I can't go and get it
+by myself.
+---
+# Offset: 4296
+Really. Then what are you going to do?
+---
+# Offset: 4335
+You've got to come in there with me!
+---
+# Offset: 4372
+No way. What makes you think I'm going to do that for you?
+---
+# Offset: 4431
+Hmph. I know you've been in and out of there.
+---
+# Offset: 4477
+You want to get your money back, right? I want to get it
+to you and be done with it too! Come on! Come with me!
+---
+# Offset: 4590
+(I do want to get this over with... I don't like this, but
+I might as well go.)
+---
+# Offset: 4671
+Okay. I'll go with you. You know where to find it, right?
+---
+# Offset: 4729
+Yeah, don't worry. I'm not going to forget where I put
+that kind of cash. It's at Public Park 3.
+---
+# Offset: 4827
+Okay. Let's hurry this up.
+---
+# Offset: 4855
+Leave it for now.
+---
+# Offset: 4873
+Collect.
+---

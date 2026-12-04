@@ -1,0 +1,607 @@
+﻿# Offset: 23713
+Thank you for waiting!
+---
+# Offset: 23737
+Here's Ai!
+---
+# Offset: 23749
+Hello!
+---
+# Offset: 23758
+Thank you for waiting!
+---
+# Offset: 23782
+Here's Ai!
+---
+# Offset: 23794
+Hello!
+---
+# Offset: 23803
+Thank you for waiting!
+---
+# Offset: 23827
+Here's Ai!
+---
+# Offset: 23839
+Hello!
+---
+# Offset: 23847
+Hello there!
+---
+# Offset: 23861
+I'm Ai. Mind if I sit next to you?
+---
+# Offset: 23896
+Hello there!
+---
+# Offset: 23910
+I'm Ai. Mind if I sit next to you?
+---
+# Offset: 23945
+Hello there!
+---
+# Offset: 23959
+I'm Ai. Mind if I sit next to you?
+---
+# Offset: 23994
+Hello there.
+---
+# Offset: 24007
+I'm Ai.
+---
+# Offset: 24017
+Hello there.
+---
+# Offset: 24030
+Ohｽ you're back!
+---
+# Offset: 24049
+Hello there.
+---
+# Offset: 24062
+Ohｽ it's youｽ Mr. Goda! You didn't ask for me this time...?
+---
+# Offset: 24122
+Ahｽ someone's asked for me.
+---
+# Offset: 24150
+Do enjoy yourself!
+---
+# Offset: 24169
+Take care.
+---
+# Offset: 24180
+Ai Sakura can't be Kiryu's first or third. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 24273
+Ai Sakura can't be Kiryu's first or third. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 24366
+Ai Sakura can't be Kiryu's first or third. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 24459
+Ai Sakura can't be Kiryu's first or third. If this message
+is shownｽ report it to the devs.
+---
+# Offset: 24552
+Kiryu can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 24633
+Kiryu can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 24714
+Been doing this longｽ Ai?
+---
+# Offset: 24740
+I first began hostess work years backｽ yes. I've had a
+number of other jobs since thenｽ thoughｽ and I've come back
+only recently.
+---
+# Offset: 24872
+But I think that a lot of the job is like riding a
+bicycle. Even having been awayｽ it all comes back pretty
+quickly.
+---
+# Offset: 24991
+Gotcha. This is one of the top clubs in Kamurocho. Maybe
+the top. It figures the girls would be of a different
+caliber.
+---
+# Offset: 25113
+I only hope I can live up to those high expectations!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25207
+Where were you bornｽ Mr. Kiryu?
+---
+# Offset: 25239
+Yokohama.
+---
+# Offset: 25249
+Oh! Did you ever surf growing up? Down around Shonan?
+---
+# Offset: 25303
+Uhｽ no...
+---
+# Offset: 25313
+Oh. I just wonderedｽ given how tan you are. Do you go to a
+salon?
+---
+# Offset: 25380
+Ohｽ that. I live in Okinawa now. Been there for about four
+years.
+---
+# Offset: 25447
+Okinawa?! I'm envious! I'd love to live there for awhile.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25545
+Better bring sunscreenｽ given how light-skinned you are.
+---
+# Offset: 25602
+Welcome backｽ Mr. Kiryu! Do you have any injuries?
+---
+# Offset: 25653
+I'm fine. Better nowｽ being in here with you guys. It's
+inspiring how upbeat you are.
+---
+# Offset: 25740
+I think the direness of the situation outside has us all
+focused on our work.
+---
+# Offset: 25819
+Those of us who are proud to be hostesses have been
+putting on brave smilesｽ while those who just consider it
+a paycheck are stressing out.
+---
+# Offset: 25961
+You girls here are all real pros. I respect that.
+---
+# Offset: 26011
+That's kind of you to say! Hearing that just makes me want
+to work harder.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26127
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 26222
+Kiryu can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 26303
+Kiryu can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 26384
+Welcomeｽ sir! Pleaseｽ make yourself at home.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26469
+Woofｽ I'm beat. I'd even take office work over this.
+---
+# Offset: 26522
+Trouble outside of the officeｽ then?
+---
+# Offset: 26559
+Mm? Ohｽ just a little zombie issue...
+---
+# Offset: 26597
+Zombies?! Ohｽ did you just get out of a scary movie? Hee
+heeｽ and it tired you out. That's adorable!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26739
+I wish you were right. Ha ha... ha.
+---
+# Offset: 26775
+Do you ever watch animeｽ Mr. Akiyama?
+---
+# Offset: 26813
+Anime? Nope. Whyｽ are you a big fan?
+---
+# Offset: 26850
+Yesｽ actually! There are quite a few series out now that
+are aimed at a female audience. You'd be surprised how
+many hostesses are fans.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27029
+I'm more into the kids' showsｽ though.
+---
+# Offset: 27068
+They were all kids' showsｽ back in the day. Now they've
+even got crazy ones airing in the middle of the night.
+---
+# Offset: 27180
+You should tune in sometime! I'd be happy to recommend
+some favorites.
+---
+# Offset: 27252
+Hehｽ maybe when my schedule clears up a bit.
+---
+# Offset: 27297
+Welcome backｽ master!
+---
+# Offset: 27319
+Hehｽ what's with the getup? Is today a cosplay day or
+something?
+---
+# Offset: 27385
+I work at a maid cafｲ on the sideｽ actually.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27470
+No kidding? So you're the real dealｽ then.
+---
+# Offset: 27513
+You should stop in sometime!
+---
+# Offset: 27542
+Yeahｽ I'd like that.
+---
+# Offset: 27563
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 27658
+Akiyama can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 27741
+Akiyama can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 27824
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 27911
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 27998
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 28085
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 28172
+Akiyama can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28255
+Akiyama can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28338
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28420
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28502
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28584
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28666
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28748
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28830
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28912
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 28994
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 29076
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 29158
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 29240
+Majima can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 29322
+I'm Ai Sakura. Pleased to meet mew!
+---
+# Offset: 29358
+... Mew?
+---
+# Offset: 29367
+Oohｽ that arm is amazing! It's so realistic! And what did
+you use for those scars on your face? Waitｽ who are you
+playing?
+---
+# Offset: 29492
+Playin'? What the hell're ya talkin' about?
+---
+# Offset: 29536
+Cosplaying! Noｽ let me guess! You're Space Yakuza!
+---
+# Offset: 29587
+Ohｽ I forgot to ask your name!
+---
+# Offset: 29618
+Ryuji Goda...
+---
+# Offset: 29632
+We should dress up together sometimeｽ Mr. Goda! We could
+get a whole Space Yakuza cast!
+---
+# Offset: 29721
+You some kinda otaku? Ya look like the girly girl type.
+---
+# Offset: 29777
+Hee hee. Just goes to show you can't judge a bookｽ right?
+Some guys like the disparity.
+---
+# Offset: 29866
+It's differentｽ I'll give ya that.
+---
+# Offset: 29901
+Right? I was blown away at first.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 29975
+A surprising number of cosplayers work hostess jobsｽ
+though. Costuming gets expensiveｽ after all.
+---
+# Offset: 30074
+Is that why you're here?
+---
+# Offset: 30099
+Hmmｽ not especially. The money is niceｽ but I have other
+reasons.
+---
+# Offset: 30166
+Wellｽ I won't pry.
+---
+# Offset: 30185
+I'm outta the game. Goin' on a few years now.
+---
+# Offset: 30231
+You gave up cosplaying? But you've got such a great look
+going!
+---
+# Offset: 30296
+Haw? What're you goin' on about?
+---
+# Offset: 30329
+Ha haｽ no need to be bashful about it. I'm into itｽ too.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30426
+Plus I never get to talk cosplay here at workｽ so I'm all
+excited for the chance.
+---
+# Offset: 30509
+Back up a second. Ya ain't hearin' me here...
+---
+# Offset: 30555
+Ah ha ha! I ain't seen Ai this geared up in forever!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30648
+Space Yakuza? Why's that sound familiar?
+---
+# Offset: 30689
+Yeahｽ what is that?
+---
+# Offset: 30709
+It's an old animeｽ from about your generationｽ Mr. Goda.
+The main character fought crime with an arm that turned
+into a gun!
+---
+# Offset: 30836
+Yeahｽ now ya mention it... And mine does the whole gun
+thingｽ too. Not that I can really show ya here.
+---
+# Offset: 30940
+Whoaｽ it transforms?! You're such a purist!
+---
+# Offset: 30984
+I'm tellin' yaｽ it ain't a costume! The hell kinda costume
+turns a guy's hand into a gun?
+---
+# Offset: 31075
+Hee heeｽ you're such an interesting personｽ Mr. Goda. In
+personality as much as looks.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31203
+Totally! I love how ya don't try to put on airs or play it
+cool.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31309
+I got no use for flattery. A guy who believes it when
+folks tell him he's greatｽ ain't.
+---
+# Offset: 31398
+That's so stoic! Is that a quote from a movie or something?
+---
+# Offset: 31458
+It ain't a...! You're doin' this on purposeｽ ain't ya?
+---
+# Offset: 31513
+Ah ha ha ha! You're too much fun to talk toｽ Mr. Goda. I
+could do this all night!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31636
+Have to come here againｽ then. Gotta be tough for you
+galsｽ bein' cooped up in here.
+---
+# Offset: 31722
+You have it backwards! It's our job to comfort the poor
+people who come in from outside.
+---
+# Offset: 31812
+Anytime you're tiredｽ don't hesitate to drop by. I'll take
+good care of you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31930
+It's a deal. I never met a girl as weird as ya. I like it.
+---
+# Offset: 31989
+Is that so? I'm glad! I'll look forward to seeing you again
+soonｽ then!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32102
+Yeah.
+---
+# Offset: 32108
+I don't got the energy for this. I'm out.
+---
+# Offset: 32150
+What? Don't say that! I'd still like to get to know you
+better!
+---
+# Offset: 32215
+Tell ya one thingｽ I'm obviously not the kinda guy ya
+think I am.
+---
+# Offset: 32282
+Then I'll look forward to discovering just what sort of
+person you are.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32395
+Yeahｽ maybe if I got the time.
+---
+# Offset: 32426
+Ha haｽ I'll be waiting for you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32498
+No shit you're havin' fun. Ya really get off on talkin'
+about anime that much?
+---
+# Offset: 32578
+It's not thatｽ really. I just don't meet many people who
+get meｽ you know?
+---
+# Offset: 32654
+Some hostesses watch anime and read manga. I wish more
+people would accept thatｽ that's all.
+---
+# Offset: 32748
+Everybody's got their thing. Somebody's into somethin' you
+ain'tｽ just leave 'em beｽ says I.
+---
+# Offset: 32842
+I agree completely! I'm glad we're on the same wavelength
+in that respect. I was nervous that you would react
+poorly.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33002
+Yeah? Sure as hell didn't seem nervous to me...
+---
+# Offset: 33050
+Welcome back! I've been thinking about you ever since the
+last time I saw youｽ Mr. Goda. Worrying if you were all
+right.
+---
+# Offset: 33173
+Hahｽ bein' a regular here's gonna get me killed. Stillｽ
+it's nice to have someplace to come home to. Makes riskin'
+yer neck worthwhile.
+---
+# Offset: 33311
+I'm thrilled to hear you say that. I'll try extra hard to
+make this place a home for you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33442
+Hehｽ thanks.
+---
+# Offset: 33455
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 33550
+Masterｽ did I... Did I disappoint you in some regard?
+---
+# Offset: 33604
+Haw? What's thisｽ now?
+---
+# Offset: 33627
+You didn't summon me todayｽ sirｽ so I just...
+---
+# Offset: 33673
+O-Ohｽ right. That. Yeahｽ I figured you were workin' too
+hard. Thought I'd give ya a break.
+---
+# Offset: 33765
+You're very kindｽ sir.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33828
+But it's my pleasure to serve you. Never hesitate to call
+on me again!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33940
+Yeahｽ uh... Okay.
+---
+# Offset: 33958
+Akiyama can't request Ai Sakura. If this message is shownｽ
+report it to the devs.
+---
+# Offset: 34041
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 34128
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 34215
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 34302
+Ai Sakura can't be Akiyama's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 34389
+If this message is shownｽ report it to the devs.
+---
+# Offset: 34438
+If this message is shownｽ report it to the devs.
+---
+# Offset: 34487
+Cheers!
+---
+# Offset: 34495
+Bottoms up!
+---
+# Offset: 34507
+You some kinda otaku?
+---
+# Offset: 34529
+I'm outta the game.
+---
+# Offset: 34549
+Space Yakuza?
+---
+# Offset: 34563
+Have to come here againｽ then.
+---
+# Offset: 34594
+I don't got the energy for this.
+---
+# Offset: 34627
+No shit you're havin' fun.
+---

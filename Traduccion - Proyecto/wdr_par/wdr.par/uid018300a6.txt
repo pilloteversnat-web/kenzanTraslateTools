@@ -1,0 +1,35 @@
+﻿# Offset: 776
+How to Play Random Cricket
+---
+# Offset: 803
+Unlike ordinary Cricket, Random Cricket uses six randomly
+selected numbers and the bull's-eye.
+---
+# Offset: 899
+Players try to hit numbers three times to close them.
+A scoreboard is used to show the number of hits for
+each number.
+---
+# Offset: 1020
+Three hits on a number closes it.
+---
+# Offset: 1054
+The points from subsequent hits on a number you closed
+are added to your score.
+---
+# Offset: 1135
+However, if your opponent closes that number as well, you
+will no longer get points for hitting it.
+---
+# Offset: 1236
+The player with the highest score at the end of
+the designated number of rounds wins.
+---
+# Offset: 1323
+You can also win if you close all the numbers before the
+end of the assigned number of rounds and your score is
+higher than your opponent's.
+---
+# Offset: 1466
+Best of luck!
+---

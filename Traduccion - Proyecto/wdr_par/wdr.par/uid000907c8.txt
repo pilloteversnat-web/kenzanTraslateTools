@@ -1,0 +1,3 @@
+﻿# Offset: 212
+You go up stair and through kitchen. Go south.
+---

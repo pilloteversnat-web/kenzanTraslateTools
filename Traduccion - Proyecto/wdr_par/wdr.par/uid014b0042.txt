@@ -1,0 +1,79 @@
+﻿# Offset: 5685
+(All right, let's get out of here.)
+---
+# Offset: 5729
+Are you sure this is the place, Doc?
+---
+# Offset: 5766
+Yes. Unfortunately, it looks like we were too late.
+---
+# Offset: 5818
+Seems that way. Well, I guess I'd better take care of these.
+---
+# Offset: 5879
+Wait!
+---
+# Offset: 5885
+What the hell?!
+---
+# Offset: 5901
+Don't shoot!
+---
+# Offset: 5914
+It's me, Doc Emoto! Tsujimura! You were just here!
+---
+# Offset: 5965
+Well, I never! You're alive!
+---
+# Offset: 5994
+This is the man I told you about! This is my patient!
+---
+# Offset: 6048
+That's a relief.
+---
+# Offset: 6065
+It's a miracle you're alive.
+---
+# Offset: 6094
+Yeah. When the zombies showed up, I disguised myself as one
+of them.
+---
+# Offset: 6164
+I thought I was a goner for sure!
+---
+# Offset: 6198
+That was your disguise? You're lucky that worked!
+---
+# Offset: 6248
+Huh? What do you mean?
+---
+# Offset: 6271
+Well, you're dressed up like a mummy, not a zombie.
+---
+# Offset: 6323
+What?
+---
+# Offset: 6331
+...
+---
+# Offset: 6335
+...
+---
+# Offset: 6339
+...
+---
+# Offset: 6345
+...
+---
+# Offset: 6351
+!
+---
+# Offset: 6353
+Uh oh!
+---
+# Offset: 6360
+Akiyama!
+---
+# Offset: 6369
+Gah, I see where this is going!
+---

@@ -1,0 +1,74 @@
+﻿# Offset: 4225
+Ack! Don't shoot!
+---
+# Offset: 4243
+There ya are! That cat better be in one piece, or you'll be
+one sorry bastard!
+---
+# Offset: 4323
+The cat's fine.
+---
+# Offset: 4341
+That's a good kitty! You're comin' with me, lil' fella!
+---
+# Offset: 4397
+I got what I came for. I'm goin' back to see Saaya now.
+---
+# Offset: 4454
+W-Wait! I'll give you money! Just get me out of here!
+---
+# Offset: 4508
+Haw?
+---
+# Offset: 4513
+I'm the president of this company. We rent the whole floor.
+I have plenty of cash.
+---
+# Offset: 4597
+Oh, yeah? Rich man, huh? Well, we rent out a floor
+upstairs.
+---
+# Offset: 4659
+What? Wait a minute! You're the patriarch of the Majima
+Family!
+---
+# Offset: 4724
+So ya recognize me, huh?
+---
+# Offset: 4749
+I'm begging you! Get me out of here safely and I'll give
+you as much money as you want!
+---
+# Offset: 4838
+Yer money don't mean shit now, jackass! You can't even take
+care of yourself. The hell makes you think you can get the
+girl?
+---
+# Offset: 4965
+...
+---
+# Offset: 4969
+If it weren't for you and yer chickenshit scheme, I wouldn't
+even be here, riskin' my ass. How ya gonna make that up to
+me?!
+---
+# Offset: 5097
+Aaaaagh!
+---
+# Offset: 5106
+Hmph. Saaya'd be bummed if anythin' happened to ya, so I'll
+let ya off the hook. Consider it yer lucky day, chump.
+---
+# Offset: 5222
+And good thing for you, I just wiped out most of the
+zombies. If ya run real fast, ya might be able to escape.
+You're on yer own there.
+---
+# Offset: 5360
+Saaya better never see yer face again. If ya ever pull
+anythin' like this again, I'll come bust up yer office
+personally.
+---
+# Offset: 5484
+No! No! Anything but that! That's worse than the zombies!
+---

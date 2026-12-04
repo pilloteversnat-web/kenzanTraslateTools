@@ -1,0 +1,40 @@
+﻿# Offset: 1048
+----Change e----.
+---
+# Offset: 1066
+----Change e----.
+----Change e----.
+---
+# Offset: 1103
+----Change e----.
+---
+# Offset: 1121
+----Change e----.
+---
+# Offset: 1139
+----Change e----.
+---
+# Offset: 1157
+----Change e----.
+---
+# Offset: 1175
+----Change e----.
+---
+# Offset: 1193
+----Change e----.
+---
+# Offset: 1211
+----Change e----.
+---
+# Offset: 1229
+----Change e----.
+---
+# Offset: 1247
+----Change e----.
+---
+# Offset: 1265
+----Change e----.
+---
+# Offset: 1283
+----Change e----.
+---

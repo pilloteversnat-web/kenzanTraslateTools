@@ -1,0 +1,73 @@
+﻿# Offset: 5877
+You were incredible, Uncle Kaz!
+---
+# Offset: 5909
+Thanks, Uncle Kaz! You must be an expert at the UFO
+catcher!
+---
+# Offset: 5972
+(Haruka looks happy.)
+---
+# Offset: 5999
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6048
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 6102
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 6172
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 6247
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6296
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 6347
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6396
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 6455
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6504
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 6552
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6601
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 6653
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6702
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 6757
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6806
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 6859
+Oh well, you almost had it! I think you should try one
+more time!
+---
+# Offset: 6927
+I really wanted a stuffed toy...
+---
+# Offset: 6960
+So close! You almost had it.
+---
+# Offset: 6991
+Uncle Kaz! I want you to get me a <Color:8>Big Piyo-Chan<Color:Default>.
+---

@@ -1,0 +1,69 @@
+﻿# Offset: 4000
+Yes, well, you may call us zombies, but we think and have
+feelings, too. I mean, I'm here talking to you, aren't I?
+---
+# Offset: 4117
+But when we try to explain, people always start shooting
+for no reason!
+---
+# Offset: 4190
+I've already lost a number of friends because of people
+like that. It's a new form of racial discrimination, pure
+and simple!
+---
+# Offset: 4318
+You have my deepest sympathies. After all, you didn't
+become zombies by any choice of your own.
+---
+# Offset: 4415
+That's right. And I'd like to say this to the Japanese
+government: we should be protected, not oppressed
+and slaughtered.
+---
+# Offset: 4539
+I hope people the world over will sympathize with our plight.
+---
+# Offset: 4601
+(PR shoot? More like a BS shoot.)
+---
+# Offset: 4635
+What? We are in the middle of a PR shoot! Oh, Mr. Kiryu?!
+---
+# Offset: 4693
+You do not belong here! Now would you please leave?
+---
+# Offset: 4745
+I hate to burst your bubble, but you need to pack it up
+and leave the quarantine zone before you all get killed.
+---
+# Offset: 4859
+I have no interest in anything you say. I am a man of
+conviction and I show that through my actions.
+---
+# Offset: 4961
+Hm? Who's that?
+---
+# Offset: 4977
+We are not ready for you yet. Please wait your turn.
+---
+# Offset: 5030
+Hey, did you hear me?!
+---
+# Offset: 5054
+Excuse me?
+---
+# Offset: 5065
+Yikes! They're the real thing!
+---
+# Offset: 5096
+Run for it!
+---
+# Offset: 5108
+N-No, wait! Come back!
+---
+# Offset: 5132
+Ack! What is the meaning of this?! No! Noooooo!
+---
+# Offset: 5182
+I bet he never had a PR shoot like this before.
+---

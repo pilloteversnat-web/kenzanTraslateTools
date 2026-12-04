@@ -1,0 +1,45 @@
+﻿# Offset: 1020
+How to Play Hidden Cricket
+---
+# Offset: 1047
+Unlike ordinary Cricket, Hidden Cricket uses seven
+randomly selected numbers.
+---
+# Offset: 1126
+The numbers are "hidden" at the start of the game.
+---
+# Offset: 1177
+But the players can find out what they are by hitting them.
+---
+# Offset: 1237
+The first player to hit a hidden number gets an open hit
+bonus.
+---
+# Offset: 1302
+Hitting numbers in the single ring counts as one hit,
+the double ring as two hits, and the triple ring as
+three hits.
+---
+# Offset: 1422
+Three hits on a number closes it.
+---
+# Offset: 1456
+The points from subsequent hits on a number you closed
+are added to your score.
+---
+# Offset: 1537
+However, if your opponent closes that number as well, you
+will no longer get points for hitting it.
+---
+# Offset: 1638
+The player with the highest score at the end of
+the designated number of rounds wins.
+---
+# Offset: 1725
+You can also win if you close all the numbers before the
+end of the assigned number of rounds and your score is
+higher than your opponent's.
+---
+# Offset: 1868
+Best of luck!
+---

@@ -1,0 +1,24 @@
+﻿# Offset: 1385
+You really saved my neck this time, Mr. Kiryu!
+---
+# Offset: 1432
+Don't mention it. You sure you're okay now?
+---
+# Offset: 1476
+I'm fine! But there's no rest for the weary.
+---
+# Offset: 1521
+Kamurocho's Crimson Shield must be a force that the
+people of this town can depend on. And that means
+I'd better get back to work!
+---
+# Offset: 1654
+Right.
+---
+# Offset: 1661
+I'm going to come to your rescue one day, Mr. Kiryu, you'll
+see!
+---
+# Offset: 1727
+Looking forward to it.
+---

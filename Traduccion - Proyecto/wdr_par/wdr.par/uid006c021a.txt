@@ -1,0 +1,175 @@
+﻿# Offset: 12960
+Phew, finally!
+---
+# Offset: 12976
+So what are you gonna buy me?
+---
+# Offset: 13006
+You'll have to wait and see.
+---
+# Offset: 13035
+Yay! Let's head in.
+---
+# Offset: 13055
+Sure.
+---
+# Offset: 13062
+So what are you gonna buy me?
+---
+# Offset: 13092
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13148
+Mm? Wait, seriously?!
+---
+# Offset: 13170
+Sorry.
+---
+# Offset: 13177
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13239
+(I better be sure I've got enough next time.)
+---
+# Offset: 13290
+Wow, you've really got me pegged, Mr. Kiryu. Perfect
+choice!<Color:7>⑮<Color:Default>
+---
+# Offset: 13378
+Heh, it looks good on you.
+---
+# Offset: 13405
+I'll treasure it! Thanks so much! Do you think maybe
+we could do this again sometime?<Color:7>⑮<Color:Default>
+---
+# Offset: 13518
+Sure.
+---
+# Offset: 13524
+Awesome! I should be heading back, but I'll see you at
+the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13622
+Thanks, Mr. Kiryu! It'll remind me of you every time I see
+it.
+---
+# Offset: 13686
+Heh, great.
+---
+# Offset: 13698
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13793
+...
+---
+# Offset: 13797
+Is something wrong?
+---
+# Offset: 13817
+I feel bad that you wasted money on somethin' like this.
+I know it wasn't cheap, either...
+---
+# Offset: 13909
+Sorry you don't like it.
+---
+# Offset: 13934
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 14028
+(I guess I fumbled on the present.)
+---
+# Offset: 14065
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 14127
+Phew, finally!
+---
+# Offset: 14143
+So what are you gonna buy me?
+---
+# Offset: 14173
+You'll have to wait and see.
+---
+# Offset: 14202
+Yay! Let's head in.
+---
+# Offset: 14222
+Sure.
+---
+# Offset: 14229
+So what are you gonna buy me?
+---
+# Offset: 14259
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 14315
+Mm? Wait, seriously?!
+---
+# Offset: 14337
+Sorry.
+---
+# Offset: 14344
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 14406
+(I better be sure I've got enough next time.)
+---
+# Offset: 14457
+Wow, you've really got me pegged, Mr. Kiryu. Perfect
+choice!<Color:7>⑮<Color:Default>
+---
+# Offset: 14545
+Heh, it looks good on you.
+---
+# Offset: 14572
+I'll treasure it! Thanks so much! Do you think maybe
+we could do this again sometime?<Color:7>⑮<Color:Default>
+---
+# Offset: 14685
+Sure.
+---
+# Offset: 14691
+Awesome! Ready to hit the club?
+---
+# Offset: 14723
+Sure, let's go.
+---
+# Offset: 14740
+Thanks, Mr. Kiryu! It'll remind me of you every time I see
+it.
+---
+# Offset: 14804
+Heh, great.
+---
+# Offset: 14816
+Anyway, ready to hit the club?
+---
+# Offset: 14847
+Sure, let's go.
+---
+# Offset: 14864
+...
+---
+# Offset: 14868
+Is something wrong?
+---
+# Offset: 14888
+I feel bad that you wasted money on somethin' like this.
+I know it wasn't cheap, either...
+---
+# Offset: 14980
+Sorry you don't like it.
+---
+# Offset: 15005
+It's fine. Let's just head to the club.
+---
+# Offset: 15045
+(I guess I fumbled on the present.)
+---
+# Offset: 15082
+Serious error! No conversation selection flag has been set!
+---

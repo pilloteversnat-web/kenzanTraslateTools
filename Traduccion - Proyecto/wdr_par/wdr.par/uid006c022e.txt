@@ -1,0 +1,27 @@
+﻿# Offset: 3925
+Thank you for our date today!
+---
+# Offset: 3955
+Shall we head in to the club now and have a few drinks?
+---
+# Offset: 4012
+Thank you for our date today!
+---
+# Offset: 4042
+Shall we head in to the club now and have a few drinks?
+---
+# Offset: 4098
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 4169
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 4241
+...
+---
+# Offset: 4245
+Oh, what a shame. Well, I guess I'll see you next time,
+then.
+---

@@ -1,0 +1,95 @@
+﻿# Offset: 2752
+Welcome. What kind of reading would you like? Ah, you're
+just passing by, aren't you? I can see it in your face.
+---
+# Offset: 2866
+I don't do fortunes for people like that. I'm doing you a
+favorｷ I don't work cheap.
+---
+# Offset: 2952
+You could try talking with those sourpusses there. They
+might just help you out.
+---
+# Offset: 3035
+So, did you talk to those sourpusses? If you're out of
+conversation topics, try going online. You could find new
+things to talk about there.
+---
+# Offset: 3178
+It might take some work, but there's a whole world of fun
+waiting for you online. I think you'll find it worth the
+effort.
+---
+# Offset: 3303
+Oh yeah. If they have some crazy idea for you to try, it
+might just pay for you to go along with it.
+---
+# Offset: 3405
+You might get something in return, like maybe a trophy
+proving how well you've done.
+---
+# Offset: 3491
+Are you trying to complete a category, like eating every
+food item? This one on my left might have something for
+you if you pull it off.
+---
+# Offset: 3630
+Anyway, you'll get an email when you complete a category.
+That's something to look forward to.
+---
+# Offset: 3726
+This time last year, I had a place on Tenkaichi Street.
+---
+# Offset: 3782
+Word got out that my predictions came true, and I was
+making a killing.
+---
+# Offset: 3855
+I even had this cute detective coming to me for advice, so
+I was feeling pretty good about things and doing pretty
+well for myself.
+---
+# Offset: 3989
+But one day, I just got the urge to move, so not long ago
+I moved to this place. Now Tenkaichi Street is under
+quarantine!
+---
+# Offset: 4114
+I guess it pays to listen to your gut, huh? Well, I guess
+that's my job, anyway.
+---
+# Offset: 4196
+I get the feeling you have pretty good instincts too. If you
+ever get stuck on what to do, just stop and think it over
+for a while.
+---
+# Offset: 4330
+In other words, take a look at the Pause menu. In case you
+didn't already know, you just have to press <Sign:21>,
+or so I hear.
+---
+# Offset: 4460
+So you're wondering who those sourpusses are? They're my
+servants, actually.
+---
+# Offset: 4538
+They may look a little odd, but they're great at all kinds
+of stuff, from planning last-minute get-togethers to
+general fighting skills.
+---
+# Offset: 4677
+I might loan one out to you as a bodyguard for a while if
+I get the inclination.
+---
+# Offset: 4759
+Yeah... If you can pull off something big, I'll consider
+it.
+---
+# Offset: 4821
+I can't tell you when, so you might as well just keep on
+doing what you're doing and not worry about it.
+---
+# Offset: 4927
+I'll have them show up somewhere obvious when the time
+comes.
+---

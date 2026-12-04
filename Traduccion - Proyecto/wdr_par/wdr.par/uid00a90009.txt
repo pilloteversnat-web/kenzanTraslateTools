@@ -1,0 +1,70 @@
+﻿# Offset: 3188
+I love doing karaoke with you, Uncle Kaz! Hmm... What
+should I sing today?
+---
+# Offset: 3264
+Maybe I'll sing "Maiden-Colored Life." Oh, but there's so
+many others I want to sing, too.
+---
+# Offset: 3356
+I think I did pretty good with that one.
+---
+# Offset: 3397
+Hey, Uncle Kaz, you should sing, too! I really wanna
+hear you try!
+---
+# Offset: 3465
+Hurray! This is gonna be great!
+---
+# Offset: 3497
+Oh, okay...
+---
+# Offset: 3509
+Uncle Kaz, you made it really hard to sing.
+---
+# Offset: 3553
+Sorry... I just wanted to help.
+---
+# Offset: 3585
+I nailed that one thanks to you, Uncle Kaz!
+---
+# Offset: 3629
+Hey, Uncle Kaz, you should sing, too! I really wanna
+hear you try!
+---
+# Offset: 3697
+Hurray! This is gonna be great!
+---
+# Offset: 3729
+Oh, okay...
+---
+# Offset: 3741
+You're really good, Uncle Kaz. You looked so cool.
+---
+# Offset: 3792
+Heh, thanks.
+---
+# Offset: 3805
+Uncle Kaz?
+---
+# Offset: 3816
+Um, yeah. My throat feels funny.
+---
+# Offset: 3849
+That was so cool, Uncle Kaz! You sounded like a pro.
+---
+# Offset: 3902
+Heh, I'm not THAT good.
+---
+# Offset: 3926
+Sure.
+---
+# Offset: 3932
+No thanks.
+---
+# Offset: 3943
+Sure.
+---
+# Offset: 3949
+No thanks.
+---

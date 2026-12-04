@@ -1,0 +1,154 @@
+﻿# Offset: 9924
+Hello there. What'll it be?
+---
+# Offset: 9952
+Uncle Kaz! I want a <Color:8>Chocolate Parfait<Color:Default>!
+---
+# Offset: 10015
+(Haruka wants a <Color:8>Chocolate Parfait<Color:Default>...)
+---
+# Offset: 10078
+I really wanted a <Color:8>Chocolate Parfait<Color:Default>...
+---
+# Offset: 10141
+Thank you.
+---
+# Offset: 10153
+Thanks, Uncle Kaz! Time to eat!
+---
+# Offset: 10197
+That was so sweet and tasty!<Color:7>⑮<Color:Default> I couldn't eat another
+bite!
+---
+# Offset: 10282
+(Haruka looks happy.)
+---
+# Offset: 10309
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10358
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 10412
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 10482
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 10557
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10606
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 10657
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10706
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 10765
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10814
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 10862
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10911
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 10963
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 11012
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 11067
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 11116
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 11167
+Hello there. What'll it be?
+---
+# Offset: 11198
+Thank you.
+---
+# Offset: 11209
+(I'm pretty full right now.)
+---
+# Offset: 11239
+Sorry, I have to be somewhere.
+---
+# Offset: 11270
+Sorry, I have to be somewhere.
+---
+# Offset: 11301
+My bad. I got places to be.
+---
+# Offset: 11329
+Sorry, I gotta get going.
+---
+# Offset: 11355
+All right. We hope you stop by again sometime.
+---
+# Offset: 11402
+Thank you. Oh, this month we're having a green tea fair.
+---
+# Offset: 11459
+We're teaming up with a tea grower from Shizuoka to provide
+authentic green tea desserts, such as green tea parfaits,
+for a limited time.
+---
+# Offset: 11599
+You should try some out.
+---
+# Offset: 11624
+(Green tea desserts, huh? They might want to hear about
+that at the hostess club.)
+---
+# Offset: 11708
+Hello there. As you can see, there's not much business
+today. Would you like to order?
+---
+# Offset: 11799
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 11846
+(I'm pretty full right now.)
+---
+# Offset: 11876
+Sorry, I have to be somewhere.
+---
+# Offset: 11907
+Sorry, I have to be somewhere.
+---
+# Offset: 11938
+My bad. I got places to be.
+---
+# Offset: 11966
+Sorry, I gotta get going.
+---
+# Offset: 11992
+All right. We hope you stop by again sometime.
+---
+# Offset: 12039
+Thank you. Oh, this month we're having a green tea fair.
+---
+# Offset: 12096
+We're teaming up with a tea grower from Shizuoka to provide
+authentic green tea desserts, such as green tea parfaits,
+for a limited time.
+---
+# Offset: 12236
+You should try some out.
+---
+# Offset: 12261
+(Green tea desserts, huh? They might want to hear about
+that at the hostess club.)
+---

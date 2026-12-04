@@ -1,0 +1,153 @@
+﻿# Offset: 12032
+Phew, finally!
+---
+# Offset: 12048
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 12137
+Heh, let's do it.
+---
+# Offset: 12156
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 12245
+Let's do this!
+---
+# Offset: 12260
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12316
+Mm? Wait, seriously?!
+---
+# Offset: 12338
+Sorry.
+---
+# Offset: 12345
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12407
+(I better be sure I've got enough next time.)
+---
+# Offset: 12458
+You're pretty dang good at darts, huh?<Color:7>⑮<Color:Default>
+---
+# Offset: 12523
+I do all right.
+---
+# Offset: 12539
+You sure beat me, anyway. That was super fun, though!<Color:7>⑮<Color:Default>
+Think we could do this again sometime?
+---
+# Offset: 12659
+Of course.
+---
+# Offset: 12670
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12765
+Looks like we're an even match!
+---
+# Offset: 12797
+Looks like it.
+---
+# Offset: 12812
+Even without a clear winner, this was super fun! I should
+be heading back, but I'll see you at the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12950
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 12993
+Heh, I surrender.
+---
+# Offset: 13011
+Awesome! I should be heading back, but I'll see you at
+the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13109
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13171
+Phew, finally!
+---
+# Offset: 13187
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 13276
+Heh, let's do it.
+---
+# Offset: 13295
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 13384
+Let's do this!
+---
+# Offset: 13399
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13455
+Mm? Wait, seriously?!
+---
+# Offset: 13477
+Sorry.
+---
+# Offset: 13484
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13546
+(I better be sure I've got enough next time.)
+---
+# Offset: 13597
+You're pretty dang good at darts, huh?<Color:7>⑮<Color:Default>
+---
+# Offset: 13662
+I do all right.
+---
+# Offset: 13678
+You sure beat me, anyway. That was super fun, though!<Color:7>⑮<Color:Default>
+Think we could do this again sometime?
+---
+# Offset: 13798
+Of course.
+---
+# Offset: 13809
+Awesome! Ready to hit the club?
+---
+# Offset: 13841
+Sure, let's go.
+---
+# Offset: 13858
+Looks like we're an even match!
+---
+# Offset: 13890
+Looks like it.
+---
+# Offset: 13905
+Even without a clear winner, this was super fun! Ready to
+hit the club?
+---
+# Offset: 13978
+Sure, let's go.
+---
+# Offset: 13995
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 14038
+Heh, I surrender.
+---
+# Offset: 14056
+That was super fun! Ready to hit the club?
+---
+# Offset: 14099
+Sure, let's go.
+---
+# Offset: 14116
+Serious error! No conversation selection flag has been set!
+---

@@ -1,0 +1,59 @@
+﻿# Offset: 2504
+I heard. About Nikaido taking Haruka.
+---
+# Offset: 2542
+From the Florist?
+---
+# Offset: 2560
+Yes. I wish there were something I could do.
+---
+# Offset: 2605
+Thanks.
+---
+# Offset: 2613
+I have a message from the Florist.
+---
+# Offset: 2648
+Hm?
+---
+# Offset: 2652
+Kiryu, have you ever heard of a master gunsmith, here
+in Kamurocho?
+---
+# Offset: 2721
+No.
+---
+# Offset: 2725
+I can't guarantee he's still alive.
+---
+# Offset: 2761
+But if you can find him, he'll be able to get you powerful
+weapons.
+---
+# Offset: 2830
+I like the sound of that. Where do I look?
+---
+# Offset: 2873
+The Kurogane Building on Senryo Avenue.
+---
+# Offset: 2913
+He runs a shop selling prosthetic limbs as a front.
+---
+# Offset: 2965
+I'll go with you.
+---
+# Offset: 2983
+No. I want you to keep Purgatory safe.
+---
+# Offset: 3022
+But...
+---
+# Offset: 3029
+Why don't I go?
+---
+# Offset: 3045
+You leave Kiryu to me. I'll get him there in one piece.
+---
+# Offset: 3101
+Heh.
+---

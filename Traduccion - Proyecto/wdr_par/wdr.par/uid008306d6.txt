@@ -1,0 +1,51 @@
+﻿# Offset: 3252
+What a great game.
+---
+# Offset: 3271
+By the way, we're holding a little contest for couples who
+play each other. We're calling it Prize Roulette.
+---
+# Offset: 3381
+Prize names are written on the dartboard, so take your
+best shot. You get whatever your dart hits.
+---
+# Offset: 3481
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 3578
+Ha ha ha, sounds like fun. Let's play.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3657
+Oh, sounds fun. Let's give it a go.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3733
+Ah ha ha, sounds fun. Let's give it a try.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3816
+Ah ha ha, that sounds like fun. Come on, let's play.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3909
+Hmm... That could be fun. Let's do it.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3988
+Sounds like it might be fun. Let's give a try.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4075
+Huh... Could be fun. Let's try it.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4150
+Okay, let's give it a try.
+---
+# Offset: 4177
+Okay, let's do it, then.
+---
+# Offset: 4202
+Okay, you're on.
+---
+# Offset: 4219
+Okay, let's do this.
+---
+# Offset: 4240
+All right, then!
+---

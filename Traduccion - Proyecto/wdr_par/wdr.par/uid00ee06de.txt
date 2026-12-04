@@ -1,0 +1,27 @@
+﻿# Offset: 1084
+Hey, boss. What on earth is going on around here?!
+---
+# Offset: 1135
+Just who I was looking for. Can I get you to close up shop
+for a while?
+---
+# Offset: 1208
+I get the feeling Kamurocho is in danger. Something bad is
+going down, for sure.
+---
+# Offset: 1290
+You think so? But things are normally so safe here.
+---
+# Offset: 1342
+You'd be surprised. Anyway, have I been wrong before?
+---
+# Offset: 1396
+Point taken. I'll shut the doors for now. I'd better get in
+touch with the girls as well.
+---
+# Offset: 1487
+Good, thanks. I'll call you.
+---
+# Offset: 1516
+Okay. Take care of yourself, boss.
+---

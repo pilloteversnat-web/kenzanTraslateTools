@@ -1,0 +1,49 @@
+﻿# Offset: 3485
+(What should I do?)
+---
+# Offset: 3506
+(What should I do?)
+---
+# Offset: 3529
+(Time to head back to the Florist.)
+---
+# Offset: 3565
+(This must be that manhole the Florist was talking
+about.)
+---
+# Offset: 3629
+(What should I do?)
+---
+# Offset: 3650
+(What should I do?)
+---
+# Offset: 3673
+Stay here.
+---
+# Offset: 3684
+Go in.
+---
+# Offset: 3691
+Go to Amon.
+---
+# Offset: 3703
+Stay here.
+---
+# Offset: 3714
+Go in.
+---
+# Offset: 3721
+Stay here.
+---
+# Offset: 3732
+Go in.
+---
+# Offset: 3739
+Try a harder challenge.
+---
+# Offset: 3763
+Stay here.
+---
+# Offset: 3774
+Go in.
+---

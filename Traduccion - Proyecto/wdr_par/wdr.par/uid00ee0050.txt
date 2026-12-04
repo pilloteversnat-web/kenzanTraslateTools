@@ -1,0 +1,33 @@
+﻿# Offset: 2116
+Thank you so much. Now I can open up shop again.
+---
+# Offset: 2165
+We're still under quarantine, but we'll keep our doors open.
+Come on in whenever you like.
+---
+# Offset: 2258
+Hello there, Mr. Kiryu. Would you like to order?
+---
+# Offset: 2310
+It seems you've had too much to drink, Mr. Kiryu. You
+should probably call it quits.
+---
+# Offset: 2396
+Would you care for another, Mr. Kiryu?
+---
+# Offset: 2435
+All right. Be seeing you, then.
+---
+# Offset: 2468
+Hello there. Would you like to order?
+---
+# Offset: 2509
+It seems you've had too much to drink, sir. You should
+probably call it quits.
+---
+# Offset: 2589
+Would you care for another, sir?
+---
+# Offset: 2622
+All right. Be seeing you, then.
+---

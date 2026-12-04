@@ -1,0 +1,75 @@
+﻿# Offset: 13540
+Nice going! Here, take this.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13609
+You got a ｼ<Color:8>Staminan X<Color:Default>.ｼ
+---
+# Offset: 13659
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13747
+Oh, that's right! I have a present for you today, Mr. Goda.
+Here, this is for you.
+---
+# Offset: 13840
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 13898
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 13957
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14008
+Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14081
+Nice going! It was a draw, huh?
+---
+# Offset: 14114
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14202
+Oh, that's right! I have a present for you today, Mr. Goda.
+Here, this is for you.
+---
+# Offset: 14295
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 14353
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14412
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14463
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14550
+Nice going! I'm pretty good, aren't I?
+---
+# Offset: 14590
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14678
+Oh, that's right! I have a present for you today, Mr. Goda.
+Here, this is for you.
+---
+# Offset: 14771
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 14829
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14888
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14939
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15027
+I'll try my very best.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15091
+Sorry to keep you waiting.<Color:255,200,200,255>⑮<Color:Default>
+---

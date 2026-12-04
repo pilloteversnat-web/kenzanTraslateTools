@@ -1,0 +1,48 @@
+﻿# Offset: 2869
+(I ain't sharin' the spotlight. I'll come back alone.)
+---
+# Offset: 2924
+(Am I ready for my close-up?)
+---
+# Offset: 2954
+(Eh, it can wait.)
+---
+# Offset: 2973
+(Hell yeah! Let's do this.)
+---
+# Offset: 3005
+There! We'll go with that one.
+---
+# Offset: 3037
+Looks good.
+---
+# Offset: 3049
+Hmm, we need a few more zombies to fill out the frame.
+---
+# Offset: 3104
+You're too right. Mr. Majima, will you do the honors?
+---
+# Offset: 3158
+Leave it to me, boys. I'll round us up a freakin' parade!
+---
+# Offset: 3216
+Let's shoot for ten.
+---
+# Offset: 3237
+Well, don't shoot them, actually. Shoot the car.
+---
+# Offset: 3286
+Just wait until enough of them have gathered to do it!
+---
+# Offset: 3341
+Camera's on standby. When the tenth zombie shows up, let 'er rip.
+---
+# Offset: 3407
+You worry 'bout your shot. I got mine.
+---
+# Offset: 3448
+Hell yeah!
+---
+# Offset: 3459
+Eh, it can wait.
+---

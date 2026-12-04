@@ -1,0 +1,88 @@
+﻿# Offset: 3484
+Hey, do you fish? You look like the type of guy who could
+wield a rod pretty well.
+---
+# Offset: 3569
+No, actually...
+---
+# Offset: 3585
+No, actually...
+---
+# Offset: 3601
+Nah, I don't...
+---
+# Offset: 3617
+Nah, I don't...
+---
+# Offset: 3633
+Yeah? Just a newbie, huh? Hoping to be a fisherman one day?
+Here, then, take this.
+---
+# Offset: 3717
+You got ｼ<Color:8>Fishing Champ<Color:Default>.ｼ
+---
+# Offset: 3767
+Oh, and if you need some bait, I'm selling. I always bring
+too much for just me.
+---
+# Offset: 3849
+I like to fish, but I'm no expert. I never catch much, so
+if you don't need your catch, I'd be happy to pay good
+money for it.
+---
+# Offset: 3978
+That's my fishing pole there. You're welcome to use it.
+I need a break.
+---
+# Offset: 4051
+You're pretty big on fishing, huh? Hey, have you heard the
+rumors?
+---
+# Offset: 4119
+Rumors?
+---
+# Offset: 4127
+Yeah. People say a monster's been lurking around these
+parts.
+---
+# Offset: 4190
+A monster? What kind of monster?
+---
+# Offset: 4223
+One with a gaunt, gray body and eyes like red-hot coals.
+---
+# Offset: 4280
+!
+---
+# Offset: 4282
+Well, it's just a rumor. I doubt there's any truth to it.
+---
+# Offset: 4340
+I gotta say, it's good to have a fishing buddy. If there's
+anything I can do for you, just say the word. Anything at
+all.
+---
+# Offset: 4464
+Sure thing. Which do you want?
+---
+# Offset: 4496
+Thanks. I'm here if you need more.
+---
+# Offset: 4531
+Sure thing. What do you want to sell?
+---
+# Offset: 4570
+Thanks. Keep 'em coming.
+---
+# Offset: 4595
+Oh well. Speak up if you're ever in need.
+---
+# Offset: 4637
+Buy some bait.
+---
+# Offset: 4652
+Sell some fish.
+---
+# Offset: 4668
+Never mind.
+---

@@ -1,0 +1,20 @@
+﻿# Offset: 1204
+Thank you! That was a big help! You're so strong...
+---
+# Offset: 1256
+I'll keep the place open from now on, so don't be a
+stranger!
+---
+# Offset: 1320
+Hello, sir. Would you like to order?
+---
+# Offset: 1360
+Oh, it looks like you've had one too many. You'd better
+quit while you're ahead, honey.
+---
+# Offset: 1449
+How about another drink?
+---
+# Offset: 1474
+Okay, then. Be seeing you.
+---

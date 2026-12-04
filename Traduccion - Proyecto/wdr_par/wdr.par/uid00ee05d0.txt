@@ -1,0 +1,16 @@
+﻿# Offset: 949
+Hi there, hon! Make yourself at home!<Color:7>⑮<Color:Default>
+---
+# Offset: 1013
+It's been over a year now, hasn't it? I'm working here now.
+Come see me when you can!<Color:7>⑮<Color:Default>
+---
+# Offset: 1126
+Hi, hon.<Color:7>⑮<Color:Default> Make yourself at home!
+---
+# Offset: 1184
+Well, hello there. Make yourself at home!<Color:7>⑮<Color:Default>
+---
+# Offset: 1252
+I'm Michiru. I'm new here. Come see me when you can!<Color:7>⑮<Color:Default>
+---

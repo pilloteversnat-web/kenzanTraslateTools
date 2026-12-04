@@ -1,0 +1,229 @@
+﻿# Offset: 11573
+I need someone...
+---
+# Offset: 11591
+Hey, what're you up to?
+---
+# Offset: 11615
+Ah! Who are you?
+---
+# Offset: 11632
+Just passin' through. You got this look on yer face you
+wouldn't believe.
+---
+# Offset: 11707
+Just seein' if yer okay. Looks like you are, so I'll be on
+my way.
+---
+# Offset: 11775
+Wait! Hold on a second!
+---
+# Offset: 11799
+Huh?
+---
+# Offset: 11804
+What's your name?
+---
+# Offset: 11822
+It's Goda. Ryuji Goda.
+---
+# Offset: 11845
+I'm Kine. I'm a freelance writer. Will you hear me out,
+Mr. Goda?
+---
+# Offset: 11912
+Say yer piece.
+---
+# Offset: 11931
+I'm following up a lead. It could be as big as what's
+going down in Kamurocho right now.
+---
+# Offset: 12021
+...
+---
+# Offset: 12025
+It seems the Imperial Army was working on plans for
+defense of the homeland in World War 2.
+---
+# Offset: 12118
+They wanted to set up a military complex in the tunnels
+under Kamurocho. I tracked down a bunch of documents that
+mention it.
+---
+# Offset: 12246
+But I hit a dead end. I guess they were trying to keep it
+under wraps.
+---
+# Offset: 12318
+'Course they were. Anything military's gotta be a state
+secret.
+---
+# Offset: 12383
+Right. I found out something else, though.
+---
+# Offset: 12426
+What?
+---
+# Offset: 12432
+A new entrance to the underground tunnels. I think it'll
+lead us closer to the truth.
+---
+# Offset: 12519
+Mr. Goda, I know it's asking a lot, but could you check
+out this manhole and see if you can find anything?
+---
+# Offset: 12627
+You're pushin' it, Kine.
+---
+# Offset: 12652
+Please! I'll give you a huge reward!
+---
+# Offset: 12689
+I don't need no reward. Doubt you even got two yen to rub
+together anyway.
+---
+# Offset: 12765
+You're right... I'm running on empty here. But I can't
+turn back now!
+---
+# Offset: 12836
+I have to know the truth!
+---
+# Offset: 12862
+All right, you win.
+---
+# Offset: 12882
+Huh?!
+---
+# Offset: 12888
+I'll do it. I just gotta check out the manhole, right?
+---
+# Offset: 12943
+I owe you big time! The manhole is in <Color:255,200,200,255>Hotel District<Color:Default>.
+Good luck, Mr. Goda!
+---
+# Offset: 13057
+Sure, I got this.
+---
+# Offset: 13075
+Oh yeah! I did manage to scrape together enough to buy
+these. Take them.
+---
+# Offset: 13150
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 13207
+You got an ｼ<Color:8>Ordinary LED Light<Color:Default>.ｼ
+---
+# Offset: 13266
+Thanks.
+---
+# Offset: 13277
+The manhole is apparently somewhere in <Color:255,200,200,255>Hotel District<Color:Default>.
+Check it out!
+---
+# Offset: 13389
+I'm back. I found this down below.
+---
+# Offset: 13424
+A diary?! What's written inside?
+---
+# Offset: 13461
+Amazing! It's notes written by the people in charge of
+seizing the place.
+---
+# Offset: 13536
+This is a real find... I wonder what happened after they
+encountered resistance down there?
+---
+# Offset: 13629
+Doesn't say in the diary. Least not in the part I found.
+---
+# Offset: 13686
+But it could say something in the other half... Mr. Goda!
+---
+# Offset: 13744
+Let me guess, you want me to find it for ya?
+---
+# Offset: 13789
+Exactly! It's sure to tell us what happened after the
+requisition attempt.
+---
+# Offset: 13865
+Well, I came this far. Guess I better see it through.
+---
+# Offset: 13919
+Thank you! I'll take this diary and try and track down
+Nojima and the others.
+---
+# Offset: 13998
+You take care of the manhole, Mr. Goda.
+---
+# Offset: 14045
+You're back, Mr. Goda! How did it go? You look like you've
+seen a ghost.
+---
+# Offset: 14119
+It's nothin'. I got the rest of the diary. Take a look.
+---
+# Offset: 14179
+Did you read this, Mr. Goda?
+---
+# Offset: 14208
+It sounds made up, but I reckon it really happened.
+---
+# Offset: 14260
+Yeah. I think we're finally getting more of the picture
+now.
+---
+# Offset: 14322
+Any luck with that Nojima guy?
+---
+# Offset: 14353
+I tried, but everyone involved seems to have vanished off
+the face of the earth.
+---
+# Offset: 14435
+So what now?
+---
+# Offset: 14448
+Looks like we're stuck.
+---
+# Offset: 14472
+But there's just one more possibility. Can you give me the
+diary and mirror?
+---
+# Offset: 14550
+What you plan to do with 'em?
+---
+# Offset: 14580
+I hear there's a legendary information dealer in
+Kamurocho. He might be able to help.
+---
+# Offset: 14668
+Hey, hold on!
+---
+# Offset: 14682
+What is it?
+---
+# Offset: 14694
+It's just... I heard voices. It's the curse.
+---
+# Offset: 14739
+I think you better get rid of those things the first
+chance you get.
+---
+# Offset: 14809
+Hah hah. I work for an occult magazine, Mr. Goda. A curse
+or two isn't going to faze me!
+---
+# Offset: 14899
+...
+---
+# Offset: 14903
+I can't worry about things like that. I need these to get
+to the truth!
+---
+# Offset: 14976
+It's your funeral. Hope you're right, for what it's worth.
+---

@@ -1,0 +1,34 @@
+﻿# Offset: 1464
+Got a date with Haruka, huh? Bet I could show her some
+places you don't know.
+---
+# Offset: 1543
+What's up, Kazzy? Want me to switch with ya?
+---
+# Offset: 1588
+Alrighty, leave it to me. You go take a load off.
+---
+# Offset: 1639
+Ah well. Talk to ya later, then.
+---
+# Offset: 1672
+What's up? Want me to switch with ya?
+---
+# Offset: 1710
+Alrighty, leave it to me. You go take a load off.
+---
+# Offset: 1761
+Ah well. Talk to ya later, then.
+---
+# Offset: 1794
+Switch.
+---
+# Offset: 1802
+Don't switch.
+---
+# Offset: 1816
+Switch.
+---
+# Offset: 1824
+Don't switch.
+---

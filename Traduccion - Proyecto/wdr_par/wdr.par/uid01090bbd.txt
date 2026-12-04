@@ -1,0 +1,55 @@
+﻿# Offset: 2704
+Rgh, goddammit!
+---
+# Offset: 2720
+This was my fault. Rest in peace, pal.
+---
+# Offset: 2761
+Takes care of that.
+---
+# Offset: 2785
+You okay, buddy?
+---
+# Offset: 2802
+Whew, I thought I'm going to die. You save me!
+---
+# Offset: 2849
+Just glad I found ya.
+---
+# Offset: 2871
+You not from here, yes? Why you here?
+---
+# Offset: 2909
+I'm tryin' to get back out to the city, an' through here's
+the only way. You know the way out?
+---
+# Offset: 3005
+I'm sorry. So many roads block...
+---
+# Offset: 3039
+Maybe you can go up these stair. Go south, to kitchen. That
+maybe still open.
+---
+# Offset: 3118
+Worth a shot. Thanks, pal.
+---
+# Offset: 3145
+Glad I can help. I staying here. You go, hurry.
+---
+# Offset: 3193
+Stayin' here? Sure ya won't come with me?
+---
+# Offset: 3235
+Why go? I have no place to go but here. We keep
+Little Asia safe. You go on.
+---
+# Offset: 3313
+Awright, but don't do anything crazy. If I get outta this alive,
+I'll come back here for dinner. Buy ya a drink.
+---
+# Offset: 3427
+I look forward to it. You stay safe.
+---
+# Offset: 3464
+Will do.
+---

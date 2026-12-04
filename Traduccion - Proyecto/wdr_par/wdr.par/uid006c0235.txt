@@ -1,0 +1,155 @@
+﻿# Offset: 13117
+I wonder what I should sing today?<Color:7>⑮<Color:Default> I can't wait to hear
+you sing, too!
+---
+# Offset: 13215
+Shall we go in?
+---
+# Offset: 13231
+Sure.
+---
+# Offset: 13238
+I wonder what I should sing today?<Color:7>⑮<Color:Default> I can't wait to hear
+you sing, too!
+---
+# Offset: 13336
+Shall we go in?
+---
+# Offset: 13352
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 13422
+What?! Really?!
+---
+# Offset: 13438
+Sorry.
+---
+# Offset: 13445
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 13546
+(No money, no date, huh?)
+---
+# Offset: 13580
+Whew! I feel so good! I really sang to my heart's
+content!<Color:7>⑮<Color:Default>
+---
+# Offset: 13666
+And beautifully, too.
+---
+# Offset: 13688
+You're really good at keeping the mood up.<Color:7>⑮<Color:Default> You really
+surprised me, how into it you were!
+---
+# Offset: 13805
+I had a really good time today. Let's go out again
+sometime!<Color:7>⑮<Color:Default> Well, I'll be going now.
+---
+# Offset: 13919
+Whew! That was fun. I really sang a lot.<Color:7>⑮<Color:Default>
+---
+# Offset: 13986
+I'm glad you had a good time.
+---
+# Offset: 14016
+You're pretty good at keeping the mood up.<Color:7>⑮<Color:Default>
+---
+# Offset: 14085
+I had a good time today. Well, I'll be going now.
+---
+# Offset: 14136
+I just couldn't sing well this time. And you didn't really
+seem like you were into it.
+---
+# Offset: 14224
+So it's my fault?
+---
+# Offset: 14242
+Thank you for today. Well, I'll be going now.
+---
+# Offset: 14289
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14342
+I wonder what I should sing today?<Color:7>⑮<Color:Default> I can't wait to hear
+you sing, too!
+---
+# Offset: 14440
+Shall we go in?
+---
+# Offset: 14456
+Sure.
+---
+# Offset: 14463
+I wonder what I should sing today?<Color:7>⑮<Color:Default> I can't wait to hear
+you sing, too!
+---
+# Offset: 14561
+Shall we go in?
+---
+# Offset: 14577
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 14647
+What?! Really?!
+---
+# Offset: 14663
+Sorry.
+---
+# Offset: 14670
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 14771
+(No money, no date, huh?)
+---
+# Offset: 14805
+Whew! I feel so good! I really sang to my heart's
+content!<Color:7>⑮<Color:Default>
+---
+# Offset: 14891
+And beautifully, too.
+---
+# Offset: 14913
+You're really good at keeping the mood up.<Color:7>⑮⑮<Color:Default>I had a
+really good time. We should head to the club now for my
+shift, though.
+---
+# Offset: 15064
+Oh, you're right. Okay.
+---
+# Offset: 15089
+Whew! That was fun. I really sang a lot.<Color:7>⑮<Color:Default>
+---
+# Offset: 15156
+I'm glad you had a good time.
+---
+# Offset: 15186
+You're pretty good at keeping the mood up.<Color:7>⑮<Color:Default>
+---
+# Offset: 15255
+I had a good time today. We should head to the club now
+for my shift, though.
+---
+# Offset: 15334
+Oh, you're right. Okay.
+---
+# Offset: 15359
+I just couldn't sing well this time. And you didn't really
+seem like you were into it.
+---
+# Offset: 15447
+So it's my fault?
+---
+# Offset: 15465
+We should head to the club now for my shift.
+---
+# Offset: 15510
+Oh, you're right. Okay.
+---
+# Offset: 15535
+Critical error! Dialog selection flag not set.
+---

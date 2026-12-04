@@ -1,0 +1,106 @@
+﻿# Offset: 4866
+Hey, Goda. If ya find Nikaido, lemme know.
+---
+# Offset: 4909
+If ya gimme a good lead, I'll treat ya right.
+---
+# Offset: 4955
+I bet things ain't been goin' all that great for you as a
+civilian anyway.
+---
+# Offset: 5031
+...
+---
+# Offset: 5035
+Where are ya, Nikaido?
+---
+# Offset: 5058
+Did you just say "Nikaido"?
+---
+# Offset: 5086
+Huh? You talkin' to ME? I'm a member of the Kansai Omi
+Alliance, ya know.
+---
+# Offset: 5161
+Yeah? What of it?
+---
+# Offset: 5179
+Wait a minute. Haven't I seen you somewhere before? Now,
+where was it?
+---
+# Offset: 5251
+Yeah! Now I remember! Ain't you the son of the fifth chairman?
+---
+# Offset: 5314
+Yeah, that's it! Ryuji Goda!
+---
+# Offset: 5343
+...
+---
+# Offset: 5347
+I've only ever seen ya in photographs. You've aged, man.
+---
+# Offset: 5404
+I heard ya got kicked out of the organization and disappeared
+to somewhere.
+---
+# Offset: 5481
+So this is where ya hang out, huh?
+---
+# Offset: 5516
+Ya sure know how to talk, but not very respectfully.
+---
+# Offset: 5569
+What, ya expect me to be all polite and shit? Screw that!
+---
+# Offset: 5627
+Yer time is over, buddy.
+---
+# Offset: 5652
+...
+---
+# Offset: 5656
+I hear they used to call ya the Dragon of Kansai, but
+to the next generation, that don't mean shit.
+---
+# Offset: 5757
+Hey, the passage of time's a cruel thing.
+---
+# Offset: 5799
+I guess ya got that right. Well, see ya, kid.
+---
+# Offset: 5845
+Wait! Hold up. I came here to Kamurocho to find somebody.
+---
+# Offset: 5903
+An officer by the name of Nikaido. You know him?
+---
+# Offset: 5952
+Yeah.
+---
+# Offset: 5958
+Apparently, he's here in Kamurocho. Omi headquarters
+can't get a hold of him and they're all in a panic.
+---
+# Offset: 6064
+That's 'cause they know he's the man to see if ya wanna get
+things done.
+---
+# Offset: 6138
+But it's still kinda funny, how much of an uproar they're in
+over it.
+---
+# Offset: 6209
+If ya find Nikaido, will ya let me know?
+---
+# Offset: 6250
+My name's Kono. If ya help me out, I'll put in a good word for ya
+with the higher-ups.
+---
+# Offset: 6338
+Maybe that'll pave your way back into the Omi Alliance.
+Who knows?
+---
+# Offset: 6406
+Whatever.
+---

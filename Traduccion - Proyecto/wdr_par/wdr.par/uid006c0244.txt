@@ -1,0 +1,165 @@
+﻿# Offset: 13252
+Phew! We finally made it!
+---
+# Offset: 13279
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 13335
+Heh. Promise to go easy on me.
+---
+# Offset: 13366
+Let's go in, shall we?
+---
+# Offset: 13390
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 13446
+Let's go in, shall we?
+---
+# Offset: 13469
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13536
+Huh? You're kidding, right?
+---
+# Offset: 13564
+Nope. Sorry.
+---
+# Offset: 13577
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13674
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13723
+Darn. I lost! You could've taken it easy on me!
+---
+# Offset: 13771
+Nah. Ya gotta do your best in everythin' ya do.
+---
+# Offset: 13819
+I had fun anyway, though. Maybe I should put in some more
+practice and get better.<Color:7>⑮<Color:Default>
+---
+# Offset: 13929
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 14019
+Hee hee! It was a tie!<Color:7>⑮<Color:Default>
+---
+# Offset: 14068
+You're pretty good.
+---
+# Offset: 14088
+I could really get into this!<Color:7>⑮<Color:Default>
+Maybe I should put in some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 14213
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 14303
+Yes! I did it! I won!<Color:7>⑮<Color:Default>
+---
+# Offset: 14351
+Heh.
+---
+# Offset: 14356
+I had such a great time! It's fun to play darts every now
+and then.<Color:7>⑮<Color:Default>
+---
+# Offset: 14451
+I hope I see you at the club again really soon!
+---
+# Offset: 14500
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14552
+Phew! We finally made it!
+---
+# Offset: 14579
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 14635
+Heh. Promise to go easy on me.
+---
+# Offset: 14666
+Let's go in, shall we?
+---
+# Offset: 14690
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 14746
+Let's go in, shall we?
+---
+# Offset: 14769
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 14836
+Huh? You're kidding, right?
+---
+# Offset: 14864
+Nope. Sorry.
+---
+# Offset: 14877
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 14974
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 15026
+Darn. I lost! You could've taken it easy on me!
+---
+# Offset: 15074
+Nah. Ya gotta do your best in everythin' ya do.
+---
+# Offset: 15122
+I had fun anyway, though. Maybe I should put in some more
+practice and get better.<Color:7>⑮<Color:Default>
+---
+# Offset: 15232
+Well, shall we head to Jewel now?
+---
+# Offset: 15266
+Okay, yeah.
+---
+# Offset: 15279
+Hee hee! It was a tie!<Color:7>⑮<Color:Default>
+---
+# Offset: 15328
+You're pretty good.
+---
+# Offset: 15348
+I could really get into this!<Color:7>⑮<Color:Default>
+Maybe I should put in some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 15473
+Well, shall we head to Jewel now?
+---
+# Offset: 15507
+Okay, yeah.
+---
+# Offset: 15520
+Yes! I did it! I won!<Color:7>⑮<Color:Default>
+---
+# Offset: 15568
+Heh.
+---
+# Offset: 15573
+I had such a great time! It's fun to play darts every now
+and then.<Color:7>⑮<Color:Default>
+---
+# Offset: 15668
+Well, shall we head to Jewel now?
+---
+# Offset: 15702
+Okay, yeah.
+---
+# Offset: 15715
+Critical error! Dialog selection flag not set.
+---

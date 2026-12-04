@@ -1,0 +1,649 @@
+﻿# Offset: 41008
+Hello, sir. It'll be \1,000 for two of you. Shall I take
+you to a booth?
+---
+# Offset: 41082
+Yeah, that sounds good.
+---
+# Offset: 41106
+All right. Follow me, sir.
+---
+# Offset: 41141
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 41189
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 41237
+That was awesome!<Color:7>⑮<Color:Default>
+---
+# Offset: 41281
+Yeah.
+---
+# Offset: 41287
+See ya again sometime! Bye!<Color:7>⑮<Color:Default>
+---
+# Offset: 41342
+That was cool!<Color:7>⑮<Color:Default>
+---
+# Offset: 41383
+Yeah.
+---
+# Offset: 41389
+Call me, 'kay? See ya!<Color:7>⑮<Color:Default>
+---
+# Offset: 41439
+That was really fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 41486
+Yeah.
+---
+# Offset: 41492
+Give me another call sometime. Until then!<Color:7>⑮<Color:Default>
+---
+# Offset: 41562
+That was fun.<Color:7>⑮<Color:Default>
+---
+# Offset: 41602
+Yeah.
+---
+# Offset: 41608
+Give me another call sometime. Until then!<Color:7>⑮<Color:Default>
+---
+# Offset: 41678
+That was really good fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 41730
+Yeah.
+---
+# Offset: 41736
+Give me another call sometime. Today was great!<Color:7>⑮<Color:Default>
+---
+# Offset: 41811
+Karaoke's really not my thing, but I had fun with you,
+Mr. Majima.<Color:7>⑮<Color:Default>
+---
+# Offset: 41905
+Yeah?
+---
+# Offset: 41911
+We should go out again. See you later!<Color:7>⑮<Color:Default>
+---
+# Offset: 41977
+That was really fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 42024
+Yeah.
+---
+# Offset: 42030
+Stop by and see me at the club sometime. See you later!<Color:7>⑮<Color:Default>
+---
+# Offset: 42113
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 42161
+Hmm, it didn't go so well today.
+---
+# Offset: 42195
+Hmm, it didn't go so well today.
+---
+# Offset: 42229
+Hmm, it didn't go so well today.
+---
+# Offset: 42263
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 42311
+That was fun! Thanks, Uncle Kaz!
+---
+# Offset: 42344
+(Haruka looks happy.)
+---
+# Offset: 42367
+That was fun! Thanks, Uncle Kaz!
+---
+# Offset: 42400
+(Haruka looks happy.)
+---
+# Offset: 42423
+That was fun! Thanks, Uncle Kaz!
+---
+# Offset: 42456
+(Haruka looks happy.)
+---
+# Offset: 42480
+Thanks for being so nice to meｽ Uncle Kaz!
+---
+# Offset: 42523
+This is a super-special present just for youｽ Uncle Kaz!
+---
+# Offset: 42580
+You got a <Color:8>Sunshine Scarf<Color:Default>.
+---
+# Offset: 42636
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 42685
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 42739
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 42809
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 42884
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 42933
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 42984
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 43033
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 43092
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 43141
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 43189
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 43238
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 43290
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 43339
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 43394
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 43443
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 43495
+Thank you. We hope you stop by again sometime.
+---
+# Offset: 43543
+Hello, sir. It'll be \1,000 for the two of you. Shall I take
+you to a booth?
+---
+# Offset: 43622
+Uncle Kaz, I really want to get the Karaoke Pro ranking!
+---
+# Offset: 43679
+(Should I help Haruka get the Karaoke Pro ranking?)
+---
+# Offset: 43731
+Yeah, that sounds good.
+---
+# Offset: 43756
+(I haven't got enough cash.)
+---
+# Offset: 43785
+No, maybe some other time.
+---
+# Offset: 43812
+All right. We hope you stop by again sometime.
+---
+# Offset: 43859
+I wanted to sing...
+---
+# Offset: 43879
+All right. Follow me, sir.
+---
+# Offset: 43906
+Yay! I feel like letting off some steam! You can cheer me
+on, Uncle Kaz!
+---
+# Offset: 43981
+Uncle Kaz, I really want to get the Karaoke King ranking!
+---
+# Offset: 44039
+(Should I help Haruka get the Karaoke King ranking?)
+---
+# Offset: 44092
+Yeah, that sounds good.
+---
+# Offset: 44117
+(I haven't got enough cash.)
+---
+# Offset: 44146
+No, maybe some other time.
+---
+# Offset: 44173
+All right. We hope you stop by again sometime.
+---
+# Offset: 44220
+I wanted to sing...
+---
+# Offset: 44240
+All right. Follow me, sir.
+---
+# Offset: 44267
+Yay! I feel like letting off some steam! You can cheer me
+on, Uncle Kaz!
+---
+# Offset: 44342
+Uncle Kaz, I want to get at least 950 points on the
+ranking!
+---
+# Offset: 44404
+(Should I help Haruka get a ranking of at least 950
+points?)
+---
+# Offset: 44466
+Yeah, that sounds good.
+---
+# Offset: 44491
+(I haven't got enough cash.)
+---
+# Offset: 44520
+No, maybe some other time.
+---
+# Offset: 44547
+All right. We hope you stop by again sometime.
+---
+# Offset: 44594
+I wanted to sing...
+---
+# Offset: 44614
+All right. Follow me, sir.
+---
+# Offset: 44641
+Yay! I feel like letting off some steam! You can cheer me
+on, Uncle Kaz!
+---
+# Offset: 44718
+Hello, sir. It'll be \1,000 for the two of you. Shall I take
+you to a booth?
+---
+# Offset: 44796
+Yeah, that sounds good.
+---
+# Offset: 44821
+All right. Follow me, sir.
+---
+# Offset: 44849
+(I haven't got enough cash.)
+---
+# Offset: 44878
+No, maybe some other time.
+---
+# Offset: 44905
+All right. We hope you stop by again sometime.
+---
+# Offset: 44956
+Hello, sir. It's \500 per person. Shall I take you to a
+booth?
+---
+# Offset: 45020
+Yeah, that sounds good.
+---
+# Offset: 45045
+All right. Follow me, sir.
+---
+# Offset: 45073
+(I haven't got enough cash.)
+---
+# Offset: 45102
+No, maybe some other time.
+---
+# Offset: 45129
+All right. We hope you stop by again sometime.
+---
+# Offset: 45177
+I'm planning on inviting someone else.
+---
+# Offset: 45216
+Oh, I see. It'll be \1,000 for two of you.
+---
+# Offset: 45260
+Got it. Just a sec.
+---
+# Offset: 45281
+Who do you want to call?
+---
+# Offset: 45306
+Who do you want to call?
+---
+# Offset: 45331
+Who do you want to call?
+---
+# Offset: 45356
+Who do you want to call?
+---
+# Offset: 45381
+(I think I'll invite Erika.)
+---
+# Offset: 45410
+(...)
+---
+# Offset: 45421
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> Let go have fun!
+---
+# Offset: 45491
+Thanks for coming.
+---
+# Offset: 45510
+Yeah, like I'd turn down a date with you, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 45591
+Follow me, sir.
+---
+# Offset: 45608
+(I think I'll invite Yuria.)
+---
+# Offset: 45637
+(...)
+---
+# Offset: 45648
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 45701
+Thanks for coming.
+---
+# Offset: 45720
+Tee hee. No problem, Mr. Kiryu. I'm always in the mood to
+go out with you.<Color:7>⑮<Color:Default>
+---
+# Offset: 45822
+Follow me, sir.
+---
+# Offset: 45839
+(I think I'll invite Ai.)
+---
+# Offset: 45865
+(...)
+---
+# Offset: 45876
+Sorry to keep you waiting. You could have given me
+some notice, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 45977
+Will the club be okay without ya?
+---
+# Offset: 46011
+Hah hah.<Color:7>⑮<Color:Default> They won't miss me for a little while. Everyone's
+pulling their weight these days.
+---
+# Offset: 46130
+Gotcha.
+---
+# Offset: 46138
+Follow me, sir.
+---
+# Offset: 46155
+(I think I'll invite Miyabi.)
+---
+# Offset: 46185
+(...)
+---
+# Offset: 46196
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> I wasn't expecting to hear
+from you, Mr. Kiryu.
+---
+# Offset: 46298
+Thanks for coming.
+---
+# Offset: 46317
+Hah hah. Don't worry. Anytime, for you.
+---
+# Offset: 46357
+I haven't been out much lately, and I couldn't turn down a
+date with you, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 46469
+Follow me, sir.
+---
+# Offset: 46486
+(Should I try calling Yuna?)
+---
+# Offset: 46515
+(...)
+---
+# Offset: 46526
+Tee hee. This is unexpected, Mr. Akiyama.<Color:7>⑮<Color:Default>
+---
+# Offset: 46594
+Thanks for coming.
+---
+# Offset: 46613
+Let's have some fun, shall we?<Color:7>⑮<Color:Default>
+---
+# Offset: 46670
+Follow me, sir.
+---
+# Offset: 46687
+(I think I'll invite Saaya.)
+---
+# Offset: 46716
+(...)
+---
+# Offset: 46727
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> That sure was out of the
+blue, Mr. Majima! It's not like I'm hanging around doing
+nothing.
+---
+# Offset: 46873
+Ya showed up quick enough. Bet you were just loungin'
+around anyway.
+---
+# Offset: 46943
+Hah hah.<Color:7>⑮<Color:Default> Well, let's get going.
+---
+# Offset: 47001
+Follow me, sir.
+---
+# Offset: 47018
+(I think I'll invite Hina.)
+---
+# Offset: 47046
+(...)
+---
+# Offset: 47057
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 47110
+Thanks for coming.
+---
+# Offset: 47129
+Tee hee. I find you very hard to turn down,Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 47208
+Let's have some fun, then!
+---
+# Offset: 47235
+Follow me, sir.
+---
+# Offset: 47252
+I've got someone else coming.
+---
+# Offset: 47282
+Oh, I see. It'll be \1,000 for two of you.
+---
+# Offset: 47326
+Got it. Just a sec.
+---
+# Offset: 47346
+(...)
+---
+# Offset: 47357
+Mr. A! Thanks for waiting.
+---
+# Offset: 47384
+Sorry to call you out of the blue. Let's go.
+---
+# Offset: 47429
+Follow me, sir.
+---
+# Offset: 47446
+I've got someone else coming.
+---
+# Offset: 47476
+Oh, I see. It'll be \1,000 for two of you.
+---
+# Offset: 47520
+Got it. Just a sec.
+---
+# Offset: 47540
+(...)
+---
+# Offset: 47551
+Mr. A! Thanks for waiting.
+---
+# Offset: 47578
+Sorry to call you out of the blue. Let's go.
+---
+# Offset: 47623
+Follow me, sir.
+---
+# Offset: 47640
+I've got someone else coming.
+---
+# Offset: 47670
+Oh, I see. It'll be \1,000 for two of you.
+---
+# Offset: 47714
+Got it. Just a sec.
+---
+# Offset: 47734
+(...)
+---
+# Offset: 47745
+Thanks for waiting, Uncle Kaz! I wanna sing my head off!
+---
+# Offset: 47802
+Yeah, let's go.
+---
+# Offset: 47818
+Follow me, sir.
+---
+# Offset: 47837
+Hello, sir. It'll be \1,000 for the two of you. Shall I take
+you to a booth?
+---
+# Offset: 47915
+Yeah, that sounds good.
+---
+# Offset: 47940
+All right. Follow me, sir.
+---
+# Offset: 47968
+Hello, sir. It's \500 per person. Shall I take you to a
+booth?
+---
+# Offset: 48032
+Yeah, that sounds good.
+---
+# Offset: 48057
+All right. Follow me, sir.
+---
+# Offset: 48085
+(I haven't got enough cash.)
+---
+# Offset: 48114
+No, maybe some other time.
+---
+# Offset: 48141
+All right. We hope you stop by again sometime.
+---
+# Offset: 48189
+Hello, sir. I'm sorry, but karaoke isn't open right now.
+---
+# Offset: 48246
+Perhaps you could come back another time?
+---
+# Offset: 48289
+Do it.
+---
+# Offset: 48296
+Forget it.
+---
+# Offset: 48307
+Do it.
+---
+# Offset: 48314
+Forget it.
+---
+# Offset: 48325
+Do it.
+---
+# Offset: 48332
+Forget it.
+---
+# Offset: 48343
+Sing together.
+---
+# Offset: 48358
+Never mind.
+---
+# Offset: 48370
+Sing alone.
+---
+# Offset: 48382
+Invite Haruka to sing.
+---
+# Offset: 48405
+Invite Hana to sing.
+---
+# Offset: 48426
+Invite a girl to sing.
+---
+# Offset: 48449
+Never mind.
+---
+# Offset: 48461
+Erika Mizushima
+---
+# Offset: 48477
+Yuna
+---
+# Offset: 48482
+Never mind.
+---
+# Offset: 48494
+Saaya Kawai
+---
+# Offset: 48506
+Never mind.
+---
+# Offset: 48518
+Ai Sakura
+---
+# Offset: 48528
+Hina Sakuragi
+---
+# Offset: 48542
+Never mind.
+---
+# Offset: 48554
+Yuria Hayashida
+---
+# Offset: 48570
+Miyabi Tateishi
+---
+# Offset: 48586
+Never mind.
+---
+# Offset: 48598
+Sing karaoke.
+---
+# Offset: 48612
+Never mind.
+---
+# Offset: 48624
+Sing karaoke.
+---
+# Offset: 48638
+Never mind.
+---

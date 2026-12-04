@@ -1,0 +1,12 @@
+﻿# Offset: 705
+That tasted great!
+---
+# Offset: 725
+Come on, let's try something before we go!
+---
+# Offset: 769
+Uncle Kaz! I want to eat some <Color:8>Eggplant Bacon Spaghetti<Color:Default>!
+---
+# Offset: 849
+I'm hungry!
+---

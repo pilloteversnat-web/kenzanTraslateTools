@@ -1,0 +1,86 @@
+﻿# Offset: 3717
+(Looks like it's out of order.)
+---
+# Offset: 3752
+(The Zombie Showdown is \300 a try. Seems you can play
+for free with a coupon.)
+---
+# Offset: 3833
+(The Zombie Showdown is \300 a try. Might be fun.)
+---
+# Offset: 3884
+(The Zombie Showdown is \300 a try. Seems you can play
+for free with a coupon.)
+---
+# Offset: 3965
+(All right, let's do this.)
+---
+# Offset: 3994
+(All right, let's do this.)
+---
+# Offset: 4022
+You used a ｼ<Color:8>Batting Coupon<Color:Default>.ｼ
+---
+# Offset: 4077
+(No, not now.)
+---
+# Offset: 4093
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 4258
+There are 5 targets for the Normal Game.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 4437
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 3 at once
+and earn quadruple points. This is the key to getting a high score.
+---
+# Offset: 4602
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+
+Aim carefully to earn more points than in the Easy Game.
+---
+# Offset: 4778
+(The Zombie Showdown is \300 a try, but I don't have
+enough cash on me.)
+---
+# Offset: 4853
+Pay \300.
+---
+# Offset: 4863
+Use a coupon.
+---
+# Offset: 4877
+Read the rules.
+---
+# Offset: 4893
+Never mind.
+---
+# Offset: 4905
+Play.
+---
+# Offset: 4911
+Read the rules.
+---
+# Offset: 4927
+Never mind.
+---
+# Offset: 4939
+Use a coupon.
+---
+# Offset: 4953
+Read the rules.
+---
+# Offset: 4969
+Never mind.
+---

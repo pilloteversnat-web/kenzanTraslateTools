@@ -1,0 +1,114 @@
+﻿# Offset: 5936
+We've been really understaffed lately, what with our
+waiters turning into zombies and all.
+---
+# Offset: 6028
+Just sit tight while I call a girl over for you.
+---
+# Offset: 6077
+Have a beer or something while you wait. I'll be right
+back.
+---
+# Offset: 6139
+(Free beer? Didn't expect this level of service inside the
+quarantine zone.)
+---
+# Offset: 6219
+This is Reika.
+---
+# Offset: 6234
+Ha ha, that look on your face was classic.
+---
+# Offset: 6277
+She's a zombie!
+---
+# Offset: 6293
+Grrr...
+---
+# Offset: 6301
+Yes, well, the poor thing ended up getting bitten. But,
+man, she was a real cutie before that.
+---
+# Offset: 6397
+I'm not drinking with a zombie. I'm out of here.
+---
+# Offset: 6446
+P-Please, you can't leave yet! You're the first customer
+we've had in days!
+---
+# Offset: 6523
+That's not my problem.
+---
+# Offset: 6546
+Stay just a little longer! Please!
+---
+# Offset: 6581
+Who knows? This might be the most fun you've had drinking
+in a long time!
+---
+# Offset: 6656
+Reika's going to work her tail off for you, you'll see! So,
+what do you say?
+---
+# Offset: 6734
+...
+---
+# Offset: 6743
+So, Reika, how long's it been? ...Since you became a
+zombie, that is.
+---
+# Offset: 6814
+Grrr...
+---
+# Offset: 6822
+...
+---
+# Offset: 6826
+Aaangh...
+---
+# Offset: 6836
+Too bad we didn't meet before you became a zombie.
+Would've made for some more interesting conversation.
+---
+# Offset: 6942
+Grrrah...
+---
+# Offset: 6952
+...
+---
+# Offset: 6956
+Anghhh... Grrr...
+---
+# Offset: 6974
+Well, I think I'll get going. Take care, Reika.
+---
+# Offset: 7022
+Leaving so soon?! But you really seemed to be enjoying
+yourself!
+---
+# Offset: 7088
+...
+---
+# Offset: 7092
+Oh, I see. And here I thought you two hit it off so well.
+---
+# Offset: 7150
+All right, that will be \30,000. A special price since
+business has been quite... dead.
+---
+# Offset: 7239
+We both know I'm not paying that.
+---
+# Offset: 7274
+Yikes! Wh-What's with that if-looks-could-kill look?!
+---
+# Offset: 7328
+You have balls for trying to charge me for this, I'll give
+you that. But don't try it again.
+---
+# Offset: 7422
+Am I clear?
+---
+# Offset: 7434
+Y-Yes, sir! P-Please, forgive me!
+---

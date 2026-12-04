@@ -1,0 +1,167 @@
+﻿# Offset: 6873
+I'm afraid you don't have enough chips to play baccarat,
+sir.
+---
+# Offset: 6936
+You can purchase chips at the front desk. Please inquire
+there.
+---
+# Offset: 7001
+Welcome to the baccarat table. You can play for as little
+as 1,000 chips a game. Will you play?
+---
+# Offset: 7099
+Uncle Kaz! See if you can win 1,000 chips at baccarat!
+---
+# Offset: 7154
+(Win 1,000 chips at baccarat, huh? Should I try my luck?)
+---
+# Offset: 7212
+All right, let's play.
+---
+# Offset: 7235
+Okay.
+---
+# Offset: 7241
+Good luck, Uncle Kaz!
+---
+# Offset: 7264
+Actually, I'll pass.
+---
+# Offset: 7285
+I see. I hope you change your mind later.
+---
+# Offset: 7327
+Aww... Let's play some baccarat!
+---
+# Offset: 7360
+Uncle Kaz! See if you can win 1,500 chips at baccarat!
+---
+# Offset: 7415
+(Win 1,500 chips at baccarat, huh? Should I try my luck?)
+---
+# Offset: 7473
+All right, let's play.
+---
+# Offset: 7496
+Okay.
+---
+# Offset: 7502
+Good luck, Uncle Kaz!
+---
+# Offset: 7525
+Actually, I'll pass.
+---
+# Offset: 7546
+I see. I hope you change your mind later.
+---
+# Offset: 7588
+Aww... Let's play some baccarat!
+---
+# Offset: 7622
+Welcome to the baccarat table. You can play for as little
+as 1,000 chips a game. Will you play?
+---
+# Offset: 7719
+You're familiar with blackjack, I see. Would you like to
+play me one-on-one?
+---
+# Offset: 7797
+How would you like to play?
+---
+# Offset: 7825
+All right. It's 1,000 chips to join.
+---
+# Offset: 7862
+You paid 1,000 chips.
+---
+# Offset: 7884
+Thank you, sir. Let's begin our one-on-one game, then.
+---
+# Offset: 7940
+Of course. Let's begin a normal game, then.
+---
+# Offset: 7985
+Yeah, let's.
+---
+# Offset: 7998
+Okay.
+---
+# Offset: 8006
+Actually, I'll pass.
+---
+# Offset: 8027
+I see. I hope you change your mind later.
+---
+# Offset: 8069
+It seems you don't have enough chips. Perhaps another time.
+---
+# Offset: 8129
+Tell me the rules.
+---
+# Offset: 8148
+It's a one-on-one game between you and me. The first to get
+3 wins is the victor.
+---
+# Offset: 8231
+1,000 chips must be paid in advance to play. The payout
+depends on the deck type used.
+---
+# Offset: 8319
+- Normal deck -> pays 2,000 chips.
+- No 2/3/4 cards -> pays 2,500 chips.
+- No 7/8/9 cards -> pays 2,000 chips.
+- No J/Q/K cards -> pays 4,000 chips.
+---
+# Offset: 8471
+If you are the overall winner, you will receive the
+indicated number of chips.
+---
+# Offset: 8551
+Give it a try.
+---
+# Offset: 8566
+Forget it.
+---
+# Offset: 8577
+Give it a try.
+---
+# Offset: 8592
+Forget it.
+---
+# Offset: 8603
+Play.
+---
+# Offset: 8609
+Never mind.
+---
+# Offset: 8621
+Play one-on-one.
+---
+# Offset: 8638
+Play normally.
+---
+# Offset: 8653
+Ask about one-on-one rules.
+---
+# Offset: 8681
+Never mind.
+---
+# Offset: 8693
+Play one-on-one.
+---
+# Offset: 8710
+Play normally.
+---
+# Offset: 8725
+Ask about one-on-one rules.
+---
+# Offset: 8753
+Never mind.
+---
+# Offset: 8765
+Pay.
+---
+# Offset: 8770
+Never mind.
+---

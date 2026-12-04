@@ -1,0 +1,36 @@
+﻿# Offset: 1180
+Let's start by choosing the banker.
+---
+# Offset: 1216
+I'm the banker.
+---
+# Offset: 1232
+How much will you bet?
+---
+# Offset: 1255
+Let's get started.
+---
+# Offset: 1274
+My turn.
+---
+# Offset: 1283
+(This line should not appear.)
+---
+# Offset: 1314
+Let's settle our bets.
+---
+# Offset: 1337
+You're the banker.
+---
+# Offset: 1356
+Time to change the banker.
+---
+# Offset: 1383
+Want to play again?
+---
+# Offset: 1403
+I'm tapped out. Good time to head on home.
+---
+# Offset: 1446
+That it for you? Better luck next time.
+---

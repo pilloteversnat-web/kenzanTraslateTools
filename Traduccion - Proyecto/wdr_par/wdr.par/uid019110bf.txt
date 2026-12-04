@@ -1,0 +1,31 @@
+﻿# Offset: 1654
+Hey, I took out all those things that were hanging around
+outside.
+---
+# Offset: 1722
+Really?! You saved my ass!
+---
+# Offset: 1754
+Hey, you all right?
+---
+# Offset: 1774
+Please help! There are monsters outside.
+---
+# Offset: 1815
+These things, huh?
+---
+# Offset: 1834
+Can you clear them out for me? I'd really appreciate it.
+---
+# Offset: 1892
+All right. I'll see what I can do.
+---
+# Offset: 1927
+Sure, I'll give it a shot!
+---
+# Offset: 1954
+All right, I'll have a stab!
+---
+# Offset: 1983
+Okay, I'll see what I can do!
+---

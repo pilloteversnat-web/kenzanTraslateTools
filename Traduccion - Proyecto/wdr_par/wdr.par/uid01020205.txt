@@ -1,0 +1,27 @@
+﻿# Offset: 1181
+(The buttons aren't working.)
+---
+# Offset: 1211
+(Huh? I guess it's out of order.)
+---
+# Offset: 1245
+(Damn, the piece of shit is broke!)
+---
+# Offset: 1281
+(Great. It ain't workin'.)
+---
+# Offset: 1309
+(Better not take anyone in here.)
+---
+# Offset: 1344
+(The buttons aren't working.)
+---
+# Offset: 1374
+(Huh? I guess it's out of order.)
+---
+# Offset: 1408
+(Damn, the piece of shit is broke!)
+---
+# Offset: 1444
+(Great. It ain't workin'.)
+---

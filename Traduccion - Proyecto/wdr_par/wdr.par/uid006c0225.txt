@@ -1,0 +1,140 @@
+﻿# Offset: 11196
+Phew, we made it!
+---
+# Offset: 11215
+Hmm, what should I sing? I'm so excited! I've been wanting
+to do karaoke for a while now.<Color:7>⑮<Color:Default>
+---
+# Offset: 11332
+Let's head in.
+---
+# Offset: 11348
+Hmm, what should I sing? I'm so excited! I've been wanting
+to do karaoke for a while now.<Color:7>⑮<Color:Default>
+---
+# Offset: 11465
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11510
+What? Really?
+---
+# Offset: 11524
+Sorry...
+---
+# Offset: 11533
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11620
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11665
+Whew, that felt awesome! You're so much fun, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 11746
+And you got a great voice.
+---
+# Offset: 11773
+I had so much fun! We'll have to do this again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 11856
+I should be getting back, but I'll see you soon!
+---
+# Offset: 11906
+Whew, we sang for a while, huh? You were great!<Color:7>⑮<Color:Default>
+---
+# Offset: 11980
+Heh.
+---
+# Offset: 11985
+I just love karaoke.<Color:7>⑮<Color:Default> I could do it every day!
+---
+# Offset: 12057
+Well, I should be getting back for now.
+---
+# Offset: 12098
+Hmm, it felt like something was off... Were you just not
+into it, Mr. Goda?
+---
+# Offset: 12175
+N-No, I was havin' fun...
+---
+# Offset: 12201
+I think I'll head on back for tonight.
+---
+# Offset: 12241
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12303
+Phew, we made it!
+---
+# Offset: 12322
+Hmm, what should I sing? I'm so excited! I've been wanting
+to do karaoke for a while now.<Color:7>⑮<Color:Default>
+---
+# Offset: 12439
+Let's head in.
+---
+# Offset: 12455
+Hmm, what should I sing? I'm so excited! I've been wanting
+to do karaoke for a while now.<Color:7>⑮<Color:Default>
+---
+# Offset: 12572
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12617
+What? Really?
+---
+# Offset: 12631
+Sorry...
+---
+# Offset: 12640
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 12727
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12772
+Whew, that felt awesome! You're so much fun, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 12853
+And you got a great voice.
+---
+# Offset: 12880
+I had a great time! Shall we head back to the club?
+---
+# Offset: 12932
+Sure.
+---
+# Offset: 12939
+Whew, we sang for a while, huh? You were great!<Color:7>⑮<Color:Default>
+---
+# Offset: 13013
+Heh.
+---
+# Offset: 13018
+I just love karaoke.<Color:7>⑮<Color:Default> I could do it every day!
+---
+# Offset: 13090
+That was fun. Shall we head back to the club?
+---
+# Offset: 13136
+Sure.
+---
+# Offset: 13143
+Hmm, it felt like something was off... Were you just not
+into it, Mr. Goda?
+---
+# Offset: 13220
+N-No, I was havin' fun...
+---
+# Offset: 13246
+Let's just head to the club, hm?
+---
+# Offset: 13279
+Yeah... Sure.
+---
+# Offset: 13294
+Serious error! No conversation selection flag has been set!
+---

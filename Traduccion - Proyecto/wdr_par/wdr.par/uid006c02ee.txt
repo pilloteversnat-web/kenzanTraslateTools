@@ -1,0 +1,153 @@
+﻿# Offset: 12092
+Whew! We finally made it!
+---
+# Offset: 12119
+I don't know how good I'll be at this. I feel a little
+nervous.
+---
+# Offset: 12184
+Just relax and have fun.
+---
+# Offset: 12209
+Anyway, Shall we go in?
+---
+# Offset: 12234
+I don't know how good I'll be at this. I feel a little
+nervous.
+---
+# Offset: 12299
+Anyway, shall we go in?
+---
+# Offset: 12323
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12394
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12466
+...
+---
+# Offset: 12470
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12522
+(Hmm. I should've brought more money.)
+---
+# Offset: 12566
+Wow, Mr. Kiryu! You're an amazing golfer!<Color:7>⑮<Color:Default>
+---
+# Offset: 12634
+Heh.
+---
+# Offset: 12639
+That was a blast! So, do you think we could go out again
+sometime?
+---
+# Offset: 12707
+Yeah, absolutely.
+---
+# Offset: 12725
+Well, I guess I should be heading back.
+---
+# Offset: 12766
+Hee hee! It was a tie!
+---
+# Offset: 12789
+Yeah, I guess so.
+---
+# Offset: 12807
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 12921
+Hmm. Somehow, I thought you'd be better at golf.
+---
+# Offset: 12970
+I was pretty bad, wasn't I?
+---
+# Offset: 12998
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 13112
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13161
+Whew! We finally made it!
+---
+# Offset: 13188
+I don't know how good I'll be at this. I feel a little
+nervous.
+---
+# Offset: 13253
+Just relax and have fun.
+---
+# Offset: 13278
+Anyway, shall we go in?
+---
+# Offset: 13303
+I don't know how good I'll be at this. I feel a little
+nervous.
+---
+# Offset: 13368
+Anyway, shall we go in?
+---
+# Offset: 13392
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13463
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13535
+...
+---
+# Offset: 13539
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13591
+(Hmm. I should've brought more money.)
+---
+# Offset: 13635
+Wow, Mr. Kiryu! You're an amazing golfer!<Color:7>⑮<Color:Default>
+---
+# Offset: 13703
+Heh.
+---
+# Offset: 13708
+That was a blast! Anyway, shall we head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 13791
+That sounds good.
+---
+# Offset: 13810
+Hee hee! It was a tie!
+---
+# Offset: 13833
+Yeah, I guess so.
+---
+# Offset: 13851
+I really got into that! Anyway, shall we head to the club
+now?<Color:7>⑮<Color:Default>
+---
+# Offset: 13941
+That sounds good.
+---
+# Offset: 13960
+Hmm. Somehow, I thought you'd be better at golf.
+---
+# Offset: 14009
+I was pretty bad, wasn't I?
+---
+# Offset: 14037
+Anyway, shall we head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14102
+That sounds good.
+---
+# Offset: 14121
+Critical error! Dialog selection flag not set.
+---

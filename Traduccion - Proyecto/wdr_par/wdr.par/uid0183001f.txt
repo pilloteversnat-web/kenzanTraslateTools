@@ -1,0 +1,19 @@
+﻿# Offset: 1077
+That was yummy! Let's come here again, Uncle Kaz!
+---
+# Offset: 1128
+It smelled so good...
+---
+# Offset: 1151
+Uncle Kaz! I want a <Color:8>Demiglace-sauced hamburger set<Color:Default>
+<Color:8>meal with egg<Color:Default>!
+---
+# Offset: 1266
+I'm hungry!
+---
+# Offset: 1279
+Uncle Kaz! I feel like a <Color:8>Ginger pork set meal<Color:Default>!
+---
+# Offset: 1350
+I'm hungry!
+---

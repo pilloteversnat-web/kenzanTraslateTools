@@ -1,0 +1,30 @@
+﻿# Offset: 2033
+(Now's not the time. Better head back to Kine.)
+---
+# Offset: 2081
+(Gotta tell Kine about the diary I found.)
+---
+# Offset: 2124
+(This's gotta be the manhole Kine talked about.)
+---
+# Offset: 2177
+(What should I do?)
+---
+# Offset: 2198
+(What should I do?)
+---
+# Offset: 2221
+Stay here.
+---
+# Offset: 2232
+Go in.
+---
+# Offset: 2239
+Try a harder challenge.
+---
+# Offset: 2263
+Stay here.
+---
+# Offset: 2274
+Go in.
+---

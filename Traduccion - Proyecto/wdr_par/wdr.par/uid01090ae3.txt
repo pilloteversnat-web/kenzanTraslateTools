@@ -1,0 +1,61 @@
+﻿# Offset: 3004
+Hey! You okay?!
+---
+# Offset: 3020
+Nngh... Yeah, I'll make it.
+---
+# Offset: 3048
+Daddy!
+---
+# Offset: 3056
+Michiru? I... I'm fine.
+---
+# Offset: 3080
+Oh, thank goodness!
+---
+# Offset: 3101
+Can you walk?
+---
+# Offset: 3115
+I think so, yeah.
+---
+# Offset: 3133
+I knew you'd find him, hot stuff.
+---
+# Offset: 3167
+Glad he's all right. Where you headed now?
+---
+# Offset: 3210
+I just can't leave the bar like this. I'll hole up in there
+with this one for now.
+---
+# Offset: 3294
+Well, stay safe.
+---
+# Offset: 3311
+Where are you off to?
+---
+# Offset: 3333
+Past the walls, to start.
+---
+# Offset: 3359
+You might want to slip out through Little Asia.
+---
+# Offset: 3407
+And how do I get there?
+---
+# Offset: 3431
+There's an alley next to <Color:7>Okonomi Taro<Color:Default>, there on Senryo
+Avenue North.
+---
+# Offset: 3525
+Awright, thanks.
+---
+# Offset: 3542
+Oh, thank you, honey. You come by the bar once things
+settle down, hmm? I'll treat you right.
+---
+# Offset: 3641
+(Good to hear folks are thinkin' about the future. Now for
+Little Asia, via Senryo Avenue.)
+---

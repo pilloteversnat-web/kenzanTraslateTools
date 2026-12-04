@@ -1,0 +1,17 @@
+﻿# Offset: 741
+It's been ages since you took her away to get looked at!
+Why won't you let me see her?
+---
+# Offset: 829
+As far as I know, she was given the treatment she needed
+for her injuries. That's all.
+---
+# Offset: 917
+What do you mean, "the treatment she needed"?
+---
+# Offset: 963
+I'm sorry, I can't say any more than that.
+---
+# Offset: 1006
+I don't get it... Let me see Akiko!
+---

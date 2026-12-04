@@ -1,0 +1,148 @@
+﻿# Offset: 6420
+The government must stop murdering zombies!
+---
+# Offset: 6464
+Zombies have the right to life!
+---
+# Offset: 6496
+Save the zombies!
+---
+# Offset: 6514
+Can you truly justify this killing?!
+---
+# Offset: 6551
+What if your child were a zombie?!
+---
+# Offset: 6586
+Zombies are people, too!
+---
+# Offset: 6611
+Stop the zombie genocide!
+---
+# Offset: 6637
+There are enough wars already!
+---
+# Offset: 6668
+Put down your guns! Live in peace!
+---
+# Offset: 6703
+Maybe zombies really aren't dead!
+---
+# Offset: 6737
+Everyone's pretty fired up, huh?
+---
+# Offset: 6770
+So it seems.
+---
+# Offset: 6783
+Our chairman will be here shortly. This is your lucky day!
+---
+# Offset: 6842
+Chairman?
+---
+# Offset: 6852
+Yes, he's visiting from overseas. Just arrived a little
+while ago.
+---
+# Offset: 6920
+Ah! Mr. Chairman! Mr. Jones, sir!
+---
+# Offset: 6954
+Oh, hello, comrade Masaru. So nice to see you again.
+---
+# Offset: 7008
+You actually remember me?! This is a great honor, sir!
+---
+# Offset: 7063
+You may be rank-and-file members, but we share the same
+vision. You're all family to me.
+---
+# Offset: 7153
+Sir, this is Mr. Kiryu. He's one of my fellow citizens who
+supports our cause.
+---
+# Offset: 7234
+Comrade Kiryu donated \100.
+---
+# Offset: 7262
+How much?
+---
+# Offset: 7272
+One hundred yen, sir!
+---
+# Offset: 7294
+Oh, is that so? A hundred yen, you say?
+---
+# Offset: 7334
+(Maybe I should've given a little more.)
+---
+# Offset: 7375
+Comrade Kiryu donated \500. He was just passing by, but he
+immediately understood the message of our cause!
+---
+# Offset: 7484
+Oh, is that so? Five hundred yen? We appreciate your
+support, Comrade Kiryu!
+---
+# Offset: 7562
+(Guess it was worth it, giving a little more than \100.)
+---
+# Offset: 7619
+He gave ten thousand yen, a most generous donation. I knew
+you would want to meet him, Mr. Chairman.
+---
+# Offset: 7721
+(Looks like I made a good impression.)
+---
+# Offset: 7760
+Thank you for your generosity, Mr. Kiryu. I hope we can
+live up to your expectations. We will be entering the
+quarantine zone shortly.
+---
+# Offset: 7897
+Why would you do that?
+---
+# Offset: 7920
+To save the zombies, of course. This is the launch of our
+counterattack against those who would harm our zombie
+brethren.
+---
+# Offset: 8044
+What?
+---
+# Offset: 8050
+We must protect the rights of zombies. We will continue our
+efforts until the Japanese government halts this massacre.
+---
+# Offset: 8170
+And the people battling for survival? What about their
+rights? Are you saying we should let the zombies kill them?
+---
+# Offset: 8286
+I think there must be a dialogue. We cannot tolerate the
+indiscriminate killing of people, just because they are
+zombies.
+---
+# Offset: 8410
+The zombies don't seem interested in talking.
+---
+# Offset: 8456
+You are free to your opinion. But somebody has to protect
+the zombies.
+---
+# Offset: 8528
+By letting them attack the survivors? Your protest is a
+slap in the face toｷ
+---
+# Offset: 8607
+That's enough, Mr. Kiryu! Don't talk to our chairman that
+way!
+---
+# Offset: 8671
+I see you are incapable of understanding. You disappoint
+me, Mr. Kiryu. Now, if you will excuse me.
+---
+# Offset: 8773
+Tsk! Why'd I even introduce you to the chairman in the
+first place?
+---

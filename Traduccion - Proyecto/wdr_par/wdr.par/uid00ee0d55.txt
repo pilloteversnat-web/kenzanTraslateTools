@@ -1,0 +1,90 @@
+﻿# Offset: 9416
+I bet some people forgot important business in all this
+confusion. It's not too late, so why don't you head
+out there?
+---
+# Offset: 9537
+In Premium Adventure mode, you can switch between the four main
+characters.
+
+Talk to the character you want to use to switch to them.
+---
+# Offset: 9674
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 9828
+If you missed out on doing anything, you should definitely
+go and give it another try.
+---
+# Offset: 9916
+Are you off on a date with Haruka? Great, have fun.
+---
+# Offset: 9968
+You'll start during the last Kiryu adventure segment. It's
+night in Kamurocho. You all ready to go?
+---
+# Offset: 10069
+Okay, enjoy your Premium Last Adventure! If you want to
+take a break, just come back and see me.
+---
+# Offset: 10169
+I see. Well, let me know when you're ready to start.
+---
+# Offset: 10222
+You'll start during the last Akiyama adventure segment. It's
+daytime in Kamurocho. You all ready to go?
+---
+# Offset: 10327
+Okay, enjoy your Premium Last Adventure! If you want to
+take a break, just come back and see me.
+---
+# Offset: 10427
+I see. Well, let me know when you're ready to start.
+---
+# Offset: 10480
+You'll start during the last Majima adventure segment. It's
+night in Kamurocho. You all ready to go?
+---
+# Offset: 10582
+Okay, enjoy your Premium Last Adventure! If you want to
+take a break, just come back and see me.
+---
+# Offset: 10682
+I see. Well, let me know when you're ready to start.
+---
+# Offset: 10735
+You'll start during the last Goda adventure segment. It's
+night in Kamurocho. You all ready to go?
+---
+# Offset: 10835
+Okay, enjoy your Premium Last Adventure! If you want to
+take a break, just come back and see me.
+---
+# Offset: 10935
+I see. Well, let me know when you're ready to start.
+---
+# Offset: 10988
+Start
+---
+# Offset: 10994
+Cancel
+---
+# Offset: 11001
+Start
+---
+# Offset: 11007
+Cancel
+---
+# Offset: 11014
+Start
+---
+# Offset: 11020
+Cancel
+---
+# Offset: 11027
+Start
+---
+# Offset: 11033
+Cancel
+---

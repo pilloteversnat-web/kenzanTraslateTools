@@ -1,0 +1,49 @@
+﻿# Offset: 2237
+What kind of guy goes around rescuing other people in a
+situation like that?
+---
+# Offset: 2315
+(Oh, was that one of the guys I helped back inside the wall?)
+---
+# Offset: 2377
+Ah! Mr. Goda!
+---
+# Offset: 2391
+Oh, hey. Glad you got out okay.
+---
+# Offset: 2423
+I really can't thank you enough, sir.
+---
+# Offset: 2461
+I have to ask. Are you SDF?
+---
+# Offset: 2489
+Heh, do I look the part? You gotta be jokin'.
+---
+# Offset: 2535
+I suppose not, but... Well, I hear someone on the force has
+been bragging about rescuing civilians trapped inside
+the quarantine.
+---
+# Offset: 2667
+The details all match what you did, but it's coming from
+an officer.
+---
+# Offset: 2737
+Eh, let 'im talk. I got no use for the glory.
+---
+# Offset: 2783
+Hah, I suppose not. Sorry to trouble you.
+---
+# Offset: 2825
+Let me at least give you this. For all you've done.
+---
+# Offset: 2877
+You got ｼ<Color:8>Heavy Grenades<Color:Default>.ｼ
+---
+# Offset: 2928
+Thanks.
+---
+# Offset: 2936
+No, sir. Thank you.
+---

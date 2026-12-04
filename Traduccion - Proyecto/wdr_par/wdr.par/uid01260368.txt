@@ -1,0 +1,22 @@
+﻿# Offset: 836
+Use <Sign:12> to adjust the shot direction.
+---
+# Offset: 880
+Press <Sign:6> or <Sign:4> to change clubs.
+---
+# Offset: 924
+Press <Sign:1> to halve the club's range.
+---
+# Offset: 966
+Use the directional buttons to change the impact
+point. Some points will put a spin on the ball.
+---
+# Offset: 1064
+Press <Sign:D> to start the shot power indicator.
+Press <Sign:D> again to set the shot power.
+---
+# Offset: 1159
+After setting the power, press <Sign:D> when the
+indicator is aligned with the ball for the best
+possible impact.
+---

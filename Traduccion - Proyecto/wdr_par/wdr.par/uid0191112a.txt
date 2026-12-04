@@ -1,0 +1,188 @@
+﻿# Offset: 6353
+(I'll wait till I'm alone to go any further.)
+---
+# Offset: 6399
+(I'll wait till I'm alone to go any further.)
+---
+# Offset: 6445
+(Quarantine zone up ahead. Zombie country. Should I take a
+look?)
+---
+# Offset: 6512
+(Maybe some other time.)
+---
+# Offset: 6538
+(Hmm. Should I take anyone?)
+---
+# Offset: 6568
+Who should I call?
+---
+# Offset: 6587
+Who'll it be?
+---
+# Offset: 6601
+(All right, here goes.)
+---
+# Offset: 6625
+(All right, here goes.)
+---
+# Offset: 6650
+(Quarantine zone up ahead. Zombie country. Should I take a
+look?)
+---
+# Offset: 6717
+(I guess I'll stay for now.)
+---
+# Offset: 6747
+Should I call someone?
+---
+# Offset: 6771
+Who should I call?
+---
+# Offset: 6790
+Who should I call?
+---
+# Offset: 6809
+(Okay, I'm off.)
+---
+# Offset: 6826
+(Okay, I'm off.)
+---
+# Offset: 6846
+Go on ahead
+---
+# Offset: 6858
+Stay here.
+---
+# Offset: 6869
+Go in alone.
+---
+# Offset: 6882
+Partner up with someone.
+---
+# Offset: 6907
+Forget it.
+---
+# Offset: 6918
+Kazuto Arase
+---
+# Offset: 6931
+Guy Kendo
+---
+# Offset: 6941
+Makoto Date
+---
+# Offset: 6953
+Junya
+---
+# Offset: 6959
+Kurotaka
+---
+# Offset: 6968
+Marina
+---
+# Offset: 6975
+Bob Utsunomiya
+---
+# Offset: 6990
+A hostess
+---
+# Offset: 7000
+Go in alone after all.
+---
+# Offset: 7023
+Yuna
+---
+# Offset: 7028
+Saaya Kawai
+---
+# Offset: 7040
+Hina Sakuragi
+---
+# Offset: 7054
+Miyabi Tateishi
+---
+# Offset: 7070
+Erika Mizushima
+---
+# Offset: 7086
+Ai Sakura
+---
+# Offset: 7096
+Yuria Hayashida
+---
+# Offset: 7112
+Back.
+---
+# Offset: 7118
+Go in alone after all.
+---
+# Offset: 7141
+Go on ahead
+---
+# Offset: 7153
+Stay here.
+---
+# Offset: 7164
+Go in alone.
+---
+# Offset: 7177
+Partner up with someone.
+---
+# Offset: 7202
+Forget it.
+---
+# Offset: 7213
+Kazuto Arase
+---
+# Offset: 7226
+Guy Kendo
+---
+# Offset: 7236
+Makoto Date
+---
+# Offset: 7248
+Junya
+---
+# Offset: 7254
+Kurotaka
+---
+# Offset: 7263
+Marina
+---
+# Offset: 7270
+Bob Utsunomiya
+---
+# Offset: 7285
+A hostess
+---
+# Offset: 7295
+Go in alone after all.
+---
+# Offset: 7318
+Yuna
+---
+# Offset: 7323
+Saaya Kawai
+---
+# Offset: 7335
+Hina Sakuragi
+---
+# Offset: 7349
+Miyabi Tateishi
+---
+# Offset: 7365
+Erika Mizushima
+---
+# Offset: 7381
+Ai Sakura
+---
+# Offset: 7391
+Yuria Hayashida
+---
+# Offset: 7407
+Back.
+---
+# Offset: 7413
+Go in alone after all.
+---

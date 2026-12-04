@@ -1,0 +1,35 @@
+﻿# Offset: 1699
+Mr. Kiryu, this is Akaishi! I heard from the Crimson
+Shield members in the quarantine zone!
+---
+# Offset: 1792
+That's good news.
+---
+# Offset: 1810
+Well, not quite. They're in trouble.
+---
+# Offset: 1847
+There's so many zombies they're not able to move.
+---
+# Offset: 1897
+Okay, I'll go get them. Where are they right now?
+---
+# Offset: 1947
+<Color:255,200,200,255>In front of Kamurocho Hills<Color:Default>.
+---
+# Offset: 2014
+I'm sorry to drag you into this, Mr. Kiryu.
+---
+# Offset: 2058
+Don't worry about it. I'd better get going.
+---
+# Offset: 2102
+Good luck! Please be careful!
+---
+# Offset: 2136
+(He said his fellow Crimson Shield members contacted him
+from in front of Kamurocho Hills.)
+---
+# Offset: 2229
+(I'd better get ready and go.)
+---

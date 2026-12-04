@@ -1,0 +1,7 @@
+﻿# Offset: 388
+A short hole... I bet you can reach the green in one
+shot.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 488
+Ha ha ha. Leave it to me.
+---

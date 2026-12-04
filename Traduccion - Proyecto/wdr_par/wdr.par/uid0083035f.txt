@@ -1,0 +1,74 @@
+﻿# Offset: 1969
+----Change e----.
+---
+# Offset: 1987
+----Change e----.
+----Change e----.----Change e----.
+---
+# Offset: 2041
+----Change e----.
+---
+# Offset: 2059
+----Change e----.
+----Change e----.
+---
+# Offset: 2096
+----Change e----.
+----Change e----.
+---
+# Offset: 2133
+----Change e----.
+----Change e----.
+---
+# Offset: 2170
+----Change e----.
+----Change e----.
+---
+# Offset: 2207
+----Change e----.
+----Change e----.----Change e----.
+---
+# Offset: 2261
+----Change e----.
+---
+# Offset: 2279
+----Change e----.
+----Change e----.
+---
+# Offset: 2316
+----Change e----.
+----Change e----.
+---
+# Offset: 2353
+----Change e----.
+----Change e----.
+---
+# Offset: 2390
+----Change e----.
+----Change e----.
+---
+# Offset: 2427
+----Change e----.
+----Change e----.
+---
+# Offset: 2464
+----Change e----.
+----Change e----.
+---
+# Offset: 2501
+----Change e----.
+----Change e----.
+---
+# Offset: 2538
+----Change e----.
+----Change e----.
+---
+# Offset: 2575
+----Change e----.
+---
+# Offset: 2593
+----Change e----.
+---
+# Offset: 2611
+----Change e----.
+---

@@ -1,0 +1,26 @@
+﻿# Offset: 1229
+Hey there, wanna play some mahjong? If so, you need 25,000
+points. You can buy 'em at the front desk.
+---
+# Offset: 1332
+Hey, how about a game of mahjong? I think we can give you a
+run for your money.
+---
+# Offset: 1413
+Yeah, I'll play.
+---
+# Offset: 1430
+All right! Let's go, then.
+---
+# Offset: 1458
+Actually, I'll pass.
+---
+# Offset: 1479
+That's too bad. Just say the word if you change your mind.
+---
+# Offset: 1538
+Play.
+---
+# Offset: 1544
+Forget it.
+---

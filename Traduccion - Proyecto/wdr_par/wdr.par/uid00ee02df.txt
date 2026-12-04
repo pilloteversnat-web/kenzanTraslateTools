@@ -1,0 +1,444 @@
+﻿# Offset: 15160
+(I have Kendo with me right now...
+I guess I should head to Shichifuku Parking
+Lot before anything else.)
+---
+# Offset: 15269
+Well, the place has kind of gone to hell, but we'll stay
+open!
+---
+# Offset: 15333
+Welcome. What can I do for you today, sir?
+---
+# Offset: 15376
+I'm all good.
+---
+# Offset: 15390
+Just let me know if you need any assistance.
+---
+# Offset: 15435
+Tell me about the hostess club Jewel.
+---
+# Offset: 15473
+What would you like to know about Jewel?
+---
+# Offset: 15514
+Tell me what Jewel is like.
+---
+# Offset: 15542
+Jewel is a popular hostess club with an up market
+atmosphere.
+---
+# Offset: 15605
+Most of their girls are easy to talk to. Check it out on
+Shichifuku Street!
+---
+# Offset: 15682
+Their cover charge is \8,400, the hostess selection
+charge is \3,150, and the service fee is also \3,150.
+---
+# Offset: 15790
+Tell me about the hostess Yuna.
+---
+# Offset: 15822
+Yuna's a Chinese girl from Shanghai. She's stunning in her
+Chinese dress! She likes intellectual conversation, but can
+sometimes be a bit air-headed, too.
+---
+# Offset: 15979
+That contrast is what a lot of guys fall for!
+---
+# Offset: 16025
+She's 24, a Libra, and her blood type is B! She likes spicy
+food, but she hates ginger.
+---
+# Offset: 16114
+Heh heh... Once you meet Yuna, I'm sure you'll want to
+start studying Chinese!
+---
+# Offset: 16195
+Tell me about the hostess Saaya Kawai.
+---
+# Offset: 16234
+Saaya is a laid-back girl from Gunma prefecture. Like many
+youth these days, she talks a lot!
+---
+# Offset: 16329
+Saaya is so popular, there's no chance you'll get her
+without asking for her by name.
+---
+# Offset: 16416
+If you luck out and get her business card, you'd better
+court her night and day!
+---
+# Offset: 16498
+She's 21, a Gemini, and her blood type is A! She likes
+fried chicken, but hates myoga ginger.
+---
+# Offset: 16593
+Heh heh... Once you get used to her talking about herself
+so much, you'll probably fall for her hard.
+---
+# Offset: 16697
+Tell me about the hostess Hina Sakuragi.
+---
+# Offset: 16738
+Hina's folks run a sushi place in Shizuoka. She's a total
+babe who loves revealing outfits.
+---
+# Offset: 16831
+She's careful when it comes to love, though. You wouldn't
+think it by the way she acts!
+---
+# Offset: 16920
+She's 20, a Taurus, and her blood type is B! She loves fish
+and ice cream, but she hates red meat. She's on a diet, so
+watch what you order!
+---
+# Offset: 17063
+Heh heh... Your jaw is gonna drop when you see sexy young
+Hina!
+---
+# Offset: 17129
+Tell me about the hostess Miyabi Tateishi.
+---
+# Offset: 17172
+Miyabi is a college student from Okayama! She's a
+mysterious girl who's into love psychology and writing
+poetry.
+---
+# Offset: 17287
+She hasn't had much experience with men, so she gets
+nervous a lot. She needs someone who can gallantly take the
+initiative.
+---
+# Offset: 17414
+She's 22, a Sagittarius, and blood type AB! She loves
+anything sweet, but she can't stand uni.
+---
+# Offset: 17510
+Heh heh... You're sure to get dragged into the conversation
+when she starts talking about her passions!
+---
+# Offset: 17616
+Tell me about the hostess club Shine.
+---
+# Offset: 17654
+What would you like to know about Shine?
+---
+# Offset: 17695
+Tell me what Shine is like.
+---
+# Offset: 17723
+Shine is one of the oldest hostess clubs in Kamurocho.
+---
+# Offset: 17778
+Their girls look amazing and really know how to treat a
+guy! It's on Pink Street.
+---
+# Offset: 17861
+Their cover charge is \8,400, the hostess selection
+charge is \3,150, and the service fee is also \3,150.
+---
+# Offset: 17969
+Tell me about the hostess Erika Mizushima.
+---
+# Offset: 18012
+Erika Mizushima is a lively girl from Osaka who has the
+most adorable Kansai accent.
+---
+# Offset: 18098
+She doesn't get along with wishy-washy types. She's full of
+energy and really talkative, but she can be a little
+self-conscious at times.
+---
+# Offset: 18238
+She's 22, a Pisces, and her blood type is B! Her favorite
+foods are pudding and clams, but she can't stomach
+tomatoes.
+---
+# Offset: 18359
+Heh heh... If you like headstrong Kansai girls, Erika is
+bound to have you under her spell in no time!
+---
+# Offset: 18464
+Tell me about the hostess Yuria Hayashida.
+---
+# Offset: 18507
+Yuria's an unpretentious girl from Osaka! She's popular for
+her lovely Kansai accent.
+---
+# Offset: 18594
+She loves kids so much, she actually works with children on
+the side! She has a motherly way about her that really
+soothes the soul.
+---
+# Offset: 18729
+She's 22, a Leo, and her blood type is O! I hear she loves
+raw liver and playing piano.
+---
+# Offset: 18818
+Heh heh... If you like to be spoiled like a baby, then ask
+for Yuria by name!
+---
+# Offset: 18898
+Tell me about the hostess Ai Sakura.
+---
+# Offset: 18935
+Ai is a sultry, sophisticated girl from Fukuoka. She lives
+to please and works at a maid cafｲ on the side. She's great
+at breaking the ice.
+---
+# Offset: 19077
+The contrast between her sexy hostess persona and her cuter
+maid-like side really appeals. She has a lot of fans as a
+result!
+---
+# Offset: 19205
+Sometimes she does get a little carried away with her
+cosplay, though...
+---
+# Offset: 19279
+She's 26, a Scorpio, and her blood type is B! I hear she's
+crazy about avocado, and one of her hobbies is collecting
+cosmetics.
+---
+# Offset: 19409
+Heh heh... I bet if you gave her a maid costume, she'd give
+you a show you wouldn't forget!
+---
+# Offset: 19503
+Tell me about the massage parlor Love in Heart.
+---
+# Offset: 19551
+It's a popular massage place on Senryo Avenue. A massage
+from the girls there will leave you relaxed and
+re-energized no matter how tired you are.
+---
+# Offset: 19700
+I hear they have a new girl there now. I wonder what she's
+like?
+---
+# Offset: 19767
+Tell me about the bar Bantam.
+---
+# Offset: 19797
+It's a bar to the east of Millennium Tower.
+---
+# Offset: 19841
+It used to be called Bacchus. A lot of stuff happened,
+though, and now they have a new name and new owners.
+---
+# Offset: 19950
+It's a fun place to go and play darts. Probably a good date
+spot as well.
+---
+# Offset: 20026
+Tell me about the bar Earth Angel.
+---
+# Offset: 20061
+It's a bar in the Champion District.
+---
+# Offset: 20098
+Ako, the proprietress there, is pretty well-known around
+these parts.
+---
+# Offset: 20169
+If you want to know why, then, well... You should go see
+for yourself.
+---
+# Offset: 20242
+Tell me about the bar Shellac.
+---
+# Offset: 20273
+It's an old bar in the Champion District.
+---
+# Offset: 20315
+There's not much room inside, but it's cozy and they have a
+lot of regulars.
+---
+# Offset: 20393
+The barkeep there has an extensive collection of liquor, so
+you're in for a treat.
+---
+# Offset: 20478
+Tell me about the Cuez Bar.
+---
+# Offset: 20506
+It's a bar in the Kamurocho Underground Mall.
+---
+# Offset: 20552
+You can play pool there while you drink.
+---
+# Offset: 20593
+It's a pretty good place to take a date. Why don't you
+go and check it out?
+---
+# Offset: 20672
+Can you show me the way?
+---
+# Offset: 20698
+It seems your companion is waiting for you, sir. You should
+probably go back to them.
+---
+# Offset: 20786
+Where would you like to go, sir?
+---
+# Offset: 20819
+Where would you like to go, sir?
+---
+# Offset: 20853
+(Not really looking for anywhere right now. Unless there's
+gorgeous chicks there...)
+---
+# Offset: 20939
+Where would you like to go, sir?
+---
+# Offset: 20972
+Can you take me to Jewel?
+---
+# Offset: 20998
+The hostess club Jewel, is that right?
+---
+# Offset: 21037
+Yeah, that's it.
+---
+# Offset: 21054
+Can you take me to Shine?
+---
+# Offset: 21080
+The hostess club Shine, is that right?
+---
+# Offset: 21119
+Yeah, that's it.
+---
+# Offset: 21136
+Can you take me to Elise?
+---
+# Offset: 21162
+The hostess club Elise, is that right?
+---
+# Offset: 21201
+Yeah, that's it.
+---
+# Offset: 21218
+Of course. Just a moment, sir.
+---
+# Offset: 21250
+Hello? It's MEB. How are things going?
+---
+# Offset: 21289
+Um, I've got a gentleman I'd like to send your way.
+---
+# Offset: 21341
+Uh-huh... So that'll work? Got it.
+---
+# Offset: 21377
+Right this way. Follow me, sir.
+---
+# Offset: 21415
+I'm afraid it appears you're a little short on money,
+sir...
+---
+# Offset: 21477
+Ask about the hostess club Jewel.
+---
+# Offset: 21511
+Ask about the hostess club Shine.
+---
+# Offset: 21545
+Ask about the massage parlor Love in Heart.
+---
+# Offset: 21589
+Ask about the bar Bantam.
+---
+# Offset: 21615
+Ask about the bar Earth Angel.
+---
+# Offset: 21646
+Ask about the bar Shellac.
+---
+# Offset: 21673
+Ask about the Cuez Bar.
+---
+# Offset: 21697
+Ask for directions.
+---
+# Offset: 21717
+Forget it.
+---
+# Offset: 21728
+Ask what the place is like.
+---
+# Offset: 21756
+Ask about the hostess Yuna.
+---
+# Offset: 21784
+Ask about the hostess Saaya Kawai.
+---
+# Offset: 21819
+Ask about the hostess Hina Sakuragi.
+---
+# Offset: 21856
+Ask about the hostess Miyabi Tateishi.
+---
+# Offset: 21895
+Ask about another place.
+---
+# Offset: 21920
+Ask what the place is like.
+---
+# Offset: 21948
+Ask about the hostess Erika Mizushima.
+---
+# Offset: 21987
+Ask about the hostess Ai Sakura.
+---
+# Offset: 22020
+Ask about the hostess Yuria Hayashida.
+---
+# Offset: 22059
+Ask about another place.
+---
+# Offset: 22084
+The hostess club Jewel
+---
+# Offset: 22107
+The hostess club Shine
+---
+# Offset: 22130
+Never mind.
+---
+# Offset: 22142
+The hostess club Jewel
+---
+# Offset: 22165
+The hostess club Shine
+---
+# Offset: 22188
+Never mind.
+---
+# Offset: 22200
+The hostess club Jewel
+---
+# Offset: 22223
+Never mind.
+---
+# Offset: 22235
+Yes
+---
+# Offset: 22239
+No
+---
+# Offset: 22242
+Yes
+---
+# Offset: 22246
+No
+---
+# Offset: 22249
+Yes
+---
+# Offset: 22253
+No
+---

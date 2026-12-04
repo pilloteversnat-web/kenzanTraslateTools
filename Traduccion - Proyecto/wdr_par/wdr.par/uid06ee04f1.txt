@@ -1,0 +1,18 @@
+﻿# Offset: 840
+(Something's there.)
+---
+# Offset: 861
+Take the <Color:8>Fishing Champ<Color:Default>?
+---
+# Offset: 909
+You got a <Color:8>Fishing Champ<Color:Default>.
+---
+# Offset: 959
+(Maybe another day.)
+---
+# Offset: 980
+Take it.
+---
+# Offset: 989
+Leave it.
+---

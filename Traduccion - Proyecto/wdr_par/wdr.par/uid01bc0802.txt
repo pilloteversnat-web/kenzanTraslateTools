@@ -1,0 +1,148 @@
+﻿# Offset: 8224
+Huh? What is this place? Something feels wrong here.
+---
+# Offset: 8277
+The Kamurocho Subterranea is a strange network of
+underground passages that change each time you enter.
+
+You must reach the lowest level via ladders and defeat the
+enemies lurking there.
+---
+# Offset: 8468
+The only way back to the surface is to select "Head back
+above ground" at a ladder or use the ladder to the surface
+after beating the enemies on the lowest level.
+
+Once back above ground, you'll be rewarded based on how
+well you did.
+---
+# Offset: 8707
+If you fall while fighting in the underground passages,
+you'll return to the manhole entrance.
+
+You'll lose any progress and items earned up to that
+point, so you need to think carefully about the best
+time to turn back.
+---
+# Offset: 8933
+The underground passages are dark, so you won't get far
+without a flashlight. You'll need to stock up on batteries
+for it as well.
+When you run low on supplies, talk to an illegal arms
+dealer to buy ammo and recovery items.
+---
+# Offset: 9162
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 9324
+Huh? Somethin' don't feel right here.
+---
+# Offset: 9362
+The Kamurocho Subterranea is a strange network of
+underground passages that change each time you enter.
+
+You must reach the lowest level via ladders and defeat the
+enemies lurking there.
+---
+# Offset: 9553
+The only way back to the surface is to select "Head back
+above ground" at a ladder or use the ladder to the surface
+after beating the enemies on the lowest level.
+
+Once back above ground, you'll be rewarded based on how
+well you did.
+---
+# Offset: 9792
+If you fall while fighting in the underground passages,
+you'll return to the manhole entrance.
+
+You'll lose any progress and items earned up to that
+point, so you need to think carefully about the best
+time to turn back.
+---
+# Offset: 10018
+The underground passages are dark, so you won't get far
+without a flashlight. You'll need to stock up on batteries
+for it as well.
+When you run low on supplies, talk to an illegal arms
+dealer to buy ammo and recovery items.
+---
+# Offset: 10247
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 10409
+Hm? Somethin' feels off here.
+---
+# Offset: 10439
+The Kamurocho Subterranea is a strange network of
+underground passages that change each time you enter.
+
+You must reach the lowest level via ladders and defeat the
+enemies lurking there.
+---
+# Offset: 10630
+The only way back to the surface is to select "Head back
+above ground" at a ladder or use the ladder to the surface
+after beating the enemies on the lowest level.
+
+Once back above ground, you'll be rewarded based on how
+well you did.
+---
+# Offset: 10869
+If you fall while fighting in the underground passages,
+you'll return to the manhole entrance.
+
+You'll lose any progress and items earned up to that
+point, so you need to think carefully about the best
+time to turn back.
+---
+# Offset: 11095
+The underground passages are dark, so you won't get far
+without a flashlight. You'll need to stock up on batteries
+for it as well.
+When you run low on supplies, talk to an illegal arms
+dealer to buy ammo and recovery items.
+---
+# Offset: 11324
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 11486
+... Something is not right here.
+---
+# Offset: 11519
+The Kamurocho Subterranea is a strange network of
+underground passages that change each time you enter.
+
+You must reach the lowest level via ladders and defeat the
+enemies lurking there.
+---
+# Offset: 11710
+The only way back to the surface is to select "Head back
+above ground" at a ladder or use the ladder to the surface
+after beating the enemies on the lowest level.
+
+Once back above ground, you'll be rewarded based on how
+well you did.
+---
+# Offset: 11949
+If you fall while fighting in the underground passages,
+you'll return to the manhole entrance.
+
+You'll lose any progress and items earned up to that
+point, so you need to think carefully about the best
+time to turn back.
+---
+# Offset: 12175
+The underground passages are dark, so you won't get far
+without a flashlight. You'll need to stock up on batteries
+for it as well.
+When you run low on supplies, talk to an illegal arms
+dealer to buy ammo and recovery items.
+---
+# Offset: 12404
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---

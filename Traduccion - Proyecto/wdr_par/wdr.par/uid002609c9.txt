@@ -1,0 +1,23 @@
+﻿# Offset: 1124
+(This is just between me and Hina. I better come back when
+I'm alone.)
+---
+# Offset: 1196
+Sorry 'bout the wait. Ya ready to go?
+---
+# Offset: 1234
+Yes. The staff even let me borrow a weapon.
+---
+# Offset: 1278
+Okay, but just be careful with that thing.
+---
+# Offset: 1321
+Oh! And one of the customers said he saw someone fitting my
+dad's description in front of <Color:255,200,200,255>Millennium Tower<Color:Default>!
+---
+# Offset: 1468
+Millennium Tower, eh? Let's go, then.
+---
+# Offset: 1506
+Okay!
+---

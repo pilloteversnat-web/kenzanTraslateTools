@@ -1,0 +1,95 @@
+﻿# Offset: 3637
+Welcome to the blackjack table. You can play for as little
+as 10 chips. Will you play?
+---
+# Offset: 3725
+You're familiar with blackjack, I see. Would you like to
+play me one-on-one?
+---
+# Offset: 3803
+How would you like to play?
+---
+# Offset: 3831
+All right. It's 1,000 chips to join.
+---
+# Offset: 3868
+You paid 1,000 chips.
+---
+# Offset: 3890
+Thank you, sir. Let's begin our one-on-one game, then.
+---
+# Offset: 3946
+Of course. Let's begin a normal game, then.
+---
+# Offset: 3991
+Yeah, let's.
+---
+# Offset: 4004
+All right.
+---
+# Offset: 4017
+Actually, I'm out.
+---
+# Offset: 4036
+I see. I hope you change your mind later.
+---
+# Offset: 4078
+It seems you don't have enough chips. Perhaps another time.
+---
+# Offset: 4138
+Tell me the rules.
+---
+# Offset: 4157
+It's a one-on-one game between you and me. The first to get
+3 wins is the victor.
+---
+# Offset: 4240
+1,000 chips must be paid in advance to play. The payout
+depends on the deck type used.
+---
+# Offset: 4328
+- Normal deck -> pays 2,000 chips.
+- No 2/3/4 cards -> pays 2,500 chips.
+- No 7/8/9 cards -> pays 2,000 chips.
+- No J/Q/K cards -> pays 4,000 chips.
+---
+# Offset: 4480
+If you are the overall winner, you will receive the
+indicated number of chips.
+---
+# Offset: 4560
+Play.
+---
+# Offset: 4566
+Never mind.
+---
+# Offset: 4578
+Play one-on-one.
+---
+# Offset: 4595
+Play normally.
+---
+# Offset: 4610
+Ask about one-on-one rules.
+---
+# Offset: 4638
+Never mind.
+---
+# Offset: 4650
+Play one-on-one.
+---
+# Offset: 4667
+Play normally.
+---
+# Offset: 4682
+Ask about one-on-one rules.
+---
+# Offset: 4710
+Never mind.
+---
+# Offset: 4722
+Pay.
+---
+# Offset: 4727
+Never mind.
+---

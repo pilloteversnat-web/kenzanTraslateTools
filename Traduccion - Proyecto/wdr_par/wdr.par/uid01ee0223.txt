@@ -1,0 +1,73 @@
+﻿# Offset: 3568
+I hear you can catch <Color:8>coelacanth<Color:Default> around here, Uncle Kaz.
+I'd love to see one! I've only ever seen them in books.
+---
+# Offset: 3705
+(A <Color:8>coelacanth<Color:Default>, huh? Maybe I should give it a try.)
+---
+# Offset: 3780
+A <Color:8>coelacanth<Color:Default>, huh? How would I catch one of those?
+---
+# Offset: 3855
+They say that <Color:8>coelacanth<Color:Default> are usually found about 140 or 150
+meters from the shore.
+---
+# Offset: 3963
+No kidding? That's pretty far out. What sort of bait do
+they go for?
+---
+# Offset: 4033
+I heard a <Color:8>Bento Lunch Set<Color:Default> or <Color:8>Dog Food<Color:Default>.
+---
+# Offset: 4120
+Heh. You really know your stuff, Haruka. I think I might
+have a chance of catching one of those <Color:8>coelacanth<Color:Default> now.
+---
+# Offset: 4258
+Okay, here goes.
+---
+# Offset: 4275
+Yay! Good luck, Uncle Kaz!
+---
+# Offset: 4303
+(I don't have anything to use for bait.)
+---
+# Offset: 4344
+That's too bad...
+---
+# Offset: 4362
+(No, not now.)
+---
+# Offset: 4377
+Aww, c'mon! I wanted to go fishing...
+---
+# Offset: 4415
+(This is a perfect spot for fishing. Should I try my luck?)
+---
+# Offset: 4476
+(All right, here goes.)
+---
+# Offset: 4501
+(Maybe another day.)
+---
+# Offset: 4522
+(I don't have anything to use for bait.)
+---
+# Offset: 4563
+(No, not now.)
+---
+# Offset: 4578
+Try to catch one.
+---
+# Offset: 4596
+Ask how to lure them.
+---
+# Offset: 4618
+Forget it.
+---
+# Offset: 4629
+Fish.
+---
+# Offset: 4635
+Forget it.
+---

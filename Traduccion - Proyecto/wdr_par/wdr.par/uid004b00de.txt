@@ -1,0 +1,63 @@
+﻿# Offset: 3976
+Mr. Kiryu.
+---
+# Offset: 3987
+Masaru. I'm afraid your chairman was done in by the zombies.
+---
+# Offset: 4048
+It's his own fault for underestimating the situation. I'm
+just lucky I didn't end up like that, too.
+---
+# Offset: 4150
+True.
+---
+# Offset: 4156
+This will probably spell the end of Code Red, or at least
+its protect-the-zombies movement.
+---
+# Offset: 4249
+Sorry to drag you into this, Mr. Kiryu. Please take this
+for your troubles.
+---
+# Offset: 4328
+You got ｼ<Color:8>\20ｽ000<Color:Default>.ｼ
+---
+# Offset: 4373
+You got ｼ<Color:8>\60ｽ000<Color:Default>.ｼ
+---
+# Offset: 4418
+You got an ｼ<Color:8>Eye of the Dragon<Color:Default>.ｼ
+---
+# Offset: 4476
+The next time I join an environmental group, it'll be one
+that actually deals with environmental issues.
+---
+# Offset: 4582
+Are you saying you weren't in this just for the money?
+---
+# Offset: 4637
+Heh heh... I remember when I first joined Code Red. I was
+a true environmentalist.
+---
+# Offset: 4721
+I wanted to stop the damage being done to the environment,
+to preserve it for future generations.
+---
+# Offset: 4820
+But somewhere along the way, I was corrupted by money and
+ended up losing my sense of purpose.
+---
+# Offset: 4916
+But I've opened my eyes because of you, Mr. Kiryu. And for
+that, I must thank you!
+---
+# Offset: 5000
+No problem.
+---
+# Offset: 5012
+Well, I guess I'll be going. Thanks again, Mr. Kiryu.
+---
+# Offset: 5068
+(Good luck, Masaru. I'll try to do my part to lead an
+eco-friendly life.)
+---

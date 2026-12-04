@@ -1,0 +1,139 @@
+﻿# Offset: 9112
+Whew, you saved us! Those things were blocking the entrance
+to the shop, so people couldn't get in.
+---
+# Offset: 9213
+We're still under quarantine, but I'll keep the place open.
+Come see us if you ever get hungry!
+---
+# Offset: 9310
+Welcome! What'll it be?
+---
+# Offset: 9334
+Uncle Kaz! I'd love some <Color:8>Spicy Roe Tonkotsu Ramen<Color:Default>!
+---
+# Offset: 9409
+(Haruka wants some <Color:8>Spicy Roe Tonkotsu Ramen<Color:Default>.)
+---
+# Offset: 9480
+I really wanted some <Color:8>Spicy Roe Tonkotsu Ramen<Color:Default>...
+---
+# Offset: 9553
+All right. Have something to eat next time!
+---
+# Offset: 9598
+Thanks, Uncle Kaz! Time to eat!
+---
+# Offset: 9643
+I'm stuffed.<Color:7>⑮<Color:Default> I couldn't eat another bite!
+---
+# Offset: 9711
+(Haruka looks happy.)
+---
+# Offset: 9738
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 9787
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 9841
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 9911
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 9986
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10035
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 10086
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10135
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 10194
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10243
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 10291
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10340
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 10392
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10441
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 10496
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 10545
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 10596
+Welcome! What'll it be?
+---
+# Offset: 10623
+Thanks for coming! Stop by anytime!
+---
+# Offset: 10659
+(I'm pretty full right now.)
+---
+# Offset: 10689
+Sorry, I have to be somewhere.
+---
+# Offset: 10720
+Sorry, I have to be somewhere.
+---
+# Offset: 10751
+My bad. I got places to be.
+---
+# Offset: 10779
+Sorry, I gotta get going.
+---
+# Offset: 10805
+All right. Have something to eat next time!
+---
+# Offset: 10849
+Good to see someone who enjoys their food. We're getting a
+few more customers than before.
+---
+# Offset: 10941
+One taste of our tonkotsu ramen will hook anyone, but the
+authentic Kyushu kind gives it a unique smell that some
+can't stomach.
+---
+# Offset: 11072
+It's a pity, but some people don't like it even before they
+try it.
+---
+# Offset: 11141
+I guess word of mouth is what we need. Someone to spread
+the word that our ramen soup has a genuine Kyushu flavor...
+---
+# Offset: 11259
+I see.
+---
+# Offset: 11266
+We boil the bones for our tonkotsu soup until all the
+goodness melts out of them. The collagen inside makes your
+skin real soft.
+---
+# Offset: 11397
+I guess Tokyo girls can't get over the smell. It's a shame.
+It'll do wonders for their skin.
+---
+# Offset: 11491
+(Ramen full of collagen, huh? They might like to hear about
+that at the hostess club.)
+---

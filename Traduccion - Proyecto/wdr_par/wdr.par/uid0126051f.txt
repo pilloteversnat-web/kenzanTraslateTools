@@ -1,0 +1,57 @@
+﻿# Offset: 2715
+Mr. Akiyama, I... I'm sorry.
+---
+# Offset: 2744
+What? Why? What's wrong?
+---
+# Offset: 2769
+Ya warned me, but I... I can't... I...
+---
+# Offset: 2808
+Wait, slow down. Start from the beginning.
+---
+# Offset: 2851
+Hey, pal! You Akiyama, then?
+---
+# Offset: 2880
+Huh? Who the hell are you? What have you done to Erika?!
+---
+# Offset: 2937
+Whoa, there. Don't get excited, now.
+---
+# Offset: 2974
+Erika here said she was a real mahjong pro, so the boys
+and I invited her to play.
+---
+# Offset: 3058
+Next thing we know, she's down a million points.
+---
+# Offset: 3107
+Then she goes sayin' she can't cover her losses.
+---
+# Offset: 3156
+A million?! What kind of scam are you running? How does a
+person get in for a million points?
+---
+# Offset: 3251
+Aw, that hurts, buddy. We just like things a bit more
+excitin'. Bumped up the rate a bit.
+---
+# Offset: 3342
+But Erika was all for it! Said she was on a roll fit to
+kick all our asses.
+---
+# Offset: 3419
+All right. I get the picture. I'll cover her.
+---
+# Offset: 3465
+Where are you now?
+---
+# Offset: 3484
+All business, ain't ya? I like that! We'll be waitin' at
+the <Color:255,200,200,255>Orchid Palace<Color:Default>.
+---
+# Offset: 3603
+(I'm worried about Erika. Better hurry to the Orchid
+Palace.)
+---

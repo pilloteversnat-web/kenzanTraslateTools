@@ -1,0 +1,13 @@
+﻿# Offset: 541
+Hey, you remember those serial murders in Kamurocho about
+this time last year? Did they catch the guy who did that?
+---
+# Offset: 658
+No idea! There haven't been any more murders since then,
+though, so I'm sure it's safe now.
+---
+# Offset: 751
+Yeah, you're right. There always seems to be something
+going on in this town, even when everything's business as
+usual.
+---

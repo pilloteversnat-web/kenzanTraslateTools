@@ -1,0 +1,56 @@
+﻿# Offset: 1768
+I won that one. Let's start the next round.
+---
+# Offset: 1812
+I won that one.
+---
+# Offset: 1828
+It's a tie. Let's start the next round.
+---
+# Offset: 1868
+It's a tie.
+---
+# Offset: 1880
+One of your hands is a tie.
+---
+# Offset: 1908
+I lost that one. Let's start the next round.
+---
+# Offset: 1953
+I lost that one.
+---
+# Offset: 1970
+I won.
+---
+# Offset: 1977
+You won.
+---
+# Offset: 1986
+One of your hands won.
+---
+# Offset: 2009
+Both of your hands won.
+---
+# Offset: 2033
+I won against both of your hands.
+---
+# Offset: 2067
+Both of your hands won, and one of them is a six under.
+Impressive!
+---
+# Offset: 2136
+Both of your hands won. And both are six unders! You're
+quite a lucky devil, aren't you?
+---
+# Offset: 2226
+One of your hands won. Congratulations on getting a six
+under.
+---
+# Offset: 2290
+You have a six under: six cards totaling twenty-one or less.
+That means you win automatically.
+---
+# Offset: 2386
+Congratulations on using insurance. You made the right
+decision.
+---

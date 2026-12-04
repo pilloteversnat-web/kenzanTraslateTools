@@ -1,0 +1,23 @@
+﻿# Offset: 989
+Mr. Akiyama. I plan to be the best lifesaver I can be!
+Let's go help everyone stranded out there.
+---
+# Offset: 1088
+I don't need any more training. Let's go help everyone
+stranded out there.
+---
+# Offset: 1164
+Just a bit more training and I think I'll be ready. Can you
+train me a bit more?
+---
+# Offset: 1247
+Hello there. I'm Marina. I used to be a lifesaver.
+---
+# Offset: 1298
+I don't need any more training. Let's go help everyone
+stranded out there.
+---
+# Offset: 1374
+Just a bit more training and I think I'll be ready. Can you
+train me a little more?
+---

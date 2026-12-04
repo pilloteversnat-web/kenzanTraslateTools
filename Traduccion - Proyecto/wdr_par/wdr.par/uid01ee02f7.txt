@@ -1,0 +1,12 @@
+﻿# Offset: 626
+(The door's shut. I can't get out this way.)
+---
+# Offset: 671
+(The door's shut. No way out here.)
+---
+# Offset: 707
+(The door's shut. Ain't gettin' out here.)
+---
+# Offset: 750
+(The door's shut. Ain't gettin' out here.)
+---

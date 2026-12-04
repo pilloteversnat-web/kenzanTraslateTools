@@ -1,0 +1,72 @@
+﻿# Offset: 5845
+Amazing! You're a real gambler, Uncle Kaz!
+---
+# Offset: 5888
+That was great, Uncle Kaz! You really cleaned up!
+---
+# Offset: 5939
+(Haruka looks happy.)
+---
+# Offset: 5966
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6015
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 6069
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 6139
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 6214
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6263
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 6314
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6363
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 6422
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6471
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 6519
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6568
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 6620
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6669
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 6724
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6773
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 6826
+I guess lady luck wasn't on your side that time! I think
+you should try it again!
+---
+# Offset: 6910
+I wanted to watch you play poker...
+---
+# Offset: 6946
+Close! You almost had it.
+---
+# Offset: 6974
+Uncle Kaz! Try winning 5,000 chips in poker!
+---

@@ -1,0 +1,4 @@
+﻿# Offset: 152
+In shot mode, you can use <Sign:12> to adjust the
+impact point.
+---

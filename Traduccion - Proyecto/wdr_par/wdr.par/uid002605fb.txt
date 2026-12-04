@@ -1,0 +1,285 @@
+﻿# Offset: 11157
+What were those things?
+---
+# Offset: 11181
+(That looks like Juri.)
+---
+# Offset: 11205
+Juri Torigoe (26)
+
+Loan amount:
+  \2,000,000
+
+Reason for loan:
+  Said she needed money for her mother's medical bills.
+---
+# Offset: 11330
+Reason for loan (continued):
+  But it became clear the dough was actually for her money-grubbing
+  boyfriend.
+
+Loan condition:
+  Work as a hostess at Elise.
+---
+# Offset: 11492
+(Collect from Juri?)
+---
+# Offset: 11513
+(No, I'll leave it for now.)
+---
+# Offset: 11542
+(Time to get paid.)
+---
+# Offset: 11563
+Hey, what's up?
+---
+# Offset: 11579
+It's nothing, Mr. Akiyama. Um, the money's due today,
+isn't it?
+---
+# Offset: 11644
+I'm so sorry!
+---
+# Offset: 11658
+Huh? What is it?
+---
+# Offset: 11675
+I haven't got the money together yet.
+---
+# Offset: 11714
+What, did you give it to your boyfriend?
+---
+# Offset: 11755
+Huh?! How did you...
+---
+# Offset: 11776
+Thought so. It didn't take a rocket scientist to figure
+out why you took out your loan.
+---
+# Offset: 11865
+You should have been able to make your payment with the
+money you made at Elise. So either you spent it, or you
+gave it away.
+---
+# Offset: 11994
+You're right. I had the money set aside.
+---
+# Offset: 12035
+But my boyfriend said he needed cash right now.
+---
+# Offset: 12083
+So you gave it to him.
+---
+# Offset: 12106
+I... I'll keep working and get you the money as soon as
+I can. Give me a little more time!
+---
+# Offset: 12198
+I'd rather you get it back from your boyfriend. It'd be
+faster that way.
+---
+# Offset: 12272
+It's just, when I gave him the money, we were jumped by
+some strange-looking... things.
+---
+# Offset: 12361
+I got away, but I don't know what happened to my boyfriend.
+He's not answering his phone...
+---
+# Offset: 12454
+He could still be behind the wall.
+---
+# Offset: 12489
+I see.
+---
+# Offset: 12496
+Well, I'll go and find him, then. But you've got to promise
+you'll make him give the money back after that. Got it?
+---
+# Offset: 12613
+But... What about all those things behind the wall?
+---
+# Offset: 12665
+I'll be fine. I've spent some time behind there already.
+---
+# Offset: 12722
+...
+---
+# Offset: 12726
+What was your boyfriend wearing?
+---
+# Offset: 12759
+Um, let me think. He had a beige cap on.
+---
+# Offset: 12800
+Good luck! Be careful, okay?
+---
+# Offset: 12829
+Sure. I'll be back soon.
+---
+# Offset: 12854
+(It was probably zombies that attacked them, which means
+Juri's boyfriend might already be dead.)
+---
+# Offset: 12953
+(Should I head in there now?)
+---
+# Offset: 12983
+(No, not just yet.)
+---
+# Offset: 13004
+What were those things?
+---
+# Offset: 13028
+(That looks like Juri.)
+---
+# Offset: 13052
+Juri Torigoe (26)
+
+Loan amount:
+  \2,000,000
+
+Reason for loan:
+  Said she needed money for her mother's medical bills.
+---
+# Offset: 13177
+Reason for loan (continued):
+  But it became clear the dough was actually for her money-grubbing
+  boyfriend.
+
+Loan condition:
+  Work as a hostess at Elise.
+---
+# Offset: 13339
+(Collect from Juri?)
+---
+# Offset: 13360
+(No, I'll leave it for now.)
+---
+# Offset: 13389
+(Time to get paid.)
+---
+# Offset: 13410
+Hey, what's up?
+---
+# Offset: 13426
+It's nothing, Mr. Akiyama. Um, the money's due today,
+isn't it?
+---
+# Offset: 13491
+I'm so sorry!
+---
+# Offset: 13505
+Huh? What is it?
+---
+# Offset: 13522
+I haven't got the money together yet.
+---
+# Offset: 13561
+What, did you give it to your boyfriend?
+---
+# Offset: 13602
+Huh?! How did you...
+---
+# Offset: 13623
+Thought so. It didn't take a rocket scientist to figure
+out why you took out your loan.
+---
+# Offset: 13712
+You should have been able to make your payment with the
+money you made at Elise. So either you spent it, or you
+gave it away.
+---
+# Offset: 13841
+You're right. I had the money set aside.
+---
+# Offset: 13882
+But my boyfriend said he needed cash right now.
+---
+# Offset: 13930
+So you gave it to him.
+---
+# Offset: 13953
+I... I'll keep working and get you the money as soon as
+I can. Give me a little more time!
+---
+# Offset: 14045
+I'd rather you get it back from your boyfriend. It'd be
+faster that way.
+---
+# Offset: 14119
+It's just, when I gave him the money, we were jumped by
+some strange-looking... things.
+---
+# Offset: 14208
+I got away, but I don't know what happened to my boyfriend.
+He's not answering his phone...
+---
+# Offset: 14301
+He could still be behind the wall.
+---
+# Offset: 14336
+I see.
+---
+# Offset: 14343
+Well, I'll go and find him, then. But you've got to promise
+you'll make him give the money back after that. Got it?
+---
+# Offset: 14460
+But... What about all those things behind the wall?
+---
+# Offset: 14512
+I'll be fine. I've spent some time behind there already.
+---
+# Offset: 14569
+...
+---
+# Offset: 14573
+What was your boyfriend wearing?
+---
+# Offset: 14606
+Um, let me think. He had a beige cap on.
+---
+# Offset: 14647
+Good luck! Be careful, okay?
+---
+# Offset: 14676
+Sure. I'll be back soon.
+---
+# Offset: 14701
+(It was probably zombies that attacked them, which means
+Juri's boyfriend might already be dead.)
+---
+# Offset: 14800
+(Should I head in there now?)
+---
+# Offset: 14830
+(No, not just yet.)
+---
+# Offset: 14850
+(All right. Let's get past the barricade and find Juri's guy.)
+---
+# Offset: 14914
+Leave it for now.
+---
+# Offset: 14932
+Collect.
+---
+# Offset: 14941
+No, not yet.
+---
+# Offset: 14954
+Yeah, I'd better.
+---
+# Offset: 14972
+Leave it for now.
+---
+# Offset: 14990
+Collect.
+---
+# Offset: 14999
+No, not yet.
+---
+# Offset: 15012
+Yeah, I'd better.
+---

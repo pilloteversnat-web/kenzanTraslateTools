@@ -1,0 +1,183 @@
+﻿# Offset: 8056
+Looks like a case of friendly fire.
+---
+# Offset: 8092
+Wh-Who the hell're you?
+---
+# Offset: 8116
+Detective Date. Your pals abandon you like this?
+---
+# Offset: 8165
+Who are you people?
+---
+# Offset: 8185
+Fraid I can't answer that. We don't know anything about
+each other, not even our names.
+---
+# Offset: 8274
+A team thrown together for this one job, then.
+---
+# Offset: 8321
+Something like that. With the cops so busy with the zombies,
+it was the perfect chance.
+---
+# Offset: 8410
+All we had to do was get zombie disguises, pull the job,
+and then escape into the quarantine.
+---
+# Offset: 8505
+Sweet 'n' simple.
+---
+# Offset: 8523
+Went well, too. Except for you, of course.
+---
+# Offset: 8566
+You got the jewels and made it in here.
+---
+# Offset: 8606
+It was smooth sailing up to that point. But we made a fatal
+mistake.
+---
+# Offset: 8676
+We couldn't bring ourselves to put down our guns around the
+real zombies.
+---
+# Offset: 8751
+Too bad, 'cause we looked like the real thing, except for
+the fact that we carried guns.
+---
+# Offset: 8841
+And sure enough, they figured out we weren't one of them.
+---
+# Offset: 8899
+I'm surprised they noticed.
+---
+# Offset: 8927
+It was probably stuff like your smell and movement that
+gave you away.
+---
+# Offset: 8999
+Well, whatever it was, just when we thought we were safe,
+you two had to show up.
+---
+# Offset: 9082
+Long story short, we panicked and one of those assholes
+accidently shot me.
+---
+# Offset: 9159
+Two slugs in stomach. Hurts like a son of a bitch.
+---
+# Offset: 9210
+Ngh... Argh...
+---
+# Offset: 9225
+If you don't know who you were working with, then where did
+you meet them?
+---
+# Offset: 9301
+How did your little gang form?
+---
+# Offset: 9332
+Some kind of website, maybe? You met over the internet,
+didn't you?
+---
+# Offset: 9401
+That's right, the five of us met on a website.
+---
+# Offset: 9448
+Then we must be talking about Karasu here.
+---
+# Offset: 9491
+Hm? Who's Karasu?
+---
+# Offset: 9509
+A guy police HQ have had their eyes on for a few years.
+---
+# Offset: 9565
+And his MO? Gather coconspirators through his website.
+---
+# Offset: 9620
+Never heard of him.
+---
+# Offset: 9640
+He's probably the one who approached you guys. Probably
+came up with the plan, too.
+---
+# Offset: 9725
+Well, that does sound like the guy who brought us all
+together, but his handle was "Crow."
+---
+# Offset: 9817
+Crow? That's English for Karasu.
+---
+# Offset: 9850
+So, who is this guy?
+---
+# Offset: 9871
+No one knows Karasu's true identity, but he's believed to
+be a male between the age of thirty and fifty.
+---
+# Offset: 9977
+That's all we have on him.
+---
+# Offset: 10004
+Well, that and the fact that he commits a different type of
+crime each time.
+---
+# Offset: 10082
+He comes up with the perfect crime for the situation,
+whether it's burglary after a fire, bank transfer fraud,
+ATM theft, and so on.
+---
+# Offset: 10217
+So this time he came up with a way to take advantage of the
+zombie outbreak.
+---
+# Offset: 10295
+Exactly. And on that note...
+---
+# Offset: 10324
+Let's have it, zombie boy. Where'd Karasu and the rest of
+your gang go?
+---
+# Offset: 10397
+Huh?
+---
+# Offset: 10402
+You know, the other guys in your little gang?
+---
+# Offset: 10448
+You must've decided on a place to meet up in case you ever
+got separated.
+---
+# Offset: 10523
+Heh heh... You're pretty smart for a dick.
+---
+# Offset: 10566
+I get that a lot.
+---
+# Offset: 10584
+Hotel District. I'd get moving now if I were you.
+---
+# Offset: 10634
+Or are you gonna let Karasu slip away again?
+---
+# Offset: 10679
+What about you?
+---
+# Offset: 10695
+Two slugs in the belly? Doesn't take a genius to see where
+this is going.
+---
+# Offset: 10770
+I won't last long. Just let me die in peace.
+---
+# Offset: 10815
+...
+---
+# Offset: 10820
+I'm going, Kiryu. No time to play doctor right now.
+---
+# Offset: 10881
+You got 13ｽ000 experience points.
+---

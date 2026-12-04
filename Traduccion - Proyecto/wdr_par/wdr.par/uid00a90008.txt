@@ -1,0 +1,20 @@
+﻿# Offset: 1060
+I love doing karaoke with you, Uncle Kaz! Hmm... What
+should I sing today?
+---
+# Offset: 1136
+I'll try "I Wanna Change Myself." It's kind of an old song,
+but the lyrics are so positive. I still really like it.
+---
+# Offset: 1253
+I think I did pretty good that time, heh heh...
+---
+# Offset: 1301
+Uncle Kaz, you made it really hard to sing.
+---
+# Offset: 1345
+Sorry. I was trying to help...
+---
+# Offset: 1376
+I nailed that one thanks to you, Uncle Kaz!
+---

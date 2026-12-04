@@ -1,0 +1,27 @@
+﻿# Offset: 3941
+Thank you for taking me out before work today.
+---
+# Offset: 3988
+Shall we go to the club now and enjoy some drinks
+together?<Color:7>⑮<Color:Default>
+---
+# Offset: 4076
+Thank you for taking me out before work today.
+---
+# Offset: 4123
+Shall we go to the club now and enjoy some drinks
+together?<Color:7>⑮<Color:Default>
+---
+# Offset: 4210
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 4280
+What?! Really?!
+---
+# Offset: 4296
+Sorry.
+---
+# Offset: 4303
+Well, that's too bad. Come again another time, okay?
+---

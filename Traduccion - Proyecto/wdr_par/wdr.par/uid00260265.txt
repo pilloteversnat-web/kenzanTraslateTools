@@ -1,0 +1,9 @@
+﻿# Offset: 512
+Sorry... I got it in the rough.
+---
+# Offset: 544
+Don't sweat it. I got ya covered.
+---
+# Offset: 578
+Okay, thank you!<Color:255,200,200,255>⑮<Color:Default>
+---

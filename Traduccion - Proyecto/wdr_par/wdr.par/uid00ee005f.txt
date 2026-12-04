@@ -1,0 +1,77 @@
+﻿# Offset: 5804
+Hello there.
+---
+# Offset: 5817
+Uncle Kaz! I'd love some <Color:8>Special Tonkotsu Ramen<Color:Default>.
+---
+# Offset: 5890
+(Haruka wants some <Color:8>Special Tonkotsu Ramen<Color:Default>.)
+---
+# Offset: 5959
+I really wanted some <Color:8>Special Tonkotsu Ramen<Color:Default>...
+---
+# Offset: 6030
+Thanks.
+---
+# Offset: 6039
+Thanks, Uncle Kaz!
+---
+# Offset: 6058
+(Haruka looks happy.)
+---
+# Offset: 6085
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6134
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 6188
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 6258
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 6333
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6382
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 6433
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6482
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 6541
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6590
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 6638
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6687
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 6739
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6788
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 6843
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6892
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 6943
+Hello there.
+---
+# Offset: 6957
+Thanks.
+---

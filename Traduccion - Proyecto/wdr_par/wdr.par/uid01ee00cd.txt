@@ -1,0 +1,27 @@
+﻿# Offset: 1204
+(It's an elevator. Where to now?)
+---
+# Offset: 1238
+(I think I'll stay here.)
+---
+# Offset: 1264
+(I think I'll head outside.)
+---
+# Offset: 1294
+(I think I'll head to the casino.)
+---
+# Offset: 1330
+(I think I'll head to the gambling hall.)
+---
+# Offset: 1373
+Go outside.
+---
+# Offset: 1385
+Go to the casino floor.
+---
+# Offset: 1409
+Go to the gambling hall floor.
+---
+# Offset: 1440
+Stay here.
+---

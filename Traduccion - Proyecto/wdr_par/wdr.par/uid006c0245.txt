@@ -1,0 +1,144 @@
+﻿# Offset: 11880
+Phew! We finally made it!
+---
+# Offset: 11907
+I can't wait to get in there and sing!<Color:7>⑮<Color:Default>
+---
+# Offset: 11972
+Good. Let's go in.
+---
+# Offset: 11992
+I can't wait to get in there and sing!<Color:7>⑮<Color:Default>
+---
+# Offset: 12057
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12124
+Huh? You're kidding, right?
+---
+# Offset: 12152
+Nope. Sorry.
+---
+# Offset: 12165
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 12262
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 12311
+That was the best!<Color:7>⑮<Color:Default> I just love karaoke!
+---
+# Offset: 12377
+You're a good singer.
+---
+# Offset: 12399
+Thanks! And you're really good at keeping the mood going.<Color:7>⑮<Color:Default>
+---
+# Offset: 12483
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12573
+I haven't sung that much in a long time!
+---
+# Offset: 12614
+I'm glad ya had fun.
+---
+# Offset: 12635
+You're pretty good at keeping the mood going, too. You
+surprised me.
+---
+# Offset: 12705
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12795
+I just couldn't seem to find my voice.
+---
+# Offset: 12834
+That's too bad.
+---
+# Offset: 12850
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12940
+Critical error! Dialog selection flag not set.
+---
+# Offset: 12989
+Phew! We finally made it!
+---
+# Offset: 13016
+I can't wait to get in there and sing!<Color:7>⑮<Color:Default>
+---
+# Offset: 13081
+Good. Let's go in.
+---
+# Offset: 13101
+I can't wait to get in there and sing!<Color:7>⑮<Color:Default>
+---
+# Offset: 13166
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13233
+Huh? You're kidding, right?
+---
+# Offset: 13261
+Nope. Sorry.
+---
+# Offset: 13274
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13371
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13420
+That was the best!<Color:7>⑮<Color:Default> I just love karaoke!
+---
+# Offset: 13486
+You're a good singer.
+---
+# Offset: 13508
+Thanks! And you're really good at keeping the mood going.<Color:7>⑮<Color:Default>
+---
+# Offset: 13592
+Well, shall we head to Jewel now?
+---
+# Offset: 13626
+Okay, yeah.
+---
+# Offset: 13639
+I haven't sung that much in a long time!
+---
+# Offset: 13680
+I'm glad ya had fun.
+---
+# Offset: 13701
+You're pretty good at keeping the mood going, too. You
+surprised me.
+---
+# Offset: 13771
+Well, shall we head to Jewel now?
+---
+# Offset: 13805
+Okay, yeah.
+---
+# Offset: 13818
+I just couldn't seem to find my voice.
+---
+# Offset: 13857
+That's too bad.
+---
+# Offset: 13873
+Well, shall we head to Jewel now?
+---
+# Offset: 13907
+Okay, yeah.
+---
+# Offset: 13920
+Critical error! Dialog selection flag not set.
+---

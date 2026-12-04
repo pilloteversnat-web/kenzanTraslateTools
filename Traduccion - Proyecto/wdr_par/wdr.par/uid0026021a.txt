@@ -1,0 +1,9 @@
+﻿# Offset: 512
+Sorry... I hit it into the rough.
+---
+# Offset: 546
+Don't worry about it. I'll take care of it.
+---
+# Offset: 590
+Okay, thank you!<Color:255,200,200,255>⑮<Color:Default>
+---

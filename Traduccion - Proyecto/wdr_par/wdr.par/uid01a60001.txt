@@ -1,0 +1,19 @@
+﻿# Offset: 596
+Welcome to the roulette table.
+---
+# Offset: 627
+Let's begin.
+---
+# Offset: 640
+Welcome to the roulette table. Would you like to play against
+the house, one-on-one?
+---
+# Offset: 726
+Let's begin.
+---
+# Offset: 739
+We look forward to seeing you again.
+---
+# Offset: 776
+You seem to be short on chips. Please come again soon.
+---

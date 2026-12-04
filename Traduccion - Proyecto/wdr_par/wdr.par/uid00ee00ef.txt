@@ -1,0 +1,91 @@
+﻿# Offset: 4188
+I'm sorry, sir. It seems you don't have enough wooden tags
+to play <Color:8>cee-lo<Color:Default>.
+---
+# Offset: 4288
+The minimum bet is 10 points. You'll need to buy more to play.
+---
+# Offset: 4351
+How about some cee-lo, sir? Want to play?
+---
+# Offset: 4394
+Uncle Kaz! See if you can win 500 points at cee-lo!
+---
+# Offset: 4446
+(500 points at cee-lo, huh? What should I do?)
+---
+# Offset: 4493
+Yeah, I'll do it.
+---
+# Offset: 4511
+Okay, then. This way, please.
+---
+# Offset: 4541
+Good luck, Uncle Kaz!
+---
+# Offset: 4564
+Actually, I'll pass.
+---
+# Offset: 4585
+I see. I hope you change your mind.
+---
+# Offset: 4621
+Aww, I wanted you to play cee-lo...
+---
+# Offset: 4657
+Uncle Kaz! See if you can win 1,000 points at cee-lo!
+---
+# Offset: 4711
+(1,000 points at cee-lo, huh? What should I do?)
+---
+# Offset: 4760
+Yeah, I'll do it.
+---
+# Offset: 4778
+Okay, then. This way, please.
+---
+# Offset: 4808
+Good luck, Uncle Kaz!
+---
+# Offset: 4831
+Actually, I'll pass.
+---
+# Offset: 4852
+I see. I hope you change your mind.
+---
+# Offset: 4888
+Aww, I wanted you to play cee-lo...
+---
+# Offset: 4924
+How about some cee-lo, sir? Want to play?
+---
+# Offset: 4966
+Yeah, I'll do it.
+---
+# Offset: 4984
+Okay, then. This way, please.
+---
+# Offset: 5015
+Actually, I'll pass.
+---
+# Offset: 5036
+I see. I hope you change your mind.
+---
+# Offset: 5072
+Give it a try.
+---
+# Offset: 5087
+Forget it.
+---
+# Offset: 5098
+Give it a try.
+---
+# Offset: 5113
+Forget it.
+---
+# Offset: 5124
+Play.
+---
+# Offset: 5130
+Never mind.
+---

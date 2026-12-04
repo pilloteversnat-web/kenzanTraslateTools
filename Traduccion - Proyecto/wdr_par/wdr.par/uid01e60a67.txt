@@ -1,0 +1,10 @@
+﻿# Offset: 800
+We're their last line of defense. Nobody gets past us,
+Akiyama!
+---
+# Offset: 867
+We got uglies!
+---
+# Offset: 883
+Ugh, here comes another wave!
+---

@@ -1,0 +1,10 @@
+﻿# Offset: 464
+Show the cue ball's path after you strike it?
+(Showing it makes the game easier to play.)
+---
+# Offset: 557
+Show
+---
+# Offset: 562
+Hide
+---

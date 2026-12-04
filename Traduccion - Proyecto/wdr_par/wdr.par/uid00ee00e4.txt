@@ -1,0 +1,1221 @@
+﻿# Offset: 51296
+I can't thank you enough! You helped us out of a real fix.
+---
+# Offset: 51355
+We'll stay open from now on. Stop by whenever you feel like
+some mahjong.
+---
+# Offset: 51430
+Hello there. How about a game of mahjong?
+---
+# Offset: 51472
+Yeah, sure.
+---
+# Offset: 51485
+This bag... Uh oh.
+---
+# Offset: 51504
+Do you know who this bag belongs to, sir? Someone left it
+there while I was out.
+---
+# Offset: 51591
+Argh!
+---
+# Offset: 51597
+!!!
+---
+# Offset: 51601
+Ooh, ahh, ooh.
+---
+# Offset: 51616
+Huh? You want to play mahjong?
+---
+# Offset: 51647
+Oahh!
+---
+# Offset: 51654
+Uh-oh, I don't have enough mahjong sticks.
+---
+# Offset: 51697
+Ooh.
+---
+# Offset: 51702
+You're playing at the back table, huh? So we should play
+when I have enough sticks? Later, then.
+---
+# Offset: 51804
+Heh. You're on, then.
+---
+# Offset: 51826
+A-Are you going to be okay, sir?
+---
+# Offset: 51859
+I'll take care of it if things get out of hand.
+---
+# Offset: 51907
+All right, let's do this!
+---
+# Offset: 51933
+Take top place.
+---
+# Offset: 51950
+Hello there. How about a game of mahjong?
+---
+# Offset: 51992
+Yeah, sure.
+---
+# Offset: 52005
+This bag...
+---
+# Offset: 52017
+Do you know who this bag belongs to, sir? Someone left it
+there while I was out.
+---
+# Offset: 52104
+Argh!
+---
+# Offset: 52110
+Here we go again.
+---
+# Offset: 52128
+Ooh, ahh, ooh.
+---
+# Offset: 52143
+So now you want to play mahjong?
+---
+# Offset: 52176
+Oahh!
+---
+# Offset: 52183
+Uh-oh, I don't have enough mahjong sticks.
+---
+# Offset: 52226
+Ooh.
+---
+# Offset: 52231
+You're playing at the back table, huh? So we should play
+when I have enough sticks? Later, then.
+---
+# Offset: 52333
+You're on. I'll give you a game.
+---
+# Offset: 52366
+A-Are you going to be okay, sir?
+---
+# Offset: 52399
+I'll take care of it if things get out of hand.
+---
+# Offset: 52447
+All right, let's do this!
+---
+# Offset: 52473
+Take top place.
+---
+# Offset: 52492
+Not bad, buddy! You're the top mahjong player in Kamurocho!
+---
+# Offset: 52552
+Now it's your turn to play to defend your title.
+---
+# Offset: 52601
+Defend my title?
+---
+# Offset: 52618
+It's your duty as the top mahjong player to accept
+challenges from up-and-coming players.
+---
+# Offset: 52709
+How long you hold on to the title is up to you.
+---
+# Offset: 52757
+You must battle to retain the title of best mahjong player
+in Kamurocho.
+---
+# Offset: 52832
+You're doing well.
+---
+# Offset: 52851
+You've managed to defend your title so far. Keep those wins
+coming!
+---
+# Offset: 52921
+How did things go? Hope to see you back again!
+---
+# Offset: 52968
+You're doing well.
+---
+# Offset: 52987
+Come by anytime you want to play a ranked match.
+---
+# Offset: 53036
+Want to cash in for prizes, buddy? Or do you want to buy
+some mahjong sticks? Or play a Modern Mahjong Cup Tortoise
+Match?
+---
+# Offset: 53161
+You need sticks to play mahjong. How many do you want to
+buy? Each point is \1.
+---
+# Offset: 53242
+Gimme 100,000 points worth.
+---
+# Offset: 53271
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 53304
+Gimme 25,000 points worth.
+---
+# Offset: 53332
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 53365
+Gimme 10,000 points worth.
+---
+# Offset: 53393
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 53426
+Nah, I'm good for now.
+---
+# Offset: 53449
+I see. Come visit again sometime.
+---
+# Offset: 53483
+You don't have enough cash, buddy! Maybe another day.
+---
+# Offset: 53537
+You want to trade in your mahjong sticks, huh? What would
+you like?
+---
+# Offset: 53607
+Thank you. Come back for another game sometime.
+---
+# Offset: 53657
+Hey, buddy. We're holding Tortoise Matches for the Modern
+Mahjong Cup. They're ranked matches to determine the best
+player in Kamurocho.
+---
+# Offset: 53796
+Welcome back, buddy. Want to play in a Tortoise Match for
+the Modern Mahjong Cup?
+---
+# Offset: 53879
+Everyone who's anyone in the mahjong scene is playing in
+it.
+---
+# Offset: 53941
+It's \50,000 to sign up for ranked matches. Once you're
+signed up, you can play anytime.
+---
+# Offset: 54031
+You also get great prizes every time your ranking improves
+a certain amount.
+---
+# Offset: 54109
+If you can get to the top, there's an unbelievable prize
+waiting for you.
+---
+# Offset: 54184
+How about it? Want to see if you can make it to the top?
+---
+# Offset: 54241
+Yeah, guess I'll sign up.
+---
+# Offset: 54267
+Okay, the sign-up fee is \50,000. You'll have to pay in
+advance.
+---
+# Offset: 54334
+Okay, that's fine.
+---
+# Offset: 54353
+You paid ｼ<Color:8>\50ｽ000<Color:Default>.ｼ
+---
+# Offset: 54398
+Thank you, sir. Want to play right away?
+---
+# Offset: 54439
+Yeah, I'll play.
+---
+# Offset: 54456
+Good luck to you.
+---
+# Offset: 54475
+Nah, I'll leave it for now.
+---
+# Offset: 54503
+I see. Well, you're signed up now, so you can play ranked
+matches whenever you want.
+---
+# Offset: 54589
+(I ain't got enough cash.)
+---
+# Offset: 54616
+Seems you're short on funds there.
+---
+# Offset: 54651
+You can sign up for ranked matches whenever, so maybe next
+time.
+---
+# Offset: 54717
+Nah, I'll leave it for now.
+---
+# Offset: 54745
+Yeah? Well, you can sign up anytime, so feel free to try
+your luck at ranked matches when it suits you.
+---
+# Offset: 54851
+Welcome back, buddy. How are your ranked matches going?
+---
+# Offset: 54907
+Hi there, champ. Defending your title okay?
+---
+# Offset: 54951
+What'll it be today? How about a Modern Mahjong Cup
+Tortoise Match?
+---
+# Offset: 55020
+Yeah, I'll play.
+---
+# Offset: 55037
+Good luck to you.
+---
+# Offset: 55056
+Nah, I'll leave it for now.
+---
+# Offset: 55084
+I see. Well, you're signed up, so feel free to try your luck
+at ranked matches anytime.
+---
+# Offset: 55175
+You don't have enough mahjong sticks, buddy. Get yourself
+25,000 points worth first.
+---
+# Offset: 55261
+A Dragon King Match in the Modern Mahjong Cup?
+---
+# Offset: 55308
+Yeah, it's a special match with four of the best players at
+the moment.
+---
+# Offset: 55381
+You're actually one of them, Mr. %s, you know.
+---
+# Offset: 55428
+...
+---
+# Offset: 55432
+How about it? It'd make for an exciting match!
+---
+# Offset: 55479
+Yeah, why not?
+---
+# Offset: 55494
+Great! I'll call the other three!
+---
+# Offset: 55533
+These guys are the other three? What theｷ?
+---
+# Offset: 55576
+Oh? You know each other?
+---
+# Offset: 55601
+Yeah...
+---
+# Offset: 55609
+That's great! All the more exciting, then. Let's get going!
+---
+# Offset: 55669
+Don't think I'm gonna let you guys off easy.
+---
+# Offset: 55714
+Heh heh. I'm not too shabby myself, you know.
+---
+# Offset: 55760
+Hah! You guys are done for.
+---
+# Offset: 55788
+Here goes... It's on!
+---
+# Offset: 55810
+Okay, then. Let's get started!
+---
+# Offset: 55842
+The bonus/penalty points for each ranking are as follows.
+---
+# Offset: 55900
+1st  10,000 points
+2nd   5,000 points
+3rd  -5,000 points
+4th -10,000 points
+---
+# Offset: 55979
+1st  20,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -20,000 points
+---
+# Offset: 56058
+1st  30,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -30,000 points
+---
+# Offset: 56137
+1st  60,000 points
+2nd  30,000 points
+3rd -30,000 points
+4th -60,000 points
+---
+# Offset: 56216
+Want to cash in for a prize, buddy? Or do you want to buy
+some mahjong sticks? Or how about a Modern Mahjong Cup
+Phoenix Match?
+---
+# Offset: 56346
+You need sticks to play mahjong. How many do you want to
+buy? Each point is \1.
+---
+# Offset: 56427
+I'll take 100,000 points worth.
+---
+# Offset: 56460
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 56493
+I'll take 25,000 points worth.
+---
+# Offset: 56525
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 56558
+I'll take 10,000 points worth.
+---
+# Offset: 56590
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 56623
+No, I don't need any now.
+---
+# Offset: 56649
+I see. Come visit again sometime.
+---
+# Offset: 56683
+You don't have enough cash, buddy! Maybe another day.
+---
+# Offset: 56737
+You want to trade in your mahjong sticks, huh? What would
+you like?
+---
+# Offset: 56807
+Thank you. Come back for another game sometime.
+---
+# Offset: 56857
+Hey, buddy. We're holding Phoenix Matches for the Modern
+Mahjong Cup. They're ranked matches to determine the best
+player in Kamurocho.
+---
+# Offset: 56995
+Welcome back, buddy. Want to play in a Phoenix Match for
+the Modern Mahjong Cup?
+---
+# Offset: 57077
+Everyone who's anyone in the mahjong scene is playing in
+it.
+---
+# Offset: 57139
+It's \50,000 to sign up for ranked matches. Once you're
+signed up, you can play anytime.
+---
+# Offset: 57229
+You also get great prizes every time your ranking improves
+a certain amount.
+---
+# Offset: 57307
+If you can get to the top, there's an unbelievable prize
+waiting for you.
+---
+# Offset: 57382
+How about it? Want to see if you can make it to the top?
+---
+# Offset: 57439
+Hmm... I guess I'll sign up.
+---
+# Offset: 57468
+Okay, the sign-up fee is \50,000. You'll have to pay in
+advance.
+---
+# Offset: 57535
+Yeah, okay. This cover it?
+---
+# Offset: 57562
+You paid ｼ<Color:8>\50ｽ000<Color:Default>.ｼ
+---
+# Offset: 57607
+Thank you, sir. Want to play right away?
+---
+# Offset: 57648
+Yeah, I'm up for it.
+---
+# Offset: 57669
+Good luck to you.
+---
+# Offset: 57688
+No, maybe some other time.
+---
+# Offset: 57715
+I see. Well, you're signed up now, so you can play ranked
+matches whenever you want.
+---
+# Offset: 57801
+(I don't have enough cash.)
+---
+# Offset: 57829
+Seems you're short on funds there.
+---
+# Offset: 57864
+You can sign up for ranked matches whenever, so maybe next
+time.
+---
+# Offset: 57930
+No, maybe some other time.
+---
+# Offset: 57957
+Yeah? Well, you can sign up anytime, so feel free to try
+your luck at ranked matches when it suits you.
+---
+# Offset: 58063
+Welcome back, buddy. How are your ranked matches going?
+---
+# Offset: 58119
+Hi there, champ. Defending your title okay?
+---
+# Offset: 58163
+What'll it be today? How about a Modern Mahjong Cup Phoenix
+Match?
+---
+# Offset: 58231
+Yeah, I'm up for it.
+---
+# Offset: 58252
+Good luck to you.
+---
+# Offset: 58271
+No, maybe some other time.
+---
+# Offset: 58298
+I see. Well, you're signed up, so feel free to try your luck
+at ranked matches anytime.
+---
+# Offset: 58389
+You don't have enough mahjong sticks, buddy. Get yourself
+25,000 points worth first.
+---
+# Offset: 58475
+A Dragon King Match in the Modern Mahjong Cup?
+---
+# Offset: 58522
+Yeah, it's a special match with four of the best players at
+the moment.
+---
+# Offset: 58595
+You're actually one of them, Mr. %s, you know.
+---
+# Offset: 58642
+...
+---
+# Offset: 58646
+How about it? It'd make for an exciting match!
+---
+# Offset: 58693
+Yeah, okay then.
+---
+# Offset: 58710
+Great! I'll call the other three!
+---
+# Offset: 58749
+Wait, you're the other three? Seriously?
+---
+# Offset: 58790
+Oh? You know each other?
+---
+# Offset: 58815
+Yeah...
+---
+# Offset: 58823
+That's great! All the more exciting, then. Let's get going!
+---
+# Offset: 58883
+Don't think I'm going let you guys off easy.
+---
+# Offset: 58928
+Hmph. Time to turn up the heat.
+---
+# Offset: 58960
+Hah! You guys are done for.
+---
+# Offset: 58988
+All right, let's play!
+---
+# Offset: 59011
+Okay, then. Let's get started!
+---
+# Offset: 59043
+The bonus/penalty points for each ranking are as follows.
+---
+# Offset: 59101
+1st  10,000 points
+2nd   5,000 points
+3rd  -5,000 points
+4th -10,000 points
+---
+# Offset: 59180
+1st  20,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -20,000 points
+---
+# Offset: 59259
+1st  30,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -30,000 points
+---
+# Offset: 59338
+1st  60,000 points
+2nd  30,000 points
+3rd -30,000 points
+4th -60,000 points
+---
+# Offset: 59417
+Want to cash in for a prize, buddy? Or do you want to buy
+some mahjong sticks? Or play a Modern Mahjong Cup Tiger
+Match?
+---
+# Offset: 59540
+You need sticks to play mahjong. How many do you want to
+buy? Each point is \1.
+---
+# Offset: 59621
+I'll have 100,000 points worth.
+---
+# Offset: 59654
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 59687
+I'll have 25,000 points worth.
+---
+# Offset: 59719
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 59752
+I'll have 10,000 points worth.
+---
+# Offset: 59784
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 59817
+Nah, I'm good for now.
+---
+# Offset: 59840
+I see. Come visit again sometime.
+---
+# Offset: 59874
+You don't have enough cash, buddy! Maybe another day.
+---
+# Offset: 59928
+You want to trade in your mahjong sticks, huh? What would
+you like?
+---
+# Offset: 59998
+Thank you. Come back for another game sometime.
+---
+# Offset: 60048
+Hey, buddy. We're holding Tiger Matches for the Modern
+Mahjong Cup. They're ranked matches to determine the best
+player in Kamurocho.
+---
+# Offset: 60184
+Welcome back, buddy. Want to play in a Tiger Match for the
+Modern Mahjong Cup?
+---
+# Offset: 60264
+Everyone who's anyone in the mahjong scene is playing in
+it.
+---
+# Offset: 60326
+It's \50,000 to sign up for ranked matches. Once you're
+signed up, you can play anytime.
+---
+# Offset: 60416
+You also get great prizes every time your ranking improves
+a certain amount.
+---
+# Offset: 60494
+If you can get to the top, there's an unbelievable prize
+waiting for you.
+---
+# Offset: 60569
+How about it? Want to see if you can make it to the top?
+---
+# Offset: 60626
+Yeah... I'll sign up to be ranked.
+---
+# Offset: 60661
+Okay, the sign-up fee is \50,000. You'll have to pay in
+advance.
+---
+# Offset: 60728
+Here you go.
+---
+# Offset: 60741
+You paid ｼ<Color:8>\50ｽ000<Color:Default>.ｼ
+---
+# Offset: 60786
+Thank you, sir. Want to play right away?
+---
+# Offset: 60827
+Yeah, I'll play.
+---
+# Offset: 60844
+Good luck to you.
+---
+# Offset: 60863
+Nah, I'll make it another day.
+---
+# Offset: 60894
+I see. Well, you're signed up now, so you can play ranked
+matches whenever you want.
+---
+# Offset: 60980
+(I ain't got enough cash.)
+---
+# Offset: 61007
+Seems you're short on funds there.
+---
+# Offset: 61042
+You can sign up for ranked matches whenever, so maybe next
+time.
+---
+# Offset: 61108
+Nah, I'll leave it for now.
+---
+# Offset: 61136
+Yeah? Well, you can sign up anytime, so feel free to try
+your luck at ranked matches when it suits you.
+---
+# Offset: 61242
+Welcome back, buddy. How are your ranked matches going?
+---
+# Offset: 61298
+Hi there, champ. Defending your title okay?
+---
+# Offset: 61342
+What'll it be today? How about a Modern Mahjong Cup Tiger
+Match?
+---
+# Offset: 61408
+Yeah, I'll play.
+---
+# Offset: 61425
+Good luck to you.
+---
+# Offset: 61444
+Nah, maybe later.
+---
+# Offset: 61462
+I see. Well, you're signed up, so feel free to try your luck
+at ranked matches anytime.
+---
+# Offset: 61553
+You don't have enough mahjong sticks, buddy. Get yourself
+25,000 points worth first.
+---
+# Offset: 61639
+A Dragon King Match in the Modern Mahjong Cup?
+---
+# Offset: 61686
+Yeah, it's a special match with four of the best players at
+the moment.
+---
+# Offset: 61759
+You're actually one of them, Mr. %s, you know.
+---
+# Offset: 61806
+...
+---
+# Offset: 61810
+How about it? It'd make for an exciting match!
+---
+# Offset: 61857
+Yeah, sure.
+---
+# Offset: 61869
+Great! I'll call the other three!
+---
+# Offset: 61908
+The other three... are you?
+---
+# Offset: 61936
+Oh? You know each other?
+---
+# Offset: 61961
+You could say that.
+---
+# Offset: 61981
+That's great! All the more exciting, then. Let's get going!
+---
+# Offset: 62041
+That's great! All the more exciting, then. Let's get going!
+---
+# Offset: 62101
+Heh heh. I'm not too shabby myself, you know.
+---
+# Offset: 62147
+Hmph. Time to turn up the heat.
+---
+# Offset: 62179
+Let's play!
+---
+# Offset: 62191
+Okay, then. Let's get started!
+---
+# Offset: 62223
+The bonus/penalty points for each ranking are as follows.
+---
+# Offset: 62281
+1st  10,000 points
+2nd   5,000 points
+3rd  -5,000 points
+4th -10,000 points
+---
+# Offset: 62360
+1st  20,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -20,000 points
+---
+# Offset: 62439
+1st  30,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -30,000 points
+---
+# Offset: 62518
+1st  60,000 points
+2nd  30,000 points
+3rd -30,000 points
+4th -60,000 points
+---
+# Offset: 62597
+Want to cash in for a prize, buddy? Or do you want to buy
+some mahjong sticks? Or play a Modern Mahjong Cup Dragon
+Match?
+---
+# Offset: 62721
+You need sticks to play mahjong. How many do you want to
+buy? Each point is \1.
+---
+# Offset: 62802
+I'll take 100,000 points worth.
+---
+# Offset: 62835
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 62868
+I'll take 25,000 points worth.
+---
+# Offset: 62900
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 62933
+I'll take 10,000 points worth.
+---
+# Offset: 62965
+Thank you, sir. Enjoy yourself.
+---
+# Offset: 62998
+No, I don't need any now.
+---
+# Offset: 63024
+I see. Come visit again sometime.
+---
+# Offset: 63058
+You don't have enough cash, buddy! Maybe another day.
+---
+# Offset: 63112
+You want to trade in your mahjong sticks, huh? What would
+you like?
+---
+# Offset: 63182
+Thank you. Come back for another game sometime.
+---
+# Offset: 63232
+Hey, buddy. We're holding Dragon Matches for the Modern to
+Mahjong Cup. They're ranked matches determine the best
+player in Kamurocho.
+---
+# Offset: 63369
+Welcome back, buddy. Want to play in a Dragon Match for the
+Modern Mahjong Cup?
+---
+# Offset: 63450
+Everyone who's anyone in the mahjong scene is playing in
+it.
+---
+# Offset: 63512
+It's \50,000 to sign up for ranked matches. Once you're
+signed up, you can play anytime.
+---
+# Offset: 63602
+You also get great prizes every time your ranking improves
+a certain amount.
+---
+# Offset: 63680
+If you can get to the top, there's an unbelievable prize
+waiting for you.
+---
+# Offset: 63755
+How about it? Want to see if you can make it to the top?
+---
+# Offset: 63812
+Hmm... I guess I'll sign up.
+---
+# Offset: 63841
+Okay, the sign-up fee is \50,000. You'll have to pay in
+advance.
+---
+# Offset: 63908
+Okay, that's fine.
+---
+# Offset: 63927
+You paid ｼ<Color:8>\50ｽ000<Color:Default>.ｼ
+---
+# Offset: 63972
+Thank you, sir. Want to play right away?
+---
+# Offset: 64013
+Yeah, I'm up for it.
+---
+# Offset: 64034
+Good luck to you.
+---
+# Offset: 64053
+No, maybe some other time.
+---
+# Offset: 64080
+I see. Well, you're signed up now, so you can play ranked
+matches whenever you want.
+---
+# Offset: 64166
+(I don't have enough cash.)
+---
+# Offset: 64194
+Seems you're short on funds there.
+---
+# Offset: 64229
+You can sign up for ranked matches whenever, so maybe next
+time.
+---
+# Offset: 64295
+No, maybe some other time.
+---
+# Offset: 64322
+Yeah? Well, you can sign up anytime, so feel free to try
+your luck at ranked matches when it suits you.
+---
+# Offset: 64428
+Welcome back, buddy. How are your ranked matches going?
+---
+# Offset: 64484
+Hi there, champ. Defending your title okay?
+---
+# Offset: 64528
+What'll it be today? How about a Modern Mahjong Cup Dragon
+Match?
+---
+# Offset: 64595
+Yeah, I'm up for it.
+---
+# Offset: 64616
+Good luck to you.
+---
+# Offset: 64635
+No, maybe some other time.
+---
+# Offset: 64662
+I see. Well, you're signed up, so feel free to try your luck
+at ranked matches anytime.
+---
+# Offset: 64753
+You don't have enough mahjong sticks, buddy. Get yourself
+25,000 points worth first.
+---
+# Offset: 64839
+A Dragon King Match in the Modern Mahjong Cup?
+---
+# Offset: 64886
+Yeah, it's a special match with four of the best players at
+the moment.
+---
+# Offset: 64959
+You're actually one of them, Mr. %s, you know.
+---
+# Offset: 65006
+...
+---
+# Offset: 65010
+How about it? It'd make for an exciting match!
+---
+# Offset: 65057
+Yeah, okay then.
+---
+# Offset: 65074
+Great! I'll call the other three!
+---
+# Offset: 65113
+The other three... are you?
+---
+# Offset: 65141
+Oh? You know each other?
+---
+# Offset: 65166
+Yeah.
+---
+# Offset: 65172
+That's great! All the more exciting, then. Let's get going!
+---
+# Offset: 65232
+Heh heh. I'm not too shabby myself, you know.
+---
+# Offset: 65278
+Hmph. Time to turn up the heat.
+---
+# Offset: 65310
+Hah! You guys are done for.
+---
+# Offset: 65338
+All right, let's play!
+---
+# Offset: 65361
+Okay, then. Let's get started!
+---
+# Offset: 65393
+The bonus/penalty points for each ranking are as follows.
+---
+# Offset: 65451
+1st  10,000 points
+2nd   5,000 points
+3rd  -5,000 points
+4th -10,000 points
+---
+# Offset: 65530
+1st  20,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -20,000 points
+---
+# Offset: 65609
+1st  30,000 points
+2nd  10,000 points
+3rd -10,000 points
+4th -30,000 points
+---
+# Offset: 65688
+1st  60,000 points
+2nd  30,000 points
+3rd -30,000 points
+4th -60,000 points
+---
+# Offset: 65767
+Modern Mahjong Cup - Dragon King Match.
+---
+# Offset: 65807
+Cash in for prizes.
+---
+# Offset: 65827
+Buy mahjong sticks.
+---
+# Offset: 65847
+Play a Modern Mahjong Cup Tortoise Match.
+---
+# Offset: 65889
+Ask about bonus/penalty points.
+---
+# Offset: 65921
+Never mind.
+---
+# Offset: 65933
+100,000 points worth
+---
+# Offset: 65954
+25,000 points worth
+---
+# Offset: 65974
+10,000 points worth
+---
+# Offset: 65994
+Never mind.
+---
+# Offset: 66006
+Sign up to be ranked.
+---
+# Offset: 66028
+Leave it for now.
+---
+# Offset: 66046
+Play a ranked match.
+---
+# Offset: 66067
+Not now.
+---
+# Offset: 66076
+Play a Modern Mahjong Cup Tortoise Match.
+---
+# Offset: 66118
+Not now.
+---
+# Offset: 66127
+Modern Mahjong Cup - Dragon King Match.
+---
+# Offset: 66167
+Cash in for prizes.
+---
+# Offset: 66187
+Buy mahjong sticks.
+---
+# Offset: 66207
+Play a Modern Mahjong Cup Phoenix Match.
+---
+# Offset: 66248
+Ask about bonus/penalty points.
+---
+# Offset: 66280
+Never mind.
+---
+# Offset: 66292
+100,000 points worth
+---
+# Offset: 66313
+25,000 points worth
+---
+# Offset: 66333
+10,000 points worth
+---
+# Offset: 66353
+Never mind.
+---
+# Offset: 66365
+Sign up to be ranked.
+---
+# Offset: 66387
+Leave it for now.
+---
+# Offset: 66405
+Play a Modern Mahjong Cup Phoenix Match.
+---
+# Offset: 66446
+Not now.
+---
+# Offset: 66455
+Play a Modern Mahjong Cup Phoenix Match.
+---
+# Offset: 66496
+Not now.
+---
+# Offset: 66505
+Modern Mahjong Cup - Dragon King Match.
+---
+# Offset: 66545
+Cash in for prizes.
+---
+# Offset: 66565
+Buy mahjong sticks.
+---
+# Offset: 66585
+Play a Modern Mahjong Cup Tiger Match.
+---
+# Offset: 66624
+Ask about bonus/penalty points.
+---
+# Offset: 66656
+Never mind.
+---
+# Offset: 66668
+100,000 points worth
+---
+# Offset: 66689
+25,000 points worth
+---
+# Offset: 66709
+10,000 points worth
+---
+# Offset: 66729
+Never mind.
+---
+# Offset: 66741
+Sign up to be ranked.
+---
+# Offset: 66763
+Leave it for now.
+---
+# Offset: 66781
+Play a Modern Mahjong Cup Tiger Match.
+---
+# Offset: 66820
+Not now.
+---
+# Offset: 66829
+Play a Modern Mahjong Cup Tiger Match.
+---
+# Offset: 66868
+Not now.
+---
+# Offset: 66877
+Modern Mahjong Cup - Dragon King Match.
+---
+# Offset: 66917
+Cash in for prizes.
+---
+# Offset: 66937
+Buy mahjong sticks.
+---
+# Offset: 66957
+Play a Modern Mahjong Cup Dragon Match.
+---
+# Offset: 66997
+Ask about bonus/penalty points.
+---
+# Offset: 67029
+Never mind.
+---
+# Offset: 67041
+100,000 points worth
+---
+# Offset: 67062
+25,000 points worth
+---
+# Offset: 67082
+10,000 points worth
+---
+# Offset: 67102
+Never mind.
+---
+# Offset: 67114
+Sign up to be ranked.
+---
+# Offset: 67136
+Leave it for now.
+---
+# Offset: 67154
+Play a Modern Mahjong Cup Dragon Match.
+---
+# Offset: 67194
+Not now.
+---
+# Offset: 67203
+Play a Modern Mahjong Cup Dragon Match.
+---
+# Offset: 67243
+Not now.
+---

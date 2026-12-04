@@ -1,0 +1,46 @@
+﻿# Offset: 2172
+("New but comforting" and "solid and filling"... What do
+I bring?)
+---
+# Offset: 2240
+How's about some rice?
+---
+# Offset: 2264
+How's about some Chinese noodles?
+---
+# Offset: 2299
+How's about some udon?
+---
+# Offset: 2323
+How's about some pasta?
+---
+# Offset: 2348
+How's about some soba?
+---
+# Offset: 2372
+How's about some pizza dough?
+---
+# Offset: 2403
+How's about some bread?
+---
+# Offset: 2428
+Rice
+---
+# Offset: 2433
+Chinese noodles
+---
+# Offset: 2449
+Udon noodles
+---
+# Offset: 2462
+Pasta
+---
+# Offset: 2468
+Soba noodles
+---
+# Offset: 2481
+Pizza dough
+---
+# Offset: 2493
+White bread
+---

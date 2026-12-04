@@ -1,0 +1,24 @@
+﻿# Offset: 972
+Can't fool me. I know you just cheated.
+---
+# Offset: 1012
+You just cheated, didn't ya? I saw it with my own eyes.
+---
+# Offset: 1068
+Hmph. It's written all over your face.
+---
+# Offset: 1107
+...
+---
+# Offset: 1111
+(She ain't even fazed. Was I wrong?)
+---
+# Offset: 1148
+(Haruka's sayin' even. What am I gonna do?)
+---
+# Offset: 1192
+(Haruka's sayin' odd. What am I gonna do?)
+---
+# Offset: 1235
+(Guess I'm maxed out.)
+---

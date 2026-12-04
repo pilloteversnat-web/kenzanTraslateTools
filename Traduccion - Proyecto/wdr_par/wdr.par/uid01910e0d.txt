@@ -1,0 +1,14 @@
+﻿# Offset: 694
+(It's locked.)
+---
+# Offset: 709
+(The key's in the safe in Majima's office, which means
+I'll need Nishida's notebook from the storage room first.)
+---
+# Offset: 824
+(It's locked.)
+---
+# Offset: 839
+(Majima must've had access to this room. Maybe there's a
+key in his office downstairs.)
+---

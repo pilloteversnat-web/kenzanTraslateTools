@@ -1,0 +1,155 @@
+﻿# Offset: 6681
+Hello, sir! Care to donate to the Zombie Fund?
+---
+# Offset: 6728
+Donations starting at \100 are gladly accepted!
+---
+# Offset: 6776
+Sure, why not?
+---
+# Offset: 6791
+Thank you, sir!
+---
+# Offset: 6808
+Is \100 okay?
+---
+# Offset: 6822
+Yes, of course! You can't put a price on donations. It's the
+thought that counts.
+---
+# Offset: 6905
+Now, why don't you step over here and watch our group in
+action?
+---
+# Offset: 6972
+Here's \500.
+---
+# Offset: 6985
+We appreciate your support. Now, why don't you step over
+here and watch our group in action?
+---
+# Offset: 7080
+Will \10,000 do the trick?.
+---
+# Offset: 7108
+How generous of you, sir! We could solve all the world's
+problems if there were more people like you!
+---
+# Offset: 7211
+Thank you very much! Now, why don't you step over here and
+watch our group in action?
+---
+# Offset: 7298
+(Guess I'm short. I'll come back when I've got some cash.)
+---
+# Offset: 7357
+No thanks. Maybe next time.
+---
+# Offset: 7385
+Oh, I see... Well, I'm not going anywhere in case you
+change your mind.
+---
+# Offset: 7460
+Hello, sir! Care to donate to the Zombie Fund?
+---
+# Offset: 7507
+Zombie Fund?
+---
+# Offset: 7520
+That's right! The Japanese government is violating the
+human rights of those who've become zombies.
+---
+# Offset: 7621
+We have credible information of people slaughtering zombies
+within the quarantine zone!
+---
+# Offset: 7710
+But the Japanese government still won't even acknowledge
+their existence or let reporters past the quarantine barricades.
+---
+# Offset: 7833
+That is why our environmental group Code Red is appealing
+to the international media for help in gaining equal rights
+for zombies!
+---
+# Offset: 7966
+We would appreciate your support.
+---
+# Offset: 8000
+Donations starting at \100 are gladly accepted!
+---
+# Offset: 8048
+Sure, why not?
+---
+# Offset: 8063
+Thank you, sir!
+---
+# Offset: 8080
+Is \100 okay?
+---
+# Offset: 8094
+Yes, of course! You can't put a price on donations. It's
+the thought that counts.
+---
+# Offset: 8177
+Now, why don't you step over here and watch our group in
+action?
+---
+# Offset: 8244
+Here's \500.
+---
+# Offset: 8257
+We appreciate your support. Now, why don't you step over
+here and watch our group in action?
+---
+# Offset: 8352
+Will \10,000 do the trick?
+---
+# Offset: 8379
+How generous of you, sir! We could solve all the world's
+problems if there were more people like you!
+---
+# Offset: 8482
+Thank you very much! Now, why don't you step over here and
+watch our group in action?
+---
+# Offset: 8569
+(Guess I'm short. I'll come back when I've got some cash.)
+---
+# Offset: 8628
+No thanks. Maybe next time.
+---
+# Offset: 8656
+Oh, I see... Well, I'm not going anywhere in case you
+change your mind.
+---
+# Offset: 8731
+Sure, why not?
+---
+# Offset: 8746
+No thanks.
+---
+# Offset: 8757
+Is \100 okay?
+---
+# Offset: 8771
+Here's \500.
+---
+# Offset: 8784
+Will \10,000 do the trick?
+---
+# Offset: 8811
+Sure, why not?
+---
+# Offset: 8826
+No thanks.
+---
+# Offset: 8837
+Is \100 okay?
+---
+# Offset: 8851
+Here's \500.
+---
+# Offset: 8864
+Will \10,000 do the trick?
+---

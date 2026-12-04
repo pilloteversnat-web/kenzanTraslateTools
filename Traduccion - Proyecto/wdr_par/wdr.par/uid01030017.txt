@@ -1,0 +1,36 @@
+﻿# Offset: 1260
+First things first. We gotta pick the banker.
+---
+# Offset: 1306
+Guess I'm the banker.
+---
+# Offset: 1328
+Place your bets!
+---
+# Offset: 1345
+Get ready, here she goes!
+---
+# Offset: 1371
+My turn.
+---
+# Offset: 1380
+(This line should not appear.)
+---
+# Offset: 1411
+Let's settle our bets.
+---
+# Offset: 1434
+You're the banker, pal.
+---
+# Offset: 1458
+Time to switch it up.
+---
+# Offset: 1480
+Go one more?
+---
+# Offset: 1493
+Aw man, that's all I can take. Be seein' ya.
+---
+# Offset: 1538
+Heh! You got cleaned out! Better save up for next time.
+---

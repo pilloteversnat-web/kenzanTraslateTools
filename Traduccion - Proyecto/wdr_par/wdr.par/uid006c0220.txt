@@ -1,0 +1,153 @@
+﻿# Offset: 10868
+Phew, we made it!
+---
+# Offset: 10887
+The barbecue here is heavenly. I always start with the
+salted tongue!<Color:7>⑮<Color:Default>
+---
+# Offset: 10984
+Heh, let's head in.
+---
+# Offset: 11005
+The barbecue here is heavenly. I always start with the
+salted tongue!<Color:7>⑮<Color:Default>
+---
+# Offset: 11102
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11147
+What? Really?
+---
+# Offset: 11161
+Sorry...
+---
+# Offset: 11170
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11257
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11301
+Mmm, that was delicious!<Color:7>⑮<Color:Default> I think I might have overeaten!
+---
+# Offset: 11384
+Glad ya liked it.
+---
+# Offset: 11402
+Thank you for the wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 11462
+This was a lot of fun, Mr. Goda. I should be getting back,
+but I'll see you soon!
+---
+# Offset: 11546
+Thank you for the meal. It was fairly average, I thought.
+---
+# Offset: 11604
+Yeah?
+---
+# Offset: 11610
+Still, it was fun! I should probably be heading back for
+now, though.
+---
+# Offset: 11682
+...
+---
+# Offset: 11686
+Somethin' wrong?
+---
+# Offset: 11703
+No, I just... That was a bit hard to get down.
+---
+# Offset: 11750
+Sorry to hear that.
+---
+# Offset: 11770
+I think I'll head on back for tonight.
+---
+# Offset: 11809
+(Feel bad feedin' her food she didn't like...)
+---
+# Offset: 11857
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 11919
+Phew, we made it!
+---
+# Offset: 11938
+The barbecue here is heavenly. I always start with the
+salted tongue!<Color:7>⑮<Color:Default>
+---
+# Offset: 12035
+Heh, let's head in.
+---
+# Offset: 12056
+The barbecue here is heavenly. I always start with the
+salted tongue!<Color:7>⑮<Color:Default>
+---
+# Offset: 12153
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12198
+What? Really?
+---
+# Offset: 12212
+Sorry...
+---
+# Offset: 12221
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 12308
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12352
+Mmm, that was delicious!<Color:7>⑮<Color:Default> I think I might have overeaten!
+---
+# Offset: 12435
+Glad ya liked it.
+---
+# Offset: 12453
+Thank you for the wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 12513
+This was a lot of fun, Mr. Goda. Shall we head back to the
+club?
+---
+# Offset: 12579
+Sure.
+---
+# Offset: 12586
+Thank you for the meal. It was fairly average, I thought.
+---
+# Offset: 12644
+Yeah?
+---
+# Offset: 12650
+Still, it was fun! Shall we head back to the club?
+---
+# Offset: 12701
+Sure.
+---
+# Offset: 12708
+...
+---
+# Offset: 12712
+Somethin' wrong?
+---
+# Offset: 12729
+No, I just... That was a bit hard to get down.
+---
+# Offset: 12776
+Sorry to hear that.
+---
+# Offset: 12796
+Let's just head to the club, hm?
+---
+# Offset: 12829
+(Feel bad feedin' her food she didn't like...)
+---
+# Offset: 12877
+Serious error! No conversation selection flag has been set!
+---

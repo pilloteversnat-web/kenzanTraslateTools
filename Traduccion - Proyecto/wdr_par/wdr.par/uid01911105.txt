@@ -1,0 +1,27 @@
+﻿# Offset: 1562
+I got rid of those zombies that were hanging around.
+---
+# Offset: 1615
+Really? You killed all those monsters?
+---
+# Offset: 1659
+Hey, are you all right?
+---
+# Offset: 1683
+Is somebody out there? Those things are out to get me!
+---
+# Offset: 1738
+(These things, huh?)
+---
+# Offset: 1760
+I'll take care of them. Wait right there.
+---
+# Offset: 1802
+I'll take care of them. Wait right there!
+---
+# Offset: 1844
+I'll get 'em for ya. Just a sec!
+---
+# Offset: 1877
+I'll clean 'em up. Sit tight!
+---

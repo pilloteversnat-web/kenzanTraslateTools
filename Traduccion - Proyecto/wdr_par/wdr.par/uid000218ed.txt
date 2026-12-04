@@ -1,0 +1,78 @@
+﻿# Offset: 3484
+Mr. Akiyama, would you go help them? Make sure they get
+back safely?
+---
+# Offset: 3554
+Sorry, I don't have any trouble sleeping myself.
+---
+# Offset: 3603
+...
+---
+# Offset: 3607
+(But I am worried about Kendo. I'll get ready, then go in
+after him.)
+---
+# Offset: 3678
+I was planning on it. I'd like Kendo to stay in one piece.
+---
+# Offset: 3737
+Thank you. I'll be waiting here, if there's anything I can
+do. Be careful.
+---
+# Offset: 3815
+Was it okay to let him go off alone?
+---
+# Offset: 3852
+What, are you worried?
+---
+# Offset: 3875
+I don't know what this quarantine business is all about.
+---
+# Offset: 3932
+But judging from the look of things, it isn't good.
+---
+# Offset: 3984
+I don't want to get involved.
+---
+# Offset: 4014
+But I still need to be able to sleep at night.
+---
+# Offset: 4061
+That's a tricky one.
+---
+# Offset: 4082
+Indeed.
+---
+# Offset: 4090
+Mr. Akiyama, would you go help them? Make sure they get
+back safely?
+---
+# Offset: 4160
+Sorry, I don't have any trouble sleeping myself.
+---
+# Offset: 4209
+...
+---
+# Offset: 4213
+(But I am worried about Kendo. I'll get ready, then go in
+after him.)
+---
+# Offset: 4285
+I was planning on it. I'd like Kendo to stay in one piece.
+---
+# Offset: 4344
+Thank you. I'll be waiting here, if there's anything I can
+do. Be careful.
+---
+# Offset: 4421
+No can do.
+---
+# Offset: 4432
+Yeah, I'll go.
+---
+# Offset: 4447
+No can do.
+---
+# Offset: 4458
+Yeah, I'll go.
+---

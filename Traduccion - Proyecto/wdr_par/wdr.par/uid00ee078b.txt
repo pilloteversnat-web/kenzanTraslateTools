@@ -1,0 +1,9 @@
+﻿# Offset: 400
+You're a pretty capable guy. All right. I'll help you out.
+---
+# Offset: 459
+Bob Utsunomiya is now your partner.
+---
+# Offset: 495
+... I don't need any training. I'm at the top of my game.
+---

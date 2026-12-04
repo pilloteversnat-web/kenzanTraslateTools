@@ -1,0 +1,64 @@
+﻿# Offset: 4217
+Uncle Kaz! I want a <Color:8>Big Piyo-Chan<Color:Default>!
+---
+# Offset: 4276
+(Haruka wants a <Color:8>Big Piyo-Chan<Color:Default>... Three tries are \500. 
+Maybe I'll give it a shot.)
+---
+# Offset: 4386
+All rightｽ why not?
+---
+# Offset: 4406
+I'm rooting for youｽ Uncle Kaz!
+---
+# Offset: 4439
+(I don't have enough money.)
+---
+# Offset: 4468
+(Not now.)
+---
+# Offset: 4479
+But I wanted a <Color:8>Big Piyo-Chan<Color:Default>...
+---
+# Offset: 4535
+Uncle Kaz! I want a <Color:8>Big Piyo-Chan<Color:Default>!
+---
+# Offset: 4594
+(Haruka wants a <Color:8>Big Piyo-Chan<Color:Default>... Three tries are \500. 
+Maybe I'll give it a shot.)
+---
+# Offset: 4704
+All rightｽ why not?
+---
+# Offset: 4724
+I'm rooting for youｽ Uncle Kaz!
+---
+# Offset: 4757
+(I don't have enough money.)
+---
+# Offset: 4786
+(Not now.)
+---
+# Offset: 4797
+But I wanted a <Color:8>Big Piyo-Chan<Color:Default>...
+---
+# Offset: 4854
+(A UFO catcher, huh? There aren't any prizes in it, though.
+I better ask them to fill it up.)
+---
+# Offset: 4955
+(A UFO catcher, huh? It's \500 for 3 tries. Too rich for
+me...)
+---
+# Offset: 5021
+Play.
+---
+# Offset: 5027
+Don't play.
+---
+# Offset: 5039
+Play.
+---
+# Offset: 5045
+Don't play.
+---

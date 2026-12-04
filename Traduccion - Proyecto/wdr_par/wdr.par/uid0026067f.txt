@@ -1,0 +1,50 @@
+﻿# Offset: 3324
+Thank you, Mr. Kiryu! I hate to think what might have
+happened if you hadn't saved them.
+---
+# Offset: 3414
+So, I take it there's still one more of your members missing?
+---
+# Offset: 3476
+That's right! I'll call you as soon as I hear something!
+---
+# Offset: 3533
+Oh, and please take this. It might come in handy.
+---
+# Offset: 3584
+You got some ｼ<Color:8>SSS Gunpowder<Color:Default>.ｼ
+---
+# Offset: 3639
+Great, thanks.
+---
+# Offset: 3661
+You got 12ｽ000 experience points.
+---
+# Offset: 3696
+Thank you, Mr. Kiryu!
+---
+# Offset: 3718
+I wasn't able to save everyone.
+---
+# Offset: 3750
+But nobody would've gotten out alive if you hadn't gone in
+there.
+---
+# Offset: 3817
+So, I take it there's still one more of your members missing?
+---
+# Offset: 3879
+That's right! I'll call you as soon as I hear something!
+---
+# Offset: 3936
+Oh, and please take this. It might come in handy.
+---
+# Offset: 3987
+You got some ｼ<Color:8>SSS Gunpowder<Color:Default>.ｼ
+---
+# Offset: 4042
+Great, thanks.
+---
+# Offset: 4064
+You got 12ｽ000 experience points.
+---

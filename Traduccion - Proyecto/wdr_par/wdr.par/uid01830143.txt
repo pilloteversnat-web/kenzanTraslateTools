@@ -1,0 +1,9 @@
+﻿# Offset: 709
+Mmm...<Color:255,200,200,255>⑮<Color:Default> That was yummy!
+---
+# Offset: 773
+I could almost taste it.
+---
+# Offset: 799
+Uncle Kaz, I'd love to have a <Color:8>Chocolate Parfait<Color:Default>.
+---

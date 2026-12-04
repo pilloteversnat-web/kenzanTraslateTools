@@ -1,0 +1,51 @@
+﻿# Offset: 2688
+I'm so sorry, Mr. Akiyama!
+---
+# Offset: 2715
+Don't sweat it. Even the most skilled player's going to
+have their unlucky days. That's mahjong. Just try to pick
+your battles, yeah?
+---
+# Offset: 2851
+But you just...
+---
+# Offset: 2867
+Me? Eh, if I'd have lost that last round, I'd have shut
+up and paid.
+---
+# Offset: 2937
+What?! That many points, how could ya...
+---
+# Offset: 2978
+Oh, I'd have been fine. I'm doing all right for myself in
+that department.
+---
+# Offset: 3054
+Y-Yeah? I never knew...
+---
+# Offset: 3078
+Come to think on it, there's a lot I don't know about ya.
+---
+# Offset: 3136
+But I knew I could call ya. That you'd come to my rescue.
+---
+# Offset: 3194
+Erika...
+---
+# Offset: 3203
+I want to learn more about ya, Mr. Akiyama. Want you to
+know more about me, too!
+---
+# Offset: 3285
+Like how you're an avid gambler?
+---
+# Offset: 3318
+Well, yeah... But no! So much more, too, I mean.
+---
+# Offset: 3367
+Then I guess you'd better start talking. Anything you want
+to tell me, I'm eager to hear.
+---
+# Offset: 3458
+That's the spirit!<Color:255,200,200,255>⑮<Color:Default>
+---

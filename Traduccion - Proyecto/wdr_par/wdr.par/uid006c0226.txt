@@ -1,0 +1,104 @@
+﻿# Offset: 13012
+Mmm, today was the most fun I've had in a while!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13101
+Yeah? Glad to hear it.
+---
+# Offset: 13124
+I used to go out with the girls from the maid cafｲ on our
+days off all the time.
+---
+# Offset: 13206
+We'd sing karaoke all night.
+---
+# Offset: 13235
+I wish I could go back to those days...
+---
+# Offset: 13275
+They'll be here before ya know it. Promise.
+---
+# Offset: 13319
+...
+---
+# Offset: 13323
+I'm sorry... You're right.
+---
+# Offset: 13350
+Today was fun. We'll have to do this again soon!
+---
+# Offset: 13403
+Ooh, I've got mail.
+---
+# Offset: 13423
+Yay, it's from one of my friends from the maid cafｲ!
+---
+# Offset: 13476
+What's it say?
+---
+# Offset: 13491
+Everybody's worried. Hurry back.
+---
+# Offset: 13524
+Heh, see that? You're not the only one missin' old friends.
+---
+# Offset: 13584
+I suppose not! I've just got to get back there. But first
+I've got to reply!
+---
+# Offset: 13662
+You'll get back there. Just keep believin'.
+---
+# Offset: 13706
+Right!
+---
+# Offset: 13714
+Thank you for the escort!
+---
+# Offset: 13740
+Ready to enjoy a few drinks at the club?
+---
+# Offset: 13782
+Thank you for the escort!
+---
+# Offset: 13808
+Ready to enjoy a few drinks at the club?
+---
+# Offset: 13849
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 13894
+What? Really?
+---
+# Offset: 13908
+Sorry...
+---
+# Offset: 13917
+I see... Well, I suppose I'll see you next time, then.
+---
+# Offset: 13976
+I had a lot of fun! We'll have to do this again soon!
+---
+# Offset: 14035
+Thank you for the escort!
+---
+# Offset: 14061
+Ready to enjoy a few drinks at the club?
+---
+# Offset: 14103
+Thank you for the escort!
+---
+# Offset: 14129
+Ready to enjoy a few drinks at the club?
+---
+# Offset: 14170
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 14215
+What? Really?
+---
+# Offset: 14229
+Sorry...
+---
+# Offset: 14238
+I see... Well, I suppose I'll see you next time, then.
+---

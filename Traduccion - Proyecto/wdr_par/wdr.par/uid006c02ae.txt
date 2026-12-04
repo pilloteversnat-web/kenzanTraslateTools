@@ -1,0 +1,138 @@
+﻿# Offset: 12281
+This ought to be fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 12329
+Yeah.
+---
+# Offset: 12335
+Shall we go in?
+---
+# Offset: 12352
+This ought to be fun.<Color:7>⑮<Color:Default>
+---
+# Offset: 12400
+Shall we go in?
+---
+# Offset: 12416
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 12486
+What?! Really?!
+---
+# Offset: 12502
+Sorry.
+---
+# Offset: 12509
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 12610
+(No money, no date, huh?)
+---
+# Offset: 12644
+You're even good at golf. I should've expected as much.<Color:7>⑮<Color:Default>
+---
+# Offset: 12726
+Thanks.
+---
+# Offset: 12734
+That was really fun. Let's go out again sometime!<Color:7>⑮<Color:Default> Well,
+I'll be going now.
+---
+# Offset: 12837
+Ha ha ha! A tie!
+---
+# Offset: 12854
+I guess so.
+---
+# Offset: 12866
+That was fun. Be sure to come to the club again soon.
+---
+# Offset: 12921
+Don't you like golf very much? You didn't seem like you
+were really into it.
+---
+# Offset: 12999
+Oh. I'm sorry about that.
+---
+# Offset: 13025
+That was fun. Be sure to come to the club again soon.
+---
+# Offset: 13080
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13133
+This ought to be fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 13181
+Yeah.
+---
+# Offset: 13187
+Shall we go in?
+---
+# Offset: 13204
+This ought to be fun.<Color:7>⑮<Color:Default>
+---
+# Offset: 13252
+Shall we go in?
+---
+# Offset: 13268
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 13338
+What?! Really?!
+---
+# Offset: 13354
+Sorry.
+---
+# Offset: 13361
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 13462
+(No money, no date, huh?)
+---
+# Offset: 13496
+You're even good at golf. I should've expected as much.<Color:7>⑮<Color:Default>
+---
+# Offset: 13578
+Thanks.
+---
+# Offset: 13586
+That was really fun! We should head to the club now for my
+shift, though.<Color:7>⑮<Color:Default>
+---
+# Offset: 13687
+Oh, you're right. Okay.
+---
+# Offset: 13712
+Ha ha ha! A tie!
+---
+# Offset: 13729
+I guess so.
+---
+# Offset: 13741
+That was fun. We should head to the club now for my shift,
+though.
+---
+# Offset: 13809
+Oh, you're right. Okay.
+---
+# Offset: 13834
+Don't you like golf very much? You didn't seem like you
+were really into it.
+---
+# Offset: 13912
+Oh. I'm sorry about that.
+---
+# Offset: 13938
+We should head to the club now for my shift.
+---
+# Offset: 13983
+Oh, you're right. Okay.
+---
+# Offset: 14008
+Critical error! Dialog selection flag not set.
+---

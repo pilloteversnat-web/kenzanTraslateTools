@@ -1,0 +1,162 @@
+﻿# Offset: 11660
+Phew, we made it!
+---
+# Offset: 11679
+Hee hee, what are you getting me?
+---
+# Offset: 11713
+Heh, hafta wait and see.
+---
+# Offset: 11738
+Ooh, I do love surprises!<Color:7>⑮<Color:Default> Let's head inside.
+---
+# Offset: 11810
+Hee hee, what are you getting me?
+---
+# Offset: 11844
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11889
+What? Really?
+---
+# Offset: 11903
+Sorry...
+---
+# Offset: 11912
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11999
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12044
+Ooh, yay! I've been wanting something like this!<Color:7>⑮<Color:Default>
+---
+# Offset: 12119
+Glad to hear.
+---
+# Offset: 12133
+I'll treasure it, Mr. Goda! Really, thank you.<Color:7>⑮<Color:Default>
+---
+# Offset: 12206
+This was a lot of fun, Mr. Goda. I should probably be
+getting back, but I'll see you soon!
+---
+# Offset: 12299
+You're sure you don't mind?
+---
+# Offset: 12327
+'Course not.
+---
+# Offset: 12340
+Well, thank you, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 12393
+This was fun! I should head back for now.
+---
+# Offset: 12436
+...
+---
+# Offset: 12440
+What's wrong?
+---
+# Offset: 12454
+I just worry that I can't really pull this off. It's not
+very me, you know?
+---
+# Offset: 12531
+Y-Yeah?
+---
+# Offset: 12539
+Well, I think I'll head on back for tonight.
+---
+# Offset: 12584
+(Guess I got her somethin' she didn't like.)
+---
+# Offset: 12630
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12692
+Phew, we made it!
+---
+# Offset: 12711
+Hee hee, what are you getting me?
+---
+# Offset: 12745
+Heh, just hafta wait and see.
+---
+# Offset: 12775
+Ooh, I do love surprises!<Color:7>⑮<Color:Default> Let's head inside.
+---
+# Offset: 12847
+Hee hee, what are you getting me?
+---
+# Offset: 12881
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12926
+What? Really?
+---
+# Offset: 12940
+Sorry...
+---
+# Offset: 12949
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 13036
+(Gotta remember to bring enough dough.)
+---
+# Offset: 13081
+Ooh, yay! I've been wanting something like this!<Color:7>⑮<Color:Default>
+---
+# Offset: 13156
+Glad to hear.
+---
+# Offset: 13170
+I'll treasure it, Mr. Goda! Really, thank you.<Color:7>⑮<Color:Default>
+---
+# Offset: 13243
+This was a lot of fun, Mr. Goda. Shall we head back to the
+club?
+---
+# Offset: 13309
+Sure.
+---
+# Offset: 13316
+You're sure you don't mind?
+---
+# Offset: 13344
+'Course not.
+---
+# Offset: 13357
+Well, thank you, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 13410
+This was fun, Mr. Goda. Shall we head back to the club?
+---
+# Offset: 13466
+Sure.
+---
+# Offset: 13473
+...
+---
+# Offset: 13477
+What's wrong?
+---
+# Offset: 13491
+I just worry that I can't really pull this off. It's not
+very me, you know?
+---
+# Offset: 13568
+Y-Yeah?
+---
+# Offset: 13576
+Let's just head to the club, hm?
+---
+# Offset: 13609
+(Guess I got her somethin' she didn't like.)
+---
+# Offset: 13655
+Serious error! No conversation selection flag has been set!
+---

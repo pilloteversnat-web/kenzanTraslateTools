@@ -1,0 +1,36 @@
+﻿# Offset: 1244
+First, let's choose the banker.
+---
+# Offset: 1276
+Cool, I'm the banker!
+---
+# Offset: 1298
+So how much are you gonna bet?
+---
+# Offset: 1329
+Let's get down to business!
+---
+# Offset: 1357
+My turn!
+---
+# Offset: 1366
+(This line should not appear.)
+---
+# Offset: 1397
+Let's settle up.
+---
+# Offset: 1414
+You're banker, bro.
+---
+# Offset: 1434
+Time to change bankers.
+---
+# Offset: 1458
+Wanna try that again?
+---
+# Offset: 1480
+Shit! I'm broke! I'm outta here!
+---
+# Offset: 1513
+Looks like you're broke. Better luck next time!
+---

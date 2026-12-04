@@ -1,0 +1,157 @@
+﻿# Offset: 12128
+Whew! We finally made it!
+---
+# Offset: 12155
+All right! Watch out, because I'm going to do my best to
+beat you!
+---
+# Offset: 12223
+Heh. You don't have to be so serious about it. Let's just
+have fun.
+---
+# Offset: 12292
+Okay. Shall we go in?
+---
+# Offset: 12315
+All right! Watch out, because I'm going to do my best to
+beat you!
+---
+# Offset: 12383
+Shall we go in?
+---
+# Offset: 12399
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12470
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12542
+...
+---
+# Offset: 12546
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12598
+(Hmm. I should've brought more money.)
+---
+# Offset: 12642
+Wow, you're really great at pool! You beat me by a
+landslide!
+---
+# Offset: 12705
+Heh.
+---
+# Offset: 12710
+That was a blast! So, do you think we could go out again
+sometime?
+---
+# Offset: 12778
+Yeah, sure. Absolutely.
+---
+# Offset: 12802
+Well, I guess I should be heading back.
+---
+# Offset: 12843
+Hee hee! It was a tie!
+---
+# Offset: 12866
+Yeah, I guess so.
+---
+# Offset: 12884
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 12998
+Hee hee! I won! Sorry about that, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 13069
+Heh, you beat me, fair and square.
+---
+# Offset: 13104
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 13218
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13267
+Whew! We finally made it!
+---
+# Offset: 13294
+All right! Watch out, because I'm going to do my best to
+beat you!
+---
+# Offset: 13362
+Heh. You don't have to be so serious about it. Let's just
+have fun.
+---
+# Offset: 13431
+Okay. Shall we go in?
+---
+# Offset: 13454
+All right! Watch out, because I'm going to do my best to
+beat you!
+---
+# Offset: 13522
+Shall we go in?
+---
+# Offset: 13538
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13609
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13681
+...
+---
+# Offset: 13685
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13737
+(Hmm. I should've brought more money.)
+---
+# Offset: 13781
+Wow, you're really great at pool! You beat me by a
+landslide!
+---
+# Offset: 13844
+Heh.
+---
+# Offset: 13849
+That was a blast! Anyway, shall we head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 13932
+That sounds good.
+---
+# Offset: 13951
+Hee hee! It was a tie!
+---
+# Offset: 13974
+Yeah, I guess so.
+---
+# Offset: 13992
+I really got into that! Anyway, shall we head to the club
+now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14082
+That sounds good.
+---
+# Offset: 14101
+Hee hee! I won! Sorry about that, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 14172
+Heh, you beat me, fair and square.
+---
+# Offset: 14207
+Anyway, shall we head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14272
+That sounds good.
+---
+# Offset: 14291
+Critical error! Dialog selection flag not set.
+---

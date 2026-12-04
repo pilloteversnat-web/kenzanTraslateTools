@@ -1,0 +1,152 @@
+﻿# Offset: 10892
+Phew, we made it!
+---
+# Offset: 10911
+All right, let's give this a go!<Color:7>⑮<Color:Default>
+---
+# Offset: 10970
+Heh, try and keep up.
+---
+# Offset: 10992
+Likewise!
+---
+# Offset: 11003
+All right, let's give this a go!<Color:7>⑮<Color:Default>
+---
+# Offset: 11062
+Are you ready to head in?
+---
+# Offset: 11088
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11133
+What? Really?
+---
+# Offset: 11147
+Sorry...
+---
+# Offset: 11156
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11243
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11288
+Wow, you're even good at golf!<Color:7>⑮<Color:Default>
+---
+# Offset: 11345
+Heh, I do all right.
+---
+# Offset: 11366
+This was a lot of fun, Mr. Goda. We'll have to do this
+again!<Color:7>⑮<Color:Default>
+---
+# Offset: 11455
+I should get back, but I'll see you soon!
+---
+# Offset: 11498
+Ha ha, we tied!
+---
+# Offset: 11514
+I was so close...
+---
+# Offset: 11532
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 11621
+Still, I had a fun time. See you later!
+---
+# Offset: 11662
+Ugh, I was expecting a little more support from you out
+there!
+---
+# Offset: 11726
+Sorry...
+---
+# Offset: 11735
+I think I'll head on back for tonight.
+---
+# Offset: 11775
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 11837
+Phew, we made it!
+---
+# Offset: 11856
+All right, let's give this a go!<Color:7>⑮<Color:Default>
+---
+# Offset: 11915
+Heh, try and keep up.
+---
+# Offset: 11937
+Likewise!
+---
+# Offset: 11948
+All right, let's give this a go!<Color:7>⑮<Color:Default>
+---
+# Offset: 12007
+Are you ready to head in?
+---
+# Offset: 12033
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12078
+What? Really?
+---
+# Offset: 12092
+Sorry...
+---
+# Offset: 12101
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 12188
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12233
+Wow, you're even good at golf!<Color:7>⑮<Color:Default>
+---
+# Offset: 12290
+Heh, I do all right.
+---
+# Offset: 12311
+This was a lot of fun, Mr. Goda. Shall we head back to the
+club?
+---
+# Offset: 12377
+Sure.
+---
+# Offset: 12384
+Ha ha, we tied!
+---
+# Offset: 12400
+I was so close...
+---
+# Offset: 12418
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 12507
+Still, I had a fun time. Shall we head back to the club?
+---
+# Offset: 12564
+Sure.
+---
+# Offset: 12571
+Ugh, I was expecting a little more support from you out
+there!
+---
+# Offset: 12635
+Sorry...
+---
+# Offset: 12644
+Let's just head to the club, hm?
+---
+# Offset: 12677
+Sure.
+---
+# Offset: 12684
+Serious error! No conversation selection flag has been set!
+---

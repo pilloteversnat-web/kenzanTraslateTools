@@ -1,0 +1,166 @@
+﻿# Offset: 13813
+I've been to lots of romantic and hip places, but Watami?
+That's so like you, Mr. Majima!<Color:7>⑮<Color:Default>
+---
+# Offset: 13930
+I know, right? Relax and make yourself at home!
+---
+# Offset: 13978
+Ha ha ha! You make it sound like it's your restaurant!
+---
+# Offset: 14034
+I've been to lots of romantic and hip places, but Watami?
+That's so like you, Mr. Majima!<Color:7>⑮<Color:Default>
+---
+# Offset: 14151
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 14190
+What? Are you serious?
+---
+# Offset: 14213
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 14297
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 14360
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 14429
+Whew! I'm stuffed!<Color:7>⑮<Color:Default>
+---
+# Offset: 14474
+Man! You can eat, girl!
+---
+# Offset: 14498
+But it was so good! I couldn't help myself.<Color:7>⑮<Color:Default> I think I'll
+come here again with my girlfriends.
+---
+# Offset: 14619
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 14710
+Thank you for the meal! But I feel like it lacked a
+certain something...
+---
+# Offset: 14784
+Oh, yeah? Ya coulda fooled me, the way you were packin' it
+in.
+---
+# Offset: 14848
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 14939
+...
+---
+# Offset: 14943
+What's the matter with you?
+---
+# Offset: 14971
+Well, the food was wonderful, but there was one dish
+I didn't care for.
+---
+# Offset: 15044
+Hey, that's too bad.
+---
+# Offset: 15065
+But don't worry about it! Anyway, I guess I'll be going
+now.
+---
+# Offset: 15127
+(Aw, I made her eat somethin' she doesn't like.)
+---
+# Offset: 15177
+Critical error! Dialog selection flag not set.
+---
+# Offset: 15230
+I've been to lots of romantic and hip places, but Watami?
+That's so like you, Mr. Majima!<Color:7>⑮<Color:Default>
+---
+# Offset: 15347
+I know, right? Relax and make yourself at home!
+---
+# Offset: 15395
+Ha ha ha! You make it sound like it's your restaurant!
+---
+# Offset: 15451
+I've been to lots of romantic and hip places, but Watami?
+That's so like you, Mr. Majima!<Color:7>⑮<Color:Default>
+---
+# Offset: 15568
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 15607
+What? Are you serious?
+---
+# Offset: 15630
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 15714
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 15777
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 15846
+Whew! I'm stuffed!<Color:7>⑮<Color:Default>
+---
+# Offset: 15891
+Man! You can eat, girl!
+---
+# Offset: 15915
+But it was so good! I couldn't help myself.<Color:7>⑮<Color:Default> I think I'll
+come here again with my girlfriends.
+---
+# Offset: 16036
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 16126
+Yeah, okay.
+---
+# Offset: 16139
+Thank you for the meal! But I feel like it lacked a
+certain something...
+---
+# Offset: 16213
+Oh, yeah? Ya coulda fooled me, the way you were packin' it
+in.
+---
+# Offset: 16277
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 16367
+Yeah, okay.
+---
+# Offset: 16380
+...
+---
+# Offset: 16384
+What's the matter with you?
+---
+# Offset: 16412
+Well, the food was wonderful, but there was one dish
+I didn't care for.
+---
+# Offset: 16485
+Hey, that's too bad.
+---
+# Offset: 16506
+But don't worry about it! Anyway, shall we head to the club
+now?
+---
+# Offset: 16572
+(Aw, I made her eat somethin' she doesn't like.)
+---
+# Offset: 16622
+Critical error! Dialog selection flag not set.
+---

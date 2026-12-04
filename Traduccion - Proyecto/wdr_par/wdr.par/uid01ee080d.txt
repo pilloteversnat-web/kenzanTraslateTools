@@ -1,0 +1,250 @@
+﻿# Offset: 19464
+(Time to take a break from quarantine?)
+---
+# Offset: 19504
+(No, not yet.)
+---
+# Offset: 19519
+(I'm out of here.)
+---
+# Offset: 19541
+(I can't go runnin' away just yet. Gotta finish off this
+ fight.)
+---
+# Offset: 19608
+(Time to take a break from quarantine?)
+---
+# Offset: 19648
+(No, not yet.)
+---
+# Offset: 19663
+(I'm out of here.)
+---
+# Offset: 19684
+(Not done here yet.)
+---
+# Offset: 19705
+(Gotta go see the boss in Hotel District.)
+---
+# Offset: 19748
+(Do I leave the quarantine area?)
+---
+# Offset: 19782
+(No, not yet.)
+---
+# Offset: 19797
+(I'm out of here.)
+---
+# Offset: 19817
+(Gotta find the brother at that Ryugujo place. Can't go
+back until then.)
+---
+# Offset: 19894
+(Do I leave the quarantine area?)
+---
+# Offset: 19928
+(I'll stay for now.)
+---
+# Offset: 19949
+(Too early to head back just yet.)
+---
+# Offset: 19984
+(Leave the quarantine zone?)
+---
+# Offset: 20013
+(I'll stay for now.)
+---
+# Offset: 20034
+(No, not yet. Gotta lure out that sniper like Arase said.)
+---
+# Offset: 20093
+(Leave the quarantine zone?)
+---
+# Offset: 20122
+(I'll stay for now.)
+---
+# Offset: 20143
+(I'm out of here.)
+---
+# Offset: 20165
+(Leave the quarantine zone?)
+---
+# Offset: 20194
+(I'll stay for now.)
+---
+# Offset: 20215
+(Now's my chance to pin down where that sniper is. I can't
+go back yet.)
+---
+# Offset: 20294
+(Time to take a break from quarantine?)
+---
+# Offset: 20334
+(Maybe some other time.)
+---
+# Offset: 20359
+(Time to get out of here.)
+---
+# Offset: 20392
+Maybe we'll do this again if I get bored. Later.
+---
+# Offset: 20444
+Call me anytime! I'll come running.
+---
+# Offset: 20483
+This sucksｽ but you're worth it. Just let me know if you
+need me again.
+---
+# Offset: 20559
+Can I go home? No? Oh...
+---
+# Offset: 20587
+This was good. If you ever want to go another roundｽ
+call me.
+---
+# Offset: 20653
+Good workｽ sir. Let me know if I can ever help.
+---
+# Offset: 20704
+...Later.
+---
+# Offset: 20717
+Nicely done. I'm always happy to helpｽ if you'll have me.
+---
+# Offset: 20778
+Yay! That was awesome. I'll see you again soonｽ all right?
+Call me!
+---
+# Offset: 20850
+You're really good at this! I'm happy to tag along any
+time you want. Let me know!
+---
+# Offset: 20937
+Whewｽ that was a wild ride! A little bit out-thereｽ sureｽ
+but I'm game for more if you need me.
+---
+# Offset: 21037
+That was super fun! Give me a buzz if you ever want to
+go again.
+---
+# Offset: 21106
+Nice work in there. I feel like the heroine in an anime or
+something! Just let me know if you need me again.
+---
+# Offset: 21219
+Yayｽ we're done! I think I'm getting better at thisｽ
+don't you? Anywayｽ call me!
+---
+# Offset: 21303
+(Leave the quarantine zone?)
+---
+# Offset: 21332
+(I'll stay for now.)
+---
+# Offset: 21353
+(I'm out of here.)
+---
+# Offset: 21378
+Maybe we'll do this again if I get bored. Later.
+---
+# Offset: 21430
+Call me anytime! I'll come running.
+---
+# Offset: 21469
+This sucksｽ but you're worth it. Just let me know if you
+need me again.
+---
+# Offset: 21545
+Can I go home? No? Oh...
+---
+# Offset: 21573
+This was good. If you ever want to go another roundｽ
+call me.
+---
+# Offset: 21639
+Good workｽ sir. Let me know if I can ever help.
+---
+# Offset: 21690
+...Later.
+---
+# Offset: 21703
+Nicely done. I'm always happy to helpｽ if you'll have me.
+---
+# Offset: 21764
+Yay! That was awesome. I'll see you again soonｽ all right?
+Call me!
+---
+# Offset: 21836
+You're really good at this! I'm happy to tag along any
+time you want. Let me know!
+---
+# Offset: 21923
+Whewｽ that was a wild ride! A little bit out-thereｽ sureｽ
+but I'm game for more if you need me.
+---
+# Offset: 22023
+That was super fun! Give me a buzz if you ever want to
+go again.
+---
+# Offset: 22092
+Nice work in there. I feel like the heroine in an anime or
+something! Just let me know if you need me again.
+---
+# Offset: 22205
+Yayｽ we're done! I think I'm getting better at thisｽ
+don't you? Anywayｽ call me!
+---
+# Offset: 22289
+Leave
+---
+# Offset: 22295
+Stay
+---
+# Offset: 22300
+Leave
+---
+# Offset: 22306
+Stay
+---
+# Offset: 22311
+Leave
+---
+# Offset: 22317
+Stay
+---
+# Offset: 22322
+Leave
+---
+# Offset: 22328
+Stay
+---
+# Offset: 22333
+Leave
+---
+# Offset: 22339
+Stay
+---
+# Offset: 22344
+Leave
+---
+# Offset: 22350
+Stay
+---
+# Offset: 22355
+Leave
+---
+# Offset: 22361
+Stay
+---
+# Offset: 22366
+Leave
+---
+# Offset: 22372
+Stay
+---
+# Offset: 22377
+Leave
+---
+# Offset: 22383
+Stay
+---

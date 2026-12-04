@@ -1,0 +1,30 @@
+﻿# Offset: 1537
+I'm glad to see you're well, sir.
+---
+# Offset: 1571
+Is something wrong?
+---
+# Offset: 1591
+Naw, I'm good.
+---
+# Offset: 1606
+Excellent, then.
+---
+# Offset: 1623
+I got a favor to ask. C'mon.
+---
+# Offset: 1652
+Um, sir?
+---
+# Offset: 1663
+I'm glad to see you're well, sir.
+---
+# Offset: 1697
+(Gotta bring Kurotaka with me.)
+---
+# Offset: 1729
+Naw, I'm good.
+---
+# Offset: 1744
+I got a favor to ask.
+---

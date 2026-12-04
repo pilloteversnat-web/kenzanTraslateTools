@@ -1,0 +1,42 @@
+﻿# Offset: 1968
+Select how many controllers you will use.
+---
+# Offset: 2012
+Select the game to play.
+---
+# Offset: 2040
+Play again?
+---
+# Offset: 2054
+Two controllers are required to play this game mode.
+---
+# Offset: 2107
+Do you want to view the tutorial?
+---
+# Offset: 2143
+1
+---
+# Offset: 2145
+2
+---
+# Offset: 2147
+301
+---
+# Offset: 2151
+Cricket
+---
+# Offset: 2159
+Count-Up
+---
+# Offset: 2168
+Yes
+---
+# Offset: 2172
+No
+---
+# Offset: 2175
+Yes
+---
+# Offset: 2179
+No
+---

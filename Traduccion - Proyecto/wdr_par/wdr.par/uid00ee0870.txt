@@ -1,0 +1,56 @@
+﻿# Offset: 2493
+That was a good game.
+---
+# Offset: 2515
+Ooh.
+---
+# Offset: 2520
+You got some ｼ<Color:8>Pocket Tissues<Color:Default>.ｼ
+---
+# Offset: 2576
+You want to go again? Heh, maybe another time.
+---
+# Offset: 2623
+Damn.
+---
+# Offset: 2629
+Ooh, ooh.
+---
+# Offset: 2639
+I'll get you next time!
+---
+# Offset: 2664
+Ah, ooh.
+---
+# Offset: 2673
+(Guess he's telling me I'm short on sticks. I'll need to
+put together 25,000 points worth.)
+---
+# Offset: 2766
+Ooh, ahh, aooh.
+---
+# Offset: 2782
+(He seems to be saying he's a mahjong master. Should we
+play here?)
+---
+# Offset: 2851
+Yeah, I'll play.
+---
+# Offset: 2868
+Aah, aah!
+---
+# Offset: 2878
+Take top place.
+---
+# Offset: 2895
+Actually, I'll pass.
+---
+# Offset: 2916
+Uaooh...
+---
+# Offset: 2925
+Play.
+---
+# Offset: 2931
+Forget it.
+---

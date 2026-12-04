@@ -1,0 +1,20 @@
+﻿# Offset: 905
+Uh, hi? What is it?
+---
+# Offset: 925
+I'm fishin' for some bait. We got zombies in the Hills and
+I need you to help lure 'em out.
+---
+# Offset: 1018
+Lure them out how?
+---
+# Offset: 1037
+I'll tell ya in a minute. For now, get yer asses over to
+the entrance.
+---
+# Offset: 1109
+Wh-What's with this creep?!
+---
+# Offset: 1137
+C'mon, we're leaving. His eye's all crazy!
+---

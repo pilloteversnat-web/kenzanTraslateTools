@@ -1,0 +1,21 @@
+﻿# Offset: 1292
+Mr. Kiryu, are you all right?!
+---
+# Offset: 1323
+Yeah.
+---
+# Offset: 1329
+Wh-Where's Akaishi?!
+---
+# Offset: 1350
+He distracted the zombies so we could escape.
+---
+# Offset: 1396
+He what?
+---
+# Offset: 1405
+He's the only reason we're still alive.
+---
+# Offset: 1445
+Akaishi...
+---

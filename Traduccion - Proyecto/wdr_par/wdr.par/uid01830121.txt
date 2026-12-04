@@ -1,0 +1,34 @@
+﻿# Offset: 564
+How to Play Shootout
+---
+# Offset: 585
+In this game, the points awarded for each number you hit
+are added to your score.
+---
+# Offset: 668
+The player with the highest score at the end of
+the designated number of rounds wins.
+---
+# Offset: 755
+Unlike ordinary darts games, the points awarded for each
+hit are calculated as follows:
+
+For non-bull hits:
+
+Number hit × 1 for single, 2 for double or
+3 for triple × Number of non-bull hits so far
+
+
+For bull hits:
+
+25 for bull or 50 for bull's-eye × Number of
+non-bull hits so far
+---
+# Offset: 1052
+Bulls can be hit until the end of the designated
+number of rounds, even after all the numbers
+have been hit.
+---
+# Offset: 1163
+Best of luck!
+---

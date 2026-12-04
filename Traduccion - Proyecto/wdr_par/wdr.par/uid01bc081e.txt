@@ -1,0 +1,96 @@
+﻿# Offset: 8740
+You hear a voice from out of nowhere.
+---
+# Offset: 8778
+This reward is yours for your trials...
+---
+# Offset: 8820
+You got some ｼ<Color:8>Scrap Iron<Color:Default>.ｼ
+---
+# Offset: 8872
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 8925
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 8977
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9034
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9082
+You got some ｼ<Color:8>Scrap Iron<Color:Default>.ｼ
+---
+# Offset: 9134
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 9187
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 9243
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9291
+You got some ｼ<Color:8>Scrap Iron<Color:Default>.ｼ
+---
+# Offset: 9343
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 9396
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9444
+You got some ｼ<Color:8>Scrap Iron<Color:Default>.ｼ
+---
+# Offset: 9496
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9544
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9592
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 9645
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 9698
+You got a ｼ<Color:8>Sturdy Spring<Color:Default>.ｼ
+---
+# Offset: 9750
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9807
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9855
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 9908
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 9961
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 10017
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10065
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 10118
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 10171
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10219
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 10272
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10320
+を手に入れた。 ｼ<Color:8>Battery<Color:Default>.ｼ
+---

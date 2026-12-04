@@ -1,0 +1,18 @@
+﻿# Offset: 1546
+(So, what next?)
+---
+# Offset: 1567
+(Think I'll head back above ground.)
+---
+# Offset: 1606
+(Time to head back above ground.)
+---
+# Offset: 1641
+Go down.
+---
+# Offset: 1650
+Stay here.
+---
+# Offset: 1661
+Head back above ground.
+---

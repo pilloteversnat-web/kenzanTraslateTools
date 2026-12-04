@@ -1,0 +1,57 @@
+﻿# Offset: 2596
+Found you! What are you playing at?
+---
+# Offset: 2633
+Argh! I'm sorry!
+---
+# Offset: 2650
+I thought if the zombies got you, I could get out of
+paying you back, so I ran.
+---
+# Offset: 2731
+But there were more of them than I expected.
+---
+# Offset: 2776
+Look, I'm sorry! It was a lapse in judgment!
+---
+# Offset: 2821
+A lapse in judgment, huh? Well how about I leave you here
+and go back alone? As a lapse in judgment.
+---
+# Offset: 2923
+Wait! Here's the money I owe you! I'll even add some more
+in to say I'm sorry! Just don't leave me here!
+---
+# Offset: 3029
+I'll be taking my money, but you'll have to look after
+yourself from here on out.
+---
+# Offset: 3112
+You made it this far, you should be able to scuttle away
+by yourself, right?
+---
+# Offset: 3190
+Later!
+---
+# Offset: 3197
+No way! Come on, don't leave me here!
+---
+# Offset: 3235
+Too bad. See ya!
+---
+# Offset: 3253
+I'll get you out of here, but don't count on any more
+loans from me.
+---
+# Offset: 3326
+Leave him.
+---
+# Offset: 3337
+Help him.
+---
+# Offset: 3347
+Leave him.
+---
+# Offset: 3358
+Help him.
+---

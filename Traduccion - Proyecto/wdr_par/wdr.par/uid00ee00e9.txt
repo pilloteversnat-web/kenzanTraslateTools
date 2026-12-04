@@ -1,0 +1,26 @@
+﻿# Offset: 1293
+What? You wanna play some mahjong? If so, you need 25,000
+points. You can buy 'em at the front desk.
+---
+# Offset: 1395
+What? You wanna play some mahjong? We're no pushovers,
+y'know.
+---
+# Offset: 1459
+Yeah, I'll play.
+---
+# Offset: 1476
+That's what I like to hear! Let's go, then.
+---
+# Offset: 1521
+Actually, I'll pass.
+---
+# Offset: 1542
+Shame... Well, we'll take you on any day.
+---
+# Offset: 1584
+Play.
+---
+# Offset: 1590
+Forget it.
+---

@@ -1,0 +1,39 @@
+﻿# Offset: 2029
+My dad wasn't even mad.
+---
+# Offset: 2053
+I told ya he'd be worried about ya and not mad.
+---
+# Offset: 2101
+Aw, I can't stand it. You were right, and I was wrong.
+---
+# Offset: 2156
+You're still just a little kid of twenty. When you're
+older, you'll get it.
+---
+# Offset: 2233
+You think so? But it is true there are lots of things
+I still don't know.
+---
+# Offset: 2308
+You're young. Just live your life and don't worry too much
+about that kinda thing. There's always more to learn no
+matter what your age.
+---
+# Offset: 2447
+I think I'll start with learning more about you. There are
+so many mysteries surrounding you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2582
+Me? Forget about me. You're better off not knowin'.
+---
+# Offset: 2634
+I don't care. I still want to know! I mean, isn't it
+natural to want to know more about someone you love?
+---
+# Offset: 2741
+Ya better be prepared for what ya find out, then.
+---
+# Offset: 2791
+I will be!<Color:255,200,200,255>⑮<Color:Default>
+---

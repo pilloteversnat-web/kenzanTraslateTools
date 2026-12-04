@@ -1,0 +1,151 @@
+﻿# Offset: 11984
+Whew! We finally made it!
+---
+# Offset: 12011
+I've never been to a hot springs with a man before.
+---
+# Offset: 12063
+Shall we play table tennis after our bath?
+---
+# Offset: 12106
+Ooh, that sounds like fun! Well, shall we go in?
+---
+# Offset: 12156
+I've never been to a hot springs with a man before.
+---
+# Offset: 12208
+Well, Shall we go in?
+---
+# Offset: 12230
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12301
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12373
+...
+---
+# Offset: 12377
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12429
+(Hmm. I should've brought more money.)
+---
+# Offset: 12473
+You played a great game, Mr. Kiryu! Even though you were
+staring at my cleavage the whole time.<Color:7>⑮<Color:Default>
+---
+# Offset: 12596
+Heh.
+---
+# Offset: 12601
+That was a blast! So, do you think we could go out again
+sometime?
+---
+# Offset: 12669
+Yeah, absolutely.
+---
+# Offset: 12687
+Well, I guess I should be heading back.
+---
+# Offset: 12728
+Hee hee! It was a tie!
+---
+# Offset: 12751
+Yeah, I guess so.
+---
+# Offset: 12769
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 12883
+Hee hee! I won! Sorry about that, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 12954
+Heh, you beat me, fair and square.
+---
+# Offset: 12989
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 13103
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13152
+Whew! We finally made it!
+---
+# Offset: 13179
+I love the way my skin feels after a hot springs bath!
+---
+# Offset: 13234
+We can play table tennis afterwards, too.
+---
+# Offset: 13276
+Ooh, that sounds like fun! Well, shall we go in?
+---
+# Offset: 13326
+I love the way my skin feels after a hot springs bath!
+---
+# Offset: 13381
+Well, Shall we go in?
+---
+# Offset: 13403
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13474
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13546
+...
+---
+# Offset: 13550
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13602
+(Hmm. I should've brought more money.)
+---
+# Offset: 13646
+You played a great game, Mr. Kiryu! Even though you were
+staring at my cleavage the whole time.<Color:7>⑮<Color:Default>
+---
+# Offset: 13769
+Heh.
+---
+# Offset: 13774
+That was a blast! Anyway, shall we head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 13857
+That sounds good.
+---
+# Offset: 13876
+Hee hee! It was a tie!
+---
+# Offset: 13899
+Yeah, I guess so.
+---
+# Offset: 13917
+I really got into that! Anyway, shall we head to the club
+now?
+---
+# Offset: 13981
+That sounds good.
+---
+# Offset: 14000
+Hee hee! I won! Sorry about that, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 14071
+Heh, you beat me, fair and square.
+---
+# Offset: 14106
+Anyway, shall we head to the club now?
+---
+# Offset: 14145
+That sounds good.
+---
+# Offset: 14164
+Critical error! Dialog selection flag not set.
+---

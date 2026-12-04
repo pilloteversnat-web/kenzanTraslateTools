@@ -1,0 +1,31 @@
+﻿# Offset: 1734
+Hey, I took out all those things that were hanging around
+outside.
+---
+# Offset: 1802
+Really? Phew...
+---
+# Offset: 1823
+Hey, are you all right?
+---
+# Offset: 1847
+Please help! There are monsters outside.
+---
+# Offset: 1888
+Monsters, huh?
+---
+# Offset: 1903
+Can you clear them out for me? I'd really appreciate it.
+---
+# Offset: 1961
+Sure, I can do that. Leave it to me.
+---
+# Offset: 1998
+Okay, I got it. Leave it in my hands.
+---
+# Offset: 2036
+Yeah, no problem. I got this.
+---
+# Offset: 2066
+No sweat. Gimme a minute.
+---

@@ -1,0 +1,7 @@
+﻿# Offset: 1129
+You picked up an <Color:8>envelope<Color:Default>.
+---
+# Offset: 1181
+(Okay. Money taken care of. But what am I going to say to
+Juri about her boyfriend?)
+---

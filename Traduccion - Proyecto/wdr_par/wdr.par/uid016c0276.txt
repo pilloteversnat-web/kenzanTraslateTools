@@ -1,0 +1,589 @@
+﻿# Offset: 24233
+Thank you for waiting!
+---
+# Offset: 24257
+Here's Yuria!
+---
+# Offset: 24272
+Hello.
+---
+# Offset: 24281
+Thank you for waiting!
+---
+# Offset: 24305
+Here's Yuria!
+---
+# Offset: 24320
+Hello.
+---
+# Offset: 24329
+Thank you for waiting!
+---
+# Offset: 24353
+Here's Yuria!
+---
+# Offset: 24368
+Hello.
+---
+# Offset: 24376
+Hello.
+---
+# Offset: 24384
+I'm Yuria.
+---
+# Offset: 24395
+Hello.
+---
+# Offset: 24403
+I'm Yuria.
+---
+# Offset: 24414
+Hello there.
+---
+# Offset: 24428
+I'm Yuria.
+---
+# Offset: 24439
+Hey there.
+---
+# Offset: 24450
+I'm Yuria.
+---
+# Offset: 24463
+Hello.
+---
+# Offset: 24470
+Ohｽ you're back!
+---
+# Offset: 24489
+Hello there...
+---
+# Offset: 24504
+Didn't ask for me this timeｽ hm?
+---
+# Offset: 24537
+Oopsｽ somebody's asking for me...
+---
+# Offset: 24571
+Have a good time!
+---
+# Offset: 24589
+So longｽ then.
+---
+# Offset: 24604
+It's good to meet you! Call me Yuria-chan.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 24687
+Kazuma Kiryu. Nice to meet youｽ Yuria.
+---
+# Offset: 24726
+Chan!
+---
+# Offset: 24732
+...That's not really my style. I'll stick with Yuria.
+---
+# Offset: 24786
+Hee heeｽ all right. I don't mind thatｽ either.
+---
+# Offset: 24833
+Soｽ what do people call you?
+---
+# Offset: 24862
+Kiryu.
+---
+# Offset: 24869
+I figured. Nobody calls you by your first name?
+---
+# Offset: 24917
+Not for years.
+---
+# Offset: 24932
+Hmmmm. Ex-wife?
+---
+# Offset: 24948
+Or a girlfriendｽ at least?
+---
+# Offset: 24975
+Neither. It doesn't matter anyway.
+---
+# Offset: 25010
+Awwｽ don't leave us guessin'! C'mon!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25087
+You're a curious oneｽ aren't you?
+---
+# Offset: 25121
+Kazzy.
+---
+# Offset: 25128
+Whoaｽ really? Are you in show biz or something? That sounds
+like something a producer would call you.
+---
+# Offset: 25231
+Ah ha haｽ it does! Why do they do thatｽ I wonder?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25321
+I'm not in movies. I just have a... Distinctive friend or
+two.
+---
+# Offset: 25385
+Ha haｽ I wouldn't have figured you for the type to get
+teased! You look all scaryｽ but I bet you're a super softy!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25541
+And I'll bet you're exactly how you look.
+---
+# Offset: 25583
+Uncle Kaz.
+---
+# Offset: 25594
+Huh? What's that all about?
+---
+# Offset: 25622
+Kind of a long story. Back in Okinawaｽ that's what I hear
+most often.
+---
+# Offset: 25693
+Wow. That's... kinda unexpected.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25766
+It's actually kind of niceｽ once you get used to it. People
+here just call me Kiryuｽ though.
+---
+# Offset: 25860
+So Okinawaｽ huh? I bet that's not the only secret you're
+hidin'. You got the whole strong silent type mystique goin'
+on!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26023
+Heh.
+---
+# Offset: 26028
+I'm super relieved to see you're such a teddy bear. You
+look more like a grizzly!
+---
+# Offset: 26111
+Hehｽ not used to dealing with older guysｽ are you?
+---
+# Offset: 26162
+It's not that I have a problem with it. But yeahｽ I guess
+I do usually deal with younger folks...
+---
+# Offset: 26261
+I can't blame you. I don't imagine you'd have much
+opportunity to chat with men my age unless you went looking
+for one.
+---
+# Offset: 26383
+In my line of workｽ I chat with a lot of different sortsｽ
+but usually not all in-depth like this.
+---
+# Offset: 26482
+I feel like I could talk to you for hours! Come back soon
+and tell me more about yourself.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26614
+It's a promise.
+---
+# Offset: 26630
+Really?! Yay!
+---
+# Offset: 26644
+Truth be toldｽ I don't have many guys askin' for me yet.
+It's makin' me kinda nervous.
+---
+# Offset: 26732
+Wellｽ don't be. I'll see you soon.
+---
+# Offset: 26767
+Okayｽ great! I'll be waitin'!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26837
+What do you want to know? I'll come prepared.
+---
+# Offset: 26883
+Hmmｽ I want to hear about all the wild adventures you've
+had.
+---
+# Offset: 26946
+With a build like yoursｽ I bet you've been in your share of
+fights. Ya must be pretty strong!
+---
+# Offset: 27041
+Hehｽ we'd need more than a night to get through all of my
+adventures.
+---
+# Offset: 27112
+Works for me! I'll have you comin' in here every night if
+I can!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27218
+Uhｽ yeah...
+---
+# Offset: 27230
+Tell me about you.
+---
+# Offset: 27249
+What? I'm super normal! There's nothing to tellｽ really.
+---
+# Offset: 27306
+I'm not asking you to shock me. I just want to get to know
+you better. What are your likesｽ hobbiesｽ that sort of
+thing?
+---
+# Offset: 27429
+Wellｽ if you're sure... I'll think on it for the next time
+you come in! Don't keep me waitin' too longｽ now!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27579
+I won't.
+---
+# Offset: 27588
+Do you drink much?
+---
+# Offset: 27607
+Sureｽ I love a good cocktail!<Color:255,200,200,255>⑮<Color:Default> I try to be careful not to
+overdo itｽ though.
+---
+# Offset: 27724
+I don't think anyone would hold it against you todayｽ what
+with the zombies and all.
+---
+# Offset: 27810
+And just what do you plan on doing once you get me all
+drunk?
+---
+# Offset: 27873
+Heyｽ I'm just saying you deserve to have a little fun.
+---
+# Offset: 27928
+Ah ha haｽ I'm teasing. Let's tip a few back!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 28013
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 28108
+Not here for me this timeｽ huh?
+---
+# Offset: 28140
+I wanted to watch you from afar for a change. Get a
+different perspective.
+---
+# Offset: 28216
+Ohｽ really?
+---
+# Offset: 28228
+But I've decided I like a more hands-on approach after all.
+I like you here with me.
+---
+# Offset: 28314
+Ah ha haｽ you're pretty good at this! But if ya want me all
+to yourselfｽ you better start askin' for me by name!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 28468
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 28563
+Yuria Hayashida can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 28654
+Yuria Hayashida can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 28745
+Yuria Hayashida can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 28836
+Yuria Hayashida can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 28927
+Yuria Hayashida can't be Kiryu's second. If this message is
+is shownｽ report it to the devs.
+---
+# Offset: 29021
+Yuria Hayashida can't be Kiryu's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 29112
+Yuria Hayashida can't be Akiyama's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 29213
+Yuria Hayashida can't be Akiyama's first or third. If this
+message is shownｽ report it to the devs.
+---
+# Offset: 29314
+Yuria Hayashida can't be Akiyama's first or third. If this
+If this message is shownｽ report it to the devs.
+---
+# Offset: 29423
+Yuria Hayashida can't be Akiyama's first or third. If this
+this message is shownｽ report it to the devs.
+---
+# Offset: 29529
+Akiyama can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 29618
+Akiyama can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 29707
+Do you do anything outside of hostess workｽ Yuria?
+---
+# Offset: 29758
+I do! I work at a nursery schoolｽ actually.
+---
+# Offset: 29802
+Nursery school? That's about as far from working at a
+hostess club as it gets.
+---
+# Offset: 29882
+You'd be surprised. They're both all about takin' care of
+the people you're with. I guess I'm just the nurturing
+sort.
+---
+# Offset: 30003
+Must be. Meｽ I'm not so good with kids.
+---
+# Offset: 30043
+What do you do for a livingｽ Mr. Akiyama?
+---
+# Offset: 30085
+Me? I run a place called Sky Finance. We do loans.
+---
+# Offset: 30136
+Wowｽ you must be pretty rich thenｽ huh?
+---
+# Offset: 30176
+I guess I do all rightｽ but I still don't like to waste
+what I have. I don't usually ask for specific girls unless
+I'm hookedｽ either.
+---
+# Offset: 30313
+Huh. And how am I doing in that department?
+---
+# Offset: 30357
+You're... still in the running.
+---
+# Offset: 30389
+Awwｽ c'mon!
+---
+# Offset: 30401
+You've been coming here a whileｽ haven't you?
+---
+# Offset: 30447
+I guess I have. The girl I was coming in for has moved onｽ
+though.
+---
+# Offset: 30515
+I think I know her! One of the older girls was always
+saying she had an Akiyama who was a real cut-up.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30659
+Uh-ohｽ she didn't give away all my secretsｽ did she?
+---
+# Offset: 30712
+Hee hee heeｽ I'll leave that up to your imagination. But
+I recognized you right away. You're just like she said!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30866
+You girls and your crazy network...
+---
+# Offset: 30902
+From the second visit onｽ visits end after one
+conversation. Report if this message is shown.
+---
+# Offset: 30997
+Akiyama can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31086
+Akiyama can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31175
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31263
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31351
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31439
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31527
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31615
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31703
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31791
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31879
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 31967
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 32055
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 32143
+Majima can't request Yuria Hayashida. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 32231
+Hey there! Call me Yuria.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32297
+...
+---
+# Offset: 32301
+I didn't catch your name?
+---
+# Offset: 32327
+Ya don't know me? ...Ohｽ right. This ain't Sotenbori.
+---
+# Offset: 32381
+Hehｽ I can't go anywhere down there without the girls
+gettin' spooked.
+---
+# Offset: 32453
+Really? Wellｽ I'm not afraidｽ so you can relax and make
+yourself comfortable!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32572
+Don't mind if I do.
+---
+# Offset: 32592
+You look pretty strongｽ Mr. Goda. Do you practice karate or
+something?
+---
+# Offset: 32664
+Nawｽ just good ol' fashioned fighting.
+---
+# Offset: 32703
+Huh. Wellｽ you must have really packed away food growing
+up. All my boys would be jealous.
+---
+# Offset: 32795
+You got kids?
+---
+# Offset: 32809
+Noｽ no. Yuria here's a nursery school teacher.
+---
+# Offset: 32856
+Yeah? Huh.
+---
+# Offset: 32867
+We did okayｽ growin' upｽ so I never had to go hungry. Guess
+I ate a lot.
+---
+# Offset: 32941
+I'll bet!<Color:255,200,200,255>⑮<Color:Default> Good nutrition's so important to a kid. I'll use
+you as an example if any of mine get fussy about eating.
+---
+# Offset: 33098
+I bet you're stronger than all those zombies.
+---
+# Offset: 33144
+Wouldn't be here if I weren't.
+---
+# Offset: 33175
+And that arm! You're like a transforming hero from some TV
+show. The kids in my class have toys like that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33323
+This ain't a toyｽ woman!
+---
+# Offset: 33348
+I bet the kids would go crazy if I brought you in for show
+and tell. You'll have to drop by sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33491
+It's one thing shootin' zombiesｽ but if I go bustin' out a
+gun in a nursery schoolｽ I'm goin' to jail.
+---
+# Offset: 33595
+Awwｽ rats. I guess you got me there.
+---
+# Offset: 33632
+Test.
+---
+# Offset: 33638
+Test.
+---
+# Offset: 33644
+Test.
+---
+# Offset: 33650
+Yuria Hayashida can't be Goda's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 33740
+Yuria Hayashida can't be Goda's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 33830
+Yuria Hayashida can't be Goda's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 33920
+Yuria Hayashida can't be Goda's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 34010
+Yuria Hayashida can't be Goda's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 34100
+Yuria Hayashida can't be Goda's second. If this message is
+shownｽ report it to the devs.
+---
+# Offset: 34190
+Bottoms up!
+---
+# Offset: 34202
+Cheers!
+---
+# Offset: 34210
+Kiryu.
+---
+# Offset: 34217
+Kazzy.
+---
+# Offset: 34224
+Uncle Kaz.
+---
+# Offset: 34235
+It's a promise.
+---
+# Offset: 34251
+What do you want to know?
+---
+# Offset: 34277
+Tell me about you.
+---

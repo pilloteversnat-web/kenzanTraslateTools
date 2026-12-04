@@ -1,0 +1,31 @@
+﻿# Offset: 1750
+You don't need to worry about the things outside. They're
+gone now.
+---
+# Offset: 1819
+Y-You mean it? Thank you so much! Please come on in!
+---
+# Offset: 1877
+Somebody help me, please!
+---
+# Offset: 1903
+You made it through alive, huh? You okay?
+---
+# Offset: 1945
+I-I'm fine! But please take care of those monsters outside!
+---
+# Offset: 2005
+These monsters, huh?
+---
+# Offset: 2027
+All right. I'll see what I can do.
+---
+# Offset: 2062
+Sure, I'll give it a shot!
+---
+# Offset: 2089
+All right, I'll have a stab!
+---
+# Offset: 2118
+Okay, I'll see what I can do!
+---

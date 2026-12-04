@@ -1,0 +1,158 @@
+﻿# Offset: 12440
+Phew! We finally made it!
+---
+# Offset: 12467
+This is going to be so much fun, Mr. Goda!<Color:7>⑮<Color:Default>
+---
+# Offset: 12536
+Yeah.
+---
+# Offset: 12542
+Shall we head in?
+---
+# Offset: 12561
+This is going to be so much fun, Mr. Goda!<Color:7>⑮<Color:Default>
+---
+# Offset: 12630
+Shall we head in?
+---
+# Offset: 12648
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12715
+Huh? You're kidding, right?
+---
+# Offset: 12743
+Nope. Sorry.
+---
+# Offset: 12756
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 12853
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 12902
+Wow, Mr. Goda, you're a real pro at golf!
+---
+# Offset: 12944
+Yeah, I do all right.
+---
+# Offset: 12966
+It's a really fun sport, isn't it? I want to practice and
+get better at it.<Color:7>⑮<Color:Default>
+---
+# Offset: 13069
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13159
+Hee hee! It was a tie!<Color:7>⑮<Color:Default>
+---
+# Offset: 13208
+You're pretty good.
+---
+# Offset: 13228
+I could really get into this!<Color:7>⑮<Color:Default>
+Maybe I should put in some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 13353
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13443
+Hmm. That wasn't a whole lot of fun.
+---
+# Offset: 13480
+Sorry 'bout that.
+---
+# Offset: 13498
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13588
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13637
+Phew! We finally made it!
+---
+# Offset: 13664
+This is going to be so much fun, Mr. Goda!<Color:7>⑮<Color:Default>
+---
+# Offset: 13733
+Yeah.
+---
+# Offset: 13739
+Shall we head in?
+---
+# Offset: 13758
+This is going to be so much fun, Mr. Goda!<Color:7>⑮<Color:Default>
+---
+# Offset: 13827
+Shall we head in?
+---
+# Offset: 13845
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13912
+Huh? You're kidding, right?
+---
+# Offset: 13940
+Nope. Sorry.
+---
+# Offset: 13953
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 14050
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 14099
+Wow, Mr. Goda, you're a real pro at golf!
+---
+# Offset: 14141
+Yeah, I do all right.
+---
+# Offset: 14163
+It's a really fun sport, isn't it? I want to practice and
+get better at it.<Color:7>⑮<Color:Default>
+---
+# Offset: 14266
+Well, shall we head to Jewel now?
+---
+# Offset: 14300
+Okay, yeah.
+---
+# Offset: 14313
+Hee hee! It was a tie!<Color:7>⑮<Color:Default>
+---
+# Offset: 14362
+You're pretty good.
+---
+# Offset: 14382
+I could really get into this!<Color:7>⑮<Color:Default>
+Maybe I should put in some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 14507
+Well, shall we head to Jewel now?
+---
+# Offset: 14541
+Okay, yeah.
+---
+# Offset: 14554
+Hmm. That wasn't a whole lot of fun.
+---
+# Offset: 14591
+Sorry 'bout that.
+---
+# Offset: 14609
+Well, shall we head to Jewel now?
+---
+# Offset: 14643
+Okay, yeah.
+---
+# Offset: 14656
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,101 @@
+﻿# Offset: 4660
+(I have Kendo with me right now...
+I guess I should head to Shichifuku Parking
+Lot before anything else.)
+---
+# Offset: 4771
+Uncle Kazｽ what took you so long?!
+I was getting tired of waiting!
+---
+# Offset: 4840
+Ohｽ you're backｽ Mr. Akiyama.
+Shall we goｽ then?
+---
+# Offset: 4890
+Ohｽ Mr. Kiryuｽ I've been waiting for you.
+Shall we goｽ then?
+---
+# Offset: 4954
+Uncle Kazｽ are you going in here?
+---
+# Offset: 4988
+(Haruka's with me. What should I do?)
+---
+# Offset: 5026
+Yeah. Sorryｽ but can you wait for me here?
+---
+# Offset: 5069
+Okayｽ I'll be waiting right here then.
+---
+# Offset: 5108
+Noｽ never mind.
+---
+# Offset: 5124
+Are you sure? You don't have to worry about me.
+---
+# Offset: 5173
+Are you stopping by here?
+---
+# Offset: 5199
+(Lily's with me. What should I do?)
+---
+# Offset: 5235
+Yeah. Sorryｽ but could you wait here for a second?
+---
+# Offset: 5286
+Sure. No problem.
+---
+# Offset: 5304
+Nahｽ I'll go next time.
+---
+# Offset: 5328
+Ohｽ are you sure? Don't mind meｽ okay?
+---
+# Offset: 5367
+Are you going in here?
+---
+# Offset: 5390
+(Yasuko's with me. What should I do?)
+---
+# Offset: 5428
+Sorry. You okay with waiting for a bit?
+---
+# Offset: 5468
+Sure. I'll wait hereｽ then.
+---
+# Offset: 5496
+Noｽ never mind.
+---
+# Offset: 5512
+Ohｽ are you sure? Don't mind meｽ okay?
+---
+# Offset: 5556
+(Looks like I can't get in right now.)
+---
+# Offset: 5595
+(Guess I won't be going in right now.)
+---
+# Offset: 5634
+(Ain't gettin' in right now.)
+---
+# Offset: 5664
+(Ain't gettin' in there now.)
+---
+# Offset: 5694
+Enter.
+---
+# Offset: 5701
+Don't enter.
+---
+# Offset: 5714
+Enter.
+---
+# Offset: 5721
+Don't enter.
+---
+# Offset: 5734
+Enter.
+---
+# Offset: 5741
+Don't enter.
+---

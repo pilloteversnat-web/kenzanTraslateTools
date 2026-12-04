@@ -1,0 +1,60 @@
+﻿# Offset: 3532
+I think he ran this way.
+---
+# Offset: 3557
+...
+---
+# Offset: 3561
+Ah!
+---
+# Offset: 3569
+Koichi! Ugh, you can't come to places like this alone!
+I was super worried about you!
+---
+# Offset: 3656
+Sorry, Ms. Hayashida. I just wanted to see you.
+---
+# Offset: 3704
+Oh, Koichi...
+---
+# Offset: 3718
+You've learned your lesson, haven't you?
+---
+# Offset: 3759
+Yes, sir... If it makes Ms. Hayashida sad, I won't do it
+anymore.
+---
+# Offset: 3826
+Good boy.
+---
+# Offset: 3836
+Who's that, Ms. Hayashida?
+---
+# Offset: 3863
+What?! Er, he's... He's someone very important to me.
+---
+# Offset: 3917
+You like Ms. Hayashida too, huh?
+---
+# Offset: 3950
+Heyｷ Koichi!
+---
+# Offset: 3963
+You do, don't ya?
+---
+# Offset: 3981
+I... Yeah. I do care for your teacher.
+---
+# Offset: 4020
+All right. Then we're rivals! If you want to be with her,
+you better bring it!
+---
+# Offset: 4100
+Koichi!
+---
+# Offset: 4108
+I'm sorry, Mr. Kiryu.
+---
+# Offset: 4130
+Heh, you'd better bring it, too, Koichi.
+---

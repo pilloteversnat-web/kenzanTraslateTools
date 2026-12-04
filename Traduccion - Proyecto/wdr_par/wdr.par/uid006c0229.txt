@@ -1,0 +1,163 @@
+﻿# Offset: 12440
+Whew! We finally made it!
+---
+# Offset: 12467
+Ooh, I'm starving! Shall we go in?
+---
+# Offset: 12502
+Yeah.
+---
+# Offset: 12509
+Ooh, I'm starving! Shall we go in?
+---
+# Offset: 12544
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12615
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12687
+...
+---
+# Offset: 12691
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12743
+(Hmm. I should've brought more money.)
+---
+# Offset: 12787
+Whew! Thank you for the meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 12843
+How did you like it?
+---
+# Offset: 12864
+Mmm, that was yummy!<Color:7>⑮<Color:Default> Sushi is such a rare treat. So, do
+you think we could go out again sometime?
+---
+# Offset: 12989
+Yeah, absolutely.
+---
+# Offset: 13007
+Well, I guess I should be heading back.
+---
+# Offset: 13048
+Thank you for the meal.
+---
+# Offset: 13072
+Sure.
+---
+# Offset: 13078
+That was better than I thought it was going to be.
+---
+# Offset: 13129
+Well, I guess I should be heading back.
+---
+# Offset: 13170
+...
+---
+# Offset: 13174
+Is something wrong?
+---
+# Offset: 13194
+Well, to be honest, I didn't really care for one of the
+dishes.
+---
+# Offset: 13259
+Oh. I'm sorry to hear that.
+---
+# Offset: 13287
+Well, I guess I should be heading back.
+---
+# Offset: 13327
+(Poor thing. I made her eat something she doesn't like.)
+---
+# Offset: 13385
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13434
+Whew! We finally made it!
+---
+# Offset: 13461
+I'm getting really hungry. Shall we go in?
+---
+# Offset: 13504
+Okay, yeah.
+---
+# Offset: 13517
+I'm getting really hungry. Shall we go in?
+---
+# Offset: 13560
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13631
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13703
+...
+---
+# Offset: 13707
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13759
+(Hmm. I should've brought more money.)
+---
+# Offset: 13803
+Whew! Thank you for the meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 13859
+How did you like it?
+---
+# Offset: 13880
+Mmm, that was yummy!<Color:7>⑮<Color:Default> Sushi is such a rare treat.
+---
+# Offset: 13955
+Anyway, shall we head to the club now?
+---
+# Offset: 13994
+That sounds good.
+---
+# Offset: 14013
+Thank you for the meal.
+---
+# Offset: 14037
+Sure.
+---
+# Offset: 14043
+That was better than I thought it was going to be.
+---
+# Offset: 14094
+Oh yeah?
+---
+# Offset: 14103
+Anyway, shall we head to the club now?
+---
+# Offset: 14142
+That sounds good.
+---
+# Offset: 14161
+...
+---
+# Offset: 14165
+Is something wrong?
+---
+# Offset: 14185
+Well, to be honest, I didn't really care for one of the
+dishes.
+---
+# Offset: 14250
+Oh. I'm sorry to hear that.
+---
+# Offset: 14278
+Anyway, shall we head to the club now?
+---
+# Offset: 14317
+(Poor thing. I made her eat something she doesn't like.)
+---
+# Offset: 14375
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,24 @@
+﻿# Offset: 1199
+Somebody help me, please!
+---
+# Offset: 1225
+You made it through alive, huh? You okay?
+---
+# Offset: 1267
+I-I'm fine! Please take care of those monsters outside!
+---
+# Offset: 1323
+These monsters, huh?
+---
+# Offset: 1345
+All right. I'll see what I can do.
+---
+# Offset: 1380
+Sure, I'll give it a shot!
+---
+# Offset: 1407
+All right, I'll have a stab!
+---
+# Offset: 1436
+Okay, I'll see what I can do!
+---

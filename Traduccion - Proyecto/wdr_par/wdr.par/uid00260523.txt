@@ -1,0 +1,48 @@
+﻿# Offset: 2505
+No way! You were seriously a banker?
+---
+# Offset: 2542
+You're not the only one making surprising discoveries
+tonight.
+---
+# Offset: 2606
+Aw, go on! You're gonna make me blush!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2685
+Ooh, I wanted to ask. Fancy a game of mahjong sometime
+soon?
+---
+# Offset: 2747
+What? Still haven't learned your lesson, huh?
+---
+# Offset: 2793
+I was stuck just watchin' before! I want in on the
+action!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2893
+I'm game. But the loser has to kiss the winner.
+---
+# Offset: 2941
+Wait, don't that mean you win either way?
+---
+# Offset: 2983
+Busted, huh?
+---
+# Offset: 2996
+Ah ha ha! Ya really are one fast talker! I like that about
+you, though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3109
+Like a lot about ya, actually. You're the best, Mr.
+Akiyama!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3215
+Hostess substory cleared. When you get an email from her, you'll
+be able to enjoy co-op battles with her as your partner.
+
+Talk to Igita in Kamiyama's truck to see if he has anything that
+might help the hostess combat the zombie horde.
+---
+# Offset: 3457
+You got 10ｽ000 experience points.
+---

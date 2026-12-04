@@ -1,0 +1,73 @@
+﻿# Offset: 1948
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 2004
+----Change e----.<Color:8>----Change e----.<Color:Default>----Change e----.
+---
+# Offset: 2080
+----Change e----.
+----Change e----.
+---
+# Offset: 2117
+----Change e----.<Sign:37>----Change e----.
+----Change e----.
+<Color:255,255,0,255>サブストーリー<Color:Default>----Change e----.<Color:255,255,0,255>ショップの解放<Color:Default>
+----Change e----.
+
+----Change e----.<Color:255,255,0,255>素材<Color:Default>----Change e----.
+---
+# Offset: 2396
+----Change e----.
+----Change e----.
+---
+# Offset: 2433
+----Change e----.
+
+----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 2588
+----Change e----.
+----Change e----.
+---
+# Offset: 2625
+----Change e----.
+----Change e----.
+<Sign:0>----Change e----.
+---
+# Offset: 2689
+----Change e----.
+----Change e----.
+---
+# Offset: 2726
+----Change e----.
+----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 2860
+----Change e----.
+----Change e----.
+---
+# Offset: 2897
+----Change e----.
+----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+----Change e----.
+---

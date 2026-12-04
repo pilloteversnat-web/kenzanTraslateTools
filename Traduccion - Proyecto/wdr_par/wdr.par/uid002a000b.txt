@@ -1,0 +1,116 @@
+﻿# Offset: 4586
+----Change e----.
+----Change e----.
+---
+# Offset: 4624
+----Change e----.
+---
+# Offset: 4642
+----Change e----.
+----Change e----.
+---
+# Offset: 4680
+----Change e----.
+---
+# Offset: 4700
+----Change e----.
+---
+# Offset: 4718
+----Change e----.
+----Change e----.
+---
+# Offset: 4756
+----Change e----.
+---
+# Offset: 4775
+----Change e----.
+---
+# Offset: 4793
+----Change e----.
+----Change e----.
+---
+# Offset: 4830
+----Change e----.
+---
+# Offset: 4848
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4904
+----Change e----.
+----Change e----.
+---
+# Offset: 4941
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4997
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 5053
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 5109
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 5165
+----Change e----.
+----Change e----.
+---
+# Offset: 5202
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 5258
+----Change e----.
+---
+# Offset: 5276
+----Change e----.
+----Change e----.
+---
+# Offset: 5314
+----Change e----.
+---
+# Offset: 5333
+----Change e----.
+---
+# Offset: 5351
+----Change e----.
+----Change e----.
+---
+# Offset: 5389
+----Change e----.
+---
+# Offset: 5409
+----Change e----.
+---
+# Offset: 5427
+----Change e----.
+---
+# Offset: 5445
+----Change e----.
+---
+# Offset: 5463
+----Change e----.
+---
+# Offset: 5481
+----Change e----.
+---
+# Offset: 5499
+----Change e----.
+---
+# Offset: 5517
+----Change e----.
+---
+# Offset: 5535
+----Change e----.
+---

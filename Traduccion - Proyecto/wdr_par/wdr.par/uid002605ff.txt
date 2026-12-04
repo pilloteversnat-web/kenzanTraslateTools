@@ -1,0 +1,110 @@
+﻿# Offset: 5065
+Phew. I guess that takes care of your payment, then.
+Be seeing you!
+---
+# Offset: 5134
+Mr. Akiyama...
+---
+# Offset: 5149
+Yeah?
+---
+# Offset: 5155
+Um... why didn't my boyfriend come back with you? You just
+brought back the money.
+---
+# Offset: 5239
+Oh, yeah. You see...
+---
+# Offset: 5260
+(What am I going to say? How can I tell Juri?)
+---
+# Offset: 5307
+(I'd better tell her the truth.)
+---
+# Offset: 5340
+Juri. Your boyfriend didn't make it. He was attacked by
+those creatures, and...
+---
+# Offset: 5421
+...
+---
+# Offset: 5425
+So I had to...
+---
+# Offset: 5440
+Mr. Akiyama!
+---
+# Offset: 5453
+Yeah?
+---
+# Offset: 5459
+(I guess I should make up a story that fits.)
+---
+# Offset: 5505
+Juri. Your boyfriend gave me this money.
+---
+# Offset: 5546
+When I told him you went into debt to get him the cash,
+he seemed shocked, and gave me back the money.
+---
+# Offset: 5650
+I think he's ashamed that he took your money to begin
+with. So he, uh, left Kamurocho.
+---
+# Offset: 5738
+...
+---
+# Offset: 5742
+It's, uh, true...
+---
+# Offset: 5760
+Mr. Akiyama!
+---
+# Offset: 5773
+Yeah?
+---
+# Offset: 5779
+I'm sorry!
+---
+# Offset: 5790
+I guess I already knew! I knew what happened to my boyfriend.
+And I knew he wasn't coming back.
+---
+# Offset: 5887
+I just couldn't admit it to myself.
+---
+# Offset: 5923
+He had his faults, but I still loved him...
+---
+# Offset: 5967
+Juri...
+---
+# Offset: 5975
+I want you to have this, Mr. Akiyama. And I'm so sorry
+for putting you in danger like that. And thank you.
+---
+# Offset: 6083
+You got a ｼ<Color:8>High-Density Polymer<Color:Default>.ｼ
+---
+# Offset: 6142
+You got a ｼ<Color:8>Seal of the Dragon<Color:Default>.ｼ
+---
+# Offset: 6199
+Thanks?
+---
+# Offset: 6207
+I'm sure my boyfriend wouldn't have wanted to go on
+like that. Thank you for giving him peace!
+---
+# Offset: 6303
+I see. I'll take it.
+---
+# Offset: 6329
+You got 2ｽ000 experience points.
+---
+# Offset: 6363
+Tell the truth.
+---
+# Offset: 6379
+Make up a story.
+---

@@ -1,0 +1,161 @@
+﻿# Offset: 13117
+I just love sushi! I can't wait!<Color:7>⑮<Color:Default>
+---
+# Offset: 13176
+Shall we go in?
+---
+# Offset: 13192
+Sure.
+---
+# Offset: 13199
+I just love sushi! I can't wait!<Color:7>⑮<Color:Default>
+---
+# Offset: 13258
+Shall we go in?
+---
+# Offset: 13274
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 13344
+What?! Really?!
+---
+# Offset: 13360
+Sorry.
+---
+# Offset: 13367
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 13468
+(No money, no date, huh?)
+---
+# Offset: 13502
+That was wonderful sushi! I can still taste it.<Color:7>⑮<Color:Default>
+---
+# Offset: 13576
+I'm glad you liked it.
+---
+# Offset: 13599
+Thank you for a wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 13657
+It was really delicious. Let's go out again sometime.<Color:7>⑮<Color:Default>
+Well, I'll be going now.
+---
+# Offset: 13764
+That was okay, I guess. Those weren't my favorite fish,
+but they were all right.
+---
+# Offset: 13846
+Oh, I see.
+---
+# Offset: 13857
+Let's go out again sometime. Well, I'll be going now.
+---
+# Offset: 13912
+...
+---
+# Offset: 13916
+Is something wrong?
+---
+# Offset: 13936
+I didn't really care for some of those fish.
+---
+# Offset: 13981
+Oh. I'm sorry about that.
+---
+# Offset: 14007
+I guess I'll be going now. I'll see you at the club again
+sometime.
+---
+# Offset: 14076
+(Looks like I made her eat something she really didn't
+like. Now I feel bad.)
+---
+# Offset: 14156
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14209
+I just love sushi! I can't wait!<Color:7>⑮<Color:Default>
+---
+# Offset: 14268
+Shall we go in?
+---
+# Offset: 14284
+Sure.
+---
+# Offset: 14291
+I just love sushi! I can't wait<Color:7>⑮<Color:Default>
+---
+# Offset: 14349
+Shall we go in?
+---
+# Offset: 14365
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 14435
+What?! Really?!
+---
+# Offset: 14451
+Sorry.
+---
+# Offset: 14458
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 14559
+(No money, no date, huh?)
+---
+# Offset: 14593
+That was wonderful sushi! I can still taste it.<Color:7>⑮<Color:Default>
+---
+# Offset: 14667
+I'm glad you liked it.
+---
+# Offset: 14690
+Thank you for a wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 14748
+I had a really good time. We should head to the club now
+for my shift, though.
+---
+# Offset: 14828
+Oh, you're right. Okay.
+---
+# Offset: 14853
+That was okay, I guess. Those weren't my favorite fish,
+but they were all right.
+---
+# Offset: 14935
+Oh, I see.
+---
+# Offset: 14946
+We should head to the club now for my shift.
+---
+# Offset: 14991
+Oh, you're right. Okay.
+---
+# Offset: 15016
+...
+---
+# Offset: 15020
+Is something wrong?
+---
+# Offset: 15040
+I didn't really care for some of those fish.
+---
+# Offset: 15085
+Oh. I'm sorry about that.
+---
+# Offset: 15111
+We should head to the club now for my shift.
+---
+# Offset: 15156
+(Looks like I made her eat something she really didn't
+like. Now I feel bad.)
+---
+# Offset: 15236
+Critical error! Dialog selection flag not set.
+---

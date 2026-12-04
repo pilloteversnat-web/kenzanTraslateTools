@@ -1,0 +1,31 @@
+﻿# Offset: 2065
+(Think I'll leave it for now. Better tell Kine about the
+requisition order.)
+---
+# Offset: 2143
+(Nothin' so far. Guess I'll go back to Kine for now.)
+---
+# Offset: 2197
+(It's gotta be here. My gut ain't never wrong.)
+---
+# Offset: 2249
+(What should I do?)
+---
+# Offset: 2270
+(What should I do?)
+---
+# Offset: 2293
+Stay here.
+---
+# Offset: 2304
+Go in.
+---
+# Offset: 2311
+Try a harder challenge.
+---
+# Offset: 2335
+Stay here.
+---
+# Offset: 2346
+Go in.
+---

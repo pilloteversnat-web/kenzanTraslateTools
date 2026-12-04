@@ -1,0 +1,126 @@
+﻿# Offset: 5789
+I'm afraid you don't have enough chips to play poker, sir.
+---
+# Offset: 5848
+You can purchase chips at the front desk. Please inquire
+there.
+---
+# Offset: 5913
+Hello, sir. You can play Texas hold 'em poker here. Care
+for a game?
+---
+# Offset: 5984
+Uncle Kaz! See if you can win 2,000 chips at poker!
+---
+# Offset: 6036
+(Win 2,000 chips at poker, huh? Should I try my luck?)
+---
+# Offset: 6091
+All right, let's play.
+---
+# Offset: 6114
+Excellent. Please take a seat.
+---
+# Offset: 6145
+Good luck, Uncle Kaz!
+---
+# Offset: 6168
+Actually, I'll pass.
+---
+# Offset: 6189
+I see. I hope you change your mind later.
+---
+# Offset: 6231
+I wanted you to play poker...
+---
+# Offset: 6261
+Uncle Kaz! See if you can win 5,000 chips at poker!
+---
+# Offset: 6313
+(Win 5,000 chips at poker, huh? Should I try my luck?)
+---
+# Offset: 6368
+All right, let's play.
+---
+# Offset: 6391
+Excellent. Please take a seat.
+---
+# Offset: 6422
+Good luck, Uncle Kaz!
+---
+# Offset: 6445
+Actually, I'll pass.
+---
+# Offset: 6466
+I see. I hope you change your mind later.
+---
+# Offset: 6508
+I wanted you to play poker...
+---
+# Offset: 6538
+Hello, sir. You can play Texas hold 'em poker here. Care
+for a game?
+---
+# Offset: 6608
+Yeah, that sounds good.
+---
+# Offset: 6632
+Okay. Which rate would you like to use?
+---
+# Offset: 6672
+I'll go with the low stakes.
+---
+# Offset: 6702
+With low stakes, bets are made in 5-chip increments for
+rounds 1 and 2, and 10-chip increments for rounds 3 and 4.
+---
+# Offset: 6818
+Please take a seat.
+---
+# Offset: 6839
+You need at least 100 chips to play low-stakes poker, sir.
+---
+# Offset: 6898
+I'll go with the high stakes.
+---
+# Offset: 6929
+With high stakes, bets are made in 50-chip increments for
+rounds 1 and 2, and 100-chip increments for rounds 3 and 4.
+---
+# Offset: 7048
+Please take a seat.
+---
+# Offset: 7069
+You need at least 1,000 chips to play high-stakes poker,
+sir.
+---
+# Offset: 7132
+Actually, I'll pass.
+---
+# Offset: 7153
+I see. I hope you change your mind later.
+---
+# Offset: 7195
+Give it a try.
+---
+# Offset: 7210
+Forget it.
+---
+# Offset: 7221
+Give it a try.
+---
+# Offset: 7236
+Forget it.
+---
+# Offset: 7247
+Play.
+---
+# Offset: 7253
+Never mind.
+---
+# Offset: 7265
+Low stakes (5 chips/10 chips)
+---
+# Offset: 7295
+High stakes (50 chips/100 chips)
+---

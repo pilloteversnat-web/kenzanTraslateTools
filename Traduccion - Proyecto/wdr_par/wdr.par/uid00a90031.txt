@@ -1,0 +1,90 @@
+﻿# Offset: 3772
+Karaoke with a guy... Oh, this is so exciting!
+---
+# Offset: 3819
+I can't decide what to sing! Maybe I'll go with "Raindrops."
+---
+# Offset: 3880
+Wow, that was fun.<Color:255,200,200,255>⑮<Color:Default> And it was all thanks to you,
+Mr. Kiryu!
+---
+# Offset: 3981
+I want to hear you sing, too, Mr. Kiryu!
+---
+# Offset: 4022
+Ooh ooh, let's try a duet!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4089
+Sure, I'm game.
+---
+# Offset: 4105
+Hurray! I can't wait to hear your singing voice, Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4205
+No, I think I'll pass.
+---
+# Offset: 4228
+Oh, right. You wouldn't want to do a duet with me
+What was I thinking?
+---
+# Offset: 4300
+I had trouble with that one.
+---
+# Offset: 4329
+Sorry...
+---
+# Offset: 4338
+That was amazing.<Color:255,200,200,255>⑮<Color:Default> You sure have a great sense of rhythm,
+Mr. Kiryu!
+---
+# Offset: 4447
+I want to hear you sing, too, Mr. Kiryu!
+---
+# Offset: 4488
+Ooh ooh, let's try a duet!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4555
+Sure, I'm game.
+---
+# Offset: 4571
+Hurray! I can't wait to hear your singing voice,
+Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4672
+No, I think I'll pass.
+---
+# Offset: 4695
+Oh, right. You wouldn't want to do a duet with me
+What was I thinking?
+---
+# Offset: 4767
+How were my harmonies?
+---
+# Offset: 4790
+Really good.
+---
+# Offset: 4803
+Come on, at least pretend to try.
+---
+# Offset: 4837
+Sorry...
+---
+# Offset: 4846
+We were in perfect harmony. It's like we were made for
+each other.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4954
+Heh, maybe so.
+---
+# Offset: 4969
+Sure.
+---
+# Offset: 4975
+No thanks.
+---
+# Offset: 4986
+Sure.
+---
+# Offset: 4992
+No thanks.
+---

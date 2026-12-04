@@ -1,0 +1,28 @@
+﻿# Offset: 608
+How to Play 01 Games
+---
+# Offset: 629
+Try to reduce your score from a fixed number until you
+reach exactly zero.
+---
+# Offset: 705
+You bust if you go under zero, at which point your
+opponent gets to play and your points revert to what
+they were when the round started.
+---
+# Offset: 845
+The first player to reach exactly zero at the end of
+the designated number of rounds wins.
+---
+# Offset: 937
+If neither player reaches zero during the designated
+number of rounds, the one with the least points
+remaining wins.
+---
+# Offset: 1056
+In 01 Games, both the single bull and the double bull
+are worth 50 points.
+---
+# Offset: 1132
+Best of luck!
+---

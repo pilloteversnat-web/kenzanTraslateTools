@@ -1,0 +1,45 @@
+﻿# Offset: 2533
+Heh, piece of cake.
+---
+# Offset: 2553
+Ooh...
+---
+# Offset: 2560
+You got some ｼ<Color:8>Pocket Tissues<Color:Default>.ｼ
+---
+# Offset: 2616
+Later, then.
+---
+# Offset: 2629
+Damn.
+---
+# Offset: 2635
+Ooh! Ooh!
+---
+# Offset: 2645
+I'll get you next time!
+---
+# Offset: 2670
+Ooh!
+---
+# Offset: 2675
+(Should I take on this zombie?)
+---
+# Offset: 2707
+Heh, he's chomping at the bit. Okay, you're on!
+---
+# Offset: 2755
+Get a clean hit on all balls.
+---
+# Offset: 2786
+No, never mind.
+---
+# Offset: 2802
+Ooh.
+---
+# Offset: 2808
+Play.
+---
+# Offset: 2814
+Forget it.
+---

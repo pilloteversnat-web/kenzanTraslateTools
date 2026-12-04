@@ -1,0 +1,69 @@
+﻿# Offset: 3444
+You alive?
+---
+# Offset: 3455
+Ugh...
+---
+# Offset: 3462
+Koichi! Wake up! Koichi!
+---
+# Offset: 3487
+Junya? Is that really you?
+---
+# Offset: 3514
+You're okay now.
+---
+# Offset: 3531
+You came to rescue me? But why?
+---
+# Offset: 3563
+Aw, c'mon. Without you around, who am I gonna brag to?
+---
+# Offset: 3618
+Heh heh. So that's it, eh?
+---
+# Offset: 3645
+Koichi... I'm sorry. But I won't abandon you again. I'm
+gonna get you outta here!
+---
+# Offset: 3728
+Ha ha. That's Junya for you. Always helping me out.
+---
+# Offset: 3780
+Can't believe you came all the way out here for me.
+---
+# Offset: 3832
+You're a real hero.
+---
+# Offset: 3852
+Koichi! Hey! What's the matter with you?!
+---
+# Offset: 3894
+Calm down. He just passed out. And it looks like we got
+bigger fish to fry right about now.
+---
+# Offset: 3987
+Huh?
+---
+# Offset: 3994
+Damn it! Why now?!
+---
+# Offset: 4013
+What, you scared again?
+---
+# Offset: 4037
+That's not it.
+---
+# Offset: 4052
+What then?
+---
+# Offset: 4063
+I just thought... now's my chance to show off, and Koichi
+here is out cold!
+---
+# Offset: 4140
+Heh heh. Inconsiderate bastard, this Koichi. C'mon. Let's go.
+---
+# Offset: 4202
+I'll give ya your audience.
+---

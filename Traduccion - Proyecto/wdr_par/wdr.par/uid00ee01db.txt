@@ -1,0 +1,214 @@
+﻿# Offset: 5304
+Welcome. Allow me to explain the basic rules for pachinko
+and slots.
+---
+# Offset: 5374
+What would you like to hear about?
+---
+# Offset: 5409
+Is there anything else you'd like to hear about?
+---
+# Offset: 5458
+Tell me about "Pachinko."
+---
+# Offset: 5484
+What would you like to hear about?
+---
+# Offset: 5519
+Tell me about "Aiming Right and Left."
+---
+# Offset: 5558
+When you reduce the speed of the pachinko ball by turning
+the handle of the pachinko machine to the left, you can aim
+for targets on the left side of the pachinko board.
+---
+# Offset: 5730
+Conversely, if you dial the handle to the right, you
+increase the speed of the ball and aim for targets on the
+right side of the board.
+---
+# Offset: 5868
+Typically, you'll want to aim for the left to guide the
+ball through the nail layout and other obstacles on the
+board to reach the prize gate.
+---
+# Offset: 6013
+However, there will be occasions like the Aladdin Chance
+mode in CR Aladdin Destiny where aiming right will improve
+your odds of winning jackpots.
+---
+# Offset: 6162
+The pachinko machine's display will advise you when to aim
+right. When this happens try aiming for the right side of
+the pachinko board!
+---
+# Offset: 6301
+Tell me about "The PUSH Button."
+---
+# Offset: 6334
+The PUSH button enables you to interact with the cutscene
+events on the pachinko machine's display.
+---
+# Offset: 6435
+When the PUSH button prompt is shown, pressing the button
+with the correct timing can affect the outcome of the
+cutscenes.
+---
+# Offset: 6560
+You can also determine your odds of hitting a big jackpot
+depending on the cutscene results.
+---
+# Offset: 6654
+Tell me about "Test Your Luck!"
+---
+# Offset: 6686
+In pachinko, you can win a big payout of pachinko balls by
+lining up the three slots of the slot reel in a specific
+order.
+---
+# Offset: 6811
+Depending on what result you get in the slot reel, the game
+can enter a mode with better jackpot payout odds such as
+"Aladdin Chance."
+---
+# Offset: 6948
+After hitting a big jackpot, try your luck by continuing
+to play on the same pachinko machine. You might be able to
+get an even bigger payout!
+---
+# Offset: 7093
+Tell me about "Slots."
+---
+# Offset: 7116
+What would you like to hear about?
+---
+# Offset: 7151
+Tell me about "Stopping the Reels."
+---
+# Offset: 7187
+There are three reels (left, middle and right) in the slots
+game. Each one stops when you press its corresponding
+button.
+---
+# Offset: 7311
+When you play the King Camel slots game, we recommend you
+press the buttons in order, starting from the left.
+---
+# Offset: 7422
+When three symbols line up in a winning combination, you
+win a certain number of tokens corresponding to the
+combination in question.
+---
+# Offset: 7558
+You hit a jackpot if you get three prize symbols, such as
+"7," in a row. (Press the <Sign:1> button while playing to view
+a detailed description.)
+---
+# Offset: 7707
+During a jackpot, if you stop the reels in the order
+indicated by the LED next to them, the symbols will line up
+in a winning combination for a large payout of tokens.
+---
+# Offset: 7877
+Tell me about "Number of Tokens Required to Play and
+Replays."
+---
+# Offset: 7941
+The King Camel slots game requires three tokens per play.
+---
+# Offset: 7999
+When you hit the Replay combination, the next play is free.
+---
+# Offset: 8059
+Tell me about "One More Symbol for a Win and System
+Signals."
+---
+# Offset: 8122
+When you need one more symbol for a win, the reels will
+stop in a certain manner to signal that a bonus may occur.
+---
+# Offset: 8238
+The LED next to the reels also serves to signal that a
+winning combination or a bonus may occur.
+---
+# Offset: 8336
+Pay close attention to the reels and the LED and you just
+might figure out when they are telling you that a winning
+combination is one step away!
+---
+# Offset: 8484
+Tell me about "Exchanging Balls/Tokens for Prizes."
+---
+# Offset: 8536
+Volcano allows you to take the balls or tokens you won in
+one pachinko or slots game and use them in another machine
+within the establishment.
+---
+# Offset: 8681
+You can even leave and come back later to play. We'll keep
+track of how many balls/tokens you have, so you can keep on
+playing until they run out.
+---
+# Offset: 8830
+At that point, you'll have to buy more if you want to keep
+playing.
+---
+# Offset: 8899
+You can also exchange the balls/tokens you won for prizes
+at the prize counter located right here in Volcano. Make
+sure to check out our amazing selection of prizes!
+---
+# Offset: 9067
+Never mind.
+---
+# Offset: 9079
+Please don't hesitate to ask if you need anything.
+---
+# Offset: 9130
+Pachinko
+---
+# Offset: 9139
+Slots
+---
+# Offset: 9145
+Exchanging Balls/Tokens for Prizes
+---
+# Offset: 9180
+Never Mind
+---
+# Offset: 9191
+Pachinko
+---
+# Offset: 9200
+Slots
+---
+# Offset: 9206
+Exchanging Balls/Tokens for Prizes
+---
+# Offset: 9241
+Never Mind
+---
+# Offset: 9252
+Aiming Right and Left
+---
+# Offset: 9274
+The PUSH Button
+---
+# Offset: 9290
+Test Your Luck!
+---
+# Offset: 9306
+Never Mind
+---
+# Offset: 9317
+Stopping the Reels
+---
+# Offset: 9336
+Number of Tokens Required to Play and Replays
+---
+# Offset: 9382
+One More Symbol for a Win and System Signals
+---
+# Offset: 9427
+Never Mind
+---

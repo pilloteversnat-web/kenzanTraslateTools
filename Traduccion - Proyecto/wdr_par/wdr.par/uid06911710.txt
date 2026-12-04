@@ -1,0 +1,39 @@
+﻿# Offset: 3796
+Go to Purgatory Underground?
+---
+# Offset: 3833
+(There's a manhole, but I'd better not take anyone else down
+with me.)
+---
+# Offset: 3908
+(There's a manhole entrance, but the cover's too heavy to
+lift.)
+---
+# Offset: 3974
+(There's a manhole entrance, but the cover's too heavy for
+me.)
+---
+# Offset: 4041
+(There's a manhole entrance, but the cover's too heavy
+to lift.)
+---
+# Offset: 4107
+(There's a manhole entrance, but it's welded shut.)
+---
+# Offset: 4164
+(A manhole entrance, huh? No reason to go down there now,
+though.)
+---
+# Offset: 4232
+(There's a manhole entrance. Nothing for me down there,
+though.)
+---
+# Offset: 4299
+(There's a manhole entrance, but it's welded shut.)
+---
+# Offset: 4353
+Yes
+---
+# Offset: 4357
+No
+---

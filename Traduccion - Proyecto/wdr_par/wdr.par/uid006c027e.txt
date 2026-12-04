@@ -1,0 +1,142 @@
+﻿# Offset: 12777
+A hot springs date! Ooh, this is so exciting! I feel
+giddy.<Color:7>⑮<Color:Default>
+---
+# Offset: 12864
+I can't wait to see you in a yukata.
+---
+# Offset: 12901
+Oh, you! <Color:7>⑮<Color:Default> Well, shall we go in?
+---
+# Offset: 12960
+A hot springs date! Ooh, this is so exciting! I feel
+giddy.<Color:7>⑮<Color:Default>
+---
+# Offset: 13047
+Well, shall we go in?
+---
+# Offset: 13069
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 13139
+What?! Really?!
+---
+# Offset: 13155
+Sorry.
+---
+# Offset: 13162
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 13263
+(No money, no date, huh?)
+---
+# Offset: 13297
+You sure are a skilled table tennis player, Mr. Akiyama.<Color:7>⑮<Color:Default>
+---
+# Offset: 13380
+Thanks.
+---
+# Offset: 13388
+I feel so warm and relaxed! Well, I'll be going now.
+---
+# Offset: 13442
+Ha ha ha! A tie!
+---
+# Offset: 13459
+I guess so.
+---
+# Offset: 13471
+That was fun. Be sure to come to the club again soon.
+---
+# Offset: 13526
+Hee hee. Too bad, Mr. Akiyama, but today, victory was
+mine!<Color:7>⑮<Color:Default>
+---
+# Offset: 13613
+Yeah. It was your lucky day.
+---
+# Offset: 13642
+I feel so warm and relaxed! Well, I'll be going now.
+---
+# Offset: 13696
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13749
+A hot springs date! Ooh, this is so exciting! I feel
+giddy.<Color:7>⑮<Color:Default>
+---
+# Offset: 13836
+I can't wait to see you in a yukata.
+---
+# Offset: 13873
+Oh, you! <Color:7>⑮<Color:Default> Well, shall we go in?
+---
+# Offset: 13932
+A hot springs date! Ooh, this is so exciting! I feel
+giddy.<Color:7>⑮<Color:Default>
+---
+# Offset: 14019
+Well, shall we go in?
+---
+# Offset: 14041
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 14111
+What?! Really?!
+---
+# Offset: 14127
+Sorry.
+---
+# Offset: 14134
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 14235
+(No money, no date, huh?)
+---
+# Offset: 14269
+You sure are a skilled table tennis player, Mr. Akiyama.<Color:7>⑮<Color:Default>
+---
+# Offset: 14352
+Thanks.
+---
+# Offset: 14360
+I feel so warm and relaxed! We should head to the club now
+for my shift, though.<Color:7>⑮<Color:Default>
+---
+# Offset: 14468
+Oh, you're right. Okay.
+---
+# Offset: 14493
+Ha ha ha! A tie!
+---
+# Offset: 14510
+I guess so.
+---
+# Offset: 14522
+That was fun. We should head to the club now for my shift,
+though.
+---
+# Offset: 14590
+Oh, you're right. Okay.
+---
+# Offset: 14615
+Hee hee. Too bad, Mr. Akiyama, but today, victory was
+mine!<Color:7>⑮<Color:Default>
+---
+# Offset: 14702
+Yeah. It was your lucky day.
+---
+# Offset: 14731
+I feel so warm and relaxed! We should head to the club now
+for my shift, though.
+---
+# Offset: 14813
+Oh, you're right. Okay.
+---
+# Offset: 14838
+Critical error! Dialog selection flag not set.
+---

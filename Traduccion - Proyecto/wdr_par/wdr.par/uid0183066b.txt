@@ -1,0 +1,12 @@
+﻿# Offset: 320
+Banking
+Before playing, you must decide who goes first.
+---
+# Offset: 377
+Each player strikes the cue ball. The player
+whose ball stops closest to them goes first.
+---
+# Offset: 468
+However, the ball must hit the opposing cushion
+once in order to be counted.
+---

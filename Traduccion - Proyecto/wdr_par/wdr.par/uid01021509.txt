@@ -1,0 +1,45 @@
+﻿# Offset: 3061
+Mr. Akiyama.
+---
+# Offset: 3074
+Nomoto?
+---
+# Offset: 3082
+The debt collector!
+---
+# Offset: 3102
+What happened to Mitani? You're after him, right?
+---
+# Offset: 3152
+Nothing gets past you, huh? I lost him somewhere around here.
+---
+# Offset: 3214
+My people are looking for him. He's not getting away.
+---
+# Offset: 3268
+So he's gone to ground? Where'd he head?
+---
+# Offset: 3309
+I wouldn't be here if I knew that, would I?
+---
+# Offset: 3357
+I wonder...
+---
+# Offset: 3369
+Hey, Mr. Akiyama. You don't think that he'sｷ
+---
+# Offset: 3414
+In the quarantine zone?
+---
+# Offset: 3438
+He'll get himself killed for sure!
+---
+# Offset: 3473
+Most likely, yeah.
+---
+# Offset: 3492
+Damn it! I'm going after him.
+---
+# Offset: 3526
+You got 2ｽ000 experience points.
+---

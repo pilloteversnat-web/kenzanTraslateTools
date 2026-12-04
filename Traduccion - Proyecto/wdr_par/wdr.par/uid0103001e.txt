@@ -1,0 +1,36 @@
+﻿# Offset: 1228
+Let's pick the banker.
+---
+# Offset: 1251
+I'll be the banker.
+---
+# Offset: 1271
+How much are you gonna bet?
+---
+# Offset: 1299
+Let's start the game.
+---
+# Offset: 1321
+My turn.
+---
+# Offset: 1330
+(This line should not appear.)
+---
+# Offset: 1361
+Let's settle up.
+---
+# Offset: 1378
+You'll be the banker.
+---
+# Offset: 1400
+Let's change bankers.
+---
+# Offset: 1422
+Wanna try again?
+---
+# Offset: 1439
+I'm cleaned out... I'd better call it quits.
+---
+# Offset: 1484
+Well well, looks like you're cleaned out. See you next time.
+---

@@ -1,0 +1,32 @@
+﻿# Offset: 1873
+Whew, thanks. Are you headed to Theater Square? It's seriously
+rough out there.
+---
+# Offset: 1954
+That don't mean I still don't gotta go.
+---
+# Offset: 1994
+If you're dead set on it, take us with you. Please!
+---
+# Offset: 2046
+Haw?
+---
+# Offset: 2051
+Another team was stationed on Tenkaichi Street.
+---
+# Offset: 2099
+We've got to rendezvous with them, but that means crossing
+the square.
+---
+# Offset: 2171
+Just don't get crazy out there.
+---
+# Offset: 2203
+Thank you! We'll do all we can to support you.
+---
+# Offset: 2250
+If it gets ugly, don't screw around. Just run.
+---
+# Offset: 2300
+Now let's go.
+---

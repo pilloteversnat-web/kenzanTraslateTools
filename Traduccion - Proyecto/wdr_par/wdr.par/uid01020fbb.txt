@@ -1,0 +1,38 @@
+﻿# Offset: 2188
+The exit I mentioned's on Suppon Street. I'll go with you.
+---
+# Offset: 2247
+I just need another second here.
+---
+# Offset: 2280
+All right. Just say the word.
+---
+# Offset: 2310
+Thanks. Lead on.
+---
+# Offset: 2327
+Okay, let's go.
+---
+# Offset: 2344
+Wait, you threw your guns away?! I heard talk you were
+crazy, but damn...
+---
+# Offset: 2420
+You got a ｼ<Color:8>New Balalaika<Color:Default>.ｼ
+---
+# Offset: 2473
+You got a ｼ<Color:8>Large Automatic Pistol<Color:Default>.ｼ
+---
+# Offset: 2534
+Better careful than dead, yeah? Now let's move.
+---
+# Offset: 2583
+You planning on using those guns or just toting them around?
+Equip 'em, man.
+---
+# Offset: 2661
+Thanks.
+---
+# Offset: 2669
+Just a second.
+---

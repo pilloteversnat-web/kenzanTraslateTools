@@ -1,0 +1,11 @@
+﻿# Offset: 397
+We can't get to the bowling alley where we were going to
+meet up.
+---
+# Offset: 464
+I think we can go around through Shichifuku Street, north
+of Millennium Tower.
+---
+# Offset: 544
+Yeah? Let's try that, I guess.
+---

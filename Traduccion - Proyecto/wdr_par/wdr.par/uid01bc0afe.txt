@@ -1,0 +1,33 @@
+﻿# Offset: 2608
+Ain't no mineral vein down here, looks like.
+---
+# Offset: 2653
+Wait, what's that over there?
+---
+# Offset: 2688
+Looks like old military gear. Hm?
+---
+# Offset: 2722
+Those ordered to... under emergency requisition order...
+failed to comply...
+---
+# Offset: 2800
+An army requisition order? Looks like they seized this
+place for military use.
+---
+# Offset: 2880
+So that's what happened. Heavy stuff. Guess I better let
+Kine know.
+---
+# Offset: 2954
+Huh? What's this? An ancient bead?
+---
+# Offset: 2989
+...it back... Wher... sacred treasure...
+---
+# Offset: 3030
+Whoa, don't freak me out. Who's that?!
+---
+# Offset: 3069
+Nobody there? Whatever. I'm outta here.
+---

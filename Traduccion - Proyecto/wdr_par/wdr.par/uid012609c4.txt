@@ -1,0 +1,27 @@
+﻿# Offset: 1487
+Mr. Goda! Can I talk to you for a minute?
+---
+# Offset: 1529
+What's up?
+---
+# Offset: 1540
+I just called my little brother to ask him how things are
+at home, and he told me my dad hasn't come back yet.
+---
+# Offset: 1652
+Ain't that 'cause he's in Kamurocho?
+---
+# Offset: 1689
+But he should be back by now, my brother said. I hope he
+isn't in the quarantine zone...
+---
+# Offset: 1779
+Hmm. That'd be bad. All right, I'll go look for him.
+---
+# Offset: 1832
+I'll go with you! You don't know what my dad looks like,
+do you?
+---
+# Offset: 1898
+Ya got a point there. Okay, meet me in front of Jewel.
+---

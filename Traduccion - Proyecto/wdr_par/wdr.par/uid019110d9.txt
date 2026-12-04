@@ -1,0 +1,35 @@
+﻿# Offset: 1858
+I got rid of the zombies that were hanging around.
+---
+# Offset: 1909
+Oh, you did? Fabulous!
+---
+# Offset: 1932
+Hey, you're a cute one, aren't you?<Color:255,200,200,255>⑮<Color:Default> You should come
+inside!
+---
+# Offset: 2038
+Hey, what's wrong? Are you okay?
+---
+# Offset: 2071
+Is someone out there? Please, I need help!
+---
+# Offset: 2114
+Some of those monsters are outside here, and I can't get
+out!
+---
+# Offset: 2177
+(Monsters, huh?)
+---
+# Offset: 2195
+I'll take care of them. Wait right there.
+---
+# Offset: 2237
+I'll take care of them. Wait right there!
+---
+# Offset: 2279
+I'll get 'em for ya. Wait just a sec!
+---
+# Offset: 2317
+I'll clean 'em up. Sit tight!
+---

@@ -1,0 +1,30 @@
+﻿# Offset: 1670
+I got rid of the zombies that were hanging around.
+---
+# Offset: 1721
+What? Really? You killed all those monsters?
+---
+# Offset: 1771
+Hey, what's wrong? You all right?
+---
+# Offset: 1805
+Is there somebody out there? I need your help.
+---
+# Offset: 1852
+Monsters are gathering outside this place.
+---
+# Offset: 1895
+(Monsters, huh?)
+---
+# Offset: 1913
+I'll take care of them. Wait right there.
+---
+# Offset: 1955
+I'll take care of them. Wait right there!
+---
+# Offset: 1997
+I'll get 'em for ya. Wait just a sec!
+---
+# Offset: 2035
+I'll clean 'em up. Sit tight!
+---

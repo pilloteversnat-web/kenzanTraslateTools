@@ -1,0 +1,140 @@
+﻿# Offset: 10616
+Phew, we made it!
+---
+# Offset: 10635
+I'm going to show you how it's done!
+---
+# Offset: 10672
+Heh, we'll see about that.
+---
+# Offset: 10699
+Let's head inside!
+---
+# Offset: 10719
+I'm going to show you how it's done!
+---
+# Offset: 10756
+Let's head inside.
+---
+# Offset: 10775
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 10820
+What? Really?
+---
+# Offset: 10834
+Sorry...
+---
+# Offset: 10843
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 10930
+(Gotta remember to bring enough dough.)
+---
+# Offset: 10975
+I should have figured you'd be a pool shark!<Color:7>⑮<Color:Default>
+---
+# Offset: 11046
+I do all right.
+---
+# Offset: 11062
+This was a lot of fun, Mr. Goda. I should probably be
+getting back, but I'll see you soon!
+---
+# Offset: 11155
+Ha ha, we tied!
+---
+# Offset: 11171
+I was so close...
+---
+# Offset: 11189
+I had a fun time. See you later!
+---
+# Offset: 11223
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 11284
+Yeah, yeah.
+---
+# Offset: 11296
+I had fun! See you at the club again soon?<Color:7>⑮<Color:Default>
+---
+# Offset: 11366
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 11428
+Phew, we made it!
+---
+# Offset: 11447
+I'm going to show you how it's done!
+---
+# Offset: 11484
+Heh, we'll see about that.
+---
+# Offset: 11511
+Let's head inside!
+---
+# Offset: 11531
+I'm going to show you how it's done!
+---
+# Offset: 11568
+Let's head inside.
+---
+# Offset: 11587
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11632
+What? Really?
+---
+# Offset: 11646
+Sorry...
+---
+# Offset: 11655
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11742
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11790
+I should have figured you'd be a pool shark!<Color:7>⑮<Color:Default>
+---
+# Offset: 11861
+I do all right.
+---
+# Offset: 11877
+This was a lot of fun, Mr. Goda. Shall we head back to the
+club?<Color:7>⑮<Color:Default>
+---
+# Offset: 11969
+Sure.
+---
+# Offset: 11976
+Ha ha, we tied!
+---
+# Offset: 11992
+I was so close...
+---
+# Offset: 12010
+I had a fun time. We'll have to do this again! Shall we
+head back to the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 12116
+Sure.
+---
+# Offset: 12123
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 12184
+Yeah, yeah.
+---
+# Offset: 12196
+I had fun! Shall we head on to the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 12263
+Sure.
+---
+# Offset: 12270
+Serious error! No conversation selection flag has been set!
+---

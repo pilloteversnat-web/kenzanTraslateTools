@@ -1,0 +1,44 @@
+﻿# Offset: 1969
+(Naimaga, huh? I already have this one.)
+---
+# Offset: 2010
+(It's a free newspaper called Naimaga.)
+---
+# Offset: 2050
+Do you want to read Naimaga?
+---
+# Offset: 2080
+(It's a magazine on nightlife called Naimaga. It has lots
+of info on hostess clubs.)
+---
+# Offset: 2168
+(Naimaga has coupons in it for discounts at a number of
+establishments.)
+---
+# Offset: 2242
+(I'll leave it.)
+---
+# Offset: 2259
+Do you want to take Naimaga?
+---
+# Offset: 2288
+(I'll take it with me.)
+---
+# Offset: 2312
+You got Naimaga.
+---
+# Offset: 2330
+(I'll leave it.)
+---
+# Offset: 2347
+Yes
+---
+# Offset: 2351
+No
+---
+# Offset: 2354
+Yes
+---
+# Offset: 2358
+No
+---

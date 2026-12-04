@@ -1,0 +1,34 @@
+﻿# Offset: 1874
+Hey, you can relax now. Those things that were outside
+are gone.
+---
+# Offset: 1940
+Huh? For real?! You mean you took all of them out?
+---
+# Offset: 1991
+Yeah.
+---
+# Offset: 1997
+Wow, thanks!
+---
+# Offset: 2015
+Hey, you made it through alive, huh? Are you okay?
+---
+# Offset: 2066
+Please! You have to get rid of those things outside!
+---
+# Offset: 2119
+These guys, huh?
+---
+# Offset: 2137
+All right. I'll see what I can do.
+---
+# Offset: 2172
+Sure, I'll give it a shot!
+---
+# Offset: 2199
+All right, I'll have a stab!
+---
+# Offset: 2228
+Okay, I'll see what I can do!
+---

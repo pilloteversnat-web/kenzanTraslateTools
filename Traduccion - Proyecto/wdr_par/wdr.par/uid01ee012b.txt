@@ -1,0 +1,929 @@
+﻿# Offset: 54208
+Hello there.
+---
+# Offset: 54222
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 54296
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 54337
+This way, please.
+---
+# Offset: 54359
+Hello there. Can I take your order?
+---
+# Offset: 54395
+(I guess I should do the ordering.)
+---
+# Offset: 54435
+Huh? You want me to order? Can't you order for me,
+Mr. Akiyama?
+---
+# Offset: 54500
+Oh yeah. Sorry.
+---
+# Offset: 54518
+Here is your bill, sir.
+---
+# Offset: 54543
+Thank you. Hope to see you here again soon.
+---
+# Offset: 54588
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 54663
+Hello there.
+---
+# Offset: 54677
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 54751
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 54792
+This way, please.
+---
+# Offset: 54814
+Hello there. Can I take your order?
+---
+# Offset: 54850
+(I guess I should do the ordering.)
+---
+# Offset: 54890
+Huh? It's up to me to choose? I can't decide! You order for
+us, Mr. Akiyama!
+---
+# Offset: 54968
+Oh yeah. Sorry.
+---
+# Offset: 54986
+Here is your bill, sir.
+---
+# Offset: 55011
+Thank you. Hope to see you here again soon.
+---
+# Offset: 55056
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 55131
+Hello there.
+---
+# Offset: 55145
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 55219
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 55260
+This way, please.
+---
+# Offset: 55282
+Hello there. Can I take your order?
+---
+# Offset: 55318
+(Guess I should order.)
+---
+# Offset: 55346
+Huh? You want me to do it? Why don't you order for us,
+Mr. Majima?
+---
+# Offset: 55414
+Okay, then...
+---
+# Offset: 55430
+Here is your bill, sir.
+---
+# Offset: 55455
+Thank you. Hope to see you here again soon.
+---
+# Offset: 55500
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 55575
+Hello there.
+---
+# Offset: 55589
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 55663
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 55704
+This way, please.
+---
+# Offset: 55726
+Hello there. Can I take your order?
+---
+# Offset: 55762
+(Guess I should order.)
+---
+# Offset: 55790
+Huh? You want me to order? But I don't even like meat.
+Can't you do the ordering, Mr. Goda?
+---
+# Offset: 55883
+All right...
+---
+# Offset: 55898
+Here is your bill, sir.
+---
+# Offset: 55923
+Thank you. Hope to see you here again soon.
+---
+# Offset: 55968
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 56043
+Hello there.
+---
+# Offset: 56057
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 56131
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 56172
+This way, please.
+---
+# Offset: 56194
+Hello there. Can I take your order?
+---
+# Offset: 56230
+(Guess I should order.)
+---
+# Offset: 56258
+Huh? Do I have to order? I can't make up my mind! You do
+it, Mr. Goda!
+---
+# Offset: 56330
+All right...
+---
+# Offset: 56345
+Here is your bill, sir.
+---
+# Offset: 56370
+Thank you. Hope to see you here again soon.
+---
+# Offset: 56415
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 56490
+Hello there.
+---
+# Offset: 56504
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 56578
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 56619
+This way, please.
+---
+# Offset: 56641
+Hello there. Can I take your order?
+---
+# Offset: 56677
+(I guess I should do the ordering.)
+---
+# Offset: 56717
+Huh? Do I have to order? I can't decide! You do it,
+Mr. Kiryu!
+---
+# Offset: 56781
+All right...
+---
+# Offset: 56796
+Here is your bill, sir.
+---
+# Offset: 56821
+Thank you. Hope to see you here again soon.
+---
+# Offset: 56866
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 56941
+Hello there.
+---
+# Offset: 56955
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 57029
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 57070
+This way, please.
+---
+# Offset: 57092
+Hello there. Can I take your order?
+---
+# Offset: 57128
+(I guess I should do the ordering.)
+---
+# Offset: 57168
+Huh? I have to order? I can't make up my mind! You do it,
+ Mr. Kiryu!
+---
+# Offset: 57239
+All right...
+---
+# Offset: 57254
+Here is your bill, sir.
+---
+# Offset: 57279
+Thank you. Hope to see you here again soon.
+---
+# Offset: 57324
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 57399
+Thank you so much! Now we can open our doors again!
+---
+# Offset: 57451
+I'll take you to your table.
+---
+# Offset: 57482
+(I don't have enough cash.)
+---
+# Offset: 57511
+(I'm not hungry now.)
+---
+# Offset: 57534
+Sorry, I have to be somewhere.
+---
+# Offset: 57565
+Sorry, I have to be somewhere.
+---
+# Offset: 57596
+My bad. I got places to be.
+---
+# Offset: 57624
+Sorry, I gotta get going.
+---
+# Offset: 57650
+All right. We hope you stop by again sometime.
+---
+# Offset: 57699
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 57773
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 57814
+This way, please.
+---
+# Offset: 57836
+Can I take your order?
+---
+# Offset: 57862
+Sorry, I have to be somewhere.
+---
+# Offset: 57893
+Sorry, I have to be somewhere.
+---
+# Offset: 57924
+My bad. I got places to be.
+---
+# Offset: 57952
+Sorry, I gotta get going.
+---
+# Offset: 57978
+All right. Come back another day.
+---
+# Offset: 58015
+Here is your bill, sir.
+---
+# Offset: 58040
+Thank you. Hope to see you here again soon.
+---
+# Offset: 58085
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 58163
+Thank you. Hope to see you here again soon.
+---
+# Offset: 58211
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 58282
+arachidonic acid?
+---
+# Offset: 58300
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 58356
+Liver, huh? So what does it do, then?
+---
+# Offset: 58394
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 58529
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 58662
+So liver can do all that, huh? I never knew.
+---
+# Offset: 58707
+They also say it improves the learning ability of infants.
+---
+# Offset: 58766
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 58898
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 58997
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 59068
+Arachidonic acid?
+---
+# Offset: 59086
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 59142
+Liver, huh? What does it do, then?
+---
+# Offset: 59177
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 59312
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 59445
+So liver can do all that, huh? I never knew.
+---
+# Offset: 59490
+They also say it improves the learning ability of infants.
+---
+# Offset: 59549
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 59681
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 59780
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 59851
+Arachidonic acid?
+---
+# Offset: 59869
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 59925
+Liver, huh? What does it do, then?
+---
+# Offset: 59960
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 60095
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 60228
+So liver can do all that, huh? I never knew.
+---
+# Offset: 60273
+They also say it improves the learning ability of infants.
+---
+# Offset: 60332
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 60464
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 60560
+Hello there. This way, sir.
+---
+# Offset: 60592
+Hello there. Can I take your order?
+---
+# Offset: 60628
+I want a <Color:8>Seafood Platter<Color:Default>!
+---
+# Offset: 60678
+(Haruka wants a <Color:8>Seafood Platter<Color:Default>.)
+---
+# Offset: 60737
+Yay! I'm gonna dig in!
+---
+# Offset: 60768
+Wow, that was great!<Color:7>⑮<Color:Default> I couldn't eat another bite!
+---
+# Offset: 60844
+(Haruka looks happy.)
+---
+# Offset: 60866
+Can I get the check?
+---
+# Offset: 60887
+Certainly. Pay at the register, please.
+---
+# Offset: 60930
+Sorry, I have to get going. Maybe some other time.
+---
+# Offset: 60981
+All right. Come back another day.
+---
+# Offset: 61015
+I really wanted a <Color:8>Seafood Platter<Color:Default>...
+---
+# Offset: 61082
+Thank you, sir. That comes to %s.
+---
+# Offset: 61116
+Thank you. Hope to see you here again soon.
+---
+# Offset: 61163
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 61212
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 61266
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 61336
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 61411
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 61460
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 61511
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 61560
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 61619
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 61668
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 61716
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 61765
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 61817
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 61866
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 61921
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 61970
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 62025
+Thank you. Hope to see you here again soon.
+---
+# Offset: 62070
+Hello there.
+---
+# Offset: 62085
+(I don't have enough cash on me.)
+---
+# Offset: 62120
+(I'm not hungry now.)
+---
+# Offset: 62142
+Sorry. I just remembered I have other business.
+---
+# Offset: 62190
+All right. We hope you stop by again sometime.
+---
+# Offset: 62239
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 62313
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 62354
+This way, please.
+---
+# Offset: 62376
+Can I take your order?
+---
+# Offset: 62401
+Sorry, I have to get going. Maybe some other time.
+---
+# Offset: 62452
+All right. Come back another day.
+---
+# Offset: 62489
+Here is your bill, sir.
+---
+# Offset: 62514
+Thank you. Hope to see you here again soon.
+---
+# Offset: 62559
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 62637
+Thank you. Hope to see you here again soon.
+---
+# Offset: 62685
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 62756
+Arachidonic acid?
+---
+# Offset: 62774
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 62830
+Liver, huh? So what does it do, then?
+---
+# Offset: 62868
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 63003
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 63136
+So liver can do all that, huh? I never knew.
+---
+# Offset: 63181
+They also say it improves the learning ability of infants.
+---
+# Offset: 63240
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 63372
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 63471
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 63542
+Arachidonic acid?
+---
+# Offset: 63560
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 63616
+Liver, huh? What does it do, then?
+---
+# Offset: 63651
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 63786
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 63919
+So liver can do all that, huh? I never knew.
+---
+# Offset: 63964
+They also say it improves the learning ability of infants.
+---
+# Offset: 64023
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 64155
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 64254
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 64325
+Arachidonic acid?
+---
+# Offset: 64343
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 64399
+Liver, huh? What does it do, then?
+---
+# Offset: 64434
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 64569
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 64702
+So liver can do all that, huh? I never knew.
+---
+# Offset: 64747
+They also say it improves the learning ability of infants.
+---
+# Offset: 64806
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 64938
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 65034
+Hello there.
+---
+# Offset: 65049
+(I don't have enough cash.)
+---
+# Offset: 65078
+(I'm not hungry now.)
+---
+# Offset: 65101
+Sorry, I have to be somewhere.
+---
+# Offset: 65132
+Sorry, I have to be somewhere.
+---
+# Offset: 65163
+My bad. I got places to be.
+---
+# Offset: 65191
+Sorry, I gotta get going.
+---
+# Offset: 65217
+All right. We hope you stop by again sometime.
+---
+# Offset: 65266
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 65340
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 65381
+This way, please.
+---
+# Offset: 65403
+Can I take your order?
+---
+# Offset: 65429
+Sorry, I have to be somewhere.
+---
+# Offset: 65460
+Sorry, I have to be somewhere.
+---
+# Offset: 65491
+My bad. I got places to be.
+---
+# Offset: 65519
+Sorry, I gotta get going.
+---
+# Offset: 65545
+All right. Come back another day.
+---
+# Offset: 65582
+Here is your bill, sir.
+---
+# Offset: 65607
+Thank you. Hope to see you here again soon.
+---
+# Offset: 65652
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 65730
+Thank you. Hope to see you here again soon.
+---
+# Offset: 65778
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 65849
+Arachidonic acid?
+---
+# Offset: 65867
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 65923
+Liver, huh? So what does it do, then?
+---
+# Offset: 65961
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 66096
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 66229
+So liver can do all that, huh? I never knew.
+---
+# Offset: 66274
+They also say it improves the learning ability of infants.
+---
+# Offset: 66333
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 66465
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 66564
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 66635
+Arachidonic acid?
+---
+# Offset: 66653
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 66709
+Liver, huh? What does it do, then?
+---
+# Offset: 66744
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 66879
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 67012
+So liver can do all that, huh? I never knew.
+---
+# Offset: 67057
+They also say it improves the learning ability of infants.
+---
+# Offset: 67116
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 67248
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 67347
+Always good to see you, sir. Say, have you heard of
+arachidonic acid?
+---
+# Offset: 67418
+Arachidonic acid?
+---
+# Offset: 67436
+Yes, a lot of it is found in foods like liver and eggs.
+---
+# Offset: 67492
+Liver, huh? What does it do, then?
+---
+# Offset: 67527
+Arachidonic acid affects the brain, improving its ability
+to learn and remember things, but the levels in your body
+drop as you age.
+---
+# Offset: 67662
+Eating lots of foods like liver to replenish your
+arachidonic acid levels can prevent aging of the brain and
+reduce forgetfulness.
+---
+# Offset: 67795
+So liver can do all that, huh? I never knew.
+---
+# Offset: 67840
+They also say it improves the learning ability of infants.
+---
+# Offset: 67899
+It's not a good idea to eat too much liver, but I know most
+people don't eat much, so I'd recommend that you eat it
+when you can.
+---
+# Offset: 68031
+(So liver keeps the brain young, huh? They might want to
+hear about that at the hostess club.)
+---
+# Offset: 68127
+Yes
+---
+# Offset: 68131
+No
+---
+# Offset: 68134
+Yes
+---
+# Offset: 68138
+No
+---
+# Offset: 68141
+Yes
+---
+# Offset: 68145
+No
+---
+# Offset: 68148
+Yes
+---
+# Offset: 68152
+No
+---
+# Offset: 68155
+Yes
+---
+# Offset: 68159
+No
+---
+# Offset: 68162
+Yes
+---
+# Offset: 68166
+No
+---
+# Offset: 68169
+Yes
+---
+# Offset: 68173
+No
+---
+# Offset: 68176
+Yes
+---
+# Offset: 68180
+No
+---
+# Offset: 68183
+Yes
+---
+# Offset: 68187
+No
+---
+# Offset: 68190
+Yes
+---
+# Offset: 68194
+No
+---

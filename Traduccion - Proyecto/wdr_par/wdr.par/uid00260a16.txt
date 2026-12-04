@@ -1,0 +1,15 @@
+﻿# Offset: 924
+(This's just between me and Ai. I'd better go alone.)
+---
+# Offset: 978
+Sorry to keep ya. Ready to go?
+---
+# Offset: 1009
+Yes! The club staff even lent me a firearm!
+---
+# Offset: 1053
+Don't go gettin' all crazy, now.
+---
+# Offset: 1086
+I won't. If things get rough, I'll rely on you for help.<Color:255,200,200,255>⑮<Color:Default>
+---

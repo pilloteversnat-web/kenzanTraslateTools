@@ -1,0 +1,31 @@
+﻿# Offset: 1369
+Ah! Mr. Goda! Excellent, we've been waiting so we could
+start shootiｷ Hm?
+---
+# Offset: 1444
+I'm afraid the script doesn't call for extras. Can you come
+back when you're alone?
+---
+# Offset: 1529
+Ah! Mr. Goda! Excellent, we've been waiting so we could
+start shooting. All set?
+---
+# Offset: 1611
+Not yet. Gimme a sec.
+---
+# Offset: 1633
+Understood! Just say the word when you're ready.
+---
+# Offset: 1682
+Yeah, I'm good.
+---
+# Offset: 1698
+Wonderful! Then let's pick up where we left off! This way,
+please.
+---
+# Offset: 1767
+Gimme a sec.
+---
+# Offset: 1780
+Yeah.
+---

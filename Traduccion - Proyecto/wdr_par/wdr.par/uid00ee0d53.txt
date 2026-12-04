@@ -1,0 +1,31 @@
+﻿# Offset: 1244
+Hey, are you feeling run down? Do you want me to switch
+with you?
+---
+# Offset: 1311
+You get yourself some rest.
+---
+# Offset: 1340
+Got it. I'll see you around.
+---
+# Offset: 1369
+Hey, are you feeling run down? Want me to switch with you?
+---
+# Offset: 1428
+You get yourself some rest.
+---
+# Offset: 1457
+Got it. I'll see you around.
+---
+# Offset: 1486
+Switch.
+---
+# Offset: 1494
+Don't switch.
+---
+# Offset: 1508
+Switch.
+---
+# Offset: 1516
+Don't switch.
+---

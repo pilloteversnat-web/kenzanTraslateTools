@@ -1,0 +1,10 @@
+﻿# Offset: 661
+Thanks, Uncle Kaz! Now I can bake some treats for everyone
+at the Sunshine Orphanage!
+---
+# Offset: 749
+I really wanted to do some shopping.
+---
+# Offset: 787
+Uncle Kaz! Buy me some <Color:8>Flour<Color:Default>!
+---

@@ -1,0 +1,32 @@
+﻿# Offset: 2081
+(That voice is bugging me. Think I'll leave for now. I
+better tell Kine about the cup.)
+---
+# Offset: 2170
+(Better tell Kine about that work order.)
+---
+# Offset: 2212
+(This is the manhole Kine was talking about. He's probably
+full of it. Worth checking out?)
+---
+# Offset: 2309
+(What should I do?)
+---
+# Offset: 2330
+(What should I do?)
+---
+# Offset: 2353
+Stay here.
+---
+# Offset: 2364
+Go in.
+---
+# Offset: 2371
+Try a harder challenge.
+---
+# Offset: 2395
+Stay here.
+---
+# Offset: 2406
+Go in.
+---

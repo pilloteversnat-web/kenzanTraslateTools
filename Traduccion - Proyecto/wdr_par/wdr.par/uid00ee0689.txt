@@ -1,0 +1,49 @@
+﻿# Offset: 1408
+Thank you so much! Now we can open up again!
+---
+# Offset: 1453
+We'll keep going no matter what the situation! Drop by
+whenever you feel like it!
+---
+# Offset: 1537
+Hi there. Did you know there are online rankings for the
+Boxcelios series?
+---
+# Offset: 1613
+After you finish a game of Boxcelios, if you beat your
+personal best, you can register your score in the online
+rankings.
+
+Your score can't be registered if it falls outside the
+rankings, however.
+---
+# Offset: 1815
+Online registration takes a few seconds, but tabulation of
+registered data may take a few minutes depending on the
+server status. (Rankings are "Tabulating..." while doing
+this.)
+---
+# Offset: 1997
+Records are stored on the server after registering them, so
+data is kept even if you exit the rankings screen or end
+the game.
+---
+# Offset: 2126
+You can also view online rankings from your hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 2221
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 2415
+Scores are also recorded when saving the game.
+---
+# Offset: 2462
+I hope you have a good time.
+---

@@ -1,0 +1,24 @@
+﻿# Offset: 1313
+(Looks like a dead end.)
+---
+# Offset: 1338
+(Guess this is a dead end.)
+---
+# Offset: 1366
+(No way through here.)
+---
+# Offset: 1389
+(Can't go any further.)
+---
+# Offset: 1414
+(Asagi's blocked the way through.)
+---
+# Offset: 1449
+(Can't get through this way.)
+---
+# Offset: 1479
+(This ain't happenin'.)
+---
+# Offset: 1503
+(No go...)
+---

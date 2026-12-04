@@ -1,0 +1,20 @@
+﻿# Offset: 1272
+(A-ha! Here's the client register.)
+---
+# Offset: 1308
+You found the ｼ<Color:8>Client Register<Color:Default>.ｼ
+---
+# Offset: 1366
+(Let's take a look.)
+---
+# Offset: 1387
+(Okay, today <Color:255,200,200,255>Kyosuke Hanaoka, Juri Torigoe, <Color:Default><Color:255,200,200,255>Naoya Kazami,
+and Hajime Tsukimura<Color:Default> were up for collection.)
+---
+# Offset: 1568
+(Time to get paid.)
+---
+# Offset: 1588
+You can see information about each collection target on
+the client register. It can be found in your valuables.
+---

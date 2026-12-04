@@ -1,0 +1,25 @@
+﻿# Offset: 1324
+(It's a brochure for 777 Town.)
+---
+# Offset: 1356
+Read the brochure?
+---
+# Offset: 1376
+(It's a brochure called 777 Town Walker. It seems to have
+info on pachinko and slot machine strategy.)
+---
+# Offset: 1482
+(It contains some hot tips for the slots.)
+---
+# Offset: 1527
+(It has tips for two pachinko machines inside.)
+---
+# Offset: 1576
+(I'll leave it.)
+---
+# Offset: 1593
+Yes
+---
+# Offset: 1597
+No
+---

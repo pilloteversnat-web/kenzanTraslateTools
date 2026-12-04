@@ -1,0 +1,70 @@
+﻿# Offset: 3553
+Oh, it's you.
+---
+# Offset: 3567
+Hey, boss. Thanks for settling things.
+---
+# Offset: 3606
+We're all in your debt. Here. Take this, sir.
+---
+# Offset: 3654
+Nh? Yeah...
+---
+# Offset: 3666
+You got an ｼ<Color:8>Eye of the Dragon<Color:Default>.ｼ
+---
+# Offset: 3723
+Somethin' wrong, boss?
+---
+# Offset: 3746
+Aratani. Kid was a chump! The hell were ya goin' on about
+him for?
+---
+# Offset: 3814
+I swear, boss. Kid was a real gunner.
+---
+# Offset: 3852
+Used everyone and anyone he could to claw his way up the
+ladder.
+---
+# Offset: 3918
+This whole plan of his was to whack the guys above him.
+---
+# Offset: 3974
+...
+---
+# Offset: 3978
+Open a position and ya got a shot at fillin' it. Kid coulda
+been a lieutenant if it'd worked.
+---
+# Offset: 4073
+...
+---
+# Offset: 4077
+Boss?
+---
+# Offset: 4083
+I'm pissed!
+---
+# Offset: 4095
+How come after all that, I gotta deal with a two-bit loser?!
+---
+# Offset: 4156
+Boss?!
+---
+# Offset: 4164
+You recruited the lot of 'em. This's yer fault!
+---
+# Offset: 4212
+...
+---
+# Offset: 4217
+You better get their asses in shape, 'cause any of this
+happens again, I'm comin' for ya!
+---
+# Offset: 4309
+Y-Yes, sir!
+---
+# Offset: 4326
+You got 6ｽ000 experience points.
+---

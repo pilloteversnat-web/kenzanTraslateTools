@@ -1,0 +1,32 @@
+﻿# Offset: 1732
+Nh?
+---
+# Offset: 1737
+Ooh, help! Oh somebody, please!
+---
+# Offset: 1769
+(Somebody else left behind...)
+---
+# Offset: 1801
+Oh! Oh, you there! Ooh, you're kind of hunky.
+---
+# Offset: 1847
+What the hell are you still doin' here?
+---
+# Offset: 1887
+Ah, that's right! This is no time for flirting!
+---
+# Offset: 1935
+A sweet old man I know is trapped on the far side of that
+rubble. I just don't know what to do! You have to help
+him, honey!
+---
+# Offset: 2063
+Awright, I'll get him. You go back inside!
+---
+# Offset: 2106
+(Gotta go back past the entrance to get to him.)
+---
+# Offset: 2155
+(Rgh. Got no choice but to double back for now.)
+---

@@ -1,0 +1,122 @@
+﻿# Offset: 6360
+Whew...
+---
+# Offset: 6368
+Date, you look awful.
+---
+# Offset: 6390
+Feel awful, too. Haven't eaten in two days. Haven't slept,
+either.
+---
+# Offset: 6458
+Plus, I was bluffing just now. I'm out of ammo. If you'd
+been a zombie, I'd be dead already.
+---
+# Offset: 6552
+Didn't expect you of all people to get cornered like this.
+---
+# Offset: 6611
+Well, I did get a call out, but no cavalry. They've abandoned
+the quarantine zone.
+---
+# Offset: 6695
+What in hell's going on? I mean, zombies?! How's this even
+possible?
+---
+# Offset: 6765
+You strong enough to walk?
+---
+# Offset: 6792
+I think I mightｷ ahh... No good. I'm too weak from hunger.
+---
+# Offset: 6851
+Thought I'd find something to eat here at New Serena, but
+the proverbial cupboards were bare.
+---
+# Offset: 6946
+Kiryu, I hate to beg, but you wouldn't happen to have anything
+to eat on you, would you?
+---
+# Offset: 7036
+I just need to eat something.
+---
+# Offset: 7066
+Okay, I'll see what I can do.
+---
+# Offset: 7099
+Sorry about this, Kiryu, but I could probably move if I had
+something in my stomach.
+---
+# Offset: 7186
+Sorry about this, Kiryu. You bring me some food?
+---
+# Offset: 7235
+Yeah, eat as much as you want.
+---
+# Offset: 7270
+No, sorry.
+---
+# Offset: 7281
+Huh? You want me to eat this? Sorry, but I'm in no mood for
+jokes.
+---
+# Offset: 7349
+I haven't eaten in two whole days.
+---
+# Offset: 7384
+That filled me up a bit, but... Ah, sorry, no good. Guess
+I need some real food.
+---
+# Offset: 7466
+Sorry, Kiryu.
+---
+# Offset: 7480
+Y-You're a lifesaver, Kiryu! I really mean it!
+---
+# Offset: 7527
+Don't wolf it down, Date. Just relax and take it slow.
+---
+# Offset: 7582
+Heh heh heh. I know. You sure you're doing okay? You're
+looking pretty tired, too.
+---
+# Offset: 7666
+Why don't you go shave?
+---
+# Offset: 7690
+Shave?
+---
+# Offset: 7697
+Yeah, there's a razor over on the sink. It'll kill some time
+while I'm eating.
+---
+# Offset: 7777
+Heh, okay. Might feel good to have a nice clean shave for a
+change.
+---
+# Offset: 7846
+I love that razor. It's the latest model. Sharp as hell and
+easy on the skin.
+---
+# Offset: 7925
+...
+---
+# Offset: 7929
+Plus, it doesn't miss a whisker. Well, go on, get to it.
+---
+# Offset: 7986
+What's with you and shaving, Date?
+---
+# Offset: 8021
+Never mind, just get to it. A man's not a man unless he can
+pull off a clean shave.
+---
+# Offset: 8106
+Whatever you say...
+---
+# Offset: 8129
+Yeah, eat as much as you want.
+---
+# Offset: 8160
+No, sorry.
+---

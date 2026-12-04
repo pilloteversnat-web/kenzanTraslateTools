@@ -1,0 +1,66 @@
+﻿# Offset: 2881
+(What's this? I caught a... zombie?)
+---
+# Offset: 2918
+Ah, ahh.
+---
+# Offset: 2927
+(Weird... It's not attacking.)
+---
+# Offset: 2958
+Ooh, ooh, aah.
+---
+# Offset: 2973
+Hey... You're not going to bite me?
+---
+# Offset: 3009
+Eeh oh. Aah.
+---
+# Offset: 3022
+Huh? What are you trying to say?
+---
+# Offset: 3055
+Oaah. Aaaooh.
+---
+# Offset: 3069
+(Hmm... Seems he isn't looking for a fight. It's almost
+like he wants to play.)
+---
+# Offset: 3150
+You want me to play with you?
+---
+# Offset: 3180
+Ooh!
+---
+# Offset: 3185
+Well, I really don't have time.
+---
+# Offset: 3217
+Ooh?
+---
+# Offset: 3222
+I wish I could help out, but I'm too busy. I can't spare
+any time.
+---
+# Offset: 3290
+Ooh.
+---
+# Offset: 3295
+Ah...
+---
+# Offset: 3301
+Aah!
+---
+# Offset: 3306
+Huh? What's up?
+---
+# Offset: 3322
+Aah! Aah!
+---
+# Offset: 3332
+Hey!
+---
+# Offset: 3338
+(He's headed towards Kamurocho. I guess he's looking for
+somewhere to have fun.)
+---

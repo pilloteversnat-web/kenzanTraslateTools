@@ -1,0 +1,75 @@
+﻿# Offset: 7700
+(Do I leave the quarantine area?)
+---
+# Offset: 7734
+(I guess I'll stay.)
+---
+# Offset: 7755
+(I'm out of here.)
+---
+# Offset: 7781
+Maybe we'll do this again if I get bored. Later.
+---
+# Offset: 7833
+Call me anytime! I'll come running.
+---
+# Offset: 7872
+This sucksｽ but you're worth it. Just let me know if you
+need me again.
+---
+# Offset: 7948
+Can I go home? No? Oh...
+---
+# Offset: 7976
+This was good. If you ever want to go another roundｽ
+call me.
+---
+# Offset: 8042
+Good workｽ sir. Let me know if I can ever help.
+---
+# Offset: 8093
+...Later.
+---
+# Offset: 8106
+Nicely done. I'm always happy to helpｽ if you'll have me.
+---
+# Offset: 8167
+Yay! That was awesome. I'll see you again soonｽ all right?
+Call me!
+---
+# Offset: 8239
+You're really good at this! I'm happy to tag along any
+time you want. Let me know!
+---
+# Offset: 8326
+Whewｽ that was a wild ride! A little bit out-thereｽ sureｽ
+but I'm game for more if you need me.
+---
+# Offset: 8426
+That was super fun! Give me a buzz if you ever want to
+go again.
+---
+# Offset: 8495
+Nice work in there. I feel like the heroine in an anime or
+something! Just let me know if you need me again.
+---
+# Offset: 8608
+Yayｽ we're done! I think I'm getting better at thisｽ
+don't you? Anywayｽ call me!
+---
+# Offset: 8692
+(I can't leave right now.)
+---
+# Offset: 8721
+(There's a manhole exit up ahead. Not worth the trouble
+getting it open, though.)
+---
+# Offset: 8804
+(The manhole cover up ahead is sealed tight.)
+---
+# Offset: 8850
+Leave
+---
+# Offset: 8856
+Stay
+---

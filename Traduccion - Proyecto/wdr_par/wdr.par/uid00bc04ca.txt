@@ -1,0 +1,107 @@
+﻿# Offset: 6101
+Mr. Ishikura! Did you get bitten?
+---
+# Offset: 6135
+I messed up...
+---
+# Offset: 6150
+What? You're joking, right?!
+---
+# Offset: 6179
+Damn it! Mr. Ishikura!
+---
+# Offset: 6202
+No way... Dad!
+---
+# Offset: 6223
+Don't die, Dad! You can make it!
+---
+# Offset: 6256
+Hey, Mr. Akiyama, was it? You gotta do something for my dad.
+You gotta help him!
+---
+# Offset: 6338
+I wish I could...
+---
+# Offset: 6356
+Shit! I'm sorry, Dad. I didn't mean to let you down!
+---
+# Offset: 6410
+Cough... You won't run anymore, will you, Wataru?
+---
+# Offset: 6460
+I won't, Dad. You've gotta stay with me.
+---
+# Offset: 6501
+You'll turn yourself in? Start a new life for yourself...
+and become a man that would make your dead mother proud?
+---
+# Offset: 6617
+Yeah, I'll do it! I'll go to the cops!
+---
+# Offset: 6656
+That's... good.
+---
+# Offset: 6674
+What's this?
+---
+# Offset: 6687
+Wataru, this is...
+---
+# Offset: 6706
+Money? You brought it after all?
+---
+# Offset: 6739
+No, not money.
+---
+# Offset: 6754
+Well, what then?
+---
+# Offset: 6771
+It's ketchup.
+---
+# Offset: 6787
+What?
+---
+# Offset: 6793
+Huh?
+---
+# Offset: 6800
+It's tomato ketchup.
+---
+# Offset: 6821
+You don't meanｷ
+---
+# Offset: 6837
+I never got bitten. All this blood on my neck is ketchup.
+---
+# Offset: 6895
+What?!
+---
+# Offset: 6902
+Wataru, this has got to stop. Go to the police.
+---
+# Offset: 6950
+Heh... Heh heh... I don't know what to say. I should be
+angry, but I'm not.
+---
+# Offset: 7027
+You win, Dad. I'll go to the cops. I'll do the time for
+what I did.
+---
+# Offset: 7096
+Good. That's all I want. That's all I could ask for.
+---
+# Offset: 7149
+Mr. Akiyama.
+---
+# Offset: 7162
+Yeah?
+---
+# Offset: 7168
+I'm sick of these zombies. Shall we get out of here?
+---
+# Offset: 7221
+You're a crazy old man, all right. You just out-scammed
+your scammer son.
+---

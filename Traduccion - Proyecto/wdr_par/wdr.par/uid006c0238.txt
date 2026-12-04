@@ -1,0 +1,168 @@
+﻿# Offset: 12780
+Wh-What on earth was that thing?!
+---
+# Offset: 12814
+Ha ha! Just think of it as a little light entertainment
+before the main attraction.
+---
+# Offset: 12900
+Mmm. The yakiniku here is the best. Saaya eats tonight!<Color:7>⑮<Color:Default>
+---
+# Offset: 12982
+Let's go in.
+---
+# Offset: 12996
+Mmm. The yakiniku here is the best. Saaya eats tonight!<Color:7>⑮<Color:Default>
+---
+# Offset: 13078
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 13117
+What? Are you serious?
+---
+# Offset: 13140
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 13224
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 13287
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 13352
+Whew! I'm stuffed!<Color:7>⑮<Color:Default>
+---
+# Offset: 13397
+You were really goin' at it!
+---
+# Offset: 13426
+But it was so good! I couldn't help myself.<Color:7>⑮<Color:Default> And you're
+fun to talk to, too.
+---
+# Offset: 13529
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 13620
+Thank you for the meal! But I feel like it lacked a
+certain something...
+---
+# Offset: 13694
+Oh, yeah? Ya coulda fooled me, the way you were packin' it
+in.
+---
+# Offset: 13758
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 13849
+...
+---
+# Offset: 13853
+What's the matter with you?
+---
+# Offset: 13881
+There was a dish I don't much care for...
+---
+# Offset: 13923
+Hey, that's too bad.
+---
+# Offset: 13944
+But don't worry about it! Anyway, I guess I'll be going
+now.
+---
+# Offset: 14006
+(Aw, I made her eat somethin' she doesn't like.)
+---
+# Offset: 14056
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14105
+Wh-What on earth was that thing?!
+---
+# Offset: 14139
+Ha ha! Just think of it as a little light entertainment
+before the main attraction.
+---
+# Offset: 14225
+Mmm. The yakiniku here is the best. Saaya eats tonight!<Color:7>⑮<Color:Default>
+---
+# Offset: 14307
+Let's go in.
+---
+# Offset: 14321
+Mmm. The yakiniku here is the best. Saaya eats tonight!<Color:7>⑮<Color:Default>
+---
+# Offset: 14403
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 14442
+What? Are you serious?
+---
+# Offset: 14465
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 14549
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 14612
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 14677
+Whew! I'm stuffed!<Color:7>⑮<Color:Default>
+---
+# Offset: 14722
+You were really goin' at it!
+---
+# Offset: 14751
+But it was so good! I couldn't help myself.<Color:7>⑮<Color:Default>  And you're
+fun to talk to, too.
+---
+# Offset: 14855
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 14945
+Yeah, okay.
+---
+# Offset: 14958
+Thank you for the meal! But I feel like it lacked a
+certain something...
+---
+# Offset: 15032
+Oh, yeah? Ya coulda fooled me, the way you were packin' it
+in.
+---
+# Offset: 15096
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 15186
+Yeah, okay.
+---
+# Offset: 15199
+...
+---
+# Offset: 15203
+What's the matter with you?
+---
+# Offset: 15231
+There was a dish I don't much care for...
+---
+# Offset: 15273
+Hey, that's too bad.
+---
+# Offset: 15294
+But don't worry about it! Anyway, shall we head to the club
+now?
+---
+# Offset: 15360
+(Aw, I made her eat somethin' she doesn't like.)
+---
+# Offset: 15410
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,135 @@
+﻿# Offset: 6696
+Ryuji!
+---
+# Offset: 6703
+Sorry to keep ya waitin'.
+---
+# Offset: 6733
+Kaori, was it? So tell me about your brother.
+---
+# Offset: 6779
+All right.
+---
+# Offset: 6790
+Our parents disappeared, and left behind a lot of debt. My
+brother and I were at our wits' end.
+---
+# Offset: 6887
+We had a little family business, and Isamu and I hoped to
+keep it going.
+---
+# Offset: 6961
+...
+---
+# Offset: 6965
+We lived together for a while, and even managed to make
+some payments on the debt. But then, all of a sudden, Isamu
+disappeared, too.
+---
+# Offset: 7101
+And the strange thing is, when he disappeared, the debt
+collector stopped coming around.
+---
+# Offset: 7191
+Don't you think that's odd?! I couldn't help but think
+something horrible happened to him! I was so confused!
+---
+# Offset: 7302
+So what did ya do?
+---
+# Offset: 7321
+I've been looking for him ever since.
+---
+# Offset: 7359
+How could I just go on like nothing had ever happened? He's
+the only family I have left. I can't imagine life without him!
+---
+# Offset: 7483
+I-I'm sorry. I didn't mean to get so emotional.
+---
+# Offset: 7531
+Don't worry about it. So that's why ya risked your life to look
+for your brother?
+---
+# Offset: 7614
+Yes. Ryuji, will you help me?
+---
+# Offset: 7644
+(A brother who disappeared, and a little sister lookin' for
+him. That's like me and Kaoru, back then.)
+---
+# Offset: 7748
+All right. I'll help ya. I dunno how much help I can be,
+though.
+---
+# Offset: 7814
+Y-You'll do it? Oh, thank you!
+---
+# Offset: 7845
+So what do we do now?
+---
+# Offset: 7867
+When you helped me, I was heading for the place where I saw
+Isamu on TV.
+---
+# Offset: 7941
+Theater Square. That's where I want to go.
+---
+# Offset: 7984
+You wanna head there now?
+---
+# Offset: 8010
+You must have things you want to do first. When you're ready,
+please come back here. I'll be waiting for you.
+---
+# Offset: 8126
+(A brother who disappeared, and a little sister lookin' for
+him. That's like me and Kaoru, back then.)
+---
+# Offset: 8231
+Y-You'll do it? Oh, thank you!
+---
+# Offset: 8262
+So what do we do now?
+---
+# Offset: 8284
+When you helped me, I was heading for the place where I saw
+Isamu on TV.
+---
+# Offset: 8358
+Theater Square. That's where I want to go.
+---
+# Offset: 8401
+You wanna head there now?
+---
+# Offset: 8427
+You must have things you want to do first. When you're ready,
+please come back here. I'll be waiting for you.
+---
+# Offset: 8542
+Oh, Ryuji! You're all set now?
+---
+# Offset: 8573
+Sorry. I still got a few things to do.
+---
+# Offset: 8612
+All right. I'll be here waiting.
+---
+# Offset: 8645
+Yeah, I'm ready.
+---
+# Offset: 8662
+All right. Let's go, then.
+---
+# Offset: 8692
+Agree to help.
+---
+# Offset: 8707
+Nod quietly.
+---
+# Offset: 8720
+Sorry. I still got a few things to do.
+---
+# Offset: 8759
+Yeah, I'm ready.
+---

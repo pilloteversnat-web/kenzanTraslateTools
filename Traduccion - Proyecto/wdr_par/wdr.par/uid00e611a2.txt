@@ -1,0 +1,25 @@
+﻿# Offset: 1156
+Running low on supplies? I can offer you some from
+Purgatory's stores, for a price.
+---
+# Offset: 1241
+Need anything?
+---
+# Offset: 1260
+If you ever have a need, just say the word.
+---
+# Offset: 1304
+Purchase items.
+---
+# Offset: 1320
+Purchase weapons.
+---
+# Offset: 1338
+Sell items.
+---
+# Offset: 1350
+Sell weapons.
+---
+# Offset: 1364
+Never mind.
+---

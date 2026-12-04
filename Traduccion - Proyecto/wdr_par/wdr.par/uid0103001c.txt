@@ -1,0 +1,37 @@
+﻿# Offset: 1228
+Let's start by pickin' a banker.
+---
+# Offset: 1261
+I'm the banker.
+---
+# Offset: 1277
+How much you gonna wager?
+---
+# Offset: 1303
+All right, here goes.
+---
+# Offset: 1325
+My turn.
+---
+# Offset: 1334
+(This line should not appear.)
+---
+# Offset: 1365
+Let's settle up.
+---
+# Offset: 1382
+You're the banker.
+---
+# Offset: 1401
+Now we're gonna switch bankers.
+---
+# Offset: 1433
+Wanna play again?
+---
+# Offset: 1451
+That's it for me. I'm outta here...
+---
+# Offset: 1487
+Ya couldn't bet more even if ya wanted to. Come back when
+you got some more dough.
+---

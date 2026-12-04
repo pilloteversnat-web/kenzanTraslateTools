@@ -1,0 +1,24 @@
+﻿# Offset: 736
+----Change e----.
+----Change e----.
+---
+# Offset: 773
+----Change e----.
+----Change e----.
+---
+# Offset: 810
+----Change e----.
+---
+# Offset: 828
+----Change e----.
+---
+# Offset: 846
+----Change e----.
+---
+# Offset: 864
+----Change e----.
+----Change e----.
+---
+# Offset: 901
+----Change e----.
+---

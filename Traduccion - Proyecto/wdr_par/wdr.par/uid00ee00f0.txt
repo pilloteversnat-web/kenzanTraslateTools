@@ -1,0 +1,86 @@
+﻿# Offset: 4173
+If you want to play koi-koi, you'll need at least 200
+points. You can buy 'em at the front desk.
+---
+# Offset: 4271
+Hey, how about a game of koi-koi?
+---
+# Offset: 4306
+Uncle Kaz! See if you can win 500 points at koi-koi!
+---
+# Offset: 4359
+(Win 500 points at koi-koi, huh? What should I do?)
+---
+# Offset: 4411
+Yeah, I'll do it.
+---
+# Offset: 4429
+Great! Here we go, then!
+---
+# Offset: 4454
+Good luck, Uncle Kaz!
+---
+# Offset: 4477
+Actually, I'll pass.
+---
+# Offset: 4498
+I see. Perhaps another time.
+---
+# Offset: 4527
+Aww, I wanted you to play koi-koi...
+---
+# Offset: 4564
+Uncle Kaz! See if you can win 1,000 points at koi-koi!
+---
+# Offset: 4619
+(Win 1,000 points at koi-koi, huh? What should I do?)
+---
+# Offset: 4673
+Yeah, I'll do it.
+---
+# Offset: 4691
+Great! Here we go, then!
+---
+# Offset: 4716
+Good luck, Uncle Kaz!
+---
+# Offset: 4739
+Actually, I'll pass.
+---
+# Offset: 4760
+I see. Perhaps another time.
+---
+# Offset: 4789
+Aww, I wanted you to play koi-koi...
+---
+# Offset: 4827
+If you want to play koi-koi, you'll need at least 200
+points. You can buy 'em at the front desk.
+---
+# Offset: 4925
+Hey, how about a game of koi-koi?
+---
+# Offset: 4959
+All right! This way, then!
+---
+# Offset: 4987
+All right, then. Maybe another time.
+---
+# Offset: 5024
+Give it a try.
+---
+# Offset: 5039
+Forget it.
+---
+# Offset: 5050
+Give it a try.
+---
+# Offset: 5065
+Forget it.
+---
+# Offset: 5076
+Play.
+---
+# Offset: 5082
+Forget it.
+---

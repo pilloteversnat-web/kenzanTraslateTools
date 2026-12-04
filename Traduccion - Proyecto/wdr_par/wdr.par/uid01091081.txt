@@ -1,0 +1,71 @@
+﻿# Offset: 3538
+The hell?
+---
+# Offset: 3555
+...
+---
+# Offset: 3559
+Hey, you alive?
+---
+# Offset: 3575
+Huh?
+---
+# Offset: 3580
+Relax. They're all gone. You okay?
+---
+# Offset: 3615
+Oh, thank you. Very thank you!
+---
+# Offset: 3646
+Don't worry about it. Glad you're okay.
+---
+# Offset: 3686
+You very strong! Never seen so strong!
+---
+# Offset: 3725
+Heh, thanks. Hey, you know how I can get outta
+here?
+---
+# Offset: 3779
+I got a place I gotta be.
+---
+# Offset: 3805
+Out? Out Little Asia?
+---
+# Offset: 3827
+Yeah, you know a way?
+---
+# Offset: 3849
+I know! I know! Kitchen, at south! Still open!
+---
+# Offset: 3896
+Awright, thanks.
+---
+# Offset: 3913
+You wait!
+---
+# Offset: 3923
+Nh? What is it?
+---
+# Offset: 3939
+My friends up ahead. Very danger! Please help!
+---
+# Offset: 3986
+Hurry, before monster attack them!
+---
+# Offset: 4021
+They know Little Asia better. Can help you!
+---
+# Offset: 4065
+Awright, I'll keep my eyes peeled for 'em.
+---
+# Offset: 4108
+You hurry up and get outta here. I cleared out all the
+zombies on the way here.
+---
+# Offset: 4189
+Very thanks! I run.
+---
+# Offset: 4209
+You take care of my friends. Thank you!
+---

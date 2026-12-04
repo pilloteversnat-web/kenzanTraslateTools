@@ -1,0 +1,9 @@
+﻿# Offset: 936
+His office is in Hotel District, right?
+---
+# Offset: 976
+Th-That's right!
+---
+# Offset: 993
+Okay. Let's go.
+---

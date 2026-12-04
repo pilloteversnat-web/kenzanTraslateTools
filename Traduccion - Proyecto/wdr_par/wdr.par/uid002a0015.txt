@@ -1,0 +1,9 @@
+﻿# Offset: 480
+----Change e----.
+---
+# Offset: 500
+----Change e----.
+---
+# Offset: 518
+----Change e----.
+---

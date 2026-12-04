@@ -1,0 +1,37 @@
+﻿# Offset: 1824
+(I do smell takoyaki. I'm sure of it.)
+---
+# Offset: 1863
+(Takoyaki... Maybe it's got somethin' to do with Pops.)
+---
+# Offset: 1919
+(Worth checkin' out. Let's go.)
+---
+# Offset: 1952
+(Ain't got the time to waste.)
+---
+# Offset: 1984
+(Nh? Is that takoyaki I'm smellin'? It's comin' from the
+west.)
+---
+# Offset: 2049
+(Takoyaki... Maybe it's got somethin' to do with Pops.)
+---
+# Offset: 2105
+(Worth checkin' out. Let's go.)
+---
+# Offset: 2138
+(Ain't got the time to waste.)
+---
+# Offset: 2169
+Worth checkin' out.
+---
+# Offset: 2189
+Never mind.
+---
+# Offset: 2201
+Worth checkin' out.
+---
+# Offset: 2221
+Never mind.
+---

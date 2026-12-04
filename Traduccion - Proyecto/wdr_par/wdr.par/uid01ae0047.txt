@@ -1,0 +1,30 @@
+﻿# Offset: 788
+The next roll will be even.
+---
+# Offset: 816
+The next roll will be odd.
+---
+# Offset: 843
+The next roll will be snake eyes.
+---
+# Offset: 877
+The gamblers' bets are becoming very lopsided.
+---
+# Offset: 924
+Items cannot be used twice in one game.
+---
+# Offset: 964
+Nothing happened.
+---
+# Offset: 982
+You need 40 points to guess both dice rolls.
+---
+# Offset: 1027
+You need 100 points to guess both dice rolls.
+---
+# Offset: 1073
+You need 160 points to guess both dice rolls.
+---
+# Offset: 1119
+You need 200 points to guess both dice rolls.
+---

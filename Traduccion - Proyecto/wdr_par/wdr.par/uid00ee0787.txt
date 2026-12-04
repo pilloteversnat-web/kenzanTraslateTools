@@ -1,0 +1,73 @@
+﻿# Offset: 3800
+(I remember this guy. He's that sniper, Kurotaka.)
+---
+# Offset: 3851
+(Maybe it's time I took him into quarantine?)
+---
+# Offset: 3897
+Not just yet.
+---
+# Offset: 3911
+Yeah, I get it...
+---
+# Offset: 3933
+Yeah. I'll give ya a shot. I wanna see what you can do.
+---
+# Offset: 3989
+Heh, I got this. I think we'll get along just fine.
+---
+# Offset: 4046
+You got 4ｽ000 experience points.
+---
+# Offset: 4081
+Majima. Can I go shoot me some zombies?
+---
+# Offset: 4121
+Nope.
+---
+# Offset: 4127
+Heh, fine.
+---
+# Offset: 4138
+Yeah, sure. I'll take ya.
+---
+# Offset: 4164
+You're the man, Majima!
+---
+# Offset: 4188
+Let's move!
+---
+# Offset: 4202
+Majima. Let's head into quarantine again. I'll show you
+what I've got.
+---
+# Offset: 4274
+I'm all trained up now. Let's go have some fun.
+---
+# Offset: 4322
+Just a bit more training and I think I'll be ready. Give me
+some more work to do.
+---
+# Offset: 4406
+The name's Kurotaka. I'm a sniper, so I know a thing or two
+about guns.
+---
+# Offset: 4479
+I'm all trained up now. Let's go have some fun.
+---
+# Offset: 4527
+Just a bit more training and I think I'll be ready. Give me
+some more work to do.
+---
+# Offset: 4610
+Not just yet.
+---
+# Offset: 4624
+Yeah, let's see what he can do.
+---
+# Offset: 4656
+Nope.
+---
+# Offset: 4662
+Yeah, sure.
+---

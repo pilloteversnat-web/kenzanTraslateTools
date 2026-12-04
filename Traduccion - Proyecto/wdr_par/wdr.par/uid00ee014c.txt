@@ -1,0 +1,169 @@
+﻿# Offset: 6921
+I'm afraid you don't have enough chips to play blackjack,
+sir.
+---
+# Offset: 6985
+You can purchase chips at the front desk. Please inquire
+there.
+---
+# Offset: 7050
+Welcome to the blackjack table. You can play for as little
+as 100 chips a game. Will you play?
+---
+# Offset: 7147
+Uncle Kaz! See if you can win 1,000 chips at blackjack!
+---
+# Offset: 7203
+(Win 1,000 chips at high-stakes blackjack, huh? Should I try
+my luck?)
+---
+# Offset: 7275
+All right, let's play.
+---
+# Offset: 7298
+Okay.
+---
+# Offset: 7304
+Good luck, Uncle Kaz!
+---
+# Offset: 7327
+Actually, I'll pass.
+---
+# Offset: 7348
+I see. I hope you change your mind later.
+---
+# Offset: 7390
+Aww... Come on, let's play some blackjack!
+---
+# Offset: 7433
+Uncle Kaz! See if you can win 2,000 chips at blackjack!
+---
+# Offset: 7489
+(Win 2,000 chips at high-stakes blackjack, huh? Should I try
+my luck?)
+---
+# Offset: 7561
+All right, let's play.
+---
+# Offset: 7584
+Okay.
+---
+# Offset: 7590
+Good luck, Uncle Kaz!
+---
+# Offset: 7613
+Actually, I'll pass.
+---
+# Offset: 7634
+I see. I hope you change your mind later.
+---
+# Offset: 7676
+Aww... Come on, let's play some blackjack!
+---
+# Offset: 7720
+Welcome to the blackjack table. You can play for as little
+as 100 chips a game. Will you play?
+---
+# Offset: 7816
+You're familiar with blackjack, I see. Would you like to
+play me one-on-one?
+---
+# Offset: 7894
+How would you like to play?
+---
+# Offset: 7922
+All right. It's 1,000 chips to join.
+---
+# Offset: 7959
+You paid 1,000 chips.
+---
+# Offset: 7981
+Thank you, sir. Let's begin our one-on-one game, then.
+---
+# Offset: 8037
+Of course. Let's begin a normal game, then.
+---
+# Offset: 8082
+Yeah, let's.
+---
+# Offset: 8095
+Okay.
+---
+# Offset: 8103
+Actually, I'll pass.
+---
+# Offset: 8124
+I see. I hope you change your mind later.
+---
+# Offset: 8166
+It seems you don't have enough chips. Perhaps another time.
+---
+# Offset: 8226
+Tell me the rules.
+---
+# Offset: 8245
+It's a one-on-one game between you and me. The first to get
+3 wins is the victor.
+---
+# Offset: 8328
+1,000 chips must be paid in advance to play. The payout
+depends on the deck type used.
+---
+# Offset: 8416
+- Normal deck -> pays 2,000 chips.
+- No 2/3/4 cards -> pays 2,500 chips.
+- No 7/8/9 cards -> pays 2,000 chips.
+- No J/Q/K cards -> pays 4,000 chips.
+---
+# Offset: 8568
+If you are the overall winner, you will receive the indicated
+number of chips.
+---
+# Offset: 8648
+Give it a try.
+---
+# Offset: 8663
+Forget it.
+---
+# Offset: 8674
+Give it a try.
+---
+# Offset: 8689
+Forget it.
+---
+# Offset: 8700
+Play.
+---
+# Offset: 8706
+Never mind.
+---
+# Offset: 8718
+Play one-on-one.
+---
+# Offset: 8735
+Play normally.
+---
+# Offset: 8750
+Ask about one-on-one rules.
+---
+# Offset: 8778
+Never mind.
+---
+# Offset: 8790
+Play one-on-one.
+---
+# Offset: 8807
+Play normally.
+---
+# Offset: 8822
+Ask about one-on-one rules.
+---
+# Offset: 8850
+Never mind.
+---
+# Offset: 8862
+Pay.
+---
+# Offset: 8867
+Never mind.
+---

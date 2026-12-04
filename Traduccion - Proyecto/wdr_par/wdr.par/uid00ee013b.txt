@@ -1,0 +1,75 @@
+﻿# Offset: 2484
+Thanks to you, I can open up shop again.
+---
+# Offset: 2525
+I'll keep the place running from now on, so drop in
+whenever you feel like hitting some balls!
+---
+# Offset: 2622
+Hiya. We have some of the best prizes in town. Wanna hear
+more about them?
+---
+# Offset: 2698
+
+         S Rank (2,300 points or more) Protective Amulet
+
+         A Rank (1,900 points or more) Tauriner
+
+         B Rank (1,500 points or more) Tuna & Egg Sandwich
+
+         C Rank (1,100 points or more) Salmon Rice Ball
+---
+# Offset: 2929
+
+         S Rank (2,800 points or more) Power Stone Bracelet
+
+         A Rank (2,400 points or more) Gauntlets
+
+         B Rank (2,000 points or more) Tauriner
+
+         C Rank (1,600 points or more) Club Sandwich
+---
+# Offset: 3150
+
+         S Rank (3,000 points or more) Carbon Nanotube Fabric
+
+         A Rank (2,600 points or more) Bull's Eye Amulet
+
+         B Rank (2,200 points or more) Block of Steel
+
+         C Rank (1,800 points or more) Toughness Z
+---
+# Offset: 3385
+
+         S Rank (3,500 points or more) Staminan Spark
+
+         A Rank (3,000 points or more) Sacred Wood
+
+         B Rank (2,500 points or more) Toughness ZZ
+
+         C Rank (2,000 points or more) Staminan X
+---
+# Offset: 3603
+You won't find prizes this good anywhere else! Perfect your
+game and try for S Rank on Extra Hard!
+---
+# Offset: 3704
+Not really, no.
+---
+# Offset: 3720
+Oh... All right, then. We do have great stuff up for grabs.
+You should give it a try.
+---
+# Offset: 3807
+Couldn't care less.
+---
+# Offset: 3827
+Oh... All right, then. We do have great stuff up for grabs.
+You should give it a try.
+---
+# Offset: 3914
+Yes
+---
+# Offset: 3918
+No
+---

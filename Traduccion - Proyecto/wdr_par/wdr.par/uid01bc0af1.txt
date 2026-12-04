@@ -1,0 +1,96 @@
+﻿# Offset: 8772
+You hear a voice from out of nowhere.
+---
+# Offset: 8810
+This reward is yours for your trials...
+---
+# Offset: 8852
+You got some ｼ<Color:8>High-Density Polymer<Color:Default>.ｼ
+---
+# Offset: 8914
+You got some ｼ<Color:8>Super Resilient Resin<Color:Default>.ｼ
+---
+# Offset: 8977
+You got a ｼ<Color:8>Plasma Battery<Color:Default>.ｼ
+---
+# Offset: 9030
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9087
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9135
+You got some ｼ<Color:8>High-Density Polymer<Color:Default>.ｼ
+---
+# Offset: 9197
+You got some ｼ<Color:8>Super Resilient Resin<Color:Default>.ｼ
+---
+# Offset: 9260
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 9316
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9364
+を手に入れた。 ｼ<Color:8>High-Density Polymer<Color:Default>.ｼ
+---
+# Offset: 9428
+を手に入れた。 ｼ<Color:8>Super Resilient Resin<Color:Default>.ｼ
+---
+# Offset: 9493
+を手に入れた。 ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9546
+You got some ｼ<Color:8>High-Density Polymer<Color:Default>.ｼ
+---
+# Offset: 9608
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9656
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9704
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 9757
+You got some ｼ<Color:8>Super Resilient Resin<Color:Default>.ｼ
+---
+# Offset: 9820
+You got a ｼ<Color:8>Plasma Battery<Color:Default>.ｼ
+---
+# Offset: 9873
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 9930
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 9978
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 10031
+You got some ｼ<Color:8>Super Resilient Resin<Color:Default>.ｼ
+---
+# Offset: 10094
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 10150
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10198
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 10251
+You got some ｼ<Color:8>Super Resilient Resin<Color:Default>.ｼ
+---
+# Offset: 10314
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10362
+You got a ｼ<Color:8>Block of Steel<Color:Default>.ｼ
+---
+# Offset: 10415
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 10463
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---

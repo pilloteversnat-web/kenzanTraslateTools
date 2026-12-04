@@ -1,0 +1,80 @@
+﻿# Offset: 2676
+Welcome to the blackjack table.
+---
+# Offset: 2708
+Okay, let's begin.
+---
+# Offset: 2727
+Welcome to the blackjack table. Would you like to play
+against the house, one-on-one?
+---
+# Offset: 2814
+Okay, let's begin.
+---
+# Offset: 2833
+Please select "Bet" or "Re-Bet" to place a wager.
+---
+# Offset: 2883
+Here are your cards.
+---
+# Offset: 2904
+I pulled a green card, so I'll shuffle the deck.
+---
+# Offset: 2953
+You seem to be short on chips. Please come back again soon.
+---
+# Offset: 3013
+It's your turn. What would you like to do?
+---
+# Offset: 3056
+Oh, a bust. What a shame.
+---
+# Offset: 3082
+It's the dealer's turn. I'll reveal my cards.
+---
+# Offset: 3128
+The total is less than 17, so I'm drawing a card.
+---
+# Offset: 3178
+The dealer's total is 17.
+---
+# Offset: 3204
+The dealer's total is 18.
+---
+# Offset: 3230
+The dealer's total is 19.
+---
+# Offset: 3256
+The dealer's total is 20.
+---
+# Offset: 3282
+The dealer's total is 21.
+---
+# Offset: 3308
+The dealer has blackjack.
+---
+# Offset: 3334
+The dealer busted.
+---
+# Offset: 3353
+The dealer's open card is an ace. It could be a blackjack.
+---
+# Offset: 3412
+The dealer has blackjack.
+---
+# Offset: 3438
+It wasn't a blackjack. Let's continue with the game.
+---
+# Offset: 3491
+You have blackjack! Congratulations, sir.
+---
+# Offset: 3533
+However, I do as well. Better luck next time.
+---
+# Offset: 3579
+We look forward to seeing you again.
+---
+# Offset: 3616
+You seem to be short on chips. Please come visit us again
+soon.
+---

@@ -1,0 +1,53 @@
+﻿# Offset: 2400
+Oh, Mr. Akiyama!
+---
+# Offset: 2417
+Yuna! I got your money back.
+---
+# Offset: 2446
+Oh, thank you! Thank you! I don't know what to say!
+---
+# Offset: 2498
+You don't have to say anything at all. So what are you
+going to do about your company now?
+---
+# Offset: 2590
+I was such a fool. I'll save up the money on my own, like
+I should have in the first place. I won't give up!
+---
+# Offset: 2700
+But what about the money your parents gave you? Can't you
+use that?
+---
+# Offset: 2769
+No, I don't think so.
+---
+# Offset: 2791
+Huh? Why not?
+---
+# Offset: 2805
+Starting my own company is a big dream of mine, but so is
+having a beautiful wedding to a wonderful man. I'll save
+the money for that.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2982
+Heh heh. I see.
+---
+# Offset: 2998
+You know something? I realized I can always start a
+company on my own...
+---
+# Offset: 3072
+But I can't get married by myself. Would you like to help
+me start along the path to that dream?
+---
+# Offset: 3170
+What? There must be somebody better for you out there
+than me!
+---
+# Offset: 3234
+No, no one is better than you. Will you help me?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3323
+All right. If you're sure.
+---

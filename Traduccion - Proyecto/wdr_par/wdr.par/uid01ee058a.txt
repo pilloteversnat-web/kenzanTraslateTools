@@ -1,0 +1,18 @@
+﻿# Offset: 1664
+(It's King Camel slots machine number 24. Give it a whirl?)
+---
+# Offset: 1724
+(I think I'll pass.)
+---
+# Offset: 1747
+(I don't have enough cash. I need at least \1,000.)
+---
+# Offset: 1807
+(I'll try my luck.)
+---
+# Offset: 1828
+Play.
+---
+# Offset: 1834
+Don't play.
+---

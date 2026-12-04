@@ -1,0 +1,27 @@
+﻿# Offset: 2193
+Alicia! I'm so glad you're safe!
+---
+# Offset: 2226
+I'll get you that money right now, Mr. Akiyama!
+---
+# Offset: 2274
+I appreciate it.
+---
+# Offset: 2294
+Thanks for being patient. You've been so good to me!
+---
+# Offset: 2348
+You got an <Color:8>envelope<Color:Default>.
+---
+# Offset: 2394
+No problem. Take care of Alicia, huh?
+---
+# Offset: 2432
+Of course!
+---
+# Offset: 2444
+Meow!
+---
+# Offset: 2456
+You got 2ｽ000 experience points.
+---

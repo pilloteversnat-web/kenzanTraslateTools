@@ -1,0 +1,45 @@
+﻿# Offset: 2197
+(I shouldn't bring anybody into this mess. I'll come back
+alone.)
+---
+# Offset: 2265
+I'm sorry for all this, Mr. Kiryu. Are you ready?
+---
+# Offset: 2316
+Mr. Kiryu! Koichi's still missing.
+---
+# Offset: 2351
+We'll find him.
+---
+# Offset: 2367
+Right! But... where should we look? I have no idea where he
+could be.
+---
+# Offset: 2438
+We don't know what we'll find out there. We should be sure
+we're ready.
+---
+# Offset: 2511
+Give me a second... I forgot something.
+---
+# Offset: 2551
+All right. Let me know when you're all set.
+---
+# Offset: 2595
+I'm good. Let's hurry.
+---
+# Offset: 2618
+Right!
+---
+# Offset: 2626
+Give me a second.
+---
+# Offset: 2644
+Let's hurry.
+---
+# Offset: 2657
+Give me a second.
+---
+# Offset: 2675
+Let's hurry.
+---

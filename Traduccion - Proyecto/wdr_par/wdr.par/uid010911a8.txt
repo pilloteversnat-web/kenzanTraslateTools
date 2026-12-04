@@ -1,0 +1,44 @@
+﻿# Offset: 2456
+Rgh... I'm sorry.
+---
+# Offset: 2474
+Nothin' I can do now.
+---
+# Offset: 2498
+Phew, finally.
+---
+# Offset: 2518
+Hey, you still with me? Say somethin'.
+---
+# Offset: 2557
+Hah hah hah hah! Thank you!
+---
+# Offset: 2585
+What the hell?! It don't sound like you were too worried.
+---
+# Offset: 2643
+Heh heh heh. I'm three times Muay Thai champion!
+---
+# Offset: 2692
+Heh, sorry I stole yer fight, then.
+---
+# Offset: 2728
+No, I'm thankful. That would have been close fight even
+for me. I owe you big!
+---
+# Offset: 2808
+Any chance you can point me to an exit, then? All this
+up and down's got my ass lost.
+---
+# Offset: 2895
+Not far! Just through that door.
+---
+# Offset: 2928
+Glad to hear it.
+---
+# Offset: 2945
+You go be careful!
+---
+# Offset: 2964
+Thanks. You too, pal.
+---

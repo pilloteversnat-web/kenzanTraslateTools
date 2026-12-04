@@ -1,0 +1,253 @@
+﻿# Offset: 12576
+Hello there. How about some shogi?
+---
+# Offset: 12611
+Yeah, sure.
+---
+# Offset: 12624
+(This guy again...)
+---
+# Offset: 12644
+Do you know whose bag this is?
+---
+# Offset: 12675
+Huh? Yeah, I have a fair idea.
+---
+# Offset: 12712
+Argh!
+---
+# Offset: 12718
+...
+---
+# Offset: 12722
+Ooh, ahh, ooh.
+---
+# Offset: 12737
+So now you want to play shogi, huh?
+---
+# Offset: 12773
+Oahh!
+---
+# Offset: 12779
+You're on. I'll give you a game.
+---
+# Offset: 12812
+A-Are you going to be okay, sir?
+---
+# Offset: 12845
+I'll take care of it if things get out of hand.
+---
+# Offset: 12893
+All right, let's do this!
+---
+# Offset: 12919
+Beat Esper Ito.
+---
+# Offset: 12936
+Hello there. How about some shogi?
+---
+# Offset: 12971
+Yeah, sure.
+---
+# Offset: 12984
+That bag... Uh oh.
+---
+# Offset: 13003
+Do you know who this bag belongs to, sir? Someone left it
+there while I was out.
+---
+# Offset: 13091
+Argh!
+---
+# Offset: 13097
+!!!
+---
+# Offset: 13101
+Ooh, ahh, ooh.
+---
+# Offset: 13116
+You want to play shogi, huh?
+---
+# Offset: 13145
+Oahh!
+---
+# Offset: 13151
+Heh. You're on, then.
+---
+# Offset: 13173
+A-Are you going to be okay, sir?
+---
+# Offset: 13206
+I'll take care of it if things get out of hand.
+---
+# Offset: 13254
+All right, let's do this!
+---
+# Offset: 13280
+Beat Esper Ito.
+---
+# Offset: 13297
+How was your game? Thanks for stopping by.
+---
+# Offset: 13344
+How about a game of shogi? It's \500 a game.
+---
+# Offset: 13390
+Oh, you have a coupon, huh? You can play a game for free.
+Want to use it?
+---
+# Offset: 13466
+You used a ｼ<Color:8>Shogi Coupon<Color:Default>.ｼ
+---
+# Offset: 13518
+So, who do you want to go up against?
+---
+# Offset: 13556
+No, I'll keep it.
+---
+# Offset: 13574
+Yeah? That'll be \500, then. Who do you want to go up
+against?
+---
+# Offset: 13638
+Yeah, that sounds good.
+---
+# Offset: 13662
+Oh, you're up for a game? Who do you want to go up against?
+---
+# Offset: 13723
+Good luck to you, then.
+---
+# Offset: 13749
+Oh, you have a coupon, huh? You can play a game for free.
+Want to use it?
+---
+# Offset: 13825
+You used a ｼ<Color:8>Shogi Coupon<Color:Default>.ｼ
+---
+# Offset: 13877
+So, who do you want to go up against?
+---
+# Offset: 13915
+No, I'll keep it.
+---
+# Offset: 13933
+Yeah? That'll be \500, then. Who do you want to go up
+against?
+---
+# Offset: 13997
+Yeah, that sounds good.
+---
+# Offset: 14021
+Oh, you're up for a game? Who do you want to go up against?
+---
+# Offset: 14083
+Good luck to you, then.
+---
+# Offset: 14108
+Ah, a board with a move limit. When you play on this board,
+you have to corner your opponent within a set number of
+moves.
+---
+# Offset: 14233
+You can take back as many moves as you want, so think
+carefully about what you want to do. Good luck to you,
+then.
+---
+# Offset: 14351
+Actually, I'll pass.
+---
+# Offset: 14372
+Okay, then. Come back whenever you feel like playing.
+---
+# Offset: 14426
+Tell me about this place.
+---
+# Offset: 14452
+Hey there. Haven't seen you around here before. You looking
+to play some shogi? Well, good for you.
+---
+# Offset: 14553
+We have ranked matches for those looking to make it to the
+top, as well as a challenge mode.
+---
+# Offset: 14647
+In ranked matches, you choose your opponent from those at a
+similar level as you. You have to improve your rank for a
+chance against the best.
+---
+# Offset: 14792
+If you beat a higher-ranked player, you go to that rank.
+Keep aiming for the top.
+---
+# Offset: 14875
+In challenge mode, you use a special board. At first you
+have an advantage, but gradually the board will become
+harder and harder.
+---
+# Offset: 15008
+It's \500 a game, but you get a prize if you win. Good
+luck.
+---
+# Offset: 15070
+What's that? You don't have enough money? Come back once
+you have \500, then.
+---
+# Offset: 15149
+Welcome! We have a campaign going on right now to find the
+new Shogi King. Wanna play? It's free!
+---
+# Offset: 15248
+Yeah, that sounds good.
+---
+# Offset: 15272
+Okay. Who do you want to go up against?
+---
+# Offset: 15313
+Good luck to you, then.
+---
+# Offset: 15338
+Yeah, that sounds good.
+---
+# Offset: 15362
+Oh, you're up for a game? Who do you want to go up against?
+---
+# Offset: 15423
+Good luck to you, then.
+---
+# Offset: 15449
+Play a ranked match.
+---
+# Offset: 15470
+Play challenge mode.
+---
+# Offset: 15491
+Ask for instructions.
+---
+# Offset: 15513
+Never mind.
+---
+# Offset: 15525
+Yes
+---
+# Offset: 15529
+No
+---
+# Offset: 15532
+Yes
+---
+# Offset: 15536
+No
+---
+# Offset: 15539
+Play a ranked match.
+---
+# Offset: 15560
+Play challenge mode.
+---
+# Offset: 15581
+Ask for instructions.
+---
+# Offset: 15603
+Never mind.
+---

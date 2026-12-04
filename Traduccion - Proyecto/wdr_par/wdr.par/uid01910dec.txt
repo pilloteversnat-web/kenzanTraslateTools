@@ -1,0 +1,26 @@
+﻿# Offset: 1764
+Should keep the rabble out.
+---
+# Offset: 1792
+Good. Let's keep going.
+---
+# Offset: 1817
+Nh? Hold up.
+---
+# Offset: 1830
+What is it?
+---
+# Offset: 1846
+The fire door controls?
+---
+# Offset: 1870
+Yeah. Keep the freak show downstairs from comin' after for
+us.
+---
+# Offset: 1934
+That's not a bad idea. I'll stand watch. You close the
+door.
+---
+# Offset: 1996
+Tch. Why the hell should I take orders from you?
+---

@@ -1,0 +1,48 @@
+﻿# Offset: 4272
+Wow! We won!
+---
+# Offset: 4285
+You're really good at golf, Mr. Akiyama. I'm impressed!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4381
+We should do this again! We'll beat them next time, too!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4482
+Yay! We got a prize!
+---
+# Offset: 4503
+I bet we can take the top spot next time!
+---
+# Offset: 4545
+Call me again sometime, okay?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4619
+That was fun! Call me again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4701
+Aww... You're too good, Mr. Akiyama.
+---
+# Offset: 4738
+I'll beat ya next time!
+---
+# Offset: 4762
+Call me again sometime, okay?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4836
+A draw, huh? Good game!
+---
+# Offset: 4860
+I'll beat ya next time!
+---
+# Offset: 4884
+Call me again sometime, okay?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4958
+I did it! Heh, pretty good, huh?
+---
+# Offset: 4991
+Call me again sometime, okay?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 5065
+Thanks for waiting.<Color:255,200,200,255>⑮<Color:Default>
+---

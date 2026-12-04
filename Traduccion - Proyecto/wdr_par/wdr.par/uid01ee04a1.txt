@@ -1,0 +1,3 @@
+﻿# Offset: 258
+("The automatic door is out of order." Hmm...)
+---

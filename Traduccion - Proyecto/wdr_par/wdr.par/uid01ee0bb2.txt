@@ -1,0 +1,63 @@
+﻿# Offset: 4461
+(Huh? What's with this big bag? Uh oh.)
+---
+# Offset: 4502
+(It moved. Don't tell me...)
+---
+# Offset: 4536
+Here we go again.
+---
+# Offset: 4554
+Ooh! Ooh!
+---
+# Offset: 4564
+(Hmm, looks like he wants to challenge me here, too.)
+---
+# Offset: 4618
+Oahh!
+---
+# Offset: 4625
+Hey!
+---
+# Offset: 4631
+Heh, he's chomping at the bit. Okay, you're on!
+---
+# Offset: 4679
+Get a clean hit on all balls.
+---
+# Offset: 4710
+(Huh? Strange... What's this big bag?)
+---
+# Offset: 4750
+(Did it just move? What the hell?!)
+---
+# Offset: 4791
+!!!
+---
+# Offset: 4795
+Ooh, ahh, ooh.
+---
+# Offset: 4810
+(Huh? This one isn't looking for a fight.)
+---
+# Offset: 4853
+Hey... Who are you? What do you want?
+---
+# Offset: 4891
+Ooh! Ooh!
+---
+# Offset: 4901
+(Hmm? Looks like he wants to challenge me...)
+---
+# Offset: 4947
+Oahh!
+---
+# Offset: 4954
+Hey!
+---
+# Offset: 4960
+Heh, he's chomping at the bit. Okay, you're on!
+---
+# Offset: 5008
+Get a clean hit on all balls.
+---

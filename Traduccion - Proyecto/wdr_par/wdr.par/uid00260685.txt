@@ -1,0 +1,56 @@
+﻿# Offset: 4000
+(There they are!)
+---
+# Offset: 4018
+(Anything could happen in there. Better go in prepared.)
+---
+# Offset: 4075
+(Rushing in unprepared will only make things worse.)
+---
+# Offset: 4129
+Hey, you guys okay?!
+---
+# Offset: 4150
+Mr. Kiryu?! Wh-What're you doing here?!
+---
+# Offset: 4190
+I heard you headed this way. What were you thinking?!
+---
+# Offset: 4244
+I'm sorry. I just couldn't stand there and do nothing.
+---
+# Offset: 4299
+Never mind. We better get out of here, quick.
+---
+# Offset: 4347
+What theｷ?!
+---
+# Offset: 4359
+Hey scumbags! I'm right here! Come and get me! C'mon, bring
+it!
+---
+# Offset: 4424
+Akaishi! What're you doing?!
+---
+# Offset: 4453
+Mr. Kiryu, I need to do this.
+---
+# Offset: 4483
+I'm counting on you to get the others to safety!
+---
+# Offset: 4533
+Akaishi!
+---
+# Offset: 4542
+(Shit. He's going to get himself killed.)
+---
+# Offset: 4584
+(But this might be our only chance. I have to get these
+people out of here now.)
+---
+# Offset: 4669
+Get ready first.
+---
+# Offset: 4686
+Help them now.
+---

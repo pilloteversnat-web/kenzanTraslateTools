@@ -1,0 +1,142 @@
+﻿# Offset: 12573
+Awright, let's do this. I ain't losin'!
+---
+# Offset: 12613
+Ready to head in?
+---
+# Offset: 12631
+You bet.
+---
+# Offset: 12641
+Awright, let's do this. I ain't losin'!
+---
+# Offset: 12681
+Ready to head in?
+---
+# Offset: 12699
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 12768
+Wait, you're broke?
+---
+# Offset: 12788
+Sorry...
+---
+# Offset: 12797
+Aw, and here I was all set to school ya. Guess I'll just
+go home now.
+---
+# Offset: 12868
+(Should've made sure I had enough.)
+---
+# Offset: 12912
+Ya never said you were such a darts pro!
+---
+# Offset: 12953
+Why ruin the surprise?
+---
+# Offset: 12976
+Ha ha, I had fun! Hafta do this again soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13046
+Bye for now!<Color:7>⑮<Color:Default>
+---
+# Offset: 13086
+Guess we tied. You're pretty good!
+---
+# Offset: 13121
+I could say the same to you.
+---
+# Offset: 13150
+I had fun! Hafta do this again soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13213
+Bye for now!<Color:7>⑮<Color:Default>
+---
+# Offset: 13253
+Sorry, Mr. Akiyama. Takes more'n that to beat me!<Color:7>⑮<Color:Default>
+---
+# Offset: 13329
+Apparently so.
+---
+# Offset: 13344
+I had fun, though! Hafta do this again soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13415
+Bye for now!<Color:7>⑮<Color:Default>
+---
+# Offset: 13455
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13521
+Awright, let's do this. I ain't losin'!
+---
+# Offset: 13561
+Ready to head in?
+---
+# Offset: 13579
+You bet.
+---
+# Offset: 13589
+Awright, let's do this. I ain't losin'!
+---
+# Offset: 13629
+Ready to head in?
+---
+# Offset: 13647
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13716
+Wait, you're broke?
+---
+# Offset: 13736
+Sorry...
+---
+# Offset: 13745
+Aw, and here I was all set to school ya. Guess I'll just
+go home now.
+---
+# Offset: 13816
+(Should've made sure I had enough.)
+---
+# Offset: 13860
+Ya never said you were such a darts pro!
+---
+# Offset: 13901
+Why ruin the surprise?
+---
+# Offset: 13924
+Ha ha, I had fun! Ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 13991
+Sure, let's go.
+---
+# Offset: 14008
+Guess we tied. You're pretty good!
+---
+# Offset: 14043
+I could say the same to you.
+---
+# Offset: 14072
+I had fun! Ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 14132
+Sure, let's go.
+---
+# Offset: 14149
+Sorry, Mr. %s. Takes more'n that to beat me!<Color:7>⑮<Color:Default>
+---
+# Offset: 14220
+Apparently so.
+---
+# Offset: 14235
+I had fun, though! Ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 14303
+Sure, let's go.
+---
+# Offset: 14320
+Serious error! No conversation selection flag has been set!
+---

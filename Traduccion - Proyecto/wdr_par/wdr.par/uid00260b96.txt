@@ -1,0 +1,19 @@
+﻿# Offset: 1388
+Akiyaｷer, Mr. Akiyama! I'm real sorry. Honest!
+---
+# Offset: 1435
+Yeah, you're an honest one, all right.
+---
+# Offset: 1474
+Here's the money I owe, and another chunk on top
+to apologize.
+---
+# Offset: 1539
+You got an <Color:8>envelope<Color:Default>.
+---
+# Offset: 1585
+You got ｼ<Color:8>\80ｽ000<Color:Default>.ｼ
+---
+# Offset: 1628
+G-Good-bye, then!
+---

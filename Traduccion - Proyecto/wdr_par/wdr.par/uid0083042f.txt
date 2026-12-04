@@ -1,0 +1,73 @@
+﻿# Offset: 4076
+Well, that was quite a game.
+---
+# Offset: 4105
+By the way, we're holding a little contest for couples
+who play each other. Would you like to give it a try?
+---
+# Offset: 4215
+A contest?
+---
+# Offset: 4226
+That's right, it's the Bank for Prizes contest.
+---
+# Offset: 4274
+Prize names are written on the pool table. Make a bank
+shot onto one to win that prize!
+---
+# Offset: 4364
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 4460
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 4556
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 4652
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 4748
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 4844
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 4940
+There are some prizes that your lady friend will have to
+work extra hard for. What do you say?
+---
+# Offset: 5037
+Ha ha ha! Sounds like fun. Good luck, Mr. Akiyama!
+---
+# Offset: 5088
+Ha ha ha! Sounds fun. Go get 'em, Mr. Akiyama!
+---
+# Offset: 5135
+Ah ha ha! Sounds fun. Good luck, Mr. Majima!
+---
+# Offset: 5180
+Ah ha ha! That sounds like fun. You can do it, Mr. Goda!
+---
+# Offset: 5237
+Ah ha ha! That sounds like fun. Give it your best shot,
+Mr. Goda!
+---
+# Offset: 5304
+Ah ha ha! Sounds like fun. Good luck, Mr. Kiryu!
+---
+# Offset: 5353
+Ah ha ha! Sounds fun. Go get 'em, Mr. Kiryu!
+---
+# Offset: 5398
+Okay, I'll give it a try.
+---
+# Offset: 5424
+All right, then!
+---

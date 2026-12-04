@@ -1,0 +1,79 @@
+﻿# Offset: 4289
+Dad!
+---
+# Offset: 4295
+Hina?! You're all right!
+---
+# Offset: 4320
+Dad! What are you doing all the way in here?! It's
+dangerous!
+---
+# Offset: 4383
+What am I doing?! I was looking for you! When I got to
+Kamurocho and they told me how bad the zombies were, I was
+beside myself with worry.
+---
+# Offset: 4525
+You... You were worried about me?
+---
+# Offset: 4559
+Of course! What kind of parent wouldn't worry about his
+daughter?!
+---
+# Offset: 4627
+Dad...
+---
+# Offset: 4634
+Come on. Let's go home.
+---
+# Offset: 4658
+I'm sorry I made you worry, Dad. But I'm still not ready to
+go home.
+---
+# Offset: 4728
+What are you talking about? You know better than anybody
+how dangerous it is here.
+---
+# Offset: 4812
+I do. All the more reason why I can't just abandon
+everybody and run away to save myself.
+---
+# Offset: 4903
+But, Hina...!
+---
+# Offset: 4917
+I want to start my own business someday and be the kind of
+person who can take care of things, not run away at the
+first sign of trouble.
+---
+# Offset: 5057
+I don't want to selfishly think only of myself. I want to
+fight the zombies here together with the others, and I want
+to win!
+---
+# Offset: 5185
+...
+---
+# Offset: 5189
+Ya might as well give up. I'm sure ya know she never
+listens to anybody once her mind's made up.
+---
+# Offset: 5287
+Hmm...
+---
+# Offset: 5294
+I'll make sure Hina stays safe. You can rest assured.
+---
+# Offset: 5348
+Thank you, Mr. Goda.
+---
+# Offset: 5369
+See, Dad? I'll be fine. Now don't worry, okay?
+---
+# Offset: 5416
+Okay, fine. Just don't do anything crazy, do you
+understand?
+---
+# Offset: 5478
+Oh, Dad! Thank you!
+---

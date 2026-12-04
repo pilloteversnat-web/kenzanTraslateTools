@@ -1,0 +1,54 @@
+﻿# Offset: 2431
+Yeah?
+---
+# Offset: 2437
+Bad news. Next guy gone missin' is Morisaki.
+---
+# Offset: 2486
+He's one of our toughest boys, and that's sayin' somethin'.
+---
+# Offset: 2546
+Sounds like fun.
+---
+# Offset: 2563
+Too much.
+---
+# Offset: 2573
+We'd send him in to bust heads when turf wars cropped up.
+Just him, solo.
+---
+# Offset: 2648
+Tough and crazy, then.
+---
+# Offset: 2671
+Only when he's fightin', though. Most of the time he's quiet
+as a mouse.
+---
+# Offset: 2745
+Ugh, how am I s'posed to find him, then?
+---
+# Offset: 2786
+Well, just don't provoke him if ya do.
+---
+# Offset: 2825
+He'd be a challenge, even for you.
+---
+# Offset: 2860
+Ya say that like it's a bad thing.
+---
+# Offset: 2895
+Boss, I hear he headed for Shichifuku Parking Lot.
+---
+# Offset: 2946
+Just be careful.
+---
+# Offset: 2963
+Shoulda told me that earlier.
+---
+# Offset: 2993
+And be careful? Who the hell ya think you're talkin' to?
+---
+# Offset: 3054
+(Awright, the north Senryo Avenue entrance should get me to
+Shichifuku Parking Lot.)
+---

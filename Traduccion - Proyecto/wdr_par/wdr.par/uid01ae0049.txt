@@ -1,0 +1,24 @@
+﻿# Offset: 1036
+Hold it... An amateur like you can't fool me.
+---
+# Offset: 1082
+Hold it... You wouldn't be cheating now, would you?
+---
+# Offset: 1134
+Heh, fair enough.
+---
+# Offset: 1152
+...
+---
+# Offset: 1156
+(She's not even fazed. Was I wrong?)
+---
+# Offset: 1193
+(Haruka says it'll be even. What should I do?)
+---
+# Offset: 1240
+(Haruka says it'll be odd. What should I do?)
+---
+# Offset: 1286
+(That's it for me.)
+---

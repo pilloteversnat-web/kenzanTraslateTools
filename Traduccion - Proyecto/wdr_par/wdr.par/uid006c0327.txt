@@ -1,0 +1,156 @@
+﻿# Offset: 7285
+Hello, sir. Welcome to Jewel. We appreciate your coming
+despite the situation out there.
+---
+# Offset: 7375
+We make absolutely certain the zombies can't get in, so
+you can relax here and have a good time.
+---
+# Offset: 7473
+Would you like to enter our establishment?
+---
+# Offset: 7516
+Hello, sir.
+---
+# Offset: 7528
+(Uh oh. I don't have enough money.)
+---
+# Offset: 7564
+Um, hold on.
+---
+# Offset: 7577
+I-Is something wrong? Is it zombies?!
+---
+# Offset: 7615
+No. Relax. It's not zombies. Sorry, but I'll have to come
+back later.
+---
+# Offset: 7686
+(I'll need at least \20,000.)
+---
+# Offset: 7719
+I see you have a copy of Naimaga. Would you like to
+use it?
+---
+# Offset: 7780
+All right, sir. Using Naimaga will get you a discount of
+\1,000.
+---
+# Offset: 7846
+Very well, sir.
+---
+# Offset: 7862
+Would you like to request a specific hostess?
+---
+# Offset: 7913
+Error.
+---
+# Offset: 7921
+Let's see.
+---
+# Offset: 7932
+Let's see.
+---
+# Offset: 7943
+Hmm.
+---
+# Offset: 7948
+Hmm.
+---
+# Offset: 7953
+I see. Please come again. And please be careful out there.
+---
+# Offset: 8013
+No request? Certainly, sir. Right this way.
+---
+# Offset: 8058
+Yuna? Certainly, sir.
+---
+# Offset: 8081
+I'm sorry. Yuna isn't here at the moment.
+---
+# Offset: 8125
+Saaya? Certainly, sir.
+---
+# Offset: 8149
+I'm sorry. Saaya isn't here at the moment.
+---
+# Offset: 8194
+Hina? Certainly, sir.
+---
+# Offset: 8217
+I'm sorry. Hina isn't here at the moment.
+---
+# Offset: 8261
+Miyabi? Certainly, sir.
+---
+# Offset: 8286
+I'm sorry. Miyabi isn't here at the moment.
+---
+# Offset: 8331
+Please come again. And please stay safe out
+there.
+---
+# Offset: 8384
+Here is your bill.
+---
+# Offset: 8403
+Okay, thanks.
+---
+# Offset: 8417
+Thank you very much, sir.
+---
+# Offset: 8443
+We look forward to seeing you again.
+---
+# Offset: 8480
+Now, then...
+---
+# Offset: 8493
+Enter.
+---
+# Offset: 8500
+Don't enter.
+---
+# Offset: 8513
+Use it.
+---
+# Offset: 8521
+Don't use it.
+---
+# Offset: 8535
+Miyabi Tateishi
+---
+# Offset: 8551
+No request.
+---
+# Offset: 8563
+Actually, I have to go.
+---
+# Offset: 8587
+Yuna
+---
+# Offset: 8592
+No request.
+---
+# Offset: 8604
+Actually, I have to go.
+---
+# Offset: 8628
+Saaya Kawai
+---
+# Offset: 8640
+No request.
+---
+# Offset: 8652
+Actually, I have to go.
+---
+# Offset: 8676
+Hina Sakuragi
+---
+# Offset: 8690
+No request.
+---
+# Offset: 8702
+Actually, I have to go.
+---

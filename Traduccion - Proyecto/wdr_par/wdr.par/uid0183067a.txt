@@ -1,0 +1,31 @@
+﻿# Offset: 728
+How to Play Rotation
+---
+# Offset: 749
+Rotation uses balls number 1 through 15.
+---
+# Offset: 790
+Try to sink balls into the table's pockets,
+starting with the lowest-numbered ball.
+---
+# Offset: 875
+Pocketing a ball awards the player with the
+same number of points as the ball's number.
+---
+# Offset: 964
+The first player to exceed 61 points wins.
+---
+# Offset: 1007
+Fouls
+---
+# Offset: 1013
+A foul results if the cue ball falls into a
+pocket or does not strike an object ball.
+---
+# Offset: 1100
+The opposing player may then take a shot by
+placing the cue ball anywhere on the table.
+---
+# Offset: 1189
+Now, let's give it a try.
+---

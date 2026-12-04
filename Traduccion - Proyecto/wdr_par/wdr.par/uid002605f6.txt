@@ -1,0 +1,156 @@
+﻿# Offset: 6169
+Those innocent civilians and Crimson Shield members,
+they'll all be...
+---
+# Offset: 6241
+Shit! What am I supposed to do?!
+---
+# Offset: 6274
+(This isn't looking good. What's my move here?)
+---
+# Offset: 6322
+(Better wait and see where this is going.)
+---
+# Offset: 6365
+Well, don't do anything crazy.
+---
+# Offset: 6396
+Why didn't you come to me sooner?
+---
+# Offset: 6430
+Huh?!
+---
+# Offset: 6436
+I might be able to help them.
+---
+# Offset: 6466
+Really?!
+---
+# Offset: 6475
+We both want to keep this city safe. I won't let them die.
+---
+# Offset: 6534
+B-But...
+---
+# Offset: 6543
+The Crimson Shield protects the streets of Kamurocho,
+right? I don't want anything else to happen to this town.
+---
+# Offset: 6656
+I want you and your people to keep doing your
+job here.
+---
+# Offset: 6713
+Mr. Kiryu...
+---
+# Offset: 6726
+...
+---
+# Offset: 6731
+Please, you have to save them.
+---
+# Offset: 6762
+Find the trapped civilians and the Crimson Shield members
+that disappeared.
+---
+# Offset: 6839
+Okay, leave it to me.
+---
+# Offset: 6861
+I won't forget this!
+---
+# Offset: 6883
+Why were you arguing with that soldier?
+---
+# Offset: 6923
+It's all about the Crimson Shield's efforts here in Kamurocho.
+You know, like the work you helped us with before?
+---
+# Offset: 7038
+Right... The Crimson Shield helps keep the peace on the
+streets of Kamurocho.
+---
+# Offset: 7117
+Exactly. And as you know, there are still innocent civilians
+trapped in there.
+---
+# Offset: 7197
+Crimson Shield members went in there to save them, but
+something must have happened.
+---
+# Offset: 7283
+We can't reach them, and even worse, the SDF has tightened
+the barricades and we can't get in.
+---
+# Offset: 7379
+So that's why you were arguing with them.
+---
+# Offset: 7421
+Our members and the people they went in to save are in
+serious danger! I need to get in there!
+---
+# Offset: 7517
+(This isn't looking good. What's my move here?)
+---
+# Offset: 7565
+(Better wait and see where this is going.)
+---
+# Offset: 7608
+Well, don't do anything crazy.
+---
+# Offset: 7639
+Why didn't you come to me sooner?
+---
+# Offset: 7673
+Huh?!
+---
+# Offset: 7679
+I might be able to help them.
+---
+# Offset: 7709
+Really?!
+---
+# Offset: 7718
+We both want to keep this city safe. I won't let them die.
+---
+# Offset: 7777
+B-But...
+---
+# Offset: 7786
+The Crimson Shield protects the streets of Kamurocho,
+right? I don't want anything else to happen to this town.
+---
+# Offset: 7899
+I want you and your people to keep doing your job here.
+---
+# Offset: 7955
+Mr. Kiryu...
+---
+# Offset: 7968
+...
+---
+# Offset: 7973
+Please, you have to save them.
+---
+# Offset: 8004
+Find the trapped civilians and the Crimson Shield members
+that disappeared.
+---
+# Offset: 8081
+Leave it to me.
+---
+# Offset: 8097
+I won't forget this!
+---
+# Offset: 8119
+Wait and see.
+---
+# Offset: 8133
+Help him.
+---
+# Offset: 8143
+Wait and see.
+---
+# Offset: 8157
+Help him.
+---

@@ -1,0 +1,94 @@
+﻿# Offset: 3860
+I hope Marina's okay...
+---
+# Offset: 3885
+Looking good, boss.
+---
+# Offset: 3905
+It's good to see you.
+---
+# Offset: 3927
+Hey. How are things going?
+---
+# Offset: 3954
+Well, to tell you the truth we have a bit of a problem.
+---
+# Offset: 4010
+What happened?
+---
+# Offset: 4025
+One of the hostesses, Marina, has been missing since
+yesterday. She's not the type to skip work without
+phoning in.
+---
+# Offset: 4143
+By yesterday, you mean last night? And there's still no
+sign of her?
+---
+# Offset: 4213
+That's right.
+---
+# Offset: 4227
+I heard she said she was going to meet someone before work.
+---
+# Offset: 4287
+And no word from her since then...
+---
+# Offset: 4323
+The Self Defense Force started putting up barricades
+yesterday, right?
+---
+# Offset: 4395
+Maybe she got trapped on the other side.
+---
+# Offset: 4436
+Very possible.
+---
+# Offset: 4452
+The Self Defense Force started putting up barricades
+yesterday, right?
+---
+# Offset: 4524
+Maybe she got trapped on the other side.
+---
+# Offset: 4565
+Very possible.
+---
+# Offset: 4580
+What're those barricades all about, anyway? The SDF has
+been crawling around like ants.
+---
+# Offset: 4669
+Yeah...
+---
+# Offset: 4677
+Your office is behind the barricade, right boss? Is
+everything good over there?
+---
+# Offset: 4758
+No, not too good at all.
+---
+# Offset: 4783
+Sorry to hear that. Anyway, I'll let you know as soon as
+we hear from Marina.
+---
+# Offset: 4862
+Thanks.
+---
+# Offset: 4870
+(Poor Marina. It doesn't look good for her. If she got left
+behind in the quarantine zone, she probably didn't make
+it.)
+---
+# Offset: 4993
+(But there's still a chance. Should I go in after her?)
+---
+# Offset: 5049
+(Now's not the time.)
+---
+# Offset: 5072
+Not now.
+---
+# Offset: 5081
+Head inside the quarantine zone.
+---

@@ -1,0 +1,31 @@
+﻿# Offset: 1782
+Hey, I took out all those things that were hanging around
+outside.
+---
+# Offset: 1850
+Really?! Phew... What a relief!
+---
+# Offset: 1887
+Hey, did you make it through okay?
+---
+# Offset: 1922
+I need your help! There are zombies outside this place.
+---
+# Offset: 1978
+Zombies? These things, huh?
+---
+# Offset: 2006
+Can you clear them out for me? I'd really appreciate it.
+---
+# Offset: 2064
+All right. I'll see what I can do.
+---
+# Offset: 2099
+Sure, I'll give it a shot!
+---
+# Offset: 2126
+All right, I'll have a stab!
+---
+# Offset: 2155
+Okay, I'll see what I can do!
+---

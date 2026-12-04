@@ -1,0 +1,137 @@
+﻿# Offset: 11804
+Welcome. Looking for anything in particular?
+---
+# Offset: 11850
+Will that be all?
+---
+# Offset: 11868
+No, I need something else.
+---
+# Offset: 11895
+I see. What will it be?
+---
+# Offset: 11920
+Stop by anytime you want.
+---
+# Offset: 11946
+Yeah, that's it.
+---
+# Offset: 11963
+All right, then. I'll take care of that for you.
+---
+# Offset: 12014
+Welcome. Looking for anything in particular?
+---
+# Offset: 12063
+Huh? You're not going to buy anything? You're joking,
+right?
+---
+# Offset: 12125
+Yeah...
+---
+# Offset: 12134
+I'll take this.
+---
+# Offset: 12150
+Certainly. I'll take care of that for you.
+---
+# Offset: 12194
+Welcome. Looking for anything in particular?
+---
+# Offset: 12243
+Huh? You're not buyin' anything? You're just playin'
+around, right?
+---
+# Offset: 12312
+Yeah...
+---
+# Offset: 12321
+I'll take this.
+---
+# Offset: 12337
+Certainly. I'll take care of that for you.
+---
+# Offset: 12381
+Welcome. Looking for anything in particular?
+---
+# Offset: 12430
+Huh? You're not going to buy anything? You're joking,
+right?
+---
+# Offset: 12492
+Hold yer horses. I'm still thinkin'.
+---
+# Offset: 12530
+Make it this.
+---
+# Offset: 12544
+Certainly. I'll take care of that for you.
+---
+# Offset: 12588
+Welcome. Looking for anything in particular?
+---
+# Offset: 12637
+Huh? You're not buying anything? Is something the matter?
+---
+# Offset: 12695
+Wait...
+---
+# Offset: 12704
+I'll take this.
+---
+# Offset: 12720
+Certainly. I'll take care of that for you.
+---
+# Offset: 12764
+Welcome. Looking for anything in particular?
+---
+# Offset: 12813
+Huh? You're not going to buy anything? You're joking,
+right?
+---
+# Offset: 12875
+Wait...
+---
+# Offset: 12884
+I'll take this.
+---
+# Offset: 12900
+Certainly. I'll take care of that for you.
+---
+# Offset: 12944
+Welcome. Looking for anything in particular?
+---
+# Offset: 12993
+Huh? Aren't you buying anything? I mean, I know it's
+expensive...
+---
+# Offset: 13060
+Hold on.
+---
+# Offset: 13070
+I'll take this.
+---
+# Offset: 13086
+Certainly. I'll take care of that for you.
+---
+# Offset: 13130
+Welcome. Looking for anything in particular?
+---
+# Offset: 13179
+Huh? You're not buyin' anything? What's wrong?
+---
+# Offset: 13226
+Nothing...
+---
+# Offset: 13238
+I'll take this.
+---
+# Offset: 13254
+Certainly. I'll take care of that for you.
+---
+# Offset: 13298
+Not yet.
+---
+# Offset: 13307
+Yes.
+---

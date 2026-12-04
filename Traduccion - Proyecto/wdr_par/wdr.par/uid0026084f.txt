@@ -1,0 +1,52 @@
+﻿# Offset: 2540
+Mon! Thank goodness you're all right!
+---
+# Offset: 2580
+Mr. Majima, I can't thank you enough! So, what happened to
+Shinji...?
+---
+# Offset: 2651
+I'm guessin' he's just fine. I saw him runnin' away with
+his tail between his legs.
+---
+# Offset: 2736
+I see. Poor guy. I hope the zombies don't get him. I
+wonder if I should've let him take me out just one last
+time?
+---
+# Offset: 2853
+Don't be an idiot. None of this was yer fault. He brought
+it all on himself.
+---
+# Offset: 2931
+But still...
+---
+# Offset: 2944
+Hmph. You used to be a girl that'd chew men up and spit 'em
+out. Ya didn't give a damn about any of 'em.
+---
+# Offset: 3050
+But now, looks like you've really learned to give a shit
+about people.
+---
+# Offset: 3122
+And it's all thanks to you. No one ever put me in my place
+before like you did. You were always brutally honest with
+me.
+---
+# Offset: 3245
+Remember what I promised you, that day we first met? That
+I'd become the kind of girl you like?
+---
+# Offset: 3342
+Yeah, I remember. I guess you pass. Barely.
+---
+# Offset: 3386
+I do?! Does that mean I can be your girl?
+---
+# Offset: 3428
+Hmph. Sure, if you think you can keep up with me.
+---
+# Offset: 3478
+Of course!<Color:255,200,200,255>⑮<Color:Default>
+---

@@ -1,0 +1,31 @@
+﻿# Offset: 1312
+Whew, that was a close one! Thanks for taking care of those
+zombies.
+---
+# Offset: 1382
+Now we can reopen the place. Hope to see you back here!
+---
+# Offset: 1438
+Hello there. What can I do for you today?
+---
+# Offset: 1480
+What'll it be?
+---
+# Offset: 1497
+Many thanks.
+---
+# Offset: 1510
+What do you want to sell?
+---
+# Offset: 1537
+Many thanks.
+---
+# Offset: 1550
+Buy something.
+---
+# Offset: 1565
+Sell something.
+---
+# Offset: 1581
+Never mind.
+---

@@ -1,0 +1,607 @@
+﻿# Offset: 23397
+Sorry to keep you waiting.
+---
+# Offset: 23425
+This is Yuna.
+---
+# Offset: 23440
+Hello.
+---
+# Offset: 23449
+Sorry to keep you waiting.
+---
+# Offset: 23477
+This is Yuna.
+---
+# Offset: 23492
+Hello.
+---
+# Offset: 23501
+Sorry to keep you waiting.
+---
+# Offset: 23529
+This is Yuna.
+---
+# Offset: 23544
+Hello.
+---
+# Offset: 23552
+Hello.
+---
+# Offset: 23560
+I'm Yuna.
+---
+# Offset: 23570
+Hello!
+---
+# Offset: 23578
+I'm Yuna.
+---
+# Offset: 23588
+Hello!
+---
+# Offset: 23596
+I'm Yuna.
+---
+# Offset: 23606
+Hello.
+---
+# Offset: 23613
+I'm Yuna.
+---
+# Offset: 23625
+Hello.
+---
+# Offset: 23632
+I'm so glad you came.
+---
+# Offset: 23656
+Hello.
+---
+# Offset: 23663
+Ohｽ Mr. Akiyama! You didn't request me todayｽ did you?
+---
+# Offset: 23718
+Oops. It looks like someone has requested me.
+---
+# Offset: 23764
+Please enjoy your stay.
+---
+# Offset: 23788
+Nowｽ if you'll excuse me.
+---
+# Offset: 23814
+It's very nice to meet you. I'm Yuna.
+---
+# Offset: 23852
+I'm Kazuma Kiryu. Nice to meet you.
+---
+# Offset: 23888
+You must've had a terrible time getting hereｽ with all the
+zombies outside.
+---
+# Offset: 23965
+Yeah. I wasn't here when it startedｽ but I heard it was
+pretty sudden.
+---
+# Offset: 24037
+Ohｽ my goodness! Until a few days agoｽ it was just one
+little part of Kamurocho. This area was safe. But now the
+quarantine zone has spread.
+---
+# Offset: 24180
+Don't worry. It'll be safe to go outside again soon.
+---
+# Offset: 24233
+I hope you're right.
+---
+# Offset: 24254
+You don't seem all that surprised by the zombies. Aren't
+you scared?
+---
+# Offset: 24324
+I AM scared. But I've heard tales about zombies in my
+homeland China ever since I was little.
+---
+# Offset: 24419
+Really?
+---
+# Offset: 24427
+Yesｽ there are legends about ｼjiang shiｽｼ what you call
+ｼkyonshiｼ here in Japanｽ or reanimated corpses. They jump up
+and attack people.
+---
+# Offset: 24565
+Ohｽ I've heard of thoseｽ too!
+---
+# Offset: 24595
+Chinese zombiesｽ huh? I think I remember a movie about
+those.
+---
+# Offset: 24658
+Yesｽ they went through a popular phase here in Japan for a
+time. I'm always glad when Japan takes an interest in
+Chinese culture.
+---
+# Offset: 24790
+Ohｽ Mr. Kiryu! I'm glad to see you're safe.
+---
+# Offset: 24834
+Heh. Did you think the zombies got me?
+---
+# Offset: 24873
+Knowing youｽ I thought you'd be just fine.<Color:255,200,200,255>⑮<Color:Default> But there have
+been a few customers who haven't come back...
+---
+# Offset: 25018
+I see.
+---
+# Offset: 25025
+I like to think those people escaped the zone safely.
+---
+# Offset: 25079
+Maybe the fact that they haven't been back is proof that
+they got out all right.
+---
+# Offset: 25161
+That's a good way to look at it. Think positive.
+---
+# Offset: 25210
+Exactly! Nowｽ you continue to stay safeｽ all right?
+---
+# Offset: 25262
+Contact the programmer if this message is displayed.
+---
+# Offset: 25315
+Contact the programmer if this message is displayed.
+---
+# Offset: 25368
+Contact the programmer if this message is displayed.
+---
+# Offset: 25421
+Yuna doesn't appear as Kiryu's second hostess. Contact the
+programmer if this message is displayed.
+---
+# Offset: 25522
+Yuna doesn't appear as Kiryu's second hostess. Contact the
+programmer if this message is displayed.
+---
+# Offset: 25623
+Yuna doesn't appear as Kiryu's second hostess. Contact the
+programmer if this message is displayed.
+---
+# Offset: 25724
+Yuna doesn't appear as Kiryu's second hostess. Contact the
+programmer if this message is displayed.
+---
+# Offset: 25825
+Yuna doesn't appear as Kiryu's second hostess. Contact the
+programmer if this message is displayed.
+---
+# Offset: 25926
+Yuna doesn't appear as Kiryu's second hostess. Contact the
+programmer if this message is displayed.
+---
+# Offset: 26027
+It's very nice to meet you. I'm Yuna.
+---
+# Offset: 26065
+I'm Shun Akiyama. Manｽ you sure look good in a Chinese
+dress!
+---
+# Offset: 26128
+Hee hee. Thank you. I'm actually Chinese.
+---
+# Offset: 26170
+You are? Your Japanese is very good.
+---
+# Offset: 26207
+I get that a lot. What do you think of Chinese womenｽ
+Mr. Akiyama?
+---
+# Offset: 26275
+I guess I've always liked Japanese women. The traditionalｽ
+old-fashioned kind.
+---
+# Offset: 26355
+You mean women who've learned the tea ceremonyｽ and who
+know how to put on a kimono?
+---
+# Offset: 26441
+Yeahｽ that's it. I've always been attracted to that type.
+---
+# Offset: 26499
+I studied the tea ceremonyｽ and I know how to put on a
+kimono.
+---
+# Offset: 26563
+Wow! Really? There are lots of Japanese women who can't
+even do those things.
+---
+# Offset: 26642
+I'm one of them!
+---
+# Offset: 26659
+I'd love for you to see me in kimono someday.
+---
+# Offset: 26705
+Yesｽ I'd like thatｽ too.
+---
+# Offset: 26730
+There sure are a lot of beautiful onesｷtall and slenderｽ
+with fair skin.
+---
+# Offset: 26804
+Yesｽ I've seen quite a few beautiful onesｽ myself.
+---
+# Offset: 26855
+Ohｽ you're one of themｽ of course!
+---
+# Offset: 26890
+Really? You're a sweet talkerｽ aren't youｽ Mr. Akiyama?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26986
+Really! I mean it!
+---
+# Offset: 27005
+He's right. Even I can tell what a beauty you areｽ Yuna.
+---
+# Offset: 27062
+Hee hee. I think I like youｽ Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27144
+I don't really think anything in particular.
+---
+# Offset: 27189
+You don't like them?
+---
+# Offset: 27210
+Noｽ what I mean isｽ raceｽ nationalityｽ things like thatｽ
+don't really matterｽ do they? I judge each woman on her own
+merits.
+---
+# Offset: 27337
+Hee hee. That's a lovely way to think.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27416
+I agree. How sophisticated!
+---
+# Offset: 27444
+I've lived half my life in Chinaｽ and half in Japanｽ so
+I feel like I can behave like either a Japanese womanｽ or a
+Chinese woman.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27617
+Wow. That gives you a pretty nice advantage.
+---
+# Offset: 27662
+How old do I look?
+---
+# Offset: 27681
+Your age? Hmm... About twenty-eight?
+---
+# Offset: 27718
+Unbelievable! I'm still only twenty-four!
+---
+# Offset: 27760
+Ha ha! Oops. Sorry. You just seem so mature and level-
+headedｽ that's all.
+---
+# Offset: 27836
+I thought you were olderｽ too. You're only two years older
+than me. Why are you so much more put together?
+---
+# Offset: 27944
+But people often tell me there's a huge gap between the way
+I look and the way I act.
+---
+# Offset: 28031
+A gapｽ huh? Like whatｽ for example?
+---
+# Offset: 28067
+I'm not telling. I wouldn't want you to be disappointed.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 28164
+But there's a little of that in everybody. It's pretty rare
+to have the inside and the outside match completelyｽ don't
+you think?
+---
+# Offset: 28296
+You really think so? Does that mean there's a gap between
+the way you look and the way you are insideｽ too?
+---
+# Offset: 28405
+Actuallyｽ I'm just the way I look. I never take things too
+seriously.
+---
+# Offset: 28476
+Ha ha ha! That's what you sayｽ but I bet there's something
+really special about you.
+---
+# Offset: 28562
+Hmm. I wonder. What might seem perfectly average to me
+might be unusual to somebody elseｽ I guess.
+---
+# Offset: 28662
+Good point. But I have to sayｽ you've really got me curious
+about you now!
+---
+# Offset: 28738
+All hostesses usually put on a front to some extent. Right?
+I meanｽ nobody believes they act the same way at home as
+they do in the club.
+---
+# Offset: 28878
+Come on! It's not like I'm completely hiding my true
+personality.
+---
+# Offset: 28945
+I meanｽ I might be a little stiff and unnatural when
+I first meet someoneｽ but that's just nerves.
+---
+# Offset: 29045
+You get nervous? You don't look like the type.
+---
+# Offset: 29092
+People say that to me all the time. I guess it just doesn't
+show. I'm sure you can make me feel at ease soonｽ though.
+---
+# Offset: 29211
+Heh heh. I'm good at that kind of thing.
+---
+# Offset: 29252
+I wouldn't be disappointed. I promise. I'm actually more
+interested in the real you.
+---
+# Offset: 29338
+The real meｽ huh? Actuallyｽ I'm not really a very self-
+aware person. I just know what my friends tell me.
+---
+# Offset: 29446
+Okayｽ I get it. So if I hang around you long enoughｽ I'll
+get to know the real youｽ tooｽ right?
+---
+# Offset: 29543
+You make it sound like I've got some deepｽ dark secrets!
+Wellｽ I don't think I doｽ anyway.
+---
+# Offset: 29635
+Heh heh. Now I'm even more curious.
+---
+# Offset: 29671
+Ohｽ Mr. Akiyama! I'm glad to see you again. Do you remember
+me?
+---
+# Offset: 29736
+Yunaｽ right? Of course I do. And you have a good memoryｽ
+yourself. Don't all us Japanese look the same to you?
+---
+# Offset: 29848
+Ha ha ha! Don't be silly. Besidesｽ you have the kind of
+face that leaves an impression. You stand out from the
+other customers.
+---
+# Offset: 29978
+Heh heh. I guess that comes in handyｽ then. Wellｽ seeing as
+we both remember each otherｽ let's get to know each other
+better.
+---
+# Offset: 30106
+Sounds good!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30159
+The dialog will end after one round if you enter a club
+more than once. Please report if this message is displayed.
+---
+# Offset: 30276
+Mr. Akiyama... I thought you'd request me again today.
+---
+# Offset: 30331
+Ohｽ sorry. You looked busy. I didn't want to bother you.
+---
+# Offset: 30388
+Ohｽ that makes me so sad. No matter how busy I getｽ
+I always have time to talk to you!
+---
+# Offset: 30476
+Yeah? In that caseｽ I'll definitely ask for you next time.
+---
+# Offset: 30535
+Good. I look forward to it.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30603
+The dialog will end after one round if you enter a club
+more than once. Please report if this message is displayed.
+---
+# Offset: 30720
+Yuna doesn't appear as Akiyama's second hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 30823
+Yuna doesn't appear as Akiyama's second hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 30926
+Yuna doesn't appear as Akiyama's second hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 31029
+Yuna doesn't appear as Akiyama's second hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 31132
+Yuna doesn't appear as Akiyama's second hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 31235
+Yuna doesn't appear as Akiyama's second hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 31338
+Contact the programmer if this message is displayed.
+---
+# Offset: 31391
+Contact the programmer if this message is displayed.
+---
+# Offset: 31444
+Contact the programmer if this message is displayed.
+---
+# Offset: 31497
+Contact the programmer if this message is displayed.
+---
+# Offset: 31550
+Contact the programmer if this message is displayed.
+---
+# Offset: 31603
+Contact the programmer if this message is displayed.
+---
+# Offset: 31656
+Contact the programmer if this message is displayed.
+---
+# Offset: 31709
+Contact the programmer if this message is displayed.
+---
+# Offset: 31762
+Contact the programmer if this message is displayed.
+---
+# Offset: 31815
+Contact the programmer if this message is displayed.
+---
+# Offset: 31868
+Contact the programmer if this message is displayed.
+---
+# Offset: 31921
+Contact the programmer if this message is displayed.
+---
+# Offset: 31974
+Yuna doesn't appear as Goda's first or third hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 32082
+Yuna doesn't appear as Goda's first or third hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 32190
+Yuna doesn't appear as Goda's first or third hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 32298
+Yuna doesn't appear as Goda's first or third hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 32406
+Yuna doesn't appear as Goda's first or third hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 32514
+Yuna doesn't appear as Goda's first or third hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 32622
+Mr. Godaｽ are you from somewhere other than Japanｽ by any
+chance?
+---
+# Offset: 32689
+Huh? What makes ya ask that?
+---
+# Offset: 32718
+Ohｽ forgive me. It's just something about your face... I'm
+Chineseｽ myselfｽ so I was curious.
+---
+# Offset: 32813
+Heh. You don't hafta apologize. You're right. But you're
+the first one who ever guessed it.
+---
+# Offset: 32906
+Really? That makes me happyｽ somehow.
+---
+# Offset: 32944
+I could tell you were a foreignerｽ too. Somewhere along the
+wayｽ I got pretty good at noticin' that kind of thing. I
+don't know why.
+---
+# Offset: 33079
+Usually people can't tell. It's amazing you could tell
+right away!
+---
+# Offset: 33147
+Did you always live in Kansaiｽ Mr. Goda?
+---
+# Offset: 33188
+Yeah. I didn't come over here until recently. Where are ya
+from in China?
+---
+# Offset: 33263
+Shanghai.
+---
+# Offset: 33273
+Shanghaiｽ eh? So that means you speak Shanghainese. Can ya
+speak Mandarin or Cantoneseｽ too?
+---
+# Offset: 33367
+Wellｽ I teach Chineseｽ so I do understand them both to some
+extentｽ but they're difficult.
+---
+# Offset: 33459
+I know it's more extreme in Chinaｽ but that kinda thing
+happens in Japanｽ too. Sometimes folks don't understand my
+Kansai dialect.
+---
+# Offset: 33592
+Hee hee. It must be difficult.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33663
+Mr. Goda! I remember now!
+---
+# Offset: 33689
+Huh? Remember what?
+---
+# Offset: 33709
+Aren't you a takoyaki chef?
+---
+# Offset: 33737
+Whatｽ have ya been to our stand?
+---
+# Offset: 33770
+I haveｽ just once. Your takoyaki was so delicious!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33861
+Oh yeah? Wellｽ we're closed right nowｽ but you hafta come
+again sometime when we open back up.
+---
+# Offset: 33957
+I definitely will.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 34016
+Contact the programmer if this message is displayed.
+---
+# Offset: 34069
+Contact the programmer if this message is displayed.
+---
+# Offset: 34122
+Contact the programmer if this message is displayed.
+---
+# Offset: 34175
+Cheers!
+---
+# Offset: 34183
+Cheers!
+---
+# Offset: 34191
+I guess I've always liked Japanese women.
+---
+# Offset: 34233
+There sure are a lot of beautiful ones.
+---
+# Offset: 34273
+I don't really think anything in particular.
+---
+# Offset: 34318
+But there's a little of that in everybody.
+---
+# Offset: 34361
+All hostesses put on a front to some extent.
+---
+# Offset: 34406
+I wouldn't be disappointed. I promise.
+---

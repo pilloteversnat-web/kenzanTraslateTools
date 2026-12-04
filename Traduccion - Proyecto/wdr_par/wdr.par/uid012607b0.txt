@@ -1,0 +1,116 @@
+﻿# Offset: 5877
+So Naoto didn't make it, huh?
+---
+# Offset: 5907
+There was nothing I could do. He jumped in to protect me
+from the zombie.
+---
+# Offset: 5982
+This doesn't seem real.
+---
+# Offset: 6006
+I betray my best friend to get with a guy, only for him to
+be killed by a zombie.
+---
+# Offset: 6089
+It happened. There's nothing we can do about it now.
+---
+# Offset: 6142
+I still can't sort everything out in my head. What do we
+do now, Marina?
+---
+# Offset: 6216
+I don't know.
+---
+# Offset: 6230
+Mr. Akiyama, right?
+---
+# Offset: 6250
+Yeah.
+---
+# Offset: 6256
+Take good care of Marina for me, huh?
+---
+# Offset: 6294
+She's doing her best to make a life for herself here in Tokyo.
+---
+# Offset: 6357
+Eri?
+---
+# Offset: 6362
+I know that this city isn't all fun and games.
+---
+# Offset: 6409
+But I really did feel sorry for Naoto getting left behind.
+---
+# Offset: 6468
+Eri...
+---
+# Offset: 6475
+...
+---
+# Offset: 6479
+Mr. Akiyama, this is for you. It's not much, I'm afraid.
+---
+# Offset: 6536
+You got a ｼ<Color:8>Bull's-Eye Amulet<Color:Default>.ｼ
+---
+# Offset: 6592
+Thanks, I appreciate it.
+---
+# Offset: 6617
+Well, I'm out of here. I have to talk to Naoto's parents.
+---
+# Offset: 6675
+That's not going to be easy.
+---
+# Offset: 6704
+Bye, then.
+---
+# Offset: 6716
+She's gone.
+---
+# Offset: 6728
+Yeah.
+---
+# Offset: 6734
+What are you going to do now?
+---
+# Offset: 6764
+You know, all I want to do is carry on fighting with you.
+---
+# Offset: 6822
+Huh?
+---
+# Offset: 6827
+There are still others trapped in the quarantine zone.
+I want to help protect them.
+---
+# Offset: 6912
+Just say the word, and I'll show you I can shoot with the
+best, boss!
+---
+# Offset: 6983
+Yeah, but what about Elise?
+---
+# Offset: 7011
+We need you there, too, you know?
+---
+# Offset: 7045
+I can't go back there just yet. It's just that I...
+---
+# Offset: 7097
+Yeah?
+---
+# Offset: 7103
+Well...
+---
+# Offset: 7111
+I'm a lifesaver. It's what I do.
+---
+# Offset: 7144
+I should have seen that coming. You got me there.
+---
+# Offset: 7194
+I'm looking forward to working with you, boss!
+---

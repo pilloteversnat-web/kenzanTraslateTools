@@ -1,0 +1,160 @@
+﻿# Offset: 11492
+Phew, we made it!
+---
+# Offset: 11511
+I never thought I'd get to do Watami with you, Mr. Goda.
+---
+# Offset: 11568
+Heh, let's head in.
+---
+# Offset: 11588
+Absolutely!<Color:7>⑮<Color:Default>
+---
+# Offset: 11627
+I never thought I'd get to do Watami with you, Mr. Goda.
+---
+# Offset: 11684
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11729
+What? Really?
+---
+# Offset: 11743
+Sorry...
+---
+# Offset: 11752
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11839
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11884
+Mmm, that was excellent!<Color:7>⑮<Color:Default> I don't think I've ever eaten
+so much here before.
+---
+# Offset: 11987
+Heh, it's good to have an appetite.
+---
+# Offset: 12023
+Thank you for the wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 12083
+This was a lot of fun, Mr. Goda. I should probably be
+getting back, but I'll see you soon!
+---
+# Offset: 12176
+Thank you for the meal. It's always so relaxing eating
+there.
+---
+# Offset: 12239
+Yeah.
+---
+# Offset: 12245
+This was fun! I should head back for now.
+---
+# Offset: 12288
+...
+---
+# Offset: 12292
+Somethin' wrong?
+---
+# Offset: 12309
+No, no. The food was well prepared, I just... I don't
+usually care for what I had.
+---
+# Offset: 12393
+Sorry to hear that.
+---
+# Offset: 12413
+I think I'll head on back for tonight.
+---
+# Offset: 12452
+(Feel bad feedin' her food she didn't like...)
+---
+# Offset: 12500
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12562
+Phew, we made it!
+---
+# Offset: 12581
+I never thought I'd get to do Watami with you, Mr. Goda.
+---
+# Offset: 12638
+Heh, let's head in.
+---
+# Offset: 12658
+Absolutely!<Color:7>⑮<Color:Default>
+---
+# Offset: 12697
+I never thought I'd get to do Watami with you, Mr. Goda.
+---
+# Offset: 12754
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12799
+What? Really?
+---
+# Offset: 12813
+Sorry...
+---
+# Offset: 12822
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 12909
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12954
+Mmm, that was excellent!<Color:7>⑮<Color:Default> I don't think I've ever eaten
+so much here before.
+---
+# Offset: 13057
+Heh, it's good to have an appetite.
+---
+# Offset: 13093
+Thank you for the wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 13153
+This was a lot of fun, Mr. Goda. Shall we head back to the
+club?
+---
+# Offset: 13219
+Sure.
+---
+# Offset: 13226
+Thank you for the meal. It's always so relaxing eating
+there.
+---
+# Offset: 13289
+Yeah.
+---
+# Offset: 13295
+This was fun, Mr. Goda. Shall we head back to the club?
+---
+# Offset: 13351
+Sure.
+---
+# Offset: 13358
+...
+---
+# Offset: 13362
+Somethin' wrong?
+---
+# Offset: 13379
+No, no. The food was well prepared, I just... I don't
+usually care for what I had.
+---
+# Offset: 13463
+Sorry to hear that.
+---
+# Offset: 13483
+Let's just head to the club, hm?
+---
+# Offset: 13516
+(Feel bad feedin' her food she didn't like...)
+---
+# Offset: 13564
+Serious error! No conversation selection flag has been set!
+---

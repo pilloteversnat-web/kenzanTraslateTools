@@ -1,0 +1,42 @@
+﻿# Offset: 2011
+I've come to a decision, Mr. Goda.
+---
+# Offset: 2046
+Yeah?
+---
+# Offset: 2052
+I'm leaving the quarantine zone and going to the maid cafｲ!
+---
+# Offset: 2112
+I've thought long and hard on it, and I need to set the
+record straight.
+---
+# Offset: 2186
+You're sure about this?
+---
+# Offset: 2210
+Yes. But I wanted to be sure to let you know before I left.
+---
+# Offset: 2270
+Seeing as this is... This may be the last time we'll get
+to speak.
+---
+# Offset: 2338
+And you think I'm gonna just let you waltz off on yer own?
+---
+# Offset: 2397
+Please, don't try to stop me!
+---
+# Offset: 2427
+Damn idiot! I ain't stoppin' ya. I'm goin' with.
+---
+# Offset: 2476
+What...? But it's too dangerous!
+---
+# Offset: 2509
+I'd rather risk my neck than run into ya later as a
+zombie. Sit tight. I'm on my way there.
+---
+# Offset: 2602
+...All right. I'll be here.
+---

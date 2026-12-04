@@ -1,0 +1,9 @@
+﻿# Offset: 396
+I hear noises from upstairs...
+---
+# Offset: 427
+Looks like there's tons of them outside still.
+---
+# Offset: 474
+Leave this place to us, sir.
+---

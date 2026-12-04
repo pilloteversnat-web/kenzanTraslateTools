@@ -1,0 +1,72 @@
+﻿# Offset: 5877
+That was incredible, Uncle Kaz! You must be the king of
+side-scrolling shooters!
+---
+# Offset: 5959
+You're really good at games, Uncle Kaz! I never knew.
+---
+# Offset: 6014
+(Haruka looks happy.)
+---
+# Offset: 6041
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6090
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 6144
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 6214
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 6289
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6338
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 6389
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6438
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 6497
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6546
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 6594
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6643
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 6695
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6744
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 6799
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6848
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 6901
+You almost had it! I think you should try one more time!
+---
+# Offset: 6959
+I wanted to watch...
+---
+# Offset: 6980
+Too bad. You almost had it, Uncle Kaz.
+---
+# Offset: 7021
+Uncle Kaz! Clear level 50 in Boxcelios 2 Turbo!
+---

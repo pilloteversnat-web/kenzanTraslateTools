@@ -1,0 +1,43 @@
+﻿# Offset: 2037
+Mr. Goda? That's you, right?
+---
+# Offset: 2066
+Yeah?
+---
+# Offset: 2072
+Hey! It's me, from inside the wall! We fought together for
+a bit, remember?
+---
+# Offset: 2149
+It was all of an hour, but it feels like we're old war
+buddies or something.
+---
+# Offset: 2227
+Sure I remember ya. Glad ya made it out in one piece.
+---
+# Offset: 2281
+We managed to meet up with the other team, thanks to you.
+---
+# Offset: 2339
+Here, this doesn't cover half of what you've done for us,
+but it's a start.
+---
+# Offset: 2416
+You got ｼ<Color:8>Gatling Gun Ammo<Color:Default>.ｼ
+---
+# Offset: 2469
+Heh, you don't owe me anything.
+---
+# Offset: 2501
+You've got to be kidding me.
+---
+# Offset: 2530
+I gave my report, and they commended me for rescuing a
+civilian! You believe that?
+---
+# Offset: 2614
+Seriously, I owe you big, man. Don't go dying on me now!
+---
+# Offset: 2671
+Heh, you neither.
+---

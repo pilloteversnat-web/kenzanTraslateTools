@@ -1,0 +1,40 @@
+﻿# Offset: 2306
+I'm Kondo. What's your name?
+---
+# Offset: 2335
+Akiyama.
+---
+# Offset: 2344
+Mr. Akiyama, huh? Get some rest. Although I guess that's
+easier said than done at a time like this.
+---
+# Offset: 2445
+Appreciate it.
+---
+# Offset: 2461
+Hey, you! You've got a gun, right?
+---
+# Offset: 2496
+Would you be willing to sell it?
+---
+# Offset: 2529
+Hm? What's your problem?
+---
+# Offset: 2554
+I have money. Come on, I'm begging you! I can't stand it
+here any longer.
+---
+# Offset: 2629
+Hey, calm down.
+---
+# Offset: 2645
+I've had enough of this place! I want to go home and see
+my daughter!
+---
+# Offset: 2716
+See this stuffed toy? I promised my little girl a present.
+I need to get out of here now!
+---
+# Offset: 2807
+Let it go, Akiyama. Best to stay out of it.
+---

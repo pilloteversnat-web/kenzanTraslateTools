@@ -1,0 +1,296 @@
+﻿# Offset: 9508
+----Change e----.
+---
+# Offset: 9526
+----Change e----.
+---
+# Offset: 9545
+----Change e----.
+---
+# Offset: 9563
+----Change e----.
+---
+# Offset: 9581
+----Change e----.
+---
+# Offset: 9599
+----Change e----.
+---
+# Offset: 9617
+----Change e----.
+---
+# Offset: 9635
+----Change e----.
+---
+# Offset: 9653
+----Change e----.
+---
+# Offset: 9671
+----Change e----.
+---
+# Offset: 9689
+----Change e----.
+---
+# Offset: 9707
+----Change e----.
+---
+# Offset: 9728
+----Change e----.
+----Change e----.
+---
+# Offset: 9766
+----Change e----.
+---
+# Offset: 9784
+----Change e----.
+---
+# Offset: 9802
+----Change e----.
+---
+# Offset: 9820
+----Change e----.
+---
+# Offset: 9838
+----Change e----.
+---
+# Offset: 9857
+----Change e----.
+---
+# Offset: 9875
+----Change e----.
+---
+# Offset: 9893
+----Change e----.
+---
+# Offset: 9912
+----Change e----.
+---
+# Offset: 9930
+----Change e----.
+---
+# Offset: 9948
+----Change e----.
+---
+# Offset: 9966
+----Change e----.
+---
+# Offset: 9984
+----Change e----.
+---
+# Offset: 10002
+----Change e----.
+---
+# Offset: 10020
+----Change e----.
+---
+# Offset: 10038
+%s----Change e----.
+----Change e----.
+---
+# Offset: 10077
+----Change e----.
+---
+# Offset: 10095
+----Change e----.
+---
+# Offset: 10113
+----Change e----.
+---
+# Offset: 10131
+----Change e----.
+---
+# Offset: 10149
+----Change e----.
+---
+# Offset: 10167
+----Change e----.
+---
+# Offset: 10185
+----Change e----.
+---
+# Offset: 10203
+----Change e----.
+---
+# Offset: 10221
+----Change e----.
+---
+# Offset: 10245
+----Change e----.
+---
+# Offset: 10263
+----Change e----.
+---
+# Offset: 10281
+----Change e----.
+---
+# Offset: 10299
+----Change e----.
+---
+# Offset: 10317
+----Change e----.
+---
+# Offset: 10335
+----Change e----.%s----Change e----.
+---
+# Offset: 10372
+----Change e----.
+---
+# Offset: 10391
+----Change e----.
+---
+# Offset: 10409
+----Change e----.
+---
+# Offset: 10427
+----Change e----.
+---
+# Offset: 10445
+----Change e----.
+---
+# Offset: 10463
+----Change e----.
+---
+# Offset: 10481
+----Change e----.
+---
+# Offset: 10499
+----Change e----.
+---
+# Offset: 10517
+----Change e----.
+---
+# Offset: 10535
+----Change e----.
+---
+# Offset: 10553
+----Change e----.
+---
+# Offset: 10571
+----Change e----.
+---
+# Offset: 10589
+----Change e----.
+---
+# Offset: 10607
+----Change e----.
+---
+# Offset: 10625
+----Change e----.
+---
+# Offset: 10644
+----Change e----.
+---
+# Offset: 10662
+----Change e----.
+---
+# Offset: 10680
+----Change e----.
+---
+# Offset: 10698
+----Change e----.
+---
+# Offset: 10717
+----Change e----.
+---
+# Offset: 10736
+----Change e----.
+---
+# Offset: 10754
+----Change e----.
+---
+# Offset: 10773
+----Change e----.
+---
+# Offset: 10791
+----Change e----.
+---
+# Offset: 10809
+----Change e----.<Color:7>キーワード<Color:Default>----Change e----.
+---
+# Offset: 10878
+<Color:7>ミッションキーワード<Color:Default>
+---
+# Offset: 10923
+----Change e----.<Color:8>アイテム<Color:Default>----Change e----.
+---
+# Offset: 10990
+----Change e----.<Color:8>Staminan X<Color:Default>----Change e----.
+---
+# Offset: 11059
+----Change e----.<Color:8>５０００円<Color:Default>----Change e----.
+---
+# Offset: 11128
+<Color:9>パンチ<Color:Default>----Change e----.
+---
+# Offset: 11176
+----Change e----.
+---
+# Offset: 11194
+----Change e----.
+---
+# Offset: 11212
+----Change e----.
+---
+# Offset: 11230
+----Change e----.
+---
+# Offset: 11248
+----Change e----.
+---
+# Offset: 11266
+----Change e----.
+---
+# Offset: 11284
+----Change e----.
+---
+# Offset: 11302
+----Change e----.
+---
+# Offset: 11320
+----Change e----.
+---
+# Offset: 11338
+----Change e----.
+---
+# Offset: 11356
+----Change e----.
+---
+# Offset: 11374
+----Change e----.
+---
+# Offset: 11392
+----Change e----.
+---
+# Offset: 11410
+----Change e----.
+---
+# Offset: 11428
+----Change e----.
+---
+# Offset: 11446
+----Change e----.
+---
+# Offset: 11464
+----Change e----.
+---
+# Offset: 11482
+----Change e----.
+---
+# Offset: 11500
+----Change e----.
+---
+# Offset: 11518
+----Change e----.
+---
+# Offset: 11536
+----Change e----.
+---
+# Offset: 11554
+----Change e----.
+---
+# Offset: 11572
+----Change e----.
+---
+# Offset: 11590
+----Change e----.
+---

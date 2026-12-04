@@ -1,0 +1,44 @@
+﻿# Offset: 1516
+I'll draw one card.
+---
+# Offset: 1536
+I'll stay with this hand.
+---
+# Offset: 1562
+You can double your bet, but you must draw one more card.
+---
+# Offset: 1620
+Split your hand in two. The second hand will mirror your
+current bet.
+---
+# Offset: 1691
+Folding at this point will return half of your current bet.
+---
+# Offset: 1751
+Set half the bet amount as insurance against the possibility
+that the dealer has blackjack.
+---
+# Offset: 1844
+Play by betting chips between the minimum and maximum
+betting limit.
+---
+# Offset: 1914
+Play by betting the same number of chips you bet in the
+last game.
+---
+# Offset: 1982
+Standard blackjack.
+Bonus: 2ｽ000 chips.
+---
+# Offset: 2023
+Blackjack using a deck with no 2, 3, or 4 cards.
+Bonus: 2ｽ500 chips.
+---
+# Offset: 2093
+Blackjack using a deck with no 7, 8, or 9 cards.
+Bonus: 2ｽ000 chips.
+---
+# Offset: 2163
+Blackjack using a deck with no J, Q, or K cards.
+Bonus: 4ｽ000 chips.
+---

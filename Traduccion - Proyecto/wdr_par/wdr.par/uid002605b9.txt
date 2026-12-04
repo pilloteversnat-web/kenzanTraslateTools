@@ -1,0 +1,16 @@
+﻿# Offset: 909
+Got a second? You haven't seen a cat around here, have you?
+---
+# Offset: 970
+There was one here just now. It ran away when I went to
+pet it.
+---
+# Offset: 1035
+Yeah? Did you see where it went?
+---
+# Offset: 1068
+Over towards that wall.
+---
+# Offset: 1092
+Over there? Thanks.
+---

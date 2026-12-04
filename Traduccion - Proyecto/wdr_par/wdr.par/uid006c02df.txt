@@ -1,0 +1,135 @@
+﻿# Offset: 12185
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 12221
+Ha ha, you're really fired up, huh?
+---
+# Offset: 12257
+C'mon, let's head inside!
+---
+# Offset: 12284
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 12320
+C'mon, let's head inside!
+---
+# Offset: 12346
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 12415
+Wait, you're broke?
+---
+# Offset: 12435
+Sorry...
+---
+# Offset: 12444
+Aw, and here I was gettin' all fired up... Guess
+I'll just go home.
+---
+# Offset: 12513
+(Should've made sure I had enough.)
+---
+# Offset: 12557
+Didn't know ya were such a pool shark, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 12635
+Eh, I do all right.
+---
+# Offset: 12655
+That was super fun! See ya again soon?<Color:7>⑮<Color:Default>
+---
+# Offset: 12721
+Guess we tied. You're a tough guy to beat!
+---
+# Offset: 12764
+You're no slouch, either.
+---
+# Offset: 12790
+I had fun tonight. See ya at the club soon?<Color:7>⑮<Color:Default>
+---
+# Offset: 12861
+I'm pretty good, right? Ha ha, next time ya better bring
+yer A-game!
+---
+# Offset: 12931
+I'll have to bone up a bit.
+---
+# Offset: 12959
+I had fun tonight. See ya at the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13030
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13096
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 13132
+Ha ha, you're really fired up, huh?
+---
+# Offset: 13168
+C'mon, let's head inside!
+---
+# Offset: 13195
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 13231
+C'mon, let's head inside!
+---
+# Offset: 13257
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13326
+Wait, you're broke?
+---
+# Offset: 13346
+Sorry...
+---
+# Offset: 13355
+Aw, and here I was gettin' all fired up... Guess
+I'll just go home.
+---
+# Offset: 13424
+(Should've made sure I had enough.)
+---
+# Offset: 13468
+Didn't know ya were such a pool shark, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 13546
+Eh, I do all right.
+---
+# Offset: 13566
+That was super fun! Ready to head to the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 13639
+Sure, let's go.
+---
+# Offset: 13656
+Guess we tied. You're a tough guy to beat!
+---
+# Offset: 13699
+You're no slouch, either.
+---
+# Offset: 13725
+I had fun, though. Ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 13793
+Sure, let's go.
+---
+# Offset: 13810
+I'm pretty good, right? Ha ha, next time ya better bring
+yer A-game!
+---
+# Offset: 13880
+I'll have to bone up a bit.
+---
+# Offset: 13908
+I had fun, though. Ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 13976
+Sure, let's go.
+---
+# Offset: 13993
+Serious error! No conversation selection flag has been set!
+---

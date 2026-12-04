@@ -1,0 +1,45 @@
+﻿# Offset: 2494
+Oops! I have to take Mon home. I can't bring him to the
+club.
+---
+# Offset: 2557
+Why don't ya just keep him in his cage at the club? I'm
+sure no one'll bother 'im.
+---
+# Offset: 2641
+That's all right. I have an even better idea. I'll give you
+a copy of my apartment key.
+---
+# Offset: 2730
+Huh? What good will that do?
+---
+# Offset: 2759
+You can watch over him while I'm away. I bet not even the
+ghosts would dare show up if you were there!
+---
+# Offset: 2863
+There you go again, usin' men for yer own convenience.
+Haven't ya learned anythin'?
+---
+# Offset: 2948
+Ha ha ha! But if you had a key, we could see a lot more of
+each other...
+---
+# Offset: 3022
+Hmph. I'm a busy man. Seein' you is just a nice break from
+the usual for me. Don't make this into somethin' it's not.
+---
+# Offset: 3141
+That's all right. I'll take whatever I can get. After all,
+you're my favorite guy!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3269
+Hostess substory cleared. When you get an email from her, you'll
+be able to enjoy co-op battles with her as your partner.
+
+Talk to Igita in Kamiyama's truck to see if he has anything that
+might help the hostess combat the zombie horde.
+---
+# Offset: 3511
+You got 10ｽ000 experience points.
+---

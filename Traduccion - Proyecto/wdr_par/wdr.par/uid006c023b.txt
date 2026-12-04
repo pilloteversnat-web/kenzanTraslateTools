@@ -1,0 +1,165 @@
+﻿# Offset: 12632
+Wh-What on earth was that thing?!
+---
+# Offset: 12666
+Ha ha! Just think of it as a little light entertainment
+before the main attraction.
+---
+# Offset: 12752
+I'm pretty good, you know. You'll see!
+---
+# Offset: 12791
+Oh, yeah? Bring it on. I like a good challenge!
+---
+# Offset: 12839
+Let's go in, then.
+---
+# Offset: 12859
+I'm pretty good, you know. You'll see!
+---
+# Offset: 12898
+Let's go in, then.
+---
+# Offset: 12917
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 12956
+What? Are you serious?
+---
+# Offset: 12979
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 13063
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 13126
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 13192
+Wow, Mr. Majima!
+I never would've thought you'd be such a great bowler!<Color:7>⑮<Color:Default>
+---
+# Offset: 13291
+Heh heh! The crap I move around on the construction site is
+way heavier than a bowlin' ball. This is a piece of cake!
+---
+# Offset: 13410
+I had so much fun! I hope you'll take me out again
+sometime.
+---
+# Offset: 13472
+Well, I'll be seeing you at the club!<Color:7>⑮<Color:Default>
+---
+# Offset: 13537
+Ooh, I came that close to beating you! But it ended in a
+tie, huh?
+---
+# Offset: 13605
+Hey, you are pretty damn good, girl!
+---
+# Offset: 13642
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 13733
+Ha ha ha! Saaya wins!<Color:7>⑮<Color:Default>
+---
+# Offset: 13781
+Damn. I think I might be all washed up as a bowler.
+---
+# Offset: 13833
+You'd better practice if you ever hope to beat me! Anyway,
+I'll be going now.
+---
+# Offset: 13913
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13962
+Wh-What on earth was that thing?!
+---
+# Offset: 13996
+Ha ha! Just think of it as a little light entertainment
+before the main attraction.
+---
+# Offset: 14082
+I'm pretty good, you know. You'll see!
+---
+# Offset: 14121
+Oh, yeah? Bring it on. I like a good challenge!
+---
+# Offset: 14169
+Let's go in, then.
+---
+# Offset: 14189
+I'm pretty good, you know. You'll see!
+---
+# Offset: 14228
+Let's go in, then.
+---
+# Offset: 14247
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 14286
+What? Are you serious?
+---
+# Offset: 14309
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 14393
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 14456
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 14522
+Wow, Mr. Majima!
+I never would've thought you'd be such a great bowler!<Color:7>⑮<Color:Default>
+---
+# Offset: 14621
+Heh heh! The crap I move around on the construction site is
+way heavier than a bowlin' ball. This is a piece of cake!
+---
+# Offset: 14740
+Well, you sure know how to have a good time. I hope you'll
+take me out again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 14854
+Shall we head to the club now?
+---
+# Offset: 14885
+Yeah, okay.
+---
+# Offset: 14898
+Ooh, I came that close to beating you! But it ended in a
+tie, huh?
+---
+# Offset: 14966
+Hey, you are pretty damn good, girl!
+---
+# Offset: 15003
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 15093
+Yeah, okay.
+---
+# Offset: 15106
+Ha ha ha! Saaya wins!<Color:7>⑮<Color:Default>
+---
+# Offset: 15154
+Damn. I think I might be all washed up as a bowler.
+---
+# Offset: 15206
+You'd better practice if you ever hope to beat me!
+Anyway, shall we head to the club now?
+---
+# Offset: 15297
+Yeah, okay.
+---
+# Offset: 15310
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,7 @@
+﻿# Offset: 288
+You can exchange points for prizes here. What do you want
+to get?
+---
+# Offset: 356
+No problem. Come back when your pockets are full again.
+---

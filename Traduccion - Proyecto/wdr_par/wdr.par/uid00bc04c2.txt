@@ -1,0 +1,61 @@
+﻿# Offset: 3809
+So you finally decided to show up! Take me through to the
+quarantine zone!
+---
+# Offset: 3885
+You sure you're ready to go?
+---
+# Offset: 3914
+Actually, I did have something else to do.
+---
+# Offset: 3957
+Well, hurry up and get it over with, then.
+---
+# Offset: 4000
+I'm good. Let's do this.
+---
+# Offset: 4034
+So you finally decided to show up! Take me through to the
+quarantine zone!
+---
+# Offset: 4110
+You have the money for your son?
+---
+# Offset: 4143
+It's all here. Exactly one and a half million yen. Now I can
+go to his aid.
+---
+# Offset: 4220
+Why do you need money to help him, anyway?
+---
+# Offset: 4263
+There's no time to worry about that! My son's life is at
+stake! Hurry!
+---
+# Offset: 4335
+Okay. Stay with me, Mr. Ishikura.
+---
+# Offset: 4369
+You all good to go now?
+---
+# Offset: 4393
+Actually, I did have something else to do first.
+---
+# Offset: 4442
+Well, hurry up and get it over with, then.
+---
+# Offset: 4485
+I'm good. Let's do this.
+---
+# Offset: 4513
+Actually, I did have something else to do.
+---
+# Offset: 4556
+I'm good. Let's do this.
+---
+# Offset: 4581
+Actually, I did have something else to do.
+---
+# Offset: 4624
+I'm good. Let's do this.
+---

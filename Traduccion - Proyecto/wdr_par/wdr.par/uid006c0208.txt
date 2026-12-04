@@ -1,0 +1,143 @@
+﻿# Offset: 12913
+This sushi place's pretty famous, yeah? I'm excited!
+---
+# Offset: 12966
+Let's head inside.
+---
+# Offset: 12986
+This sushi place's pretty famous, yeah? I'm excited!
+---
+# Offset: 13039
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13108
+Wait, you're broke?
+---
+# Offset: 13128
+Sorry...
+---
+# Offset: 13137
+Ugh, and here ya got my hopes up and everything. Fine. I'm
+goin' home.
+---
+# Offset: 13209
+(Should've made sure I had enough.)
+---
+# Offset: 13253
+That was great!<Color:7>⑮<Color:Default> Ya know some great spots, Mr. Akiyama!
+---
+# Offset: 13334
+Heh, a few.
+---
+# Offset: 13346
+Thanks for the meal, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 13406
+Really hit the spot!<Color:7>⑮<Color:Default> I'll see ya soon!
+---
+# Offset: 13472
+Hmm, I feel like I coulda eaten a bit more still...
+---
+# Offset: 13524
+Yeah? Sorry about that.
+---
+# Offset: 13548
+Naw, thanks for the meal! Come by the club again soon,
+yeah?
+---
+# Offset: 13611
+...
+---
+# Offset: 13615
+Something wrong?
+---
+# Offset: 13632
+Just recoverin' from dinner. I never order that, and now
+I remember why...
+---
+# Offset: 13708
+Sorry about that.
+---
+# Offset: 13726
+I'm headin' home. See you at the club, yeah?
+---
+# Offset: 13771
+(Shame I got her something she didn't like...)
+---
+# Offset: 13819
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13885
+This sushi place's pretty famous, yeah? I'm excited!
+---
+# Offset: 13938
+Let's head inside.
+---
+# Offset: 13958
+This sushi place's pretty famous, yeah? I'm excited!
+---
+# Offset: 14011
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 14080
+Wait, you're broke?
+---
+# Offset: 14100
+Sorry...
+---
+# Offset: 14109
+Ugh, and here ya got my hopes up and everything. Fine. I'm
+goin' home.
+---
+# Offset: 14181
+(Should've made sure I had enough.)
+---
+# Offset: 14225
+That was great!<Color:7>⑮<Color:Default> Ya know some great spots, Mr. Akiyama!
+---
+# Offset: 14306
+Heh, a few.
+---
+# Offset: 14318
+Thanks for the meal, Mr. Akiyama!<Color:7>⑮<Color:Default> Ready to head to the
+club?
+---
+# Offset: 14406
+Sure, let's go.
+---
+# Offset: 14423
+Hmm, I feel like I coulda eaten a bit more still...
+---
+# Offset: 14475
+Yeah? Sorry about that.
+---
+# Offset: 14499
+Naw, thanks for the meal! Ready to head to the club?
+---
+# Offset: 14552
+Sure, let's go.
+---
+# Offset: 14569
+...
+---
+# Offset: 14573
+Something wrong?
+---
+# Offset: 14590
+Just recoverin' from dinner. I never order that, and now
+I remember why...
+---
+# Offset: 14666
+Sorry about that.
+---
+# Offset: 14684
+Let's just head to the club, yeah?
+---
+# Offset: 14719
+(Shame I got her something she didn't like...)
+---
+# Offset: 14767
+Serious error! No conversation selection flag has been set!
+---

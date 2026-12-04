@@ -1,0 +1,36 @@
+﻿# Offset: 1292
+First, we pick the banker.
+---
+# Offset: 1319
+I'm the banker!
+---
+# Offset: 1335
+How much you wanna risk?
+---
+# Offset: 1360
+All right, here goes!
+---
+# Offset: 1382
+Here we go, my turn!
+---
+# Offset: 1403
+(This line should not appear.)
+---
+# Offset: 1434
+Time to settle our bets!
+---
+# Offset: 1459
+You're the banker.
+---
+# Offset: 1478
+Now we change the banker.
+---
+# Offset: 1504
+One more game?
+---
+# Offset: 1519
+Damn, I'm flat-out broke! Sorry, I've had it for today.
+---
+# Offset: 1575
+What's wrong, maxed out? Better luck next time, buddy!
+---

@@ -1,0 +1,133 @@
+﻿# Offset: 12457
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 12493
+Ha ha, you're really fired up, huh?
+---
+# Offset: 12529
+C'mon, let's head inside!
+---
+# Offset: 12556
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 12592
+C'mon, let's head inside!
+---
+# Offset: 12618
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 12687
+Wait, you're broke?
+---
+# Offset: 12707
+Sorry...
+---
+# Offset: 12716
+Aw, and here I was gettin' all fired up... Guess I'll just
+go home.
+---
+# Offset: 12785
+(Should've made sure I had enough.)
+---
+# Offset: 12829
+You're pretty dang good, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 12893
+Eh, I do all right.
+---
+# Offset: 12913
+That was super fun! See ya again soon?<Color:7>⑮<Color:Default>
+---
+# Offset: 12979
+Guess we tied. Hafta settle the score next time!
+---
+# Offset: 13028
+Any time, any place.
+---
+# Offset: 13049
+I had fun tonight. See ya at the club soon?<Color:7>⑮<Color:Default>
+---
+# Offset: 13120
+Boom! How ya like that?!
+---
+# Offset: 13145
+I give! I give!
+---
+# Offset: 13161
+I had fun tonight. See ya at the club!<Color:7>⑮<Color:Default>
+---
+# Offset: 13227
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13293
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 13329
+Ha ha, you're really fired up, huh?
+---
+# Offset: 13365
+C'mon, let's head inside!
+---
+# Offset: 13392
+I'm playin' for keeps, Mr. Akiyama!
+---
+# Offset: 13428
+C'mon, let's head inside!
+---
+# Offset: 13454
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13523
+Wait, you're broke?
+---
+# Offset: 13543
+Sorry...
+---
+# Offset: 13552
+Aw, and here I was gettin' all fired up... Guess I'll just
+go home.
+---
+# Offset: 13621
+(Should've made sure I had enough.)
+---
+# Offset: 13665
+You're pretty dang good, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 13729
+Eh, I do all right.
+---
+# Offset: 13749
+That was super fun! Ready to head to the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 13822
+Sure, let's go.
+---
+# Offset: 13839
+Guess we tied. Hafta settle the score next time!
+---
+# Offset: 13888
+Any time, any place.
+---
+# Offset: 13909
+I had fun, though. Ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 13977
+Sure, let's go.
+---
+# Offset: 13994
+Boom! How ya like that?!
+---
+# Offset: 14019
+I give! I give!
+---
+# Offset: 14035
+I had fun, though. Ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 14103
+Sure, let's go.
+---
+# Offset: 14120
+Serious error! No conversation selection flag has been set!
+---

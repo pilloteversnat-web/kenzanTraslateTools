@@ -1,0 +1,23 @@
+﻿# Offset: 905
+You think they're just going to leave us here?
+---
+# Offset: 952
+I want to go home.
+---
+# Offset: 972
+A new arrival, huh? We've been stuck here since last night.
+---
+# Offset: 1032
+Is anyone coming to help us? The police? The Self
+Defense Force?
+---
+# Offset: 1098
+It's going to take a while. It looks like you've been
+through a lot.
+---
+# Offset: 1168
+You could say that. People dying all around us.
+---
+# Offset: 1216
+Sounds horrible.
+---

@@ -1,0 +1,118 @@
+﻿# Offset: 5960
+Hey! Hey, you!
+---
+# Offset: 5976
+Oh, good! You're not one of them!
+---
+# Offset: 6010
+Not that I know of.
+---
+# Offset: 6030
+Hold on. Is that you, Doc Emoto?
+---
+# Offset: 6063
+Oh, you're that money lender, aren't you?
+---
+# Offset: 6105
+Akiyama, from Sky Finance.
+---
+# Offset: 6132
+I was looking for you, but they said you were out on an
+emergency call.
+---
+# Offset: 6205
+I got called out in the early hours, and only just finished
+the treatment.
+---
+# Offset: 6281
+But enough about that.
+---
+# Offset: 6304
+What is going on here? What happened to this place?
+---
+# Offset: 6356
+It's pretty bad, isn't it?
+---
+# Offset: 6383
+I just got jumped by a band of zombies. I'd call that bad,
+yes!
+---
+# Offset: 6448
+Glad to hear you made it through okay. I'll take you
+somewhere safe.
+---
+# Offset: 6518
+Hmm. That's kind of you to offer, but...
+---
+# Offset: 6559
+Is something wrong?
+---
+# Offset: 6579
+The patient I just treated might be caught up in this as
+well.
+---
+# Offset: 6643
+As a doctor, I can't just leave my patients to die.
+---
+# Offset: 6695
+I guess not. Can this patient of yours walk?
+---
+# Offset: 6740
+He only hurt his pinky finger. You know how it goes in this
+town.
+---
+# Offset: 6807
+His pinky finger? You mean...?
+---
+# Offset: 6838
+Who knows? I don't ask questions. Best not to pry into
+things that are none of my concern.
+---
+# Offset: 6930
+Good advice.
+---
+# Offset: 6943
+But he's still my patient. I have to go and help him to
+safety.
+---
+# Offset: 7008
+Would you lend a hand, Akiyama?
+---
+# Offset: 7040
+I can't say no to you, Doc Emoto.
+---
+# Offset: 7074
+Thank you. You're a better man than you look.
+---
+# Offset: 7120
+And you're less tactful than you look.
+---
+# Offset: 7159
+Ha ha. I guess we know each other a little better now.
+---
+# Offset: 7214
+So it seems.
+---
+# Offset: 7227
+So, Doc. Where's your patient?
+---
+# Offset: 7258
+I'll lead the way. Follow me.
+---
+# Offset: 7292
+Sorry, but I really have to get going. You'll have to ask
+someone else.
+---
+# Offset: 7365
+Hmm. I thought you might say that. Sorry to take up your
+time.
+---
+# Offset: 7429
+You're in a hurry, right? Don't worry about me.
+---
+# Offset: 7480
+Of course. No problem.
+---
+# Offset: 7503
+Sorry, I really have to get going.
+---

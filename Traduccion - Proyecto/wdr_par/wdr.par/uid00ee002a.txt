@@ -1,0 +1,88 @@
+﻿# Offset: 6304
+You really came through for us! I couldn't do business with
+them hanging around.
+---
+# Offset: 6386
+Now we can set up shop again. Hope to see you back here!
+---
+# Offset: 6443
+Welcome. Come on in. Did you hurt yourself?
+---
+# Offset: 6487
+Uncle Kaz! I could use some <Color:8>Adhesive Bandages<Color:Default>...
+---
+# Offset: 6560
+(Haruka wants me to get some <Color:8>Adhesive Bandages<Color:Default>.)
+---
+# Offset: 6634
+Aww, I really needed some <Color:8>Adhesive Bandages<Color:Default>...
+---
+# Offset: 6705
+Nice of you to stop by. Hope to see you back here.
+---
+# Offset: 6757
+Thanks, Uncle Kaz!
+---
+# Offset: 6776
+(Haruka looks happy.)
+---
+# Offset: 6803
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6852
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 6906
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 6976
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 7051
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7100
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 7151
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7200
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 7259
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7308
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 7356
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7405
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 7457
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7506
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 7561
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7610
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 7661
+Welcome. Come on in. Did you hurt yourself?
+---
+# Offset: 7706
+Nice of you to stop by. Take care of yourself.
+---
+# Offset: 7753
+Nice of you to stop by. Maybe you can pick something up
+next time.
+---

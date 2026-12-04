@@ -1,0 +1,153 @@
+﻿# Offset: 12064
+Phew, finally!
+---
+# Offset: 12080
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 12169
+Heh, let's do it.
+---
+# Offset: 12188
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 12277
+Let's do this!
+---
+# Offset: 12292
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12348
+Mm? Wait, seriously?!
+---
+# Offset: 12370
+Sorry.
+---
+# Offset: 12377
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12439
+(I better be sure I've got enough next time.)
+---
+# Offset: 12490
+Wow, you're a beast on the lanes, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 12561
+I do all right.
+---
+# Offset: 12577
+You sure beat me, anyway. That was super fun, though!<Color:7>⑮<Color:Default>
+Think we could do this again sometime?
+---
+# Offset: 12697
+Of course.
+---
+# Offset: 12708
+Awesome! I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12806
+Looks like we're an even match!
+---
+# Offset: 12838
+Looks like it.
+---
+# Offset: 12853
+Even without a clear winner, this was super fun! I should
+be heading back, but I'll see you at the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12991
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 13034
+Heh, I surrender.
+---
+# Offset: 13052
+That was super fun! I should be heading back, but I'll see
+you at the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13161
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13223
+Phew, finally!
+---
+# Offset: 13239
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 13328
+Heh, let's do it.
+---
+# Offset: 13347
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 13436
+Let's do this!
+---
+# Offset: 13451
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13507
+Mm? Wait, seriously?!
+---
+# Offset: 13529
+Sorry.
+---
+# Offset: 13536
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13598
+(I better be sure I've got enough next time.)
+---
+# Offset: 13649
+Wow, you're a beast on the lanes, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 13720
+I do all right.
+---
+# Offset: 13736
+You sure beat me, anyway. That was super fun, though!<Color:7>⑮<Color:Default>
+Think we could do this again sometime?
+---
+# Offset: 13856
+Of course.
+---
+# Offset: 13867
+Awesome! Ready to hit the club?
+---
+# Offset: 13899
+Sure, let's go.
+---
+# Offset: 13916
+Looks like we're an even match!
+---
+# Offset: 13948
+Looks like it.
+---
+# Offset: 13963
+Even without a clear winner, this was super fun! Ready to
+hit the club?
+---
+# Offset: 14036
+Sure, let's go.
+---
+# Offset: 14053
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 14096
+Heh, I surrender.
+---
+# Offset: 14114
+That was super fun! Ready to hit the club?
+---
+# Offset: 14157
+Sure, let's go.
+---
+# Offset: 14174
+Serious error! No conversation selection flag has been set!
+---

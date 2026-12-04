@@ -1,0 +1,12 @@
+﻿# Offset: 528
+Go to Millennium Tower Rooftop?
+---
+# Offset: 561
+(I think I'll stay here.)
+---
+# Offset: 587
+Yes
+---
+# Offset: 591
+No
+---

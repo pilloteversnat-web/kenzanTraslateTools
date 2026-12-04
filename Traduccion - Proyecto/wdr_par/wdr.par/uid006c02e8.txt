@@ -1,0 +1,165 @@
+﻿# Offset: 12720
+Phew! We finally made it!
+---
+# Offset: 12747
+Thank goodness Watami is all right! Mmm. Wonder what
+I should have?
+---
+# Offset: 12816
+C'mon. Let's go in.
+---
+# Offset: 12836
+All right.<Color:7>⑮<Color:Default>
+---
+# Offset: 12874
+Thank goodness Watami is all right! Mmm. Wonder what
+I should have?
+---
+# Offset: 12943
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13010
+Huh? You're kidding, right?
+---
+# Offset: 13038
+Nope. Sorry.
+---
+# Offset: 13051
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13148
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13197
+Oh, that was so good! I ate way too much!<Color:7>⑮<Color:Default>
+---
+# Offset: 13265
+Glad ya liked it.
+---
+# Offset: 13283
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 13341
+I had such a good time! Let's go out to eat again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 13427
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13517
+That was pretty good. I ate quite a bit!
+---
+# Offset: 13558
+I'm glad.
+---
+# Offset: 13568
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13658
+...
+---
+# Offset: 13662
+What'sa matter?
+---
+# Offset: 13678
+Well, the food was good, but one of the dishes was
+something I've never liked.
+---
+# Offset: 13758
+Sorry 'bout that.
+---
+# Offset: 13776
+Well, I guess I'll be heading home now.
+---
+# Offset: 13816
+(Poor thing. I made her eat somethin' she doesn't like.)
+---
+# Offset: 13874
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13923
+Phew! We finally made it!
+---
+# Offset: 13950
+Thank goodness Watami is all right! Mmm. Wonder what
+I should have?
+---
+# Offset: 14019
+C'mon. Let's go in.
+---
+# Offset: 14039
+All right.<Color:7>⑮<Color:Default>
+---
+# Offset: 14077
+Thank goodness Watami is all right! Mmm. Wonder what
+I should have?
+---
+# Offset: 14146
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 14213
+Huh? You're kidding, right?
+---
+# Offset: 14241
+Nope. Sorry.
+---
+# Offset: 14254
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 14351
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 14400
+Oh, that was so good! I ate way too much!<Color:7>⑮<Color:Default>
+---
+# Offset: 14468
+Glad ya liked it.
+---
+# Offset: 14486
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 14544
+I had such a good time! Well, shall we head to Jewel now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14628
+Okay, yeah.
+---
+# Offset: 14641
+That was pretty good. I ate quite a bit!
+---
+# Offset: 14682
+I'm glad.
+---
+# Offset: 14692
+Well, shall we head to Jewel now?
+---
+# Offset: 14726
+Okay, yeah.
+---
+# Offset: 14739
+...
+---
+# Offset: 14743
+What'sa matter?
+---
+# Offset: 14759
+Well, the food was good, but one of the dishes was
+something I've never liked.
+---
+# Offset: 14839
+Sorry 'bout that.
+---
+# Offset: 14857
+Anyway, shall we head to Jewel now?
+---
+# Offset: 14893
+(Poor thing. I made her eat somethin' she doesn't like.)
+---
+# Offset: 14951
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,8 @@
+﻿# Offset: 228
+Adjusting Shot Angle
+First, you must select the angle from which you
+will strike the cue ball.
+---
+# Offset: 325
+You can adjust the angle by moving the <Sign:12>.
+---

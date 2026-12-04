@@ -1,0 +1,4 @@
+﻿# Offset: 595
+<Color:7>中道通りにあるオリエンタルビル<Color:Default>
+----Change e----.
+---

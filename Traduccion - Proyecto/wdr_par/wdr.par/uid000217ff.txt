@@ -1,0 +1,157 @@
+﻿# Offset: 6273
+Oh, Kiryu! I have some more information about my Majima
+Family contact.
+---
+# Offset: 6346
+Really? You know where he is now?
+---
+# Offset: 6380
+No, not yet, but I have a pretty good idea what happened.
+---
+# Offset: 6438
+The teddy bear you found belongs to this gentleman here.
+And here I thought it belonged to some kid!
+---
+# Offset: 6540
+He was holed up back at the theater, along with that Majima
+Family member.
+---
+# Offset: 6616
+He's the only reason we got out of there alive.
+---
+# Offset: 6664
+Really? So what happened?
+---
+# Offset: 6690
+He risked his life luring the zombies away from the theater
+so we could escape.
+---
+# Offset: 6771
+A yakuza risked his life for you? Now that's an interesting
+story.
+---
+# Offset: 6839
+The zombies were everywhere. I was sure we were going to
+die.
+---
+# Offset: 6902
+We were frozen in fear, but that yakuza said we'd be safe
+if we could just make it to Purgatory.
+---
+# Offset: 7000
+Hard to believe there are still yakuza like that out there.
+---
+# Offset: 7060
+He did say he'd be expecting a payment for his services.
+But I would've paid anything, really.
+---
+# Offset: 7156
+So it was about money. Guess I shouldn't be surprised.
+---
+# Offset: 7211
+It seems he had made it in and out of the quarantine zone
+before.
+---
+# Offset: 7278
+It was like a little side business for him, getting people
+who wanted to escape out, and reporters who wanted to do
+a story in.
+---
+# Offset: 7408
+Some might call it profiteering, others heroic. But either
+way, he was making good money.
+---
+# Offset: 7499
+That is until his luck ran out. We were just about to make
+it out of the theater when the zombies got wind of us.
+---
+# Offset: 7614
+...
+---
+# Offset: 7618
+But that yakuza used himself as a decoy. He said something
+right before he disappeared.
+---
+# Offset: 7707
+"I'm just like Kazuma Kiryu. Been a dream of mine to live
+up to his name."
+---
+# Offset: 7783
+(What?)
+---
+# Offset: 7791
+Wait, was he talking about you, Kiryu?
+---
+# Offset: 7830
+Yeah.
+---
+# Offset: 7836
+Did you ever catch the name of that Majima Family member?
+---
+# Offset: 7894
+I did. Now what was it again? Umm...
+---
+# Offset: 7931
+Oh, yeah, Nagahama. Yeah, that was it.
+---
+# Offset: 7970
+Nagahama?!
+---
+# Offset: 7981
+He a friend of yours?
+---
+# Offset: 8003
+He really said that?
+---
+# Offset: 8024
+We tried to stop him. Tried telling him there had to be
+some other way than having him act like a human decoy.
+---
+# Offset: 8136
+But there was no time to come up with another plan. He
+looked at this teddy bear I'd bought for my daughter, and
+got this sad smile.
+---
+# Offset: 8271
+Then he said, "Ain't nobody gonna cry if I die, so..."
+---
+# Offset: 8326
+I see...
+---
+# Offset: 8335
+Kiryu? Is something wrong?
+---
+# Offset: 8362
+It's nothing.
+---
+# Offset: 8376
+Never saw him again. He never made it here to Purgatory, at
+least. I sure hope he was able to escape.
+---
+# Offset: 8479
+...
+---
+# Offset: 8483
+You okay, Kiryu?
+---
+# Offset: 8500
+Mr. Kiryu, if Nagahama made it out alive and you ever run
+into him, would you give him a message for me?
+---
+# Offset: 8606
+Sure.
+---
+# Offset: 8612
+Tell him he saved many lives that day and that I'm
+eternally grateful.
+---
+# Offset: 8684
+And tell him there are plenty of people who would cry if
+he died. We at least owe him that much.
+---
+# Offset: 8782
+I will... if I ever see him again.
+---
+# Offset: 8817
+(Nagahama... Looks like you're a goddamn hero.)
+---

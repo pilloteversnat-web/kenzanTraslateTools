@@ -1,0 +1,92 @@
+﻿# Offset: 3081
+----Change e----.
+----Change e----.
+---
+# Offset: 3118
+----Change e----.
+----Change e----.
+
+----Change e----.
+---
+# Offset: 3176
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.
+---
+# Offset: 3662
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+<Sign:0>----Change e----.
+
+----Change e----.
+----Change e----.
+---
+# Offset: 3791
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+----Change e----.
+<Sign:0>----Change e----.
+
+----Change e----.
+----Change e----.
+---
+# Offset: 3939
+<Color:14>----Change e----.<Color:Default>
+----Change e----.<Sign:0>----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+---
+# Offset: 4085
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4206
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4346
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4486
+----Change e----.
+----Change e----.
+---
+# Offset: 4524
+----Change e----.
+---
+# Offset: 4543
+(Haven't got the cash.)
+---
+# Offset: 4567
+----Change e----.
+---
+# Offset: 4585
+----Change e----.
+---
+# Offset: 4603
+----Change e----.
+---
+# Offset: 4621
+----Change e----.
+---

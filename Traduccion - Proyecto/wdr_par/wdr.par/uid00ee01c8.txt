@@ -1,0 +1,72 @@
+﻿# Offset: 13184
+Nice going! Here, take this.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13253
+You got a ｼ<Color:8>Staminan X<Color:Default>.ｼ
+---
+# Offset: 13303
+That was fun! We should do this again.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13387
+Oh, that's right! I have a gift for you, Mr. Akiyama. Here,
+take this.
+---
+# Offset: 13468
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 13526
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 13585
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 13636
+We should do this again.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13705
+Nice going! It was a draw, huh?
+---
+# Offset: 13738
+That was fun! We should do this again.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13822
+Oh, that's right! I have a gift for you, Mr. Akiyama. Here,
+take this.
+---
+# Offset: 13903
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 13961
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14020
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14071
+That was fun! We should do this again.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14154
+Nice going! I'm pretty good, aren't I?
+---
+# Offset: 14194
+That was fun! We should do this again.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14278
+Oh, that's right! I have a gift for you, Mr. Akiyama. Here,
+take this.
+---
+# Offset: 14359
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 14417
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14476
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14527
+That was fun! We should do this again.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14610
+Sorry to keep you waiting.<Color:255,200,200,255>⑮<Color:Default>
+---

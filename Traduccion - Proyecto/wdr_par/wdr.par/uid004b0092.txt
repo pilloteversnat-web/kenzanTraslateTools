@@ -1,0 +1,111 @@
+﻿# Offset: 5548
+You looking to bid, buddy?
+---
+# Offset: 5575
+If you're sure, suit yourself. Me, I'd want to be protected.
+---
+# Offset: 5637
+I hear \190,000! Do I hear more?!
+---
+# Offset: 5671
+It's the last one, folks! No more bidders?
+You'll regret it later if you get bit!
+---
+# Offset: 5754
+What do you say, folks?! Can anyone beat \190,000?
+---
+# Offset: 5805
+(I don't got enough on me. Gotta make some quick cash!)
+---
+# Offset: 5861
+\200,000, from the gentleman in the eye patch! Anyone else?!
+---
+# Offset: 5922
+\200,000, going once! Going twice!
+---
+# Offset: 5960
+...Sold! To the lucky gentleman!
+---
+# Offset: 5993
+Congratulations, sir!
+---
+# Offset: 6015
+You won the zombie serum.
+---
+# Offset: 6047
+(Awright, time to get this in me!)
+---
+# Offset: 6082
+Mr. Majima! Just a moment, sir!
+---
+# Offset: 6114
+Nh? Do I know you?
+---
+# Offset: 6133
+I'm a resident of Purgatory. I was watching the auction via
+security camera.
+---
+# Offset: 6211
+You got a point? I'm a busy guy!
+---
+# Offset: 6244
+There's something you should see.
+---
+# Offset: 6278
+Haw?
+---
+# Offset: 6285
+What's this?
+---
+# Offset: 6298
+The two men running the auction.
+---
+# Offset: 6331
+Yeah, so?
+---
+# Offset: 6341
+This was taken this afternoon, sir.
+---
+# Offset: 6377
+Huh?
+---
+# Offset: 6382
+That bit about an SDF officer saving a random stranger was
+all an act.
+---
+# Offset: 6454
+They knew each other beforehand.
+---
+# Offset: 6487
+So it was a con.
+---
+# Offset: 6504
+I can't say for sure, but that certainly seems the
+likeliest scenario.
+---
+# Offset: 6576
+Do you really think the vial you bought is a cure for
+zombie infection?
+---
+# Offset: 6649
+I know two guys who could say for sure.
+---
+# Offset: 6689
+I knew you'd say that, sir. Unfortunately, the two of them
+slipped out of Purgatory just now.
+---
+# Offset: 6784
+What?
+---
+# Offset: 6790
+They were headed toward Kamurocho Hills.
+---
+# Offset: 6831
+Son of a bitch! They ain't gettin' far!
+---
+# Offset: 6874
+Yeah!
+---
+# Offset: 6880
+Stuff it.
+---

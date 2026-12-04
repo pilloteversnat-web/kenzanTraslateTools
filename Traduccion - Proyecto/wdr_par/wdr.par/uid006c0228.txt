@@ -1,0 +1,163 @@
+﻿# Offset: 12120
+Whew! We finally made it!
+---
+# Offset: 12147
+Ooh, this yakiniku is the BEST! I can't believe you're
+taking me here!<Color:7>⑮<Color:Default>
+---
+# Offset: 12245
+Good. Let's go in, shall we?
+---
+# Offset: 12275
+Ooh, this yakiniku is the BEST! I can't believe you're
+taking me here!<Color:7>⑮<Color:Default>
+---
+# Offset: 12373
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12444
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12516
+...
+---
+# Offset: 12520
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12572
+(Hmm. I should've brought more money.)
+---
+# Offset: 12615
+Whew! Thank you for the meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 12671
+How did you like it?
+---
+# Offset: 12692
+It was yummy!<Color:7>⑮<Color:Default> So, do you think we could go out again
+sometime?
+---
+# Offset: 12782
+Yeah, sure. Absolutely.
+---
+# Offset: 12806
+Well, I guess I should be heading back.
+---
+# Offset: 12847
+Thank you for the meal.
+---
+# Offset: 12871
+Sure.
+---
+# Offset: 12877
+That was better than I thought it was going to be.
+---
+# Offset: 12928
+Well, I guess I should be heading back.
+---
+# Offset: 12969
+...
+---
+# Offset: 12973
+Is something wrong?
+---
+# Offset: 12993
+Well, to be honest, I didn't really care for one of the
+dishes.
+---
+# Offset: 13058
+Oh. I'm sorry to hear that.
+---
+# Offset: 13086
+Well, I guess I should be heading back.
+---
+# Offset: 13126
+(Poor thing. I made her eat something she doesn't like.)
+---
+# Offset: 13184
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13233
+Whew! We finally made it!
+---
+# Offset: 13260
+What should I eat today, I wonder?<Color:7>⑮<Color:Default>
+---
+# Offset: 13321
+Let's go in.
+---
+# Offset: 13334
+Okay!
+---
+# Offset: 13341
+What should I eat today, I wonder?<Color:7>⑮<Color:Default>
+---
+# Offset: 13402
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13473
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13545
+...
+---
+# Offset: 13549
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13601
+(Hmm. I should've brought more money.)
+---
+# Offset: 13644
+Whew! Thank you for the meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 13700
+How did you like it?
+---
+# Offset: 13721
+It was yummy!<Color:7>⑮<Color:Default>
+---
+# Offset: 13761
+Anyway, shall we head to the club now?
+---
+# Offset: 13800
+That sounds good.
+---
+# Offset: 13819
+Thank you for the meal.
+---
+# Offset: 13843
+Sure.
+---
+# Offset: 13849
+That was better than I thought it was going to be.
+Anyway, shall we head to the club now?
+---
+# Offset: 13940
+That sounds good.
+---
+# Offset: 13959
+...
+---
+# Offset: 13963
+Is something wrong?
+---
+# Offset: 13983
+Well, to be honest, I didn't really care for one of the
+dishes.
+---
+# Offset: 14048
+Oh. I'm sorry to hear that.
+---
+# Offset: 14076
+Anyway, shall we head to the club now?
+---
+# Offset: 14115
+That sounds good.
+---
+# Offset: 14134
+Critical error! Dialog selection flag not set.
+---

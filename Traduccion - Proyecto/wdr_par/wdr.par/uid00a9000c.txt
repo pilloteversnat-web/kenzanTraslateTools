@@ -1,0 +1,85 @@
+﻿# Offset: 3652
+I bet your singing will be something to remember. I can
+hardly wait!
+---
+# Offset: 3722
+What song should I sing? Hmm... "Raindrops" should be
+a safe bet.
+---
+# Offset: 3789
+You really liven things up, Mr. Majima!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3869
+Let me hear you sing, too!
+---
+# Offset: 3896
+Sure, I'll belt out a tune!
+---
+# Offset: 3924
+Oh boy! I can't wait to hear this.<Color:7>⑮<Color:Default>
+---
+# Offset: 3985
+Pass. I ain't in the mood right now.
+---
+# Offset: 4022
+What, really? You should give it a try.
+---
+# Offset: 4062
+That was tough going. Your interjections were all over
+the place.
+---
+# Offset: 4129
+That's weird. My men are always tellin' me how good I am.
+---
+# Offset: 4187
+That felt so good!<Color:255,200,200,255>⑮<Color:Default> You really know how to keep the song
+going, Mr. Majima!
+---
+# Offset: 4303
+Let me hear you sing, too!
+---
+# Offset: 4330
+Sure, I'll give it shot!
+---
+# Offset: 4355
+Oh boy! I can't wait to hear this.<Color:7>⑮<Color:Default>
+---
+# Offset: 4416
+Pass. I ain't in the mood right now.
+---
+# Offset: 4453
+What, really? You should give it a try.
+---
+# Offset: 4493
+You're a great singer, Mr. Majima!
+---
+# Offset: 4528
+Heh heh, whaddya expect?
+---
+# Offset: 4553
+Oh, done already? I haven't decided yet, so you can go
+again if you want.
+---
+# Offset: 4628
+Nah, I've had enough.
+---
+# Offset: 4650
+Mr. Majima, you're an amazing singer! I could listen to you
+forever.<Color:255,200,200,255>⑮<Color:Default> You sure are full of surprises.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4832
+Heh heh, 'course I'm a great singer. Okay, let's keep this
+party rollin'!
+---
+# Offset: 4907
+Sure.
+---
+# Offset: 4913
+Pass.
+---
+# Offset: 4919
+Sure.
+---
+# Offset: 4925
+Pass.
+---

@@ -1,0 +1,259 @@
+﻿# Offset: 11392
+Sorry, but I have nothing to say right now. After you
+complete the game, come talk to me in Premium Adventure
+mode.
+---
+# Offset: 11511
+Hi. I'm Bob Utsunomiya A and this is the House of Extras.
+---
+# Offset: 11569
+The House of Extras? What's that?
+---
+# Offset: 11603
+It's a kind of reward for finishing the game.
+---
+# Offset: 11649
+... So what can I do here?
+---
+# Offset: 11676
+The House of Extras? What's that all about?
+---
+# Offset: 11720
+It's a kind of reward for finishing the game.
+---
+# Offset: 11766
+Okay... So what can I do here?
+---
+# Offset: 11797
+House of Extras? The hell's that?
+---
+# Offset: 11831
+It's a kind of reward for finishing the game.
+---
+# Offset: 11877
+Okay... So what's the deal with this place?
+---
+# Offset: 11921
+House of Extras? The hell's that?
+---
+# Offset: 11955
+It's a kind of reward for finishing the game.
+---
+# Offset: 12001
+... So what can I do here?
+---
+# Offset: 12028
+I can show you the following content.
+---
+# Offset: 12066
+Welcome to the House of Extras. I can show you the
+following content.
+---
+# Offset: 12137
+The Endless Subterranea with online rankings, huh?
+---
+# Offset: 12188
+In this game mode, you have to fight your way through a
+maze that goes on forever. Your goal is get as far below
+ground as you can.
+---
+# Offset: 12322
+You receive rewards depending on the level you reach, but
+if you chicken out and come back, you lose your reward and
+any items you picked up.
+---
+# Offset: 12466
+Only warriors who fight bravely to the bitter end get
+honored. Focus on the task ahead and don't worry about
+falling in battle.
+---
+# Offset: 12596
+Come, then, to the world of Extras.
+---
+# Offset: 12632
+There are two things I can't stand. Overpowered weapons
+with infinite bullets, and lazy attitudes that try to
+ignore normal zombies.
+---
+# Offset: 12767
+Leave those behind in storage and try again.
+---
+# Offset: 12812
+The Extreme Chase Challenge with online rankings, huh?
+---
+# Offset: 12867
+Come, then, to the world of Extras.
+---
+# Offset: 12903
+The Kamurocho Survival Gauntlet, huh?
+---
+# Offset: 12941
+Come, then, to the world of Extras.
+---
+# Offset: 12977
+You quitting on me? Well, don't be a stranger.
+---
+# Offset: 13024
+What do you want to know about?
+---
+# Offset: 13056
+In this game mode, your goal is to get as deep as possible
+into a dungeon with infinitely generated levels.
+---
+# Offset: 13165
+After you finish playing, if you beat your personal best,
+you can register your score online.
+
+*Your score cannot be registered, however, if it falls
+outside the rankings.
+---
+# Offset: 13341
+Online registration takes a few seconds, but aggregation of
+registered data may take a few minutes depending on the
+server status. (Rankings show "Tabulating" while doing
+this.)
+---
+# Offset: 13522
+Records are stored on the server after registering them, so
+data is not lost when moving away from the rankings screen
+or ending the game.
+---
+# Offset: 13663
+You can also view online rankings from the hideout.
+
+Give it a try when you get the chance.
+---
+# Offset: 13757
+Scores cannot be sent when you are not signed into
+PlayStationNetwork.
+
+Scores are saved after finishing Online Ranking Mode,
+so your personal best will be sent the next time you
+sign in.
+---
+# Offset: 13951
+Scores are also recorded when saving the game.
+---
+# Offset: 13998
+In this game mode, your goal is to earn as many points as
+possible before time runs out.
+
+You earn points by defeating zombies and attacking Bob
+Utsunomiya A as he runs away.
+---
+# Offset: 14177
+When you score points consecutively within a set period of
+time, your chain bonus goes up. When your chain bonus
+reaches a certain level, your score multiplier will increase.
+
+Keep chains going to earn a high score.
+---
+# Offset: 14400
+How was it? Did you have fun? Hope to see you again
+sometime.
+---
+# Offset: 14463
+You hear a voice from out of nowhere.
+---
+# Offset: 14501
+This reward is yours for your trials...
+---
+# Offset: 14543
+You got a ｼ<Color:8>Zero Jewel<Color:Default>.ｼ
+---
+# Offset: 14592
+You got an ｼ<Color:8>SR Love Shine Figure<Color:Default>.ｼ
+---
+# Offset: 14652
+You got an ｼ<Color:8>Eye of the Dragon<Color:Default>.ｼ
+---
+# Offset: 14709
+You got a ｼ<Color:8>Seal of the Dragon<Color:Default>.ｼ
+---
+# Offset: 14766
+You got ｼ<Color:8>Blood of the Dragon<Color:Default>.ｼ
+---
+# Offset: 14824
+You got a ｼ<Color:8>Trips Yokan<Color:Default>.ｼ
+---
+# Offset: 14874
+You got a ｼ<Color:8>Aggro Medal<Color:Default>.ｼ
+---
+# Offset: 14924
+You got a ｼ<Color:8>Diptera Necklace<Color:Default>.ｼ
+---
+# Offset: 14979
+You got a ｼ<Color:8>Hermit Amulet<Color:Default>.ｼ
+---
+# Offset: 15031
+You got ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 15095
+You got a ｼ<Color:8>High Payout Token<Color:Default>.ｼ
+---
+# Offset: 15151
+You got a ｼ<Color:8>Fattie Fork<Color:Default>.ｼ
+---
+# Offset: 15201
+You got a ｼ<Color:8>Cry Baby Barrette<Color:Default>.ｼ
+---
+# Offset: 15257
+You got a ｼ<Color:8>Modified Motor<Color:Default>.ｼ
+---
+# Offset: 15310
+You got ｼ<Color:8>SSS Gunpowder<Color:Default>.ｼ
+---
+# Offset: 15362
+You got a ｼ<Color:8>Monkey Boy Helmet<Color:Default>.ｼ
+---
+# Offset: 15418
+You got a ｼ<Color:8>Meathead Belt<Color:Default>.ｼ
+---
+# Offset: 15470
+You got a ｼ<Color:8>Super Coolant<Color:Default>.ｼ
+---
+# Offset: 15524
+You got a ｼ<Color:8>Staminan XX<Color:Default>.ｼ
+---
+# Offset: 15574
+You got a ｼ<Color:8>Battery<Color:Default>.ｼ
+---
+# Offset: 15621
+Endless Subterranea
+---
+# Offset: 15641
+Extreme Chase Challenge
+---
+# Offset: 15665
+Kamurocho Survival Gauntlet
+---
+# Offset: 15693
+Network Content Explanation
+---
+# Offset: 15721
+Cancel
+---
+# Offset: 15728
+Endless Subterranea
+---
+# Offset: 15748
+Extreme Chase Challenge
+---
+# Offset: 15772
+Kamurocho Survival Gauntlet
+---
+# Offset: 15800
+Network Content Explanation
+---
+# Offset: 15828
+Cancel
+---
+# Offset: 15835
+Endless Subterranea
+---
+# Offset: 15855
+Extreme Chase Challenge
+---
+# Offset: 15879
+Cancel
+---

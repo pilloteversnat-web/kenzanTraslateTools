@@ -1,0 +1,25 @@
+﻿# Offset: 1773
+That was a good game.
+---
+# Offset: 1795
+Ooh.
+---
+# Offset: 1800
+You're waiting at the back table for a rematch? Heh, maybe
+another time.
+---
+# Offset: 1875
+You got some ｼ<Color:8>Pocket Tissues<Color:Default>.ｼ
+---
+# Offset: 1935
+Damn.
+---
+# Offset: 1941
+Ooh, ooh.
+---
+# Offset: 1951
+Ooh.
+---
+# Offset: 1956
+You're waiting at the back table for a rematch? Later, then.
+---

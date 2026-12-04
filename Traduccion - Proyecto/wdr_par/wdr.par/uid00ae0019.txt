@@ -1,0 +1,217 @@
+﻿# Offset: 17276
+Hey, I'm Bob Utsunomiya B. This is for you.
+---
+# Offset: 17321
+You got an ｼ<Color:8>Anti-Tank Missile Launcher<Color:Default>.ｼ
+---
+# Offset: 17388
+You got ｼ<Color:8>From Yakuza to Avenger<Color:Default>.ｼ
+---
+# Offset: 17448
+You got ｼ<Color:8>Happiness Is a Smoking Gun<Color:Default>.ｼ
+---
+# Offset: 17512
+You got ｼ<Color:8>Wrestling a Rampaging River<Color:Default>.ｼ
+---
+# Offset: 17577
+You got ｼ<Color:8>Airstrike: A Pilot's Tale<Color:Default>.ｼ
+---
+# Offset: 17640
+You got ｼ<Color:8>Money-Making Beads<Color:Default>.ｼ
+---
+# Offset: 17696
+You got ｼ<Color:8>Yakuza Heroes Past & Present<Color:Default>.ｼ
+---
+# Offset: 17762
+You got ｼ<Color:8>Battlefield Adventures<Color:Default>.ｼ
+---
+# Offset: 17822
+You got ｼ<Color:8>Zombie Armageddon<Color:Default>.ｼ
+---
+# Offset: 17877
+You got ｼ<Color:8>Yakuza vs. Aliens<Color:Default>.ｼ
+---
+# Offset: 17932
+You got a ｼ<Color:8>Satellite Laser<Color:Default>.ｼ
+---
+# Offset: 17987
+You got a ｼ<Color:8>The Secret Tojo Clan Fortune<Color:Default>.ｼ
+---
+# Offset: 18055
+You got a ｼ<Color:8>Dragon Shirt<Color:Default>.ｼ
+---
+# Offset: 18107
+You got a ｼ<Color:8>Gourmet Badge<Color:Default>.ｼ
+---
+# Offset: 18161
+You got ｼ<Color:8>Rage Armor<Color:Default>.ｼ
+---
+# Offset: 18209
+You got a ｼ<Color:8>Rage Talisman<Color:Default>.ｼ
+---
+# Offset: 18262
+You got a ｼ<Color:8>Rage Bracelet<Color:Default>.ｼ
+---
+# Offset: 18315
+You got a ｼ<Color:8>BB Gun<Color:Default>.ｼ
+---
+# Offset: 18361
+You got a ｼ<Color:8>Lucky Binding<Color:Default>.ｼ
+---
+# Offset: 18414
+You got a ｼ<Color:8>Sacrifice Stone<Color:Default>.ｼ
+---
+# Offset: 18469
+You got ｼ<Color:8>Ebisu Socks<Color:Default>.ｼ
+---
+# Offset: 18518
+You got a ｼ<Color:8>Staminan Royale<Color:Default>.ｼ
+---
+# Offset: 18572
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 18628
+You got a ｼ<Color:8>Tauriner ++<Color:Default>.ｼ
+---
+# Offset: 18679
+You got a ｼ<Color:8>Staminan Spark<Color:Default>.ｼ
+---
+# Offset: 18732
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 18789
+You got a ｼ<Color:8>Tauriner Maximum<Color:Default>.ｼ
+---
+# Offset: 18845
+You got a ｼ<Color:8>Binding<Color:Default>.ｼ
+---
+# Offset: 18891
+You got a ｼ<Color:8>Hunting Shotgun<Color:Default>.ｼ
+---
+# Offset: 18946
+You got ｼ<Color:8>Fitness Gear<Color:Default>.ｼ
+---
+# Offset: 18995
+You got some ｼ<Color:8>Molotov Cocktails<Color:Default>.ｼ
+---
+# Offset: 19055
+You got a ｼ<Color:8>Power Stone Bracelet<Color:Default>.ｼ
+---
+# Offset: 19114
+You got a ｼ<Color:8>5.56mm Automatic Rifle<Color:Default>.ｼ
+---
+# Offset: 19176
+You got a ｼ<Color:8>Physimagic Jersey<Color:Default>.ｼ
+---
+# Offset: 19232
+You got some ｼ<Color:8>Grenades<Color:Default>.ｼ
+---
+# Offset: 19283
+You got a ｼ<Color:8>Tiger Skin Belt<Color:Default>.ｼ
+---
+# Offset: 19337
+You got some ｼ<Color:8>Stun Grenades<Color:Default>.ｼ
+---
+# Offset: 19393
+You got an ｼ<Color:8>Light Breastplate<Color:Default>.ｼ
+---
+# Offset: 19450
+You got some ｼ<Color:8>Heavy Grenades<Color:Default>.ｼ
+---
+# Offset: 19507
+You got ｼ<Color:8>Super Hard Aluminum Alloy<Color:Default>.ｼ
+---
+# Offset: 19569
+You got some ｼ<Color:8>Incendiary Grenades<Color:Default>.ｼ
+---
+# Offset: 19631
+You got ｼ<Color:8>Gatling Gun Ammo<Color:Default>.ｼ
+---
+# Offset: 19684
+You got a ｼ<Color:8>Portable Gatling Gun Prototype<Color:Default>.ｼ
+---
+# Offset: 19754
+You got ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 19806
+You got a ｼ<Color:8>Long Two-Piece (Black Leopard)<Color:Default>.ｼ
+---
+# Offset: 19875
+You got a ｼ<Color:8>Royal Joker Card<Color:Default>.ｼ
+---
+# Offset: 19931
+You got a ｼ<Color:8>High Payout Token<Color:Default>.ｼ
+---
+# Offset: 19987
+You got a ｼ<Color:8>High Win Rate Token<Color:Default>.ｼ
+---
+# Offset: 20045
+You got an ｼ<Color:8>Auto Token<Color:Default>.ｼ
+---
+# Offset: 20096
+You got ｼ<Color:8>1-2-3 Gum<Color:Default>.ｼ
+---
+# Offset: 20142
+You got a ｼ<Color:8>Trips Yokan<Color:Default>.ｼ
+---
+# Offset: 20192
+You got a ｼ<Color:8>Piss Mountain Stone<Color:Default>.ｼ
+---
+# Offset: 20251
+You got a ｼ<Color:8>Gold Hawk<Color:Default>.ｼ
+---
+# Offset: 20299
+You got a ｼ<Color:8>Titanium Core Balls<Color:Default>.ｼ
+---
+# Offset: 20357
+You got a ｼ<Color:8>Ruby<Color:Default>.ｼ
+---
+# Offset: 20401
+You got a ｼ<Color:8>All 1's Charm<Color:Default>.ｼ
+---
+# Offset: 20453
+You got ｼ<Color:8>Even Goro's Beads<Color:Default>.ｼ
+---
+# Offset: 20507
+You got a ｼ<Color:8>Lopsider Cigarette<Color:Default>.ｼ
+---
+# Offset: 20565
+You got an ｼ<Color:8>Eye of the Dragon<Color:Default>.ｼ
+---
+# Offset: 20622
+You got a ｼ<Color:8>Seal of the Dragon<Color:Default>.ｼ
+---
+# Offset: 20679
+You got ｼ<Color:8>Blood of the Dragon<Color:Default>.ｼ
+---
+# Offset: 20736
+You got a ｼ<Color:8>Black Jewel<Color:Default>.ｼ
+---
+# Offset: 20786
+You got a ｼ<Color:8>Red Jewel<Color:Default>.ｼ
+---
+# Offset: 20834
+You got a ｼ<Color:8>Zero Jewel<Color:Default>.ｼ
+---
+# Offset: 20884
+You got a ｼ<Color:8>Blackjack Amulet<Color:Default>.ｼ
+---
+# Offset: 20939
+You got a ｼ<Color:8>Banker's Piece<Color:Default>.ｼ
+---
+# Offset: 20992
+You got a ｼ<Color:8>Player's Piece<Color:Default>.ｼ
+---
+# Offset: 21046
+You only get one of each item pack from me. Take good care
+of it.
+---
+# Offset: 21113
+If you lose it, I'll give you another one.
+---
+# Offset: 21156
+Hey, no need to be coy about it.
+---
+# Offset: 21189
+Sorry, I got nothing else to give you right now.
+---

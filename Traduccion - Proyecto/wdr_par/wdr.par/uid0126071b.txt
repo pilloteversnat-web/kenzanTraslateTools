@@ -1,0 +1,52 @@
+﻿# Offset: 3024
+(The Kamurocho Underground Mall... Eri called her
+boyfriend from here.)
+---
+# Offset: 3099
+Boss.
+---
+# Offset: 3105
+Marina?
+---
+# Offset: 3113
+Going off on your own? Were you trying to save Eri
+by yourself?
+---
+# Offset: 3178
+No, I knew you'd show up, Marina.
+---
+# Offset: 3212
+Heh. You're full of it.
+---
+# Offset: 3236
+So you're good with this? Risking your life for a friend
+who betrayed you?
+---
+# Offset: 3312
+I'm a lifesaver. It doesn't matter who it is I'm saving.
+---
+# Offset: 3369
+And if Naoto was still here, he'd go to help Eri for sure.
+---
+# Offset: 3428
+Naoto saved my life. I owe him.
+---
+# Offset: 3460
+Right.
+---
+# Offset: 3467
+I'm still mad at Eri, of course. But I'll deal with that
+after we get her out safely.
+---
+# Offset: 3554
+That's why you're one of my best girls, Marina.
+---
+# Offset: 3602
+Thanks...
+---
+# Offset: 3612
+Okay, here goes. Keep up with me!
+---
+# Offset: 3646
+Got it!
+---

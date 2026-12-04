@@ -1,0 +1,40 @@
+﻿# Offset: 1849
+Karaoke time!
+---
+# Offset: 1863
+(Somebody's had a few.)
+---
+# Offset: 1887
+Hey! You got a problem?!
+---
+# Offset: 1912
+Yeah, I saw you staring through the reflection! What, you
+think yakuza can't do karaoke?!
+---
+# Offset: 2003
+I never said that.
+---
+# Offset: 2022
+Yeah, well Iｷwhooaaa! M-Mr. Goda!
+---
+# Offset: 2056
+What the hell?!
+---
+# Offset: 2072
+It's me! I'm one of the guys you helped out back in the
+quarantine zone!
+---
+# Offset: 2146
+I'd be singing a different tune if I was still stuck in there.
+---
+# Offset: 2209
+Hell, I'd be dead if not for you. Here, take this. I want
+you to have it.
+---
+# Offset: 2284
+You got ｼ<Color:8>Gauntlets<Color:Default>.ｼ
+---
+# Offset: 2330
+All right, I've got a date with music, my man. I'll see you
+around!
+---

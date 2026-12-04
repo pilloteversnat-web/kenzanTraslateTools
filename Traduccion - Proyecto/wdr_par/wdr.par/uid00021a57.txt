@@ -1,0 +1,66 @@
+﻿# Offset: 3810
+Oh, there you are!
+---
+# Offset: 3829
+Sorry 'bout the wait. I got yer something new but comforting,
+and solid and filling. Little late, though, huh?
+---
+# Offset: 3941
+It's Hanada! Hanada was attacked by zombies!
+---
+# Offset: 3992
+What happened, exactly?
+---
+# Offset: 4016
+Just after you left, we realized we'd left this pot behind.
+It's absolutely vital, and it was so close... We went in,
+the two of us.
+---
+# Offset: 4151
+He ran off as bait to save me from the zombies.
+---
+# Offset: 4199
+Is he dead?
+---
+# Offset: 4211
+I don't know, but I'm praying he got away.
+---
+# Offset: 4254
+We now have Watamin-chi's atmosphere and delicious food.
+---
+# Offset: 4311
+But you still need the "service" part, right? Without
+somebody like Hanada, it just isn't Watamin-chi.
+---
+# Offset: 4415
+Exactly.
+---
+# Offset: 4424
+Which way did he go?
+---
+# Offset: 4445
+Toward Millennium Tower. Please save him, Mr. Goda!
+---
+# Offset: 4497
+Yeah, soon as I'm ready.
+---
+# Offset: 4522
+Understood, sir. Do try to hurry, though. I'm worried for
+Hanada's safety!
+---
+# Offset: 4602
+I'll go now.
+---
+# Offset: 4615
+I already said I'd help ya, so I'll see this through to
+the end.
+---
+# Offset: 4681
+Oh, thank you!
+---
+# Offset: 4697
+Yeah, later.
+---
+# Offset: 4710
+I'll go now.
+---

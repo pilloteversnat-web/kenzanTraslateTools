@@ -1,0 +1,82 @@
+﻿# Offset: 3812
+All right, karaoke with Mr. Kiryu! What could be better
+than that?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3920
+Now, what to sing, what to sing... Let's give "Summer
+Memories" a go.
+---
+# Offset: 3991
+I'd say that went pretty good.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4062
+Ooh ooh, Mr. Kiryu! I wanna hear you sing, too!
+---
+# Offset: 4110
+Sure, I'm game.
+---
+# Offset: 4126
+Yes! This is gonna be great!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4195
+No, I think I'll pass.
+---
+# Offset: 4218
+Huh? But I wanted to hear you sing, Mr. Kiryu.
+---
+# Offset: 4265
+That was a disaster. Couldn't get into it, Mr. Kiryu?
+---
+# Offset: 4319
+Sorry...
+---
+# Offset: 4328
+That was awesome! You made that so exciting!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4413
+Ooh ooh, Mr. Kiryu! I wanna hear you sing, too!
+---
+# Offset: 4461
+Sure, I'm game.
+---
+# Offset: 4477
+Yes! This is gonna be great!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4546
+No, I think I'll pass.
+---
+# Offset: 4569
+Huh? But I wanted to hear you sing, Mr. Kiryu.
+---
+# Offset: 4616
+You're really good, Mr. Kiryu.
+---
+# Offset: 4647
+Heh, really?
+---
+# Offset: 4660
+Oh, done already? I haven't even picked out my next song
+yet.
+---
+# Offset: 4723
+Oh...
+---
+# Offset: 4729
+You have a great voice, Mr. Kiryu! I could listen to you
+all night.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 4838
+You think so? Thanks.
+---
+# Offset: 4860
+Sure.
+---
+# Offset: 4866
+No thanks.
+---
+# Offset: 4877
+Sure.
+---
+# Offset: 4883
+No thanks.
+---

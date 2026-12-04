@@ -1,0 +1,314 @@
+﻿# Offset: 12060
+Controls
+---
+# Offset: 12069
+Use <Sign:12> to control which part of her body you want to
+look at.
+---
+# Offset: 12139
+Press <Sign:D> to stare intently at a particular part. Hold <Sign:D> to
+increase the intensity of your gaze.
+---
+# Offset: 12249
+Her reaction will depend on what you focus on.
+---
+# Offset: 12297
+(She has a powerful gaze.)
+---
+# Offset: 12324
+(She talks with more confidence now.)
+---
+# Offset: 12362
+(She uses her hands more elegantly.)
+---
+# Offset: 12399
+(She has beautiful legs.)
+---
+# Offset: 12425
+(She seems sharper and quicker now.)
+---
+# Offset: 12462
+(When it comes to an adult woman's charms...)
+---
+# Offset: 12508
+(Hmm. Something that seems more mature...)
+---
+# Offset: 12551
+Your eyes seem different. You have a more powerful gaze.
+---
+# Offset: 12608
+Really? Everybody always says my eyes look sleepyｽ and
+that's what makes me look like a little kid.
+---
+# Offset: 12709
+It might be because of the makeupｽ but your eyes
+don't look childlike to me at all.
+---
+# Offset: 12794
+The other girls at the club gave me some tipsｽ and I
+changed the way I do my eye makeup! I'm glad to know it's
+working.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12956
+Heh.
+---
+# Offset: 12961
+You talk with a lot more confidence now. You don't seem as
+nervous as you were before.
+---
+# Offset: 13049
+That's because I'm talking to you. When I'm with other
+customersｽ they say I talk too slowly or I sound kind of
+dumb.
+---
+# Offset: 13169
+They do? I think you're doing much better now. Just keep
+at it.
+---
+# Offset: 13234
+I will. Thank you! I'll work on speaking more crisply and
+clearly.
+---
+# Offset: 13302
+You use your hands more elegantly. I don't know if that
+makes you any more matureｽ but it makes you seem like a
+more professional hostess.
+---
+# Offset: 13443
+My hands? Really? I wasn't aware of them at all.
+---
+# Offset: 13492
+You must be getting used to this work. Take the way you
+make drinksｽ for example. Very elegant and refined.
+---
+# Offset: 13601
+You sure know how to make a girl feel goodｽ Mr. Kiryu.
+That must be a grownup trick. I think I'd better hone
+that skillｽ too!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13769
+Your legs look more beautiful. Long and leanｽ like a
+model's.
+---
+# Offset: 13832
+You think so? I used to be embarrassed to show my legs.
+---
+# Offset: 13888
+You should be more confident. Like they sayｽ the more a
+woman is looked atｽ the prettier she gets.
+---
+# Offset: 13988
+Hee hee. Since I've been wearing such short skirts for
+workｽ I've been taking much better care of my legs. Thank
+you for noticing!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14161
+Heh.
+---
+# Offset: 14166
+You seem sharper and quicker now. Maybe your way of
+thinking has matured.
+---
+# Offset: 14241
+You think so? I just say whatever I thinkｽ actually.
+---
+# Offset: 14294
+Wellｽ you've improved naturallyｽ then. That's growth.
+---
+# Offset: 14348
+Well! A compliment from a member of the adult camp! You're
+making me feel more confident already!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14487
+Did your bust get bigger?
+---
+# Offset: 14513
+No! But I did buy some expensive shaping bras. That could
+be the difference you're noticing.
+---
+# Offset: 14607
+Ohｽ okay. I get it.
+---
+# Offset: 14627
+I have a chest like a little girl'sｽ right?
+---
+# Offset: 14671
+Heyｽ I didn't say that!
+---
+# Offset: 14695
+What's the matterｽ Mr. Kiryu? Your eyes are darting all
+around.
+---
+# Offset: 14760
+Huh? Ohｽ I was trying to figure out what exactly seems
+more matureｽ but I couldn't find any oneｽ specific feature.
+---
+# Offset: 14876
+Yesｽ that's about what I figured.
+---
+# Offset: 14910
+But maybe you've always seemed mature enough. Which means
+that you're fine the way you areｽ right?
+---
+# Offset: 15010
+You don't have to go out of your way to try to make me
+feel betterｽ you know! I know how childlike I seem.
+---
+# Offset: 15118
+...
+---
+# Offset: 15122
+(Did I look at her eyes first?)
+---
+# Offset: 15154
+(Did I look at her mouth?)
+---
+# Offset: 15181
+(Maybe I looked at her hands first.)
+---
+# Offset: 15218
+(I think I might've looked at her legs first.)
+---
+# Offset: 15265
+(Did I look at her forehead?)
+---
+# Offset: 15295
+(I bet I looked at her bust first.)
+---
+# Offset: 15331
+(Who remembers something like that?)
+---
+# Offset: 15368
+I think I looked at your eyes first. I meanｽ you have to
+look somebody right in the eyes when you first meet themｽ
+right?
+---
+# Offset: 15492
+My eyesｽ huh? I think that means you were being cautious.
+---
+# Offset: 15550
+Cautious?
+---
+# Offset: 15560
+You know how a stray cat stares at you without looking
+away? It's trying to decide if you're a friend or a foe.
+It's like that.
+---
+# Offset: 15690
+I see.
+---
+# Offset: 15697
+I think I looked at your mouth first. I meanｽ wouldn't
+that be where my eyes would settle when you were talking
+or drinking or something?
+---
+# Offset: 15837
+A-ha! I think that means you want to be like a family
+member with me. That makes me so happy!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15972
+Family member? How do you get that?
+---
+# Offset: 16008
+Wellｽ if you look at a person's mouth when she's eating
+or drinkingｽ it means you're imagining having meals with
+that personｽ like family!
+---
+# Offset: 16149
+Really? That seems a little farfetched to me.
+---
+# Offset: 16195
+I think I looked at your hands first. Isn't it rude to
+stare at somebody's face when you first meet them?
+---
+# Offset: 16302
+Hmm. I think that means you're on the masochistic end of
+the spectrum.
+---
+# Offset: 16374
+Masochistic? How do you get that?
+---
+# Offset: 16408
+Wellｽ people use their hands when they give instructions
+or orders.
+---
+# Offset: 16477
+If you look at a person's handsｽ it means you want her to
+command you.
+---
+# Offset: 16549
+Wow. Okay.
+---
+# Offset: 16560
+I think I looked at your legs first. You have such great
+legsｽ it's hard not to look.
+---
+# Offset: 16647
+Hee hee! I think that means you're kind of domineering.
+That's pretty much what I imagined about you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16790
+What? How do you get that?
+---
+# Offset: 16817
+Wellｽ if someone's legs are tiedｽ they can't go anywhereｽ
+right? If you look at someone's legsｽ you want to bind
+them to your will.
+---
+# Offset: 16951
+Hmm. I don't know about that.
+---
+# Offset: 16981
+I think I looked at your forehead first. I don't really
+remember whyｽ exactly.
+---
+# Offset: 17061
+My forehead?! I-I don't know how to analyze that!
+---
+# Offset: 17111
+Why not?
+---
+# Offset: 17120
+Because most people look at the face or a part of the
+body. No one looks at foreheads. Maybe you're a little
+eccentric.
+---
+# Offset: 17242
+Hmm. I never really thought that about myself.
+---
+# Offset: 17289
+I think I looked at your bust first. Doesn't every guy?
+---
+# Offset: 17345
+Wow. That's surprising. I think that means you want to be
+babied.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17452
+Babied? How do you get that?
+---
+# Offset: 17481
+Wellｽ a woman's breasts are the symbol of motherhood. So
+that means you want me to mother you and take care of you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17638
+Really. Hmm. That IS surprising.
+---
+# Offset: 17671
+I don't remember. I meanｽ wouldn't it be strange if I did
+remember something like that?
+---
+# Offset: 17760
+Noｽ of course not! Did our first meeting leave so little
+an impression on you?!
+---
+# Offset: 17841
+That's not what I meant.
+---
+# Offset: 17866
+I don't know what you're thinkingｽ so I thought maybe this
+might give me some kind of clueｽ but I guess not. What a
+letdown.
+---
+# Offset: 17993
+Sorry.
+---

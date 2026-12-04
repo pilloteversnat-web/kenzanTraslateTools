@@ -1,0 +1,27 @@
+﻿# Offset: 1141
+Huh? Um, yes?
+---
+# Offset: 1155
+I'm fishin' for bait. We got zombies in the Hills and I need
+you to help lure 'em out.
+---
+# Offset: 1243
+Bait? Wait, you mean us?
+---
+# Offset: 1268
+All you gotta do is walk around flirtin'. The zombies'll come
+runnin', and we'll nail 'em when they do!
+---
+# Offset: 1373
+What? No way! Why should we have to risk our necks?!
+---
+# Offset: 1426
+There are plenty of other couples here. I suggest you ask
+them!
+---
+# Offset: 1492
+If this is about playing bait, you already have our answer.
+---
+# Offset: 1552
+Stay away from us, creep!
+---

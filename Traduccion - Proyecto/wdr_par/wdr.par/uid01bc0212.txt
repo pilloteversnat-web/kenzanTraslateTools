@@ -1,0 +1,23 @@
+﻿# Offset: 1184
+Are ya all right?
+---
+# Offset: 1202
+Y-Yes. Yes, thank you.
+---
+# Offset: 1225
+You ain't Kaoru.
+---
+# Offset: 1242
+Pardon?
+---
+# Offset: 1250
+Forget it. It ain't important. What's important is gettin'
+you outta here. This is no kinda place for you to be.
+---
+# Offset: 1364
+Oh... I, uh...
+---
+# Offset: 1379
+We can get outta the quarantine zone through Pink
+Street. C'mon.
+---

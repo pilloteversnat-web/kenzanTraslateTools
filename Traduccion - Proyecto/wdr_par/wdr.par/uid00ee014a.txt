@@ -1,0 +1,109 @@
+﻿# Offset: 5121
+I'm afraid you don't have enough chips to play roulette,
+sir.
+---
+# Offset: 5184
+You can purchase chips at the front desk. Please inquire
+there.
+---
+# Offset: 5249
+Hello, sir. Would you like to play roulette?
+---
+# Offset: 5295
+Uncle Kaz! See if you can win 1,000 chips at roulette!
+---
+# Offset: 5350
+(Win 1,000 chips at roulette, huh? Should I try my luck?)
+---
+# Offset: 5408
+All right, let's play.
+---
+# Offset: 5431
+Excellent. Have fun and good luck!
+---
+# Offset: 5466
+Good luck, Uncle Kaz!
+---
+# Offset: 5489
+Actually, I'll pass.
+---
+# Offset: 5510
+I see. I hope you change your mind later.
+---
+# Offset: 5552
+Aww, I wanted you to play roulette...
+---
+# Offset: 5590
+Uncle Kaz! See if you can win 2,000 chips at roulette!
+---
+# Offset: 5645
+(Win 2,000 chips at roulette, huh? Should I try my luck?)
+---
+# Offset: 5703
+All right, let's play.
+---
+# Offset: 5726
+Excellent. Have fun and good luck!
+---
+# Offset: 5761
+Good luck, Uncle Kaz!
+---
+# Offset: 5784
+Actually, I'll pass.
+---
+# Offset: 5805
+I see. I hope you change your mind later.
+---
+# Offset: 5847
+Aww, I wanted you to play roulette...
+---
+# Offset: 5885
+Hello, sir. Would you like to play roulette?
+---
+# Offset: 5931
+Yeah, that sounds good.
+---
+# Offset: 5956
+Would you like to play me one-on-one? No outside bets can
+be made, but the odds are doubled for the set of 5 games.
+---
+# Offset: 6073
+Hmm...
+---
+# Offset: 6081
+Excellent. Have fun and good luck!
+---
+# Offset: 6117
+I'm afraid you don't have enough chips to play roulette,
+sir.
+---
+# Offset: 6180
+Actually, I'll pass.
+---
+# Offset: 6201
+I see. I hope you change your mind later.
+---
+# Offset: 6243
+Give it a try.
+---
+# Offset: 6258
+Forget it.
+---
+# Offset: 6269
+Give it a try.
+---
+# Offset: 6284
+Forget it.
+---
+# Offset: 6295
+Play.
+---
+# Offset: 6301
+Never mind.
+---
+# Offset: 6313
+Play one-on-one.
+---
+# Offset: 6330
+Play normally.
+---

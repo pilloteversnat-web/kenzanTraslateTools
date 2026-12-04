@@ -1,0 +1,105 @@
+﻿# Offset: 3992
+We have to get the chairman to pull our people out! He
+should be over at the building across the street from the
+tank. At the Oriental Building. Please hurry, Mr. Kiryu!
+---
+# Offset: 4168
+I-I guess it isn't possible to reason with zombies.
+---
+# Offset: 4220
+There any others like you in the quarantine zone?
+---
+# Offset: 4270
+Yes, about twenty of us were supposed to be dispatched here.
+---
+# Offset: 4331
+We received orders to obstruct all violent acts against zombies.
+---
+# Offset: 4396
+You better pull them out immediately, before the zombies
+slaughter every last one.
+---
+# Offset: 4480
+That might be difficult. You see, there's an awful lot of
+money involved here.
+---
+# Offset: 4560
+But you're an environmental group. What's this have to do
+with money? You're all volunteers.
+---
+# Offset: 4654
+Well, officially, yes, but... Code Red's environmental
+efforts attract sponsors from all around the world.
+---
+# Offset: 4762
+How so?
+---
+# Offset: 4770
+For example, corporations in the U.S. and Europe are
+especially interested in boosting their image by sponsoring
+environmental efforts.
+---
+# Offset: 4908
+And since Code Red's efforts are always over the top, they
+attract a lot of media attention, which in turn results in
+more sponsors.
+---
+# Offset: 5043
+That's why Code Red is so well funded, unlike your typical
+environmental group.
+---
+# Offset: 5124
+And to keep the money pouring in, the higher-ups are always
+putting highly visible environmental efforts on the
+forefront.
+---
+# Offset: 5249
+And that's why you're here to save the zombies?
+---
+# Offset: 5297
+The zombies themselves were shocking enough. But to then
+go and say we want to protect their rights, that's an instant
+front-page story!
+---
+# Offset: 5436
+That's some serious business savvy.
+---
+# Offset: 5472
+But, you're right, Mr. Kiryu. Our members in the quarantine
+zone are in grave danger. We have to get them out at once.
+---
+# Offset: 5592
+Where's your chairman now? I'd like a word with him.
+---
+# Offset: 5645
+He's actually here on a PR shoot to promote our group's
+efforts.
+---
+# Offset: 5711
+And what exactly will he shoot?
+---
+# Offset: 5743
+Interviews with zombies. Or at least group members made up
+to look like zombies.
+---
+# Offset: 5825
+I don't get it.
+---
+# Offset: 5841
+He wants to make people believe zombies are intelligent,
+thinking creatures by faking an interview with them.
+---
+# Offset: 5952
+And you really think people will buy that?
+---
+# Offset: 5995
+I'm sure plenty will. You know how people are!
+---
+# Offset: 6042
+Where's this shoot taking place?
+---
+# Offset: 6075
+The building across the street from the tank. At <Color:255,200,200,255>the<Color:Default>
+<Color:255,200,200,255>Oriental Building<Color:Default>. The chairman himself will conduct some
+of the interviews.
+---

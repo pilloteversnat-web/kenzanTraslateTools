@@ -1,0 +1,128 @@
+﻿# Offset: 7496
+Haruka.
+---
+# Offset: 7504
+What is it, Uncle Kaz?
+---
+# Offset: 7527
+(Should I keep Haruka with me?)
+---
+# Offset: 7559
+Nothing.
+---
+# Offset: 7568
+You sure? You're acting weird, Uncle Kaz.
+---
+# Offset: 7610
+I need to go do something by myself.
+---
+# Offset: 7647
+Sure, no problem. Come take me out sometime again though,
+okay?
+---
+# Offset: 7717
+Oh, hi, Mr. %s.
+---
+# Offset: 7733
+Oh, hello, Mr. %s.
+---
+# Offset: 7760
+This place is a little creepy, don't you think? I got goose
+bumps when we came in.
+---
+# Offset: 7844
+Is Hana not around today, Mr. Akiyama? She gave me a
+yakiniku lunch set before. It was really good!
+---
+# Offset: 7945
+You must work with numbers a lot, right, Mr. Akiyama? Are
+you good at counting? Oh, not counting, I guess I meant
+math.
+---
+# Offset: 8067
+You own lots of different places, right, Mr. Akiyama? You
+must be a real man of the world.
+---
+# Offset: 8159
+Is Hana your girlfriend, Mr. Akiyama? I just think you seem
+a lot like a couple by the way you act around each other.
+---
+# Offset: 8284
+Good to see you looking well, Mr. Majima! I was worried
+when I heard you'd been bitten.
+---
+# Offset: 8373
+Um... Are you from Osaka, Mr. Majima?
+---
+# Offset: 8411
+I can make perfectly round takoyaki. Let me make it for you
+some time! Oh, but I bet Mr. Goda could do it even better.
+---
+# Offset: 8531
+I think you're a lot like Uncle Kaz, Mr. Majima.
+---
+# Offset: 8580
+Um... Well, you both just seem like the type of guys who
+could eat rice without even cooking it. Tough, I mean.
+---
+# Offset: 8693
+Can you play shogi, Mr. Majima? Uncle Kaz beats me too
+quickly.
+---
+# Offset: 8758
+I was just thinking about what kind of hairstyle would suit
+you, Mr. Majima... But I guess the one you have now is
+probably the best you'll do.
+---
+# Offset: 8910
+Thank you for looking out for Uncle Kaz.
+---
+# Offset: 8951
+So you make takoyaki, right, Mr. Goda? I'd love to try it
+sometime.
+---
+# Offset: 9020
+You remind me of someone, Mr. Goda, but I can't remember
+who. I think it's one of those action movie stars.
+---
+# Offset: 9129
+So why do they use octopus in takoyaki? Can't they put
+other things in there?
+---
+# Offset: 9208
+Are you any good at cards, Mr. Goda? I've been learning all
+kinds of card games. Let's play sometime!
+---
+# Offset: 9311
+Are you going out, Uncle Kaz?
+---
+# Offset: 9341
+Yeah.
+---
+# Offset: 9347
+Cool. I want to go too! Can I come with you?
+---
+# Offset: 9392
+No.
+---
+# Offset: 9396
+Aww. Some other time, then?
+---
+# Offset: 9424
+Sure, okay.
+---
+# Offset: 9436
+Yay! Where shall we go?
+---
+# Offset: 9463
+Nothing.
+---
+# Offset: 9472
+I need to go do something by myself.
+---
+# Offset: 9509
+Sure
+---
+# Offset: 9514
+No
+---

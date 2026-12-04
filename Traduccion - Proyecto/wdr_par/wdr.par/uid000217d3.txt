@@ -1,0 +1,41 @@
+﻿# Offset: 2248
+Are you going to continue to fight the zombies?
+---
+# Offset: 2296
+Yeah. What, are you worried about me or something?
+---
+# Offset: 2347
+No. I have faith in you. And you'll come back to see me
+again, won't you?
+---
+# Offset: 2422
+Of course.
+---
+# Offset: 2433
+Uh oh... Oh no! Now I've done it!
+---
+# Offset: 2467
+What's the matter?
+---
+# Offset: 2486
+In manga and anime, when the characters make that kind of
+promise, they usually never see each other again.
+---
+# Offset: 2595
+I'm not some manga character. I'll survive, and I'll
+definitely be back to see you.
+---
+# Offset: 2680
+Right, of course! I know you will. After all, you're
+incredibly strong and capable. That's why I love you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2831
+You got 10ｽ000 experience points.
+---
+# Offset: 2868
+Hostess substory cleared. When you get an email from her, you'll
+be able to enjoy co-op battles with her as your partner.
+
+Talk to Igita in Kamiyama's truck to see if he has anything that
+might help the hostess combat the zombie horde.
+---

@@ -1,0 +1,298 @@
+﻿# Offset: 11804
+Controls
+---
+# Offset: 11813
+Use <Sign:12> to control which part of her body you want to
+look at.
+---
+# Offset: 11883
+Press <Sign:D> to stare intently at a particular part. Hold <Sign:D> to
+increase the intensity of your gaze.
+---
+# Offset: 11993
+Her reaction will depend on what you focus on.
+---
+# Offset: 12041
+(Her eyes could use some pop.)
+---
+# Offset: 12072
+(Some darker lipstick wouldn't hurt.)
+---
+# Offset: 12110
+(Her fingers are so slender.)
+---
+# Offset: 12140
+(Her legs are tiny.)
+---
+# Offset: 12161
+(Probably that hair.)
+---
+# Offset: 12183
+(A little disappointingｽ but hey...)
+---
+# Offset: 12220
+(Nothing's really jumping out at me.)
+---
+# Offset: 12258
+Why not give your eyes a bit more pop? A bit of eyeliner
+or some fake lashes could really change your image.
+---
+# Offset: 12368
+Whyｽ do my eyes look small?
+---
+# Offset: 12396
+Not really. I just thought you'd look more glamorous that
+way is all.
+---
+# Offset: 12467
+Really? Then maybe I'll have to do some research.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12557
+Heh heh.
+---
+# Offset: 12566
+You might try some darker lipstick. It could really bump up
+your sex appeal.
+---
+# Offset: 12644
+Ya don't think I'd look cheap?
+---
+# Offset: 12675
+Grown upｽ maybe. You'd be surprised how many guys go for
+sexy lips.
+---
+# Offset: 12744
+I ain't sure they're the guys I want comin' inｽ though.
+Sleazy old men ain't exactly my type.
+---
+# Offset: 12839
+Heyｽ if you don't want the businessｽ I'm not forcing you.
+---
+# Offset: 12897
+Your fingers are so slender. It's cute. I never noticed
+before.
+---
+# Offset: 12962
+Yeah?
+---
+# Offset: 12968
+Yeah. Maybe bring them up to your mouth when you laugh to
+draw attention to them? That could win you some fans.
+---
+# Offset: 13081
+Ya think? That's more of a trick than a change in style.
+---
+# Offset: 13138
+Heyｽ don't write off the little tricks. Most of the time
+those little gestures that seem so natural are totally
+intentional.
+---
+# Offset: 13265
+Ha haｽ yeah? Then I'll have to look into 'em!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13351
+Your legs are tiny! You could stand to fill out a bit moreｽ
+don't you think?
+---
+# Offset: 13429
+What?! No way. I like bein' thinｽ thanks!
+---
+# Offset: 13471
+Girls always say thatｽ but guys prefer women who
+look healthy.
+---
+# Offset: 13535
+I'm not saying you should get fatｽ but even just wearing
+some looser clothes could help.
+---
+# Offset: 13625
+Ya think? Wellｽ I'll consider itｽ anyway.
+---
+# Offset: 13667
+If you're looking to change your style upｽ hair is an easy
+start. Maybe go short?
+---
+# Offset: 13750
+Shortｽ huh? It's tough to do much with it thenｽ though.
+You're just stuck with what ya got.
+---
+# Offset: 13843
+You could always mix it up with extensions or a wig when
+you want. Why not give it a shot?
+---
+# Offset: 13935
+Yeahｽ I guess you're right. I'll talk to the stylist next
+time I go in for a cut!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14058
+I look forward to seeing the results.
+---
+# Offset: 14096
+Hey! Just where're ya lookin'ｽ buster?!
+---
+# Offset: 14136
+Just thinking you could use a little extra...
+---
+# Offset: 14182
+That ain't somethin' a change in style's gonna fixｽ and I
+ain't gettin' surgery!
+---
+# Offset: 14264
+Yeahｽ I guess not.
+---
+# Offset: 14283
+Ugh! Lookｽ I knowｽ okay?! I don't need you to tell me
+I'm small!
+---
+# Offset: 14349
+Sorry...
+---
+# Offset: 14358
+Hmmｽ I don't know. Everything looks good to me. Why fix
+what isn't broken?
+---
+# Offset: 14434
+Ya think? Really?
+---
+# Offset: 14452
+I meanｽ I won't say a change couldn't work for youｽ but I
+like you just fine the way you are.
+---
+# Offset: 14547
+Awwｽ that's super sweet! Maybe I'll stay just like this for
+nowｽ then.
+---
+# Offset: 14619
+(Eyes I could get lost in.)
+---
+# Offset: 14647
+(Kissable lips.)
+---
+# Offset: 14664
+(Into fingersｽ huh?)
+---
+# Offset: 14685
+(Thighs aren't bad.)
+---
+# Offset: 14706
+(Smoothｽ silky hair.)
+---
+# Offset: 14728
+(Let's be honest here...)
+---
+# Offset: 14754
+(Hmm...)
+---
+# Offset: 14763
+It's got to be the eyes. Wideｽ smoky eyes are hard to beat.
+---
+# Offset: 14823
+Oohｽ yeah! It's funny how just changin' your eye makeup can
+totally change the way a face looks.
+---
+# Offset: 14921
+Ya got tasteｽ Mr. Akiyama. I approve!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14999
+Right there! When you're smilingｽ your eyes are adorable.
+---
+# Offset: 15057
+Ah ha haｽ stop! You're gonna make me blush.
+---
+# Offset: 15101
+Heh heh.
+---
+# Offset: 15110
+I'm a sucker for a girl with kissable lips.
+---
+# Offset: 15154
+What makes lips kissable to you?
+---
+# Offset: 15187
+A little fuller at the bottomｽ I guess? Lips that have some
+give when you're making out.
+---
+# Offset: 15277
+Ah ha haｽ ya sound like a make-out engineer! No need to get
+all technical on meｽ tiger.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15406
+You might have something with the fingers thing.
+---
+# Offset: 15455
+Uh uh! Don't go starin' at my handsｽ now!
+---
+# Offset: 15497
+Why not? I bet that's why you always win at mahjong. The
+guys are busy staring at your hands.
+---
+# Offset: 15592
+Wellｽ duh! With all the time I spend givin' myself
+manicuresｽ it's no surprise.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15713
+Then why hide them now? C'monｽ let me have a goodｽ
+long look.
+---
+# Offset: 15776
+Nooo! Quit teasin' me!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15839
+Thighsｽ probably. A nice pair of legs sticking out of some
+hot pants is hard to top.
+---
+# Offset: 15925
+Whoaｽ ya sound like a dirty old man!
+---
+# Offset: 15962
+You got a problem with me liking thighs?
+---
+# Offset: 16003
+No problem. I just got skinny legs is all. Guess I won't be
+gettin' your engine fired up anytime soon.
+---
+# Offset: 16107
+Hmmm...
+---
+# Offset: 16115
+You've got really nice hair.
+---
+# Offset: 16144
+Hairｽ huh? You like it longｽ then?
+---
+# Offset: 16179
+I guess soｽ yeah. Like those women you see on shampoo
+commercials with the super silky hair? I'd love to run my
+fingers through that.
+---
+# Offset: 16315
+Ah ha haｽ I wouldｽ too! My hair ain't quite that niceｽ
+but if I grow it outｽ it does move around like that.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16464
+Probably boobsｽ I guess?
+---
+# Offset: 16489
+The classic choice! Guess I can't blame ya. You are a guy.
+Soｽ ya like 'em big?
+---
+# Offset: 16570
+Not too bigｽ not too small. There's a fine balance.
+---
+# Offset: 16622
+Ah ha haｽ somebody's picky! Definitely sounds like a fetish
+to me.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16730
+Hmmｽ nothing in particular.
+---
+# Offset: 16758
+Awｽ really? Ya ain't gotta hide it from me.
+---
+# Offset: 16802
+Noｽ I'm serious. Nothing stands out to the point that I'd
+say I have a ｼthing.ｼ
+---
+# Offset: 16883
+Boring! Here I was thinkin' you'd probably be a real freak.
+---

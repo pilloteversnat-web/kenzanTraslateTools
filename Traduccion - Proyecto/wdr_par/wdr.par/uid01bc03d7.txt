@@ -1,0 +1,50 @@
+﻿# Offset: 3604
+Kiryu, wait.
+---
+# Offset: 3617
+Is something wrong?
+---
+# Offset: 3637
+No time to explain.
+---
+# Offset: 3657
+What?
+---
+# Offset: 3672
+A sniper. In the building behind us!
+---
+# Offset: 3710
+You sure?
+---
+# Offset: 3720
+Yeah, and you know what this means.
+---
+# Offset: 3756
+Someone's after you, and it's not a zombie.
+---
+# Offset: 3800
+...
+---
+# Offset: 3804
+You WERE Fourth Chairman of the Tojo Clan, after all. Any
+idea who might want to whack you?
+---
+# Offset: 3897
+I wouldn't know where to begin.
+---
+# Offset: 3929
+No surprise there.
+---
+# Offset: 3948
+I'll cover you, Kiryu. You go get that sniper.
+---
+# Offset: 3995
+He's probably just a hired gun, but we'll make him talk.
+Sound like a plan?
+---
+# Offset: 4072
+Got it.
+---
+# Offset: 4080
+Okay, go!
+---

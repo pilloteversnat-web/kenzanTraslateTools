@@ -1,0 +1,498 @@
+﻿# Offset: 23340
+Thanks to you, we can start taking customers again.
+---
+# Offset: 23392
+We'll stay open now no matter what. Come visit when you
+need a break from fighting.
+---
+# Offset: 23478
+Hello there. Would you like to order?
+---
+# Offset: 23517
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 23591
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 23635
+It seems you've had too much to drink, sir. You should
+probably call it quits.
+---
+# Offset: 23715
+Would you care for another, sir?
+---
+# Offset: 23748
+All right. Be seeing you, then.
+---
+# Offset: 23781
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 23857
+Hello there. Would you like to order?
+---
+# Offset: 23902
+It seems you've had too much to drink, sir. You should
+probably call it quits.
+---
+# Offset: 23982
+Would you care for another, sir?
+---
+# Offset: 24018
+All right. Be seeing you, then.
+---
+# Offset: 24053
+This rare treat is a special limited edition of the
+Yamazaki single-malt whiskey, made to honor Suntory's 100th
+anniversary in 1999.
+---
+# Offset: 24188
+It has been aged in sherry casks over many years to create
+an exquisite bittersweet harmony.
+---
+# Offset: 24282
+One sip will put you on cloud nine.
+---
+# Offset: 24318
+It's the ultimate whiskey, priced within reach of those
+willing to work for it. I have some myself on special
+occasions.
+---
+# Offset: 24445
+It's one of Japan's most well-known single-malt whiskeys.
+---
+# Offset: 24503
+Its status makes it a major player in the whiskey industry,
+and it is very popular.
+---
+# Offset: 24588
+Fully-developed malt is specially selected to create a
+mellow and rich taste that is acclaimed both in Japan and
+around the world.
+---
+# Offset: 24725
+Made at the Hakushu distillery on Mount Kaikoma in the
+Southern Alps, where crystal clear water is abundant, it
+has a distinctly Japanese taste.
+---
+# Offset: 24872
+A touch of smoke accentuates its fruity, creamy flavor.
+---
+# Offset: 24928
+This kind of liquor begs to be drunk neat for the first
+glass.
+---
+# Offset: 24996
+The Macallan needs no introduction. This is their premium
+malt, the king of single malts.
+---
+# Offset: 25087
+52-year-old whiskey distilled in 1946, it was released in
+1999 at the turn of the millennium.
+---
+# Offset: 25182
+The sherry and wood flavors that the Macallan is known for
+are toned down, and it has a peaty taste resembling Islay
+whiskey.
+---
+# Offset: 25310
+This is because peat was used to heat pot stills during the
+coal shortage after World War II.
+---
+# Offset: 25405
+It fetches a high price, but you're paying for a unique
+piece of history.
+---
+# Offset: 25484
+The Macallan includes a new Fine Oak range that blends
+whiskey matured in bourbon oak casks with whiskey matured
+in sherry ones.
+---
+# Offset: 25615
+But this fine example uses the traditional process and is
+only matured in sherry casks.
+---
+# Offset: 25704
+It features a rich sherry taste resulting from 30 years of
+maturing and a sweet, fruity flavor.
+---
+# Offset: 25801
+Its wood flavor is subtle, and its pleasant palate leaves a
+fresh impression that belies its 30-year vintage.
+---
+# Offset: 25912
+It's pretty expensive, but this fine malt is well worth a
+taste.
+---
+# Offset: 25982
+The Macallan standard. It's 100% matured in sherry casks.
+---
+# Offset: 26040
+This is the perfect whiskey for those who want to enjoy the
+Macallan without breaking the bank.
+---
+# Offset: 26137
+While it may be their standard liquor, its authentic taste
+lives up to the Macallan name.
+---
+# Offset: 26228
+You'll no doubt enjoy the sweet, rich flavor that their
+tried and true process delivers.
+---
+# Offset: 26322
+This 30-year vintage is the ultimate Laphroaig. The velvety
+sweetness from sherry casks and its bold peat tones are the
+mark of Laphroaig.
+---
+# Offset: 26463
+It balances this with a mellow taste for a superb result.
+---
+# Offset: 26521
+I think even those not normally a fan of Laphroaig would
+enjoy this 30-year vintage.
+---
+# Offset: 26607
+It's a well-respected malt whiskey that has won awards at a
+number of competitions.
+---
+# Offset: 26696
+This 10-year vintage is the most common Laphroaig whiskey.
+---
+# Offset: 26755
+It features a strong, smoky flavor and a smooth, dry taste.
+---
+# Offset: 26815
+It is definitely an acquired taste, so chances are you'll
+either love it or hate it.
+---
+# Offset: 26901
+Once you develop a taste for it, though, you'll never
+forget it.
+---
+# Offset: 26971
+This is the standard Bowmore whiskey. It has a mature and
+floral taste that comes from the sherry casks used to age
+it.
+---
+# Offset: 27093
+It has the salty tones and taste of the sea unique to Islay
+whiskey. It's called the Queen of Islay for its refined
+quality.
+---
+# Offset: 27220
+It is one of the most well-known 12-year-old single malts.
+---
+# Offset: 27283
+This 30-year vintage is the highest grade Glenfiddich
+whiskey.
+---
+# Offset: 27347
+It combines the fruity sweetness of Glenfiddich with a
+richness developed over time. It doesn't get much better
+than this.
+---
+# Offset: 27472
+Only a limited number are produced each year, so it has a
+high market value.
+---
+# Offset: 27550
+It's expensive but worth every yen.
+---
+# Offset: 27590
+This Glenfiddich 12 Year is the most popular single-malt
+whiskey in the world.
+---
+# Offset: 27670
+Its light freshness sets the standard for malt whiskey.
+---
+# Offset: 27726
+It's very drinkable, with a fruity aroma and a light
+aftertaste.
+---
+# Offset: 27792
+Its smooth taste makes it popular with the ladies and a
+great starting point for beginners.
+---
+# Offset: 27889
+This is one of the finest whiskeys in all of Japan, if not
+the world.
+---
+# Offset: 27960
+Its rich taste is a blend featuring 32-year vintage whiskey
+from Yamazaki white oak casks.
+---
+# Offset: 28052
+It's won the top award at several international
+competitions, so don't just take my word for it.
+---
+# Offset: 28150
+They can only produce 2,000 bottles each year, so it's very
+exclusive.
+---
+# Offset: 28222
+If you love whiskey, this is a must-try. Mortgage the house
+if you have to.
+---
+# Offset: 28303
+This is a premium Japanese whiskey that has become popular
+all over the world.
+---
+# Offset: 28383
+A blend of 30 select malts are aged to perfection in
+Japanese oak casks.
+---
+# Offset: 28457
+Its smooth taste has won it gold awards at international
+competitions.
+---
+# Offset: 28529
+The lingering taste is beyond comparison.
+---
+# Offset: 28575
+It's a malt whiskey with a fantastic taste that goes down
+as smooth as silk.
+---
+# Offset: 28653
+It's more drinkable than many whiskeys, making it perfect
+for beginners to this liquor.
+---
+# Offset: 28742
+Shochu drinkers will also find it very accessible.
+---
+# Offset: 28793
+Bamboo coal is used in the filtering process, so the flavor
+is very pure.
+---
+# Offset: 28868
+It tastes great over a half portion of ice.
+---
+# Offset: 28916
+This Kakubin is probably the most popular whiskey in Japan.
+---
+# Offset: 28976
+It is still loved even now, more than 70 years after it
+first appeared, and it is said to be the father of whiskey
+in Japan.
+---
+# Offset: 29103
+It has a sweet aroma and a rich, smooth taste.
+---
+# Offset: 29150
+Kakubin is not actually its proper name, but it's called
+that due to the bottle's shape.
+---
+# Offset: 29244
+This is another very popular whiskey in Japan.
+---
+# Offset: 29291
+It blends whiskey aged in sherry casks at the Yamazaki
+distillery with select grains and malts.
+---
+# Offset: 29388
+It has a vibrant aroma and a smooth palate, with a strong,
+mellow aftertaste.
+---
+# Offset: 29467
+It's also affectionately known as "Dharma" because of the
+shape of its bottle.
+---
+# Offset: 29551
+This one deserves to be up there with the finest scotch
+whiskeys.
+---
+# Offset: 29618
+It's the king of blended whiskeys, made from over 30
+varieties all aged to perfection for a minimum of 30 years.
+---
+# Offset: 29732
+This 30-year aging process makes for a superb maturity that
+has to be tasted to be believed.
+---
+# Offset: 29826
+Only 2,500 cases are bottled each year, so it can be hard
+to come by.
+---
+# Offset: 29901
+This is the ultimate blended whiskey.
+---
+# Offset: 29939
+About 40 different single malts are combined, making for a
+superbly rich, smooth taste.
+---
+# Offset: 30028
+It's the crown jewel of Ballantine's blending technology.
+---
+# Offset: 30086
+It's loved all over the world and even referred to as THE
+scotch for its high quality.
+---
+# Offset: 30178
+It's a standard scotch made from a blend of 40 different
+single-malt whiskeys.
+---
+# Offset: 30258
+Not too light or heavy, it has a perfectly balanced
+weight.
+---
+# Offset: 30319
+It's also reasonably priced, so it's just the ticket when
+you feel like a quick scotch.
+---
+# Offset: 30408
+I think it's probably a good starting point for those new
+to blended whiskeys as well.
+---
+# Offset: 30500
+Ah, America's leading whiskey.
+---
+# Offset: 30531
+It's known for its clean taste and fullness of body.
+---
+# Offset: 30584
+It's classified as a Tennessee whiskey because it's made in
+the state of Tennessee.
+---
+# Offset: 30669
+A charcoal mellowing technique is used to make it.
+---
+# Offset: 30720
+Many consider it to be a standard bourbon.
+---
+# Offset: 30767
+First created in 1860, this bourbon has been loved
+worldwide for about 150 years now.
+---
+# Offset: 30854
+Its name is synonymous with bourbon whiskey.
+---
+# Offset: 30899
+Its distinctly American flavor features a sharp aftertaste
+and it goes does very smooth.
+---
+# Offset: 30989
+It's also not that expensive, so it's perfect for everyday
+drinking.
+---
+# Offset: 31063
+An aged brandy distilled from 100% grapes.
+---
+# Offset: 31106
+It's a great example of brandy's unique strong flavor and
+taste.
+---
+# Offset: 31172
+It also has an incredible finish. I drink it at home
+myself.
+---
+# Offset: 31234
+It's a well-balanced all-purpose brandy that tastes great
+neat, on the rocks, or even mixed with tonic or water.
+---
+# Offset: 31352
+A well-rounded French liquor chosen as the world's finest
+cognac by international judges.
+---
+# Offset: 31443
+It's made with only the finest Borderies grapes and has a
+wonderful rich, smooth taste.
+---
+# Offset: 31532
+You can't consider yourself a cognac connoisseur until
+you've tried this one.
+---
+# Offset: 31615
+This won Japan's first gold medals three years running at
+an international competition.
+---
+# Offset: 31704
+It's a premium beer up there with the best that Japan and
+the rest of the world has to offer.
+---
+# Offset: 31799
+The attention given to finding top ingredients and
+Suntory's first-rate technology have created...
+---
+# Offset: 31899
+a taste that I can only describe as miraculous.
+---
+# Offset: 31947
+Sipping this beer while eating sashimi, or watching a
+Blu-ray at home on a quiet Sunday afternoon... Now that's
+paradise.
+---
+# Offset: 32075
+This is one of the world's most famous beers, loved by
+people in 140 countries worldwide.
+---
+# Offset: 32166
+Carlsberg itself is a lager beer, you know.
+---
+# Offset: 32210
+But Suntory, who has the contract to produce it in Japan,
+used their draft brewing technology...
+---
+# Offset: 32308
+to create the world's first Carlsberg draft beer. You can
+only drink this in Japan.
+---
+# Offset: 32393
+It has a really crisp flavor that's a perfect match for
+Western dishes.
+---
+# Offset: 32470
+This is one of Korea's leading soju brands. It has a crisp
+sharpness from the mineral water...
+---
+# Offset: 32566
+and a smooth flavor resulting from its carefully selected
+Korean barley.
+---
+# Offset: 32640
+It's not expensive, so you get a lot of bang for your buck.
+---
+# Offset: 32700
+I used to drink this all the time myself. We have a lot of
+fond memories together.
+---
+# Offset: 32784
+I guess it has a special place in my heart.
+---
+# Offset: 32832
+Like Tenryugura, this awamori is made at the oldest
+surviving sake brewery in Shuri.
+---
+# Offset: 32918
+It retains the unique awamori flavor while adding buoyant
+flavor and a sharp taste.
+---
+# Offset: 33003
+It can be enjoyed in many ways, such as neat, on the rocks,
+or mixed with hot water.
+---
+# Offset: 33089
+It also goes great with soda water and a touch of fruit
+juice.
+---
+# Offset: 33157
+Like Churajima, this awamori is made at the oldest
+surviving sake brewery in Shuri.
+---
+# Offset: 33242
+This is a well-cured liquor made from only the finest
+ingredients.
+---
+# Offset: 33310
+While it's 30 proof, it has a smooth flavor and a mellow
+vanilla aroma that make it very easy to drink.
+---
+# Offset: 33415
+I'd definitely recommend you have the first sip neat to
+fully enjoy its mellow taste.
+---
+# Offset: 33503
+Yes
+---
+# Offset: 33507
+No
+---

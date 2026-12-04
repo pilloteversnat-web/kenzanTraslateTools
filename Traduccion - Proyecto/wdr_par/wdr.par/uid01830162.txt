@@ -1,0 +1,9 @@
+﻿# Offset: 915
+Let's go bowling, Uncle Kaz!
+---
+# Offset: 945
+Let's go bowling, Uncle Kaz! I'll beat you this time!
+---
+# Offset: 1000
+Uncle Kaz! Let's bowl together!
+---

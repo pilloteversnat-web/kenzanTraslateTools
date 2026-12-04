@@ -1,0 +1,112 @@
+﻿# Offset: 4396
+Majima! There's something you need to know, sir.
+---
+# Offset: 4445
+Awright, let's hear it.
+---
+# Offset: 4469
+I, er... This isn't really the place.
+---
+# Offset: 4507
+Quit whinin' and spit it out already!
+---
+# Offset: 4545
+I'm sorry, sir. Can I ask you to follow me for just a
+moment?
+---
+# Offset: 4608
+Freakin' pain in the ass...
+---
+# Offset: 4640
+I brought him, Chairman.
+---
+# Offset: 4665
+Thanks.
+---
+# Offset: 4673
+What, this was somethin' for you, boss?
+---
+# Offset: 4713
+A delicate matter's come up, Majima.
+---
+# Offset: 4750
+Yeah? Well, what is it?
+---
+# Offset: 4774
+One of the civilians here reported seeing zombies enter the
+Hills.
+---
+# Offset: 4842
+They still inside someplace?
+---
+# Offset: 4871
+Seems so. He said he saw three in total. I sent a few boys
+to hunt them down, but no one's come back so far.
+---
+# Offset: 4981
+I wanted to speak with you before any more casualties arose.
+---
+# Offset: 5042
+Well, here I am.
+---
+# Offset: 5059
+If we wait any longer, innocent people could be hurt.
+---
+# Offset: 5113
+All right, I hear ya. So let's go huntin'.
+---
+# Offset: 5156
+There's a lot of ground to cover. We can't just wander
+around aimlessly.
+---
+# Offset: 5230
+We need some way to lure them out.
+---
+# Offset: 5265
+Let's go the classic route, then.
+---
+# Offset: 5299
+Classic route?
+---
+# Offset: 5314
+We put out bait. What's the one thing a zombie can't resist?
+---
+# Offset: 5375
+The one thing... I have no idea. What?
+---
+# Offset: 5414
+A sappy-ass couple! PDA's like zombie crack in the movies.
+---
+# Offset: 5473
+I'm sorry?
+---
+# Offset: 5484
+What, you never saw a horror flick, boss?
+---
+# Offset: 5526
+First ones to die are always the horned-up kids who run off
+to make out.
+---
+# Offset: 5600
+I'm afraid I'm not very well-versed in the genre. I bow to
+your superior knowledge.
+---
+# Offset: 5685
+Well, we got our plan. Now we just need a couple.
+---
+# Offset: 5735
+We use 'em to draw out the zombies, then BAM!
+---
+# Offset: 5781
+Understood! I'll help in any way I can. Just say the word.
+---
+# Offset: 5840
+Will do.
+---
+# Offset: 5849
+We need to have this cleaned up before there are more
+casualties. Can I trust you to recruit the couple?
+---
+# Offset: 5955
+On it, boss.
+---

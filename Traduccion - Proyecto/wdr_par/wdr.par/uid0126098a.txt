@@ -1,0 +1,15 @@
+﻿# Offset: 852
+(There he is.)
+---
+# Offset: 867
+(Anything could happen in there. Better go in prepared.)
+---
+# Offset: 924
+(Rushing in unprepared will only make things worse.)
+---
+# Offset: 980
+Get ready first.
+---
+# Offset: 997
+Help him now.
+---

@@ -1,0 +1,18 @@
+﻿# Offset: 408
+How to Play Bull Hunter
+---
+# Offset: 432
+Bull Hunter is a darts game unique to the Yakuza
+series.
+---
+# Offset: 490
+Players compete to see who can hit the most
+consecutive bulls or bull's-eyes.
+---
+# Offset: 569
+The game ends when anywhere but a bull or
+bull's-eye is hit.
+---
+# Offset: 631
+Best of luck!
+---

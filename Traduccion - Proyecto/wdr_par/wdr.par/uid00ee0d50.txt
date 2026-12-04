@@ -1,0 +1,19 @@
+﻿# Offset: 840
+Got a date with Haruka today, huh? I'm jealous.
+---
+# Offset: 888
+I don't suppose you're feeling like a break? We could
+switch places, you know.
+---
+# Offset: 968
+Got it. You take it easy, then.
+---
+# Offset: 1001
+I see. Well, let me know if you change your mind.
+---
+# Offset: 1051
+Switch.
+---
+# Offset: 1059
+Don't switch.
+---

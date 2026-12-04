@@ -1,0 +1,201 @@
+﻿# Offset: 9684
+I had so much fun today, Uncle Kaz! It was the best! Thanks
+for an awesome time.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9806
+I had so much fun today! Take me out again sometime, Uncle
+Kaz!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9912
+Uncle Kaz? I'm almost out of food for my dog Mame back in
+Okinawa. Do you think you could buy some somewhere?
+---
+# Offset: 10024
+I feel like eating some ginger pork, Uncle Kaz. Do you know
+anywhere that serves it?
+---
+# Offset: 10111
+I've run out of flour for my baking, Uncle Kaz! Do you know
+where we could buy some?
+---
+# Offset: 10198
+Do you know how to play 901 darts, Uncle Kaz? Think you
+could do it in 15 rounds? I've never seen anyone pull that
+off...
+---
+# Offset: 10323
+I feel like some "Special Tonkotsu Ramen," Uncle Kaz. I tried
+it a while back and I loved it.
+---
+# Offset: 10419
+Know anywhere with a bento lunch set, Uncle Kaz? I'd love
+one with pork cutlets. You think I could get one?
+---
+# Offset: 10529
+Are you any good at roulette, Uncle Kaz? See if you can win
+2ｽ000 chips playing roulette at the Fukuma Casino.
+---
+# Offset: 10641
+(Fukuma Casino is the one in Purgatory... I can get there
+from the manhole in Children's Park.)
+---
+# Offset: 10739
+Do you play that koi-koi card game, Uncle Kaz? See if you
+can win 1,000 points playing koi-koi at Ryugujo.
+---
+# Offset: 10847
+(Ryugujo is that dodgy-looking place on Park Boulevard.)
+---
+# Offset: 10905
+I want to go to karaoke, Uncle Kaz! With you clapping out
+the timing, I bet I could get the Karaoke King rank!
+---
+# Offset: 11018
+I'd jump at the chance to eat hamburger steak! Hamburger
+steak stewed in rich, demi-glace sauce... That sounds like
+just the ticket.
+---
+# Offset: 11154
+A lot of your clothes are getting pretty old, Uncle Kaz. We
+should buy you some new casual wear!
+---
+# Offset: 11253
+Can you take me out bowling, Uncle Kaz? I'm getting better
+at it now!
+---
+# Offset: 11325
+I want to see you play some poker, Uncle Kaz. Think you can
+win 5,000 chips at Fukuma Casino?
+---
+# Offset: 11420
+(Fukuma Casino is the one in Purgatory... I can get there
+from the manhole in Children's Park.)
+---
+# Offset: 11518
+I feel like an ice cream, Uncle Kaz! I hear they even have
+triple-scoop ones. Do you think they sell them around here?
+---
+# Offset: 11639
+I feel like eating a really big hamburger, Uncle Kaz!
+---
+# Offset: 11694
+I hear they have a new game at the Club SEGA on Theater
+Avenue. I bet you could get to Level 50, Uncle Kaz!
+---
+# Offset: 11804
+I'm getting hungry, Uncle Kaz. I feel like eating something
+hot and soupy.
+---
+# Offset: 11881
+I wanna watch you play cee-lo, Uncle Kaz. Think you can win
+1ｽ000 points at Ryugujo?
+---
+# Offset: 11967
+(Ryugujo is that dodgy-looking place on Park Boulevard.)
+---
+# Offset: 12025
+I'm feeling hungry, Uncle Kaz. I could really go for
+something with eggplant.
+---
+# Offset: 12105
+Can you play pool, Uncle Kaz? Think you can pull off a game
+of nine-ball without fouling?
+---
+# Offset: 12197
+I wanna see you hit some balls, Uncle Kaz. Think you can get
+over 2ｽ500 points in the Hard game?
+---
+# Offset: 12296
+Those big Piyo-Chan soft toys look so cute. I wish I had
+one...
+---
+# Offset: 12362
+Feel like eating anything, Uncle Kaz? Some broiled prawns or
+fish would be great.
+---
+# Offset: 12446
+You're pretty good at blackjack, huh, Uncle Kaz? Think you
+can win 2ｽ000 chips at Fukuma Casino?
+---
+# Offset: 12544
+(Fukuma Casino is the one in Purgatory... I can get there
+from the manhole in Children's Park.)
+---
+# Offset: 12642
+Can you play oicho-kabu, Uncle Kaz? How about winning 600
+points at Ryugujo for me?
+---
+# Offset: 12727
+(Ryugujo is that dodgy-looking place on Park Boulevard.)
+---
+# Offset: 12785
+We're out of bandages at Sunshine Orphanage. I wanna go buy
+some more.
+---
+# Offset: 12858
+I'm feeling pretty beat. A chocolate parfait would be just
+the thing to recharge my batteries.
+---
+# Offset: 12955
+I can't get enough uni these days. Is there anywhere that
+serves it in Kamurocho?
+---
+# Offset: 13039
+You're good at golf, right, Uncle Kaz? Think you can score
+500 points in the closest-to-pin contest?
+---
+# Offset: 13142
+Have you heard about that fish they call the "living fossil"?
+I wonder if there are any around here...
+---
+# Offset: 13247
+You're pretty good at baccarat, huh, Uncle Kaz? Think you
+can win 1ｽ500 chips at Fukuma Casino?
+---
+# Offset: 13344
+(Fukuma Casino is the one in Purgatory... I can get there
+from the manhole in Children's Park.)
+---
+# Offset: 13442
+I wanna watch you play some more pool. See if you can win
+four-ball on Expert!
+---
+# Offset: 13523
+I feel like singing at karaoke some more! I bet I could get
+over 950 points if you could clap along for me!
+---
+# Offset: 13633
+I wanna bowl another game with you, Uncle Kaz. My game's
+improved a lot!
+---
+# Offset: 13708
+I wanna see you hit some more balls, Uncle Kaz. I bet you
+could get over 4,000 points in the Extra Hard game.
+---
+# Offset: 13820
+Haruka.
+---
+# Offset: 13828
+What, Uncle Kaz?
+---
+# Offset: 13845
+(Should I keep Haruka with me?)
+---
+# Offset: 13877
+Never mind.
+---
+# Offset: 13889
+Yeah? You're weird sometimes, Uncle Kaz.
+---
+# Offset: 13930
+I need some time alone.
+---
+# Offset: 13954
+Okay, I understand. Take me out again sometime, okay?
+---
+# Offset: 14011
+Never mind.
+---
+# Offset: 14023
+I need some time alone.
+---

@@ -1,0 +1,39 @@
+﻿# Offset: 2245
+Hee hee. Thank you, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2318
+It looks like your spirits are lifted. Now you can
+concentrate on starting that business of yours.
+---
+# Offset: 2418
+About my business... Would you like to start it with me?
+---
+# Offset: 2475
+What's this, now?
+---
+# Offset: 2493
+Without you by my side, I don't feel quite as sure of
+myself.
+---
+# Offset: 2556
+I need you there to help me, to keep me from making
+mistakes.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2659
+Help you, huh? I could go along with that. But I do have
+my own business already, so it'll have to be just here and
+there, whenever I have time.
+---
+# Offset: 2806
+Oh, I'm so happy! I love you, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 2893
+Hostess substory cleared. When you get an email from her, you'll
+be able to enjoy co-op battles with her as your partner.
+
+Talk to Igita in Kamiyama's truck to see if he has anything that
+might help the hostess combat the zombie horde.
+---
+# Offset: 3135
+You got 10ｽ000 experience points.
+---

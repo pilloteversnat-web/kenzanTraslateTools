@@ -1,0 +1,15 @@
+﻿# Offset: 772
+Hey, Mr. A! This is no time to get sidetracked!
+---
+# Offset: 825
+(Looks like I can't get in right now.)
+---
+# Offset: 864
+(Guess I won't be going in right now.)
+---
+# Offset: 903
+(Ain't gettin' in right now.)
+---
+# Offset: 933
+(Ain't gettin' in there now.)
+---

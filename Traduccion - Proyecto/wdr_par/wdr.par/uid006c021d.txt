@@ -1,0 +1,142 @@
+﻿# Offset: 11924
+Phew, finally!
+---
+# Offset: 11940
+I'm super excited to sing with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 12013
+Let's get to it.
+---
+# Offset: 12031
+I'm super excited to sing with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 12104
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12160
+Mm? Wait, seriously?!
+---
+# Offset: 12182
+Sorry.
+---
+# Offset: 12189
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12251
+(I better be sure I've got enough next time.)
+---
+# Offset: 12302
+Ahh, that felt awesome!
+---
+# Offset: 12326
+You've got a great voice.
+---
+# Offset: 12352
+And you really know how to make things fun!<Color:7>⑮<Color:Default> I'd love to
+come back and do this again sometime.
+---
+# Offset: 12473
+Sure.
+---
+# Offset: 12479
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12574
+Wow, I lost all track of time singing!<Color:7>⑮<Color:Default>
+---
+# Offset: 12639
+Glad you had fun.
+---
+# Offset: 12657
+Today was awesome! I should be heading back, but I'll see
+you at the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12765
+You totally threw me off in there, Mr. Kiryu!
+---
+# Offset: 12811
+Sorry.
+---
+# Offset: 12818
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12913
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12975
+Phew, finally!
+---
+# Offset: 12991
+I'm super excited to sing with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 13064
+Let's get to it.
+---
+# Offset: 13082
+I'm super excited to sing with you, Mr. Kiryu!<Color:7>⑮<Color:Default>
+---
+# Offset: 13155
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13211
+Mm? Wait, seriously?!
+---
+# Offset: 13233
+Sorry.
+---
+# Offset: 13240
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13302
+(I better be sure I've got enough next time.)
+---
+# Offset: 13353
+Ahh, that felt awesome!
+---
+# Offset: 13377
+You've got a great voice.
+---
+# Offset: 13403
+And you really know how to make things fun!<Color:7>⑮<Color:Default> I'd love to
+come back and do this again sometime.
+---
+# Offset: 13524
+Sure.
+---
+# Offset: 13530
+Awesome! Ready to hit the club?
+---
+# Offset: 13562
+Sure, let's go.
+---
+# Offset: 13579
+Wow, I lost all track of time singing!<Color:7>⑮<Color:Default>
+---
+# Offset: 13644
+Glad you had fun.
+---
+# Offset: 13662
+Today was awesome! Ready to hit the club?
+---
+# Offset: 13704
+Sure, let's go.
+---
+# Offset: 13721
+You totally threw me off in there, Mr. Kiryu!
+---
+# Offset: 13767
+Sorry.
+---
+# Offset: 13774
+It's fine. Let's just head to the club.
+---
+# Offset: 13814
+Sure, let's go.
+---
+# Offset: 13831
+Serious error! No conversation selection flag has been set!
+---

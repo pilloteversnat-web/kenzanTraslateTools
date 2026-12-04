@@ -1,0 +1,39 @@
+﻿# Offset: 1901
+That was a good game.
+---
+# Offset: 1923
+Ooh.
+---
+# Offset: 1929
+You want to go again? Heh, maybe another time.
+---
+# Offset: 1976
+Damn.
+---
+# Offset: 1982
+Ooh, ooh!
+---
+# Offset: 1993
+I'll get you next time!
+---
+# Offset: 2017
+Ooh.
+---
+# Offset: 2022
+(Should I take on this zombie?)
+---
+# Offset: 2054
+Okay, you're on.
+---
+# Offset: 2072
+No, never mind.
+---
+# Offset: 2088
+Ooh.
+---
+# Offset: 2094
+Play.
+---
+# Offset: 2100
+Forget it.
+---

@@ -1,0 +1,37 @@
+﻿# Offset: 3984
+Everyone, freeze!
+---
+# Offset: 4002
+Police! Drop your weapons!
+---
+# Offset: 4029
+...
+---
+# Offset: 4033
+I take it the jewels are in the briefcase?
+---
+# Offset: 4077
+...
+---
+# Offset: 4081
+Don't do anything stupid or I guarantee you they'll lock
+you up and throw away the key.
+---
+# Offset: 4170
+...
+---
+# Offset: 4174
+Drop 'em, now!
+---
+# Offset: 4191
+Where the hell they come from?!
+---
+# Offset: 4223
+What the hell?!
+---
+# Offset: 4239
+Aaaaaah! Help!
+---
+# Offset: 4259
+Goddamn zombies just offed my perps!
+---

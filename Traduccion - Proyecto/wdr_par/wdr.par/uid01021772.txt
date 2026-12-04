@@ -1,0 +1,60 @@
+﻿# Offset: 3395
+Are you sure you didn't want to go with him? We got out of
+the quarantine zone, after all.
+---
+# Offset: 3487
+I thought about it while we were looking for Koichi, and
+I realized this city's sunk if no one is willing to stay
+here and fight.
+---
+# Offset: 3619
+If we all turned tail and ran, what would happen to all the
+people left behind?
+---
+# Offset: 3700
+I've been inside. I know people who are still trapped.
+I can't leave my friends at the club. I'll stay inside and
+fight with you, Mr. Kiryu!
+---
+# Offset: 3843
+You sound pretty serious about this.
+---
+# Offset: 3880
+I am!
+---
+# Offset: 3886
+Then I won't stop you. I'll do everything I can to keep you
+safe.
+---
+# Offset: 3953
+Yay! Then I don't need to worry about a thing.
+---
+# Offset: 4000
+So, now that that's settled... Did you mean what you said
+to Koichi?
+---
+# Offset: 4070
+What did I say?
+---
+# Offset: 4086
+Come on! You said you cared about me.
+---
+# Offset: 4124
+Oh, right. Sure I meant it.
+---
+# Offset: 4152
+Yay! I'm super happy to hear that.
+---
+# Offset: 4187
+Let's get you back to the club.
+---
+# Offset: 4219
+Actually, I'm pretty tuckered out here. Think we could find
+a spot to, uh... rest up a bit before we head back?
+---
+# Offset: 4332
+You sound awfully eager for somebody so tired.
+---
+# Offset: 4379
+No, I'm super serious! We should totally go, c'mon!
+---

@@ -1,0 +1,32 @@
+﻿# Offset: 1164
+----Change e----.
+----Change e----.
+---
+# Offset: 1201
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 1257
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 1313
+----Change e----.
+----Change e----.
+---
+# Offset: 1350
+----Change e----.
+----Change e----.
+---
+# Offset: 1387
+----Change e----.
+---
+# Offset: 1405
+----Change e----.
+----Change e----.<Color:7>----Change e----.<Color:Default>
+---
+# Offset: 1483
+----Change e----.
+---

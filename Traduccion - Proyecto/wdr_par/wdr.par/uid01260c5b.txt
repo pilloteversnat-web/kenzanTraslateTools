@@ -1,0 +1,88 @@
+﻿# Offset: 3828
+We can get through the barricade here. Once we're outta
+the quarantine, we're home free.
+---
+# Offset: 3918
+We can't thank you enough! Mr. Goda, can we ask ya something?
+---
+# Offset: 3980
+Sure, go ahead.
+---
+# Offset: 3996
+Would ya like to team up with us and do comedy?
+---
+# Offset: 4044
+What?
+---
+# Offset: 4050
+That's just what I was gonna ask him! I've never seen
+anybody handle a paper fan like you do!
+---
+# Offset: 4145
+With a fan slap like that, the Mars Fighters would be back
+on top in no time! Please join us!
+---
+# Offset: 4240
+Yes, whaddya say?!
+---
+# Offset: 4259
+Er, I appreciate the offer, but I ain't no comic. I'm just
+a simple takoyaki cook.
+---
+# Offset: 4343
+But, Mr. Goda!
+---
+# Offset: 4358
+I'll be cheerin' ya on from the sidelines, though. Good
+luck, boys.
+---
+# Offset: 4427
+Mr. Goda!
+---
+# Offset: 4437
+Let's say good-bye here. I never thought I'd be fightin'
+alongside the Mars Fighters. Heh.
+---
+# Offset: 4529
+What a waste of fan-slapping talent!
+---
+# Offset: 4566
+It's a crying shame. It truly is.
+---
+# Offset: 4600
+I'll be seein' ya.
+---
+# Offset: 4619
+Wait! Please take this.
+---
+# Offset: 4644
+You got a ｼ<Color:8>Charisma Ring<Color:Default>.ｼ
+---
+# Offset: 4696
+We were the only two in the audience, but you should be paid
+for yer fine performance.
+---
+# Offset: 4784
+Thanks, fellas. It was my pleasure.
+---
+# Offset: 4820
+We still haven't given up on you, ya know.
+You're welcome to join the Mars Fighters any time.
+---
+# Offset: 4915
+Just let us know if you ever change your mind. Until then,
+try to stay alive.
+---
+# Offset: 4994
+Heh heh. That's a pretty somber good-bye, comin' from a
+couple of comics.
+---
+# Offset: 5069
+Heh heh. I guess so.
+---
+# Offset: 5090
+Ha ha! See ya later, Mr. Goda!
+---
+# Offset: 5121
+And thank you!
+---

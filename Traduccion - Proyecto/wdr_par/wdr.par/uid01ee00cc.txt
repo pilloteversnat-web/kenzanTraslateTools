@@ -1,0 +1,101 @@
+﻿# Offset: 4592
+(I have Kendo with me right now...
+I guess I should head to Shichifuku Parking
+Lot before anything else.)
+---
+# Offset: 4701
+(An elevator. Where to?)
+---
+# Offset: 4726
+(I'll stick around here.)
+---
+# Offset: 4752
+(Think I'll head to the casino.)
+---
+# Offset: 4786
+(Think I'll head to the gambling hall.)
+---
+# Offset: 4827
+(It's an elevator. Where to now?)
+---
+# Offset: 4861
+(I think I'll stay here.)
+---
+# Offset: 4887
+(I think I'll head to the casino.)
+---
+# Offset: 4923
+(I think I'll head to the gambling hall.)
+---
+# Offset: 4966
+(An elevator. Where to?)
+---
+# Offset: 4991
+(I think I'll stick around here.)
+---
+# Offset: 5025
+(I think I'll head to the casino.)
+---
+# Offset: 5061
+(I think I'll head to the gambling hall.)
+---
+# Offset: 5104
+(It's an elevator. Where to now?)
+---
+# Offset: 5138
+(I think I'll stay here.)
+---
+# Offset: 5164
+(I think I'll head to the casino.)
+---
+# Offset: 5200
+(I think I'll head to the gambling hall.)
+---
+# Offset: 5244
+(Looks like I can't get in right now.)
+---
+# Offset: 5283
+(Guess I won't be going in right now.)
+---
+# Offset: 5322
+(Ain't gettin' in right now.)
+---
+# Offset: 5352
+(Ain't gettin' in there now.)
+---
+# Offset: 5382
+Go to the casino floor.
+---
+# Offset: 5406
+Go to the gambling hall floor.
+---
+# Offset: 5437
+Stay here.
+---
+# Offset: 5448
+Go to the casino floor.
+---
+# Offset: 5472
+Go to the gambling hall floor.
+---
+# Offset: 5503
+Stay here.
+---
+# Offset: 5514
+Go to the casino floor.
+---
+# Offset: 5538
+Go to the gambling hall floor.
+---
+# Offset: 5569
+Stay here.
+---
+# Offset: 5580
+Go to the casino floor.
+---
+# Offset: 5604
+Go to the gambling hall floor.
+---
+# Offset: 5635
+Stay here.
+---

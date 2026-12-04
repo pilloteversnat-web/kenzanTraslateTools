@@ -1,0 +1,9 @@
+﻿# Offset: 693
+Thanks, Uncle Kaz! Now I'll have plenty of energy!
+---
+# Offset: 745
+My stomach's growling.
+---
+# Offset: 769
+Uncle Kaz! Think you can buy me a <Color:8>Bento Lunch Set (Pork)<Color:Default>?
+---

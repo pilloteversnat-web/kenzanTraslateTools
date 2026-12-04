@@ -1,0 +1,9 @@
+﻿# Offset: 512
+Sorry... I hit it into a bunker.
+---
+# Offset: 545
+No sweat. I got it from here.
+---
+# Offset: 575
+Okay, thank you!<Color:255,200,200,255>⑮<Color:Default>
+---

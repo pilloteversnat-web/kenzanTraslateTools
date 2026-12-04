@@ -1,0 +1,153 @@
+﻿# Offset: 11852
+Phew! We finally made it!
+---
+# Offset: 11879
+You're going to be surprised by how good I am at this!
+---
+# Offset: 11934
+Let's go in, shall we?
+---
+# Offset: 11957
+Yeah.
+---
+# Offset: 11964
+You're going to be surprised by how good I am at this!
+---
+# Offset: 12019
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12086
+Huh? You're kidding, right?
+---
+# Offset: 12114
+Nope. Sorry.
+---
+# Offset: 12127
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 12224
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 12273
+Darn. I lost! You could've taken it easy on me!
+---
+# Offset: 12321
+Nah. Ya gotta do your best in everythin' ya do.
+---
+# Offset: 12369
+I had fun anyway, though. Maybe I should put in some more
+practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 12464
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12554
+Hee hee! It was a tie!
+---
+# Offset: 12577
+Guess so.
+---
+# Offset: 12587
+I had so much fun! I hope you invite me again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 12669
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12759
+Too bad for you, Mr. Goda! Hina wins the day!<Color:7>⑮<Color:Default>
+---
+# Offset: 12831
+Guess you got lucky.
+---
+# Offset: 12852
+I had so much fun! I hope you invite me again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 12934
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13024
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13073
+Phew! We finally made it!
+---
+# Offset: 13100
+You're going to be surprised by how good I am at this!
+---
+# Offset: 13155
+Let's go in, shall we?
+---
+# Offset: 13178
+Yeah.
+---
+# Offset: 13185
+You're going to be surprised by how good I am at this!
+---
+# Offset: 13240
+Let's go in, shall we?
+---
+# Offset: 13263
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13330
+Huh? You're kidding, right?
+---
+# Offset: 13358
+Nope. Sorry.
+---
+# Offset: 13371
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13468
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13517
+Darn. I lost! You could've taken it easy on me!
+---
+# Offset: 13565
+Nah. Ya gotta do your best in everythin' ya do.
+---
+# Offset: 13613
+I had fun anyway, though. Maybe I should put in some more
+practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 13708
+Well, shall we head to Jewel now?
+---
+# Offset: 13742
+Okay, yeah.
+---
+# Offset: 13755
+Hee hee! It was a tie!
+---
+# Offset: 13778
+Guess so.
+---
+# Offset: 13788
+I had so much fun! Well, shall we head to Jewel now?<Color:7>⑮<Color:Default>
+---
+# Offset: 13867
+Okay, yeah.
+---
+# Offset: 13880
+Too bad for you, Mr. Goda! Hina wins the day!<Color:7>⑮<Color:Default>
+---
+# Offset: 13952
+Guess you got lucky.
+---
+# Offset: 13973
+I had so much fun! Well, shall we head to Jewel now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14052
+Okay, yeah.
+---
+# Offset: 14065
+Critical error! Dialog selection flag not set.
+---

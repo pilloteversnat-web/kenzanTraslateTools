@@ -1,0 +1,43 @@
+﻿# Offset: 1661
+I've always wanted to visit Kamurocho, but it isn't as
+interesting as I thought it would be. Isn't there anything
+exciting to do here?
+---
+# Offset: 1798
+Pachinko seems interesting, but I can't imagine sitting in
+that confined space for such a long time.
+---
+# Offset: 1900
+If I may make a suggestion... Perhaps you could try this?
+---
+# Offset: 1958
+Hmm? But that's just a cell phone. What do you propose I do
+with that?
+---
+# Offset: 2030
+It's a website called 777 Town. It's very popular now with
+young and old alike.
+---
+# Offset: 2111
+With 777 Town, you can play pachinko or slots on your cell
+phone, or on a PC at home. And it's available anytime around
+the clock.
+---
+# Offset: 2244
+That certainly sounds like a comfortable way to try
+pachinko! Let's return to the mansion at once!
+---
+# Offset: 2344
+Have you been playing at this site?
+---
+# Offset: 2380
+Of course, miss.
+---
+# Offset: 2397
+(777 Town, huh? Sounds like something they'd want to hear
+about at the hostess club.)
+---
+# Offset: 2484
+(777 Town, eh? Sounds like something they'd wanna hear
+about at the hostess club.)
+---

@@ -1,0 +1,55 @@
+﻿# Offset: 2472
+Hello, sir. You can play Texas hold 'em poker here. Care
+for a game?
+---
+# Offset: 2542
+Yeah, that sounds good.
+---
+# Offset: 2566
+Okay. Which rate would you like to use?
+---
+# Offset: 2606
+I'll go with the low stakes.
+---
+# Offset: 2636
+With low stakes, bets are made in 5-chip increments for
+rounds 1 and 2, and 10-chip increments for rounds 3 and 4.
+---
+# Offset: 2752
+Please take a seat.
+---
+# Offset: 2773
+You need at least 100 chips to play low-stakes poker, sir.
+---
+# Offset: 2832
+I'll go with the high stakes.
+---
+# Offset: 2863
+With high stakes, bets are made in 50-chip increments for
+rounds 1 and 2, and 100-chip increments for rounds 3 and 4.
+---
+# Offset: 2982
+Please take a seat.
+---
+# Offset: 3003
+You need at least 1,000 chips to play high-stakes poker,
+sir.
+---
+# Offset: 3066
+Actually, I'll pass.
+---
+# Offset: 3087
+I see. I hope you change your mind later.
+---
+# Offset: 3129
+Play.
+---
+# Offset: 3135
+Never mind.
+---
+# Offset: 3147
+Low stakes (5 chips/10 chips)
+---
+# Offset: 3177
+High stakes (50 chips/100 chips)
+---

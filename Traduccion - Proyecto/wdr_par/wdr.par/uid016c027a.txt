@@ -1,0 +1,632 @@
+﻿# Offset: 22629
+Sorry to keep you waiting.
+---
+# Offset: 22657
+This is Hina.
+---
+# Offset: 22672
+Hello.
+---
+# Offset: 22681
+Sorry to keep you waiting.
+---
+# Offset: 22709
+This is Hina.
+---
+# Offset: 22724
+Hello.
+---
+# Offset: 22733
+Sorry to keep you waiting.
+---
+# Offset: 22761
+This is Hina.
+---
+# Offset: 22776
+Hello.
+---
+# Offset: 22784
+Hello!
+---
+# Offset: 22792
+I'm Hina. Is it all right if I sit next to you?
+---
+# Offset: 22840
+Hello!
+---
+# Offset: 22848
+I'm Hina. Is it all right if I sit next to you?
+---
+# Offset: 22896
+Hello!
+---
+# Offset: 22904
+I'm Hina. Is it all right if I sit next to you?
+---
+# Offset: 22952
+Hello.
+---
+# Offset: 22959
+I'm Hina.
+---
+# Offset: 22971
+Ohｽ hello.
+---
+# Offset: 22982
+You're here!
+---
+# Offset: 22997
+Hello.
+---
+# Offset: 23004
+Ohｽ Mr. Goda. You didn't request me todayｽ huh?
+---
+# Offset: 23052
+Oh. It looks like someone has requested me.
+---
+# Offset: 23096
+Please relax and have a good time!
+---
+# Offset: 23131
+If you'll excuse me.
+---
+# Offset: 23152
+Hina Sakuragi doesn't appear as Kiryu's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 23271
+Hina Sakuragi doesn't appear as Kiryu's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 23390
+Hina Sakuragi doesn't appear as Kiryu's first or
+third hostess. Contact the programmer if this
+message is displayed.
+---
+# Offset: 23509
+Hina Sakuragi doesn't appear as Kiryu's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 23628
+Kiryu can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 23717
+Kiryu can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 23806
+Do you always drink at places like thisｽ Mr. Kiryu?
+---
+# Offset: 23858
+Sometimes. Or sometimes I go to bars or buy something at a
+convenience store.
+---
+# Offset: 23937
+But I don't drink at home. I don't want the kids to see
+me drink.
+---
+# Offset: 24004
+Wow! You're very responsibleｽ aren't you?
+---
+# Offset: 24046
+But once they're grownｽ it might be nice to have a few
+drinks with them.
+---
+# Offset: 24120
+I bet they'd like thatｽ you treating them like
+proper adults.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 24223
+My parents have a sushi restaurantｽ so I've been serving
+customers since I was little.
+---
+# Offset: 24311
+That's a good skill to learn youngｽ to be able to talk to
+adults like that without being bashful.
+---
+# Offset: 24410
+Yesｽ I got used to speaking up and talking about all kinds
+of things with people I was meeting for the first time.
+---
+# Offset: 24526
+So this job is perfect for you.
+---
+# Offset: 24558
+I think soｽ too. I've never had a single bad experience at
+work so far.
+---
+# Offset: 24631
+Men sure are brave.
+---
+# Offset: 24651
+I meanｽ they fight zombies to get here. That's
+pretty amazing.
+---
+# Offset: 24715
+I agree. They say young Japanese are weak nowadaysｽ but in
+situations like this we see how strong they really are.
+---
+# Offset: 24831
+I like aggressive men who'll go up against the zombies and
+kill them for meｽ rather than the clever types who just
+outrun the zombies.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25008
+Heh. Is that right?
+---
+# Offset: 25028
+The dialog will end after one round if you enter the club
+more than once. Contact the programmer if this message
+is displayed.
+---
+# Offset: 25157
+Kiryu can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 25246
+Kiryu can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 25335
+I'm Shun Akiyama. It's nice to meet youｽ Hina.
+---
+# Offset: 25382
+I know who you are. You haven't been to Jewel for a whileｽ
+have you? You used to come a lotｽ didn't youｽ about a
+year ago?
+---
+# Offset: 25507
+Yeahｽ wellｽ I was kind of combining business and pleasureｽ
+in a sense. This sure is a high-level club!
+---
+# Offset: 25611
+Really? Isn't that just a line you use to butter us girls
+up?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 25714
+Heh heh. Ohｽ you're good.
+---
+# Offset: 25740
+What's your type when it comes to womenｽ Mr. Akiyama?
+---
+# Offset: 25794
+For a hostess? A good conversationalistｽ I guess.
+---
+# Offset: 25844
+And what makes someone a good conversationalistｽ
+specifically?
+---
+# Offset: 25908
+Someone who looks you in the eye and really listensｽ
+someone who knows how to respond to make the conversation
+flow smoothly.
+---
+# Offset: 26036
+Hmm. Can't just about anyone do that?
+---
+# Offset: 26074
+That's just the thing. A lot of girls can't. Many of them
+keep changing the subjectｽ or end the conversation before
+I've made my main point.
+---
+# Offset: 26217
+It might seem like they're keeping the talk livelyｽ but it
+just leaves me feeling dissatisfied.
+---
+# Offset: 26314
+Uh oh. People often tell me I don't listen.
+---
+# Offset: 26358
+Hmm. I don't know how well I'd doｽ either.
+---
+# Offset: 26401
+Mr. Akiyamaｽ you really like hostess clubsｽ don't you?
+Don't you need to work?
+---
+# Offset: 26481
+Going to hostess clubs is a way to get away from work for a
+while. I play pachinkoｽ get massagesｽ and do other thingsｽ
+too.
+---
+# Offset: 26607
+I guess if you can shirk your duties that much and still
+have a successful companyｽ it must mean the rest of your
+staff is very good.
+---
+# Offset: 26743
+Wellｽ you're rightｽ there. But now I'm starting to feel
+guiltyｽ so let's not talk about it anymore.
+---
+# Offset: 26844
+Ohｽ sorry. But I still think you ought to buckle down a
+little bit more.
+---
+# Offset: 26918
+The dialog will end after one round if you enter the club
+more than once. Contact the programmer if this message
+is displayed.
+---
+# Offset: 27047
+Akiyama can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 27138
+Akiyama can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 27229
+Hina Sakuragi doesn't appear as Akiyama's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 27341
+Hina Sakuragi doesn't appear as Akiyama's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 27453
+Hina Sakuragi doesn't appear as Akiyama's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 27565
+Hina Sakuragi doesn't appear as Akiyama's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 27677
+Akiyama can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 27768
+Akiyama can't request Hina Sakuragi. Contact the programmer
+if this message is displayed.
+---
+# Offset: 27859
+Hina Sakuragi doesn't appear as Majima's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 27979
+Hina Sakuragi doesn't appear as Majima's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 28099
+Hina Sakuragi doesn't appear as Majima's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 28219
+Hina Sakuragi doesn't appear as Majima's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 28339
+Hina Sakuragi doesn't appear as Majima's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 28459
+Hina Sakuragi doesn't appear as Majima's first or
+third hostess. Contact the programmer if this message
+is displayed.
+---
+# Offset: 28579
+Test.
+---
+# Offset: 28585
+Test.
+---
+# Offset: 28591
+Test.
+---
+# Offset: 28597
+Test.
+---
+# Offset: 28603
+Test.
+---
+# Offset: 28609
+Test.
+---
+# Offset: 28615
+I'm Hina Sakuragi. It's very nice to meet you.
+---
+# Offset: 28662
+I'm Ryuji Goda. How old are yaｽ anyway?
+---
+# Offset: 28702
+I'm twenty years old.
+---
+# Offset: 28724
+Huh. Twentyｽ eh?
+---
+# Offset: 28741
+Heyｽ you were just thinking I look too childish to be
+twentyｽ weren't you?!
+---
+# Offset: 28818
+What are ya talkin' about? I didn't say anythin'.
+---
+# Offset: 28868
+But I always get told that I look childishｽ or that I seem
+empty-headed.
+---
+# Offset: 28942
+Just the opposite. You're so beautiful and sexyｽ I thought
+ya were a little bit older.
+---
+# Offset: 29030
+Wow! Really? Beautiful and sexyｽ huh?
+---
+# Offset: 29068
+You're nice and flashy-lookin'ｽ like an Osaka girl. The
+girls here are too reserved.
+---
+# Offset: 29154
+The clothes she wears when she's not at work are pretty
+flashyｽ too.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 29264
+Wowｽ I'm so happy! I've never had anyone say such nice
+things to me when we first met!<Color:255,200,200,255>⑮<Color:Default> Hereｽ Mr. Godaｽ drink up!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 29458
+Thanks.
+---
+# Offset: 29466
+Wellｽ it's trueｽ ain't it? Are ya sayin' you're not?
+---
+# Offset: 29519
+Hmph! I'm not like that at all! I'll have you know I'm
+quite capable and reliable!
+---
+# Offset: 29603
+Wellｽ ya don't look like that type.
+---
+# Offset: 29639
+Hmmｽ yes. It might be a little hard to imagine just by
+looking at you.
+---
+# Offset: 29711
+Wellｽ you shouldn't judge a person's character solely on
+the way they look! You have to look at what's inside!
+---
+# Offset: 29823
+Heh. You turned out to be feistier than ya look. I like
+that in a girl.
+---
+# Offset: 29896
+Really? Ohｽ good! Then I think we're going to get along
+just fineｽ Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30014
+Don't worry about it so much. Just let people get the
+chance to know ya naturally without gettin' so defensive.
+---
+# Offset: 30127
+But I don't like people having the wrong idea about me!
+What good is it if they tell me later I'm not anything like
+they thought?
+---
+# Offset: 30259
+I agree. People can get a completely false impression of us
+before we even know it.
+---
+# Offset: 30344
+But I don't like girls that're in denial about who they
+really areｽ either. Just be yourselfｽ and if it don't workｽ
+it wasn't meant to be.
+---
+# Offset: 30485
+Hee hee! Wowｽ Mr. Godaｽ that's very good advice! I have to
+admit I'm impressed.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30606
+Hmph.
+---
+# Offset: 30612
+You knowｽ I'm having a hard time increasing the number of
+customers who request me.
+---
+# Offset: 30697
+Really? Seems to me you'd be really popular.
+---
+# Offset: 30742
+Apparently not. And even when I do get some requestsｽ those
+customers stop coming to the club after a while.
+---
+# Offset: 30852
+I wonder what I'm doing wrong?
+---
+# Offset: 30883
+The same thing happens with me. They just stop coming all
+of a sudden.
+---
+# Offset: 30955
+Who knows? Maybe it's somethin' ya need to work on.
+---
+# Offset: 31007
+I think maybe it's because they like a more airheaded type
+of girlｽ and I'm the capableｽ reliable type.
+---
+# Offset: 31112
+If ya say it yourself like thatｽ it sounds like you're
+tryin' to convince me.
+---
+# Offset: 31191
+But it's true! You just don't know me very well yet.
+---
+# Offset: 31244
+So if I keep comin' back hereｽ I'll get to know the real
+youｽ is that it?
+---
+# Offset: 31319
+Exactly. Are you curious about me now? Let's talk
+moreｽ then.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 31422
+Next time.
+---
+# Offset: 31433
+What? Awｽ you're no fun! All right. Next timeｽ then.
+Promise you'll come back!
+---
+# Offset: 31513
+A man don't want a girl to be too smart. A hostess that's
+too calculating or deliberate will never make it to the
+top.
+---
+# Offset: 31634
+Really?! But doesn't she have to be at least a little
+deliberate and calculating to figure out how to keep the
+customer coming back?
+---
+# Offset: 31769
+Men ain't as stupid as ya think. They know what hostesses
+are up to.
+---
+# Offset: 31839
+But they still keep comin' backｽ don't they? If a thing
+like that'd scare a man offｽ he's just a coward.
+---
+# Offset: 31945
+Really? So that's how it isｽ is it?
+---
+# Offset: 31981
+You just keep on bein' youｽ and I'll keep on comin' back to
+see ya.
+---
+# Offset: 32050
+You will?! Ohｽ I'm so happy! Do you promise?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 32135
+It's probably because of the zombies. The customers can't
+get to the club with Kamurocho the way it is.
+---
+# Offset: 32240
+Yesｽ I suppose that's trueｽ tooｽ but this kind of thing was
+happening even before that. It must be my fault.
+---
+# Offset: 32350
+Just convince yourself it's 'cause of the zombies. Your
+customers won't come back if ya look all upset like that.
+Relax and be positive.
+---
+# Offset: 32489
+Ha ha ha! You're every bit as dynamic as you look!<Color:255,200,200,255>⑮<Color:Default> I guess
+you're right. Maybe I shouldn't obsess over it.
+---
+# Offset: 32637
+The best thing to do is just be yourself.
+---
+# Offset: 32679
+That's great advice. Thank you.
+---
+# Offset: 32711
+Mr. Godaｽ isn't it? Thank you for the other day.
+---
+# Offset: 32760
+So you remembered meｽ did ya? But I guess I'm kinda hard to
+forgetｽ what with this arm of mine.
+---
+# Offset: 32857
+Ha ha ha! You do look a little scaryｽ but you're actually
+really easy to talk to.
+---
+# Offset: 32940
+Maybe I just seem scary 'cause of my harsh Kansai dialect.
+I'm not angry all dayｽ every dayｽ ya knowｽ even if I sound
+like I am.
+---
+# Offset: 33071
+I think you're a very nice man.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33143
+Heh. I've never heard that one before.
+---
+# Offset: 33182
+The dialog will end after one round if you enter the club
+more than once. Contact the programmer if this message
+is displayed.
+---
+# Offset: 33311
+...
+---
+# Offset: 33315
+What are you sulkin' about?
+---
+# Offset: 33343
+Do you really want to know?
+---
+# Offset: 33371
+'Course I do. You're sittin' right next to me with a sad
+look on your face. 'Course I wanna know what's wrong.
+---
+# Offset: 33483
+Wellｽ if you request meｽ you'll find out the answer to
+the mystery.
+---
+# Offset: 33552
+Yeah? Wellｽ if that's the only wayｽ I guess I'll have to
+request you then.
+---
+# Offset: 33628
+But only if you want to. If you'd rather choose one of the
+other girls to talk toｽ I'd completely understand.
+---
+# Offset: 33739
+Okay...
+---
+# Offset: 33747
+Contact the programmer if this message is displayed.
+---
+# Offset: 33800
+Hina Sakuragi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 33909
+Hina Sakuragi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 34018
+Hina Sakuragi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 34127
+Hina Sakuragi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 34236
+Hina Sakuragi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 34345
+Hina Sakuragi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 34454
+Cheers!
+---
+# Offset: 34462
+Cheers!
+---
+# Offset: 34470
+Just the opposite.
+---
+# Offset: 34489
+Wellｽ it's trueｽ ain't it?
+---
+# Offset: 34516
+Don't worry about it so much.
+---
+# Offset: 34546
+It sounds like you're tryin' to convince me.
+---
+# Offset: 34591
+A man don't want a girl to be too smart.
+---
+# Offset: 34632
+It's probably because of the zombies.
+---

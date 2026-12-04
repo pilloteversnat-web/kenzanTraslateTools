@@ -1,0 +1,1850 @@
+﻿# Offset: 85705
+Whew...
+---
+# Offset: 85715
+Mr. Akiyama? How's the water over on your side?
+---
+# Offset: 85763
+Oh, Yuna? It's pretty good here.
+---
+# Offset: 85799
+Hot springs are great any time of the year.
+---
+# Offset: 85843
+This kind of place is nice enough, but hot springs are even
+better when you visit someplace far away and stay a night
+or two.
+---
+# Offset: 85971
+You're a fan of hot springs, aren't you?
+---
+# Offset: 86012
+Yes, I used to go all the time with my mother. <Color:255,200,200,255>⑮<Color:Default> These
+days I'm too busy though.
+---
+# Offset: 86133
+Enjoy it while you're here, then.
+---
+# Offset: 86167
+I will! If only we could have some drinks as well...
+---
+# Offset: 86220
+That'd be asking for trouble. Hot springs get the heart
+pumping hard enough already without adding alcohol to the
+mix.
+---
+# Offset: 86341
+You think so? I just love the idea of sipping on something
+while we watch the snow around us.
+---
+# Offset: 86436
+That does sound nice, but you could end up with a heart
+attack or cerebral anemia.
+---
+# Offset: 86520
+I hear it's just as bad to drink before you go into a hot
+spring as well. Best to stick to one or the other, I think.
+---
+# Offset: 86639
+You don't say... I never knew.
+---
+# Offset: 86670
+What a shame. But I'm glad I found out now before anything
+bad happened.
+---
+# Offset: 86744
+That'd be the ultimate luxury. We really have it good here
+in Japan, don't we?
+---
+# Offset: 86824
+There are stories of legendary feasts over in China as
+well. I think we'd get spoiled if we lived in luxury all the
+time, though.
+---
+# Offset: 86956
+Uh-huh. I guess we should be happy with what we have.
+---
+# Offset: 87010
+Having things in our lives we want to improve gives us a
+reason to strive every day.
+---
+# Offset: 87096
+Yeah, I think you're right. And besides, we can have a
+drink some other time.
+---
+# Offset: 87175
+That's true!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 87228
+No fun drinking by yourself, though. That'd be lonely, even
+at a famous hot spring with a great view, not to mention a
+place like this.
+---
+# Offset: 87366
+I guess you're right. Pity they don't allow mixed bathing
+here.
+---
+# Offset: 87431
+Huh? You mean that?!
+---
+# Offset: 87452
+Who lit a fire under you all of a sudden? You big old perv.
+---
+# Offset: 87512
+Heh heh...
+---
+# Offset: 87523
+But there's no rest for the wicked, right? If only I could
+buy some time to get away.
+---
+# Offset: 87610
+So where would you take me, Mr. Akiyama?
+---
+# Offset: 87651
+A five-star resort hotel. I wouldn't want to stay at a
+cheap place even if the hot springs were nice.
+---
+# Offset: 87754
+Really? I love hot springs at Japanese inns the best. They
+seem to go together so well.
+---
+# Offset: 87843
+I'm always sleeping on my sofa, so if I do get the chance
+to travel, I want a big, soft bed where I can sleep like a
+baby.
+---
+# Offset: 87968
+Really? In my mind, hot springs mean sleeping in a futon
+and wearing a yukata. Well, I guess to each his own.
+---
+# Offset: 88079
+An old Japanese inn. Somewhere some famous historical
+figure has stayed, with all sorts of stories about it.
+---
+# Offset: 88189
+That sounds great. Someday I'd love to visit a place like
+where the novel Botchan took place.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 88324
+So would I! We should do it, seriously.
+---
+# Offset: 88364
+All right! I'll see if there's a good place that's not too
+far away!
+---
+# Offset: 88434
+A campsite in the mountains. Camping near a hot spring
+would be paradise.
+---
+# Offset: 88509
+What?! You mean like in a tent? Sure, it wouldn't cost much
+money, but I think I'd end up more tired than when I started.
+---
+# Offset: 88632
+You've got it all wrong. Everywhere else is boring hotels
+packed with tourists. You can't relax at a place like that.
+---
+# Offset: 88751
+Relaxing at a hot spring hidden up in the mountains it
+where it's at.
+---
+# Offset: 88822
+Ha! You do make it sound like fun.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 88897
+Right? I'd love to do that someday.
+---
+# Offset: 88938
+Hot springs are the best. I can feel the heat right through
+to my bones.
+---
+# Offset: 89012
+You sound like an old man, Mr. Akiyama!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 89092
+Don't be silly. I've still got my best years ahead of me.
+---
+# Offset: 89150
+Ha ha! Don't try peeking through the fence like a giggling
+schoolboy, though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 89269
+Who, me? Never! I'm a grown man, thank you very much.
+---
+# Offset: 89323
+Hee hee, I'm just messing with you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 89399
+(Stealing a peek at Yuna, huh? Hmm...)
+---
+# Offset: 89438
+What about you? Youth doesn't last forever, you know.
+---
+# Offset: 89492
+Don't try that on me! I'm not even fully grown yet!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 89584
+In fact, I even had to go up to a bigger cup size recently.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 89684
+Oh yeah?
+---
+# Offset: 89693
+(Wow... So Yuna's still growing, huh?)
+---
+# Offset: 89735
+(Wait, no. What am I thinking?)
+---
+# Offset: 89767
+Mr. Akiyama? I'm about ready to get out.
+---
+# Offset: 89811
+Mr. Akiyama! Are you listening?
+---
+# Offset: 89843
+Huh? Oh, yeah. Sure I'm listening.
+---
+# Offset: 89878
+I'm heading in now.
+---
+# Offset: 89898
+Okay. I guess I'll get out, too.
+---
+# Offset: 89934
+Whew...
+---
+# Offset: 89944
+How's the water over there, Mr. Majima?
+---
+# Offset: 89984
+Hey, it's Saaya. Pretty damn good.
+---
+# Offset: 90021
+Ah... I'm in heaven.
+---
+# Offset: 90042
+Talking with you here reminds me of when my dad used to
+give me baths as a kid.
+---
+# Offset: 90123
+What the hell? Ya sound like an old man.
+---
+# Offset: 90164
+I haven't been in a hot spring since I came to Tokyo, so
+I'm having a blast!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 90282
+So, what, you used to go all the time?
+---
+# Offset: 90321
+Remember, I'm from Gunma prefecture. We have lots of hot
+springs there.
+---
+# Offset: 90394
+No kiddin'?
+---
+# Offset: 90406
+You know any hot springs in Gunma, Mr. Majima?
+---
+# Offset: 90453
+'Course I do! I know all there is to know about hot springs!
+---
+# Offset: 90514
+Yeah? Tell me the name of one, then!
+---
+# Offset: 90551
+Ikaho Hot Springs. See? Told ya I'm the king.
+---
+# Offset: 90597
+Wow! You actually knew one!
+---
+# Offset: 90625
+Don't act all surprised. Even a tourist'd know that one.
+---
+# Offset: 90682
+Have you been to Ikaho, Mr. Majima?
+---
+# Offset: 90718
+Yeah, I take my boys there sometimes. We go for a soak and
+then eat, drink, and tell dumb jokes. It's kind of a tradition.
+---
+# Offset: 90842
+Oh yeah? I'm happy to hear you have a good time in my home
+town.
+---
+# Offset: 90908
+Nasu Hot Springs. It's a pretty nice place.
+---
+# Offset: 90952
+That's in Tochigi prefecture!
+---
+# Offset: 90982
+Huh? Is it?
+---
+# Offset: 90994
+It wouldn't go down very well in Gunma if you said that,
+I tell you. They hate getting mixed up with Tochigi!
+---
+# Offset: 91105
+How come? They're so close, they're practically the same.
+---
+# Offset: 91163
+Now you're making ME mad! Well, you're lucky I'm a big
+softie, so I forgive you.
+---
+# Offset: 91245
+Sorry to rile ya up.
+---
+# Offset: 91266
+Hakone Hot Springs. I went on a school trip.
+---
+# Offset: 91311
+Are you being serious?
+---
+# Offset: 91334
+What? Ya got no sense of humor?
+---
+# Offset: 91366
+That's pretty lame. Not even a school kid would make that
+mistake.
+---
+# Offset: 91434
+Maybe so, but I got no clue about Gunma!
+---
+# Offset: 91475
+Whoa, now you're getting mad at me? I don't get you at all!
+---
+# Offset: 91535
+Put a lid on it. You oughta live somewhere more well-known.
+---
+# Offset: 91595
+What, so you don't take baths with Pops now?
+---
+# Offset: 91640
+Of course not!
+---
+# Offset: 91655
+Heh. I don't got a family. This is all new to me.
+---
+# Offset: 91705
+Really? If they let the men and women bathe together here,
+you might have some other new experiences as well.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 91856
+I'd hate to see ya with no make-up on. It'd probably gimme
+a heart attack. Ha ha!
+---
+# Offset: 91939
+You meanie! It can't be helped, you know! You can't take a
+bath with make-up on.
+---
+# Offset: 92021
+I'm just pullin' yer leg. You don't cake it on like some
+chicks do. I bet you're just as pretty with nothin' on.
+---
+# Offset: 92135
+That's not the point! I wouldn't even let my boyfriend see
+me without make-up. It'd be worse than being naked!
+---
+# Offset: 92247
+I can be the judge of that! Lemme compare...
+---
+# Offset: 92292
+No way! You won't catch me getting into a bath with you,
+Mr. Majima!
+---
+# Offset: 92362
+What? You're no fun...
+---
+# Offset: 92385
+You think you can handle seein' this body? You can check
+out this guy on my back all you want.
+---
+# Offset: 92481
+Huh? I thought they didn't allow tattooed people in...
+---
+# Offset: 92536
+When I go to a hot spring, I usually reserve the whole
+place. Never had a complaint that way.
+---
+# Offset: 92631
+And this place bein' in Kamurocho, they don't kick up too
+much of a fuss.
+---
+# Offset: 92706
+I see. Now I'm curious about your back tattoo, Mr. Majima.
+---
+# Offset: 92765
+You're welcome to take a look. How 'bout at one of those
+mixed bathin' places?
+---
+# Offset: 92845
+Ha ha. All you've got to do is take your shirt off, and
+I can see it anytime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 92964
+Damn! I thought you'd go for it.
+---
+# Offset: 92997
+I'd keep my eye closed. Young girls like you shouldn't go
+around flauntin' yer bodies!
+---
+# Offset: 93085
+Ha ha. I never knew you were such a prude, Mr. Majima.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 93180
+Who came up with that mixed bathing shit? Baths should be
+men or women only. Less distractin'.
+---
+# Offset: 93276
+I suppose you're right. There's no point in mixing it up,
+really. Maybe if everyone wore bathing suits.
+---
+# Offset: 93381
+Might as well go to the beach, then. Hot springs are for
+kickin' back and relaxing. Don't need no chatterbox girls
+messin' it up.
+---
+# Offset: 93513
+Tee hee. You really take your hot springs seriously, Mr.
+Majima. You're a practical man.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 93648
+I'm in hog heaven! All my aches are gone.
+---
+# Offset: 93690
+Come on, Mr. Majima. You sound like an old man!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 93778
+Hey, go easy on an old guy. I'm gettin' old, and my
+shoulders ache somethin' fierce. Hey, can ya scrub my back,
+Saaya?
+---
+# Offset: 93899
+Ha ha. You sure are an old coot.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 93972
+Okay, you win. Once you get a bit older, I'll scrub your
+back for you every day.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 94094
+What? Why not now? Have a little heart, woman!
+---
+# Offset: 94141
+(Saaya washing my back, huh? Hmm...)
+---
+# Offset: 94178
+Ain't that the truth. At my age, I could have a litter of
+my own and nobody'd blink an eye.
+---
+# Offset: 94271
+Ha ha ha! I can just picture you in the tub washing behind
+a kid's ears, Mr. Majima.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 94397
+My dad used to do my baths.
+---
+# Offset: 94425
+Yeah?
+---
+# Offset: 94431
+(In the bath with Saaya, hmm?)
+---
+# Offset: 94465
+(Hold on, what am I thinkin'?)
+---
+# Offset: 94496
+I'm getting out soon, Mr. Majima.
+---
+# Offset: 94533
+Hello? Mr. Majima?! Are you listening?
+---
+# Offset: 94572
+Ah, uh-huh. Sure I am.
+---
+# Offset: 94595
+Okay, I'm getting out, then.
+---
+# Offset: 94624
+Kay. I'm 'bout ready to get out myself.
+---
+# Offset: 94667
+Whew...
+---
+# Offset: 94677
+How's the water over there, Mr. Goda?
+---
+# Offset: 94715
+Ah, is that you, Hina? It couldn't be finer.
+---
+# Offset: 94762
+Do you ever hop in the tub with your girlfriends, Mr. Goda?
+---
+# Offset: 94822
+1, 2, 3, 4, 5, 6...
+---
+# Offset: 94842
+'Course I don't. How 'bout you and your boyfriend?
+---
+# Offset: 94893
+Me neither.
+---
+# Offset: 94905
+Oh, but I did use to take baths with my little brother!
+---
+# Offset: 94961
+Your little brother again, huh?
+---
+# Offset: 94993
+When I was living at home, I'd barge in on him all the
+time.
+---
+# Offset: 95055
+You some kinda perv? I bet your brother was freakin' out.
+---
+# Offset: 95113
+Why? We're just brother and sister.
+---
+# Offset: 95149
+He's in high school, right? A guy that age ain't gonna be
+too thrilled at bein' naked in front of his family.
+---
+# Offset: 95260
+You really think so? We had lots of fun, splashing each
+other with water and stuff.
+---
+# Offset: 95345
+You're gettin' too old for that. Give the guy some space.
+---
+# Offset: 95403
+If you say so, Mr. Goda. I still don't see the harm,
+though.
+---
+# Offset: 95465
+I'm jealous of your brother. Not many brothers and sisters
+are that close.
+---
+# Offset: 95541
+Hm... Is this your sneaky way of telling me that you want
+to take a bath with me, Mr. Goda?
+---
+# Offset: 95634
+Don't be an idiot! I'm just sayin' it's good you and your
+little brother get on so well.
+---
+# Offset: 95724
+Ha ha. I'm pretty easy to get along with, I think.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 95815
+But gettin' in the same bath is too much. You oughta knock
+that off.
+---
+# Offset: 95885
+Well, I'm not at home anymore, so it doesn't really matter,
+I guess. It's lonely taking a bath by yourself, though.
+---
+# Offset: 96002
+That sounds cramped. Baths should be about relaxin' in
+peace.
+---
+# Offset: 96065
+We have a big bath, so there's plenty of room for two in
+there.
+---
+# Offset: 96130
+Right, your folks were well-off.
+---
+# Offset: 96163
+It's not that. The houses here in Tokyo are just way too
+small.
+---
+# Offset: 96228
+It'd be nice to have a big ol' bath. It'd be like taking a
+vacation every day.
+---
+# Offset: 96308
+Exactly! We should have a bath together sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 96398
+I dunno 'bout that...
+---
+# Offset: 96420
+What're you countin', anyway?
+---
+# Offset: 96450
+Ha ha. You've got to count to 1,000 before you get out.
+That's the rule for you, too, Mr. Goda.
+---
+# Offset: 96547
+1,000? If you count that high, you'll be in for more 'n
+a quarter of an hour!
+---
+# Offset: 96626
+It's not every day we go to a hot springs. It'd be a shame
+not to stay in at least that long.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 96761
+But you have to count, huh? Let's see who can last the
+longest, then.
+---
+# Offset: 96832
+Ha ha. You've got the spirit of a true Tokyoite,
+Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 96932
+Forget that! Us Kansai folk got real will power! If you
+think Tokyo baths are hot, you oughta try ours!
+---
+# Offset: 97037
+Yeah? Okay, Mr. Goda. Let's see who wins. No cheating,
+though!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 97141
+'Course not!
+---
+# Offset: 97154
+You'll just get dizzy. You ain't supposed to soak yer whole
+body like boilin' an egg. Just the bottom part.
+---
+# Offset: 97263
+Really?
+---
+# Offset: 97271
+Yeah. So ya shouldn't stay in too long. Countin' to 100 is
+plenty.
+---
+# Offset: 97339
+I never knew that.
+---
+# Offset: 97358
+How 'bout puttin' some cold water in? I won't last to
+1,000 otherwise.
+---
+# Offset: 97430
+Ha ha. You don't like it too hot, Mr. Goda?
+---
+# Offset: 97474
+Watch it! Too long in the bath's no good for ya.
+---
+# Offset: 97523
+But if you put cold water in, you'd ruin the hot spring
+water. That sounds worse.
+---
+# Offset: 97606
+I guess if you look at it that way...
+---
+# Offset: 97649
+Whew, hot springs are my kinda place. All my aches are
+gone.
+---
+# Offset: 97711
+You sound like an old man, Mr. Goda!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 97788
+What about you? The years'll catch up to ya, just you wait
+and see.
+---
+# Offset: 97857
+Tee hee. I've still got some more growing up to do.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 97949
+I've even had to go up to a bigger cup size recently.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 98043
+Oh yeah?
+---
+# Offset: 98052
+(Hina's still gettin' bigger up there, huh?)
+---
+# Offset: 98097
+Yeah, I guess I do. Could easily have kids at my age, too.
+---
+# Offset: 98156
+Ha ha. I can't see you ever getting into the tub with your
+kids, Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 98272
+My dad always used to have his bath with me.
+---
+# Offset: 98317
+I always got too hot, so I couldn't stay in very long,
+though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 98421
+No kiddin'...
+---
+# Offset: 98435
+(So Hina gets hot easy, huh?)
+---
+# Offset: 98468
+(Hold on, what am I thinkin'?)
+---
+# Offset: 98499
+I'm getting out now, Mr. Goda.
+---
+# Offset: 98533
+Hey! Mr. Goda! Are you listening?
+---
+# Offset: 98567
+Oh, yeah. Sure I am.
+---
+# Offset: 98588
+Okay, well, I'm getting out, then.
+---
+# Offset: 98623
+All right. Guess I will, too.
+---
+# Offset: 98656
+Whew...
+---
+# Offset: 98666
+How's the water over there, Mr. Kiryu?
+---
+# Offset: 98705
+Is that you, Miyabi? The water's good.
+---
+# Offset: 98746
+Whew... This feels great.
+---
+# Offset: 98772
+Hot springs are the best, aren't they? No better way to
+soothe the soul.
+---
+# Offset: 98846
+...
+---
+# Offset: 98850
+Hm? Are you okay, Miyabi? Did something happen?
+---
+# Offset: 98898
+Oh, no! I'm fine!
+---
+# Offset: 98916
+Are you sure? You're not too hot or something?
+---
+# Offset: 98963
+Well, it's just that...
+---
+# Offset: 98987
+I haven't been out with many guys before. And here I am,
+sitting with you in a bath all of a sudden.
+---
+# Offset: 99089
+Hey, we're still separated. We can't see each other at all.
+---
+# Offset: 99149
+That doesn't matter! Just thinking that a naked guy is next
+to me has got my heart beating like a drum!
+---
+# Offset: 99254
+Think of it like a swimming pool. Does that make it better?
+---
+# Offset: 99314
+Hmm, I guess it's not that different.
+---
+# Offset: 99352
+Hey, we're here to enjoy the hot springs. There's no need
+to over think it. Just sit back and relax.
+---
+# Offset: 99454
+All right! I think I can do that.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 99528
+A "naked fellowship," as they say. Nothing better than a
+bath to make good friends.
+---
+# Offset: 99613
+Huh? You'd have to be pretty good friends to get in a bath
+together in the first place.
+---
+# Offset: 99702
+Well, letting it all hang out in the bath is where the true
+relationship starts. I guess that means we have a way to go
+yet.
+---
+# Offset: 99829
+I couldn't do that! I don't think I'd ever be able to share
+a bath with you, Mr. Kiryu!
+---
+# Offset: 99918
+Heh heh, don't get too excited. I was talking boys with
+boys and girls with girls.
+---
+# Offset: 100002
+Stop teasing me, Mr. Kiryu!
+---
+# Offset: 100030
+I'm nervous too, you know. I'm used to being by myself in
+the bath.
+---
+# Offset: 100099
+Really?
+---
+# Offset: 100107
+My bath's too small to fit two, anyway. Unless they were
+kids, of course. Not me and someone else, though.
+---
+# Offset: 100215
+Ha ha. It kind of feels like being a kid again, having a
+bath with someone else.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 100337
+Heh, yeah.
+---
+# Offset: 100348
+Heh, yeah. Perfect for relaxing after fighting zombies.
+---
+# Offset: 100404
+It would be nice to go to a hot spring resort and relax all
+day like we're on holiday.
+---
+# Offset: 100492
+Huh? Are you asking me to take you sometime?
+---
+# Offset: 100537
+Oh, was it that obvious?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 100602
+Ha, I don't mind. Maybe we'll go once things have quieted
+down here.
+---
+# Offset: 100672
+Yay! What kind of place would you take me to?
+---
+# Offset: 100718
+Someplace where the food is good. Japanese inns are all
+about the meals.
+---
+# Offset: 100792
+That sounds great. But I think I'd eat too much...
+---
+# Offset: 100843
+Why not indulge yourself once in a while? That's what
+vacations are for, you know.
+---
+# Offset: 100927
+I guess so... I could sweat it off in the hot spring,
+anyway!
+---
+# Offset: 100990
+Heh, yeah.
+---
+# Offset: 101001
+An inn that lets you choose your yukata. How would you like
+that?
+---
+# Offset: 101068
+Are there inns that let you do that? That would be
+amazing.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 101169
+Girls look great even in a normal yukata, but something a
+bit more colorful can really bring out their beauty.
+---
+# Offset: 101281
+It would be nice to wear something pretty on a trip
+together.<Color:255,200,200,255>⑮<Color:Default>You really know the way to a woman's heart,
+Mr. Kiryu.
+---
+# Offset: 101439
+If you say so.
+---
+# Offset: 101454
+An inn with a private open-air bath. Then you can enjoy the
+hot springs without having to share it with others.
+---
+# Offset: 101567
+But aren't places like that really expensive?
+---
+# Offset: 101613
+They cost more than a regular room, of course. Don't worry
+about the money, though.
+---
+# Offset: 101698
+I thought you might say that, Mr. Kiryu.<Color:255,200,200,255>⑮<Color:Default> But it's also
+good to talk to people you've just met while soaking in a
+nice hot bath.
+---
+# Offset: 101868
+They have communal baths as well, you know. It's not like
+you have to use only one.
+---
+# Offset: 101953
+I guess you're right. I'm looking forward to going!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 102050
+Yeah, hot springs are great. You can feel all your tension
+melting away.
+---
+# Offset: 102124
+You sound like an old man, Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 102202
+Don't say that. I'm still alive and kicking.
+---
+# Offset: 102247
+Ha ha. Well, don't go getting any ideas about peeking
+through to this side, okay?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 102370
+What makes you think I'd want to?
+---
+# Offset: 102404
+I'm just kidding with you. I bet you weren't like that when
+you were younger, either.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 102531
+Heh.
+---
+# Offset: 102536
+(Peeking over at Miyabi, huh?)
+---
+# Offset: 102567
+You might be right. Guys my age usually have a few kids
+already, after all.
+---
+# Offset: 102644
+I bet you'd make a good father, Mr. Kiryu.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 102727
+My dad always used to put me in the bath.
+---
+# Offset: 102769
+Oh yeah?
+---
+# Offset: 102778
+(In the bath with Miyabi, hmm?)
+---
+# Offset: 102813
+(Wait, no. What am I thinking?)
+---
+# Offset: 102845
+Mr. Kiryu? I'm about ready to get out.
+---
+# Offset: 102887
+Mr. Kiryu! Are you listening?
+---
+# Offset: 102917
+Oh, yeah. I hear you.
+---
+# Offset: 102939
+I'm heading in now, okay?
+---
+# Offset: 102965
+All right. I'll get out, too.
+---
+# Offset: 102998
+Whew...
+---
+# Offset: 103008
+Mr. Akiyama? How's the water over there?
+---
+# Offset: 103049
+Is that you, Erika? It's pretty good here.
+---
+# Offset: 103094
+There was a sign in the changing room that says these hot
+springs make yer skin pretty.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 103223
+Not many people around today, huh? I guess we got lucky.
+---
+# Offset: 103280
+Oh yeah? You already have great skin, so I guess you'll end
+up with skin as soft as a baby's.
+---
+# Offset: 103375
+I hope so. The boys'll be linin' up to see me in no time.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 103473
+Ha! You said it!
+---
+# Offset: 103490
+Heh heh. I'll just get mentally prepared...<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 103574
+You can quit wearing make-up, then. That means no
+foundation, either!
+---
+# Offset: 103645
+What?! No way, that ain't happening! No one's gonna want to
+see that.
+---
+# Offset: 103716
+I don't know. Truly beautiful women are pretty even without
+make-up on. They have a sparkle in their eyes.
+---
+# Offset: 103824
+It ain't about being pretty! I wouldn't even have any
+eyebrows! It'd make you wanna throw up, trust me!
+---
+# Offset: 103929
+Hey, don't worry. I've seen my fair share of monsters
+lately. I'm used to it.
+---
+# Offset: 104008
+Hey, that's mean! You're not touchin' my soft, supple skin
+now, Mr. Akiyama!
+---
+# Offset: 104086
+No point unless you show some more skin. You could have the
+best skin in the world, but nobody would know if you hid it
+all in a dress.
+---
+# Offset: 104224
+Tee hee. You'd get an eyeful now, though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 104306
+Don't tempt me. You'll get me arrested!
+---
+# Offset: 104346
+I'll send you a pic or something, then.
+---
+# Offset: 104386
+You will?! Wait! My phone's in the locker. I'll just go
+grab it.
+---
+# Offset: 104452
+Ha ha. I'm messin' with you, of course! You old perv,
+Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 104560
+Oh, man...
+---
+# Offset: 104571
+That's no good. I don't want to share you with anyone else.
+---
+# Offset: 104631
+Oh, don't worry, Mr. Akiyama. I'll show you my perfect skin
+after I get out.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 104749
+Oh yeah? How about we get out now, then?
+---
+# Offset: 104790
+Not yet! What's the rush there? Just sit back and relax.
+We've gotta enjoy our baths first.
+---
+# Offset: 104883
+If you insist. We'll save that for later, then.
+---
+# Offset: 104931
+Heh, we practically have the place to ourselves. Don't get
+any ideas about swimming around the bath like a little kid,
+though.
+---
+# Offset: 105060
+Of course not! I'm in up to my neck and relaxing. Work has
+me all tired out.
+---
+# Offset: 105138
+That'll just make you more tired. It's better if you keep
+your top half out of the bath.
+---
+# Offset: 105228
+Really? Wouldn't that just make ya cold?
+---
+# Offset: 105269
+Your blood heats up and circulates around your whole body,
+warming you up from the inside.
+---
+# Offset: 105361
+Wow, ya sure know a lot, Mr. Akiyama.<Color:255,200,200,255>⑮<Color:Default> I'll give it a try
+now!
+---
+# Offset: 105464
+Don't fall asleep. You'll slip under the water and drown.
+---
+# Offset: 105522
+Ha ha. You better keep talkin' to me, then, so I don't.
+---
+# Offset: 105578
+I'll go help you if you stop answering me, then.
+---
+# Offset: 105627
+No way! Then you'd see me buck naked!
+---
+# Offset: 105665
+Hey, we're talking about an emergency here.
+---
+# Offset: 105709
+Shall we skip the table tennis, then? If you're tired,
+you'd better take it easy.
+---
+# Offset: 105792
+No, I wanna play! It helps relieve stress.
+---
+# Offset: 105835
+You'll get all sweaty again if you get too carried away,
+though.
+---
+# Offset: 105901
+Then we can just hop back into the hot springs. Gotta make
+the most of it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 106022
+Hot springs are the best. I can feel the heat right through
+to my bones.
+---
+# Offset: 106096
+You sound like an old man, Mr. Akiyama!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 106176
+I guess I do. I'm easily old enough to have kids now, for
+sure.
+---
+# Offset: 106241
+Ha ha. Now I think about it, my dad used to take his baths
+with me.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 106350
+I always got too hot and had to get out.
+---
+# Offset: 106391
+You don't say?
+---
+# Offset: 106406
+(So Erika gets hot easy, huh?)
+---
+# Offset: 106437
+It's hard to wash all over these days. A little help would
+be much appreciated.
+---
+# Offset: 106518
+Ha ha.<Color:255,200,200,255>⑮<Color:Default> No need to play the old-man card.
+---
+# Offset: 106599
+I'm happy to help out. Once you're really an old man, I'll
+wash yer back for ya every day.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 106731
+Once I'm an old man? I'd much rather you do it now!
+---
+# Offset: 106783
+(Erika washing my back, huh? Hmm...)
+---
+# Offset: 106823
+(Wait, no. What am I thinking?)
+---
+# Offset: 106855
+Mr. Akiyama? I'm about ready to get out.
+---
+# Offset: 106899
+Mr. Akiyama! Are you listenin'?
+---
+# Offset: 106931
+Huh? Oh, yeah. Sure I'm listening.
+---
+# Offset: 106966
+I'm heading in now.
+---
+# Offset: 106986
+Oh, yeah. I guess I'll get out, too.
+---
+# Offset: 107026
+Whew...
+---
+# Offset: 107036
+How's the water over there, Mr. Goda?
+---
+# Offset: 107074
+That you, Ai? It's perfect.
+---
+# Offset: 107104
+Enjoying the hot springs together like this, it almost
+feels like we're a married couple.
+---
+# Offset: 107195
+So, Mr. Goda. Is your body all covered in scars? I bet you
+wear them like badges of honor.
+---
+# Offset: 107287
+You're dreamin'. We ain't even in the same bath.
+---
+# Offset: 107336
+Haven't you seen those period dramas where the concubine
+washes the lord's back?
+---
+# Offset: 107418
+I've always dreamed of a romantic scene like that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 107509
+You can wash me if ya want. We could go to some health
+resort.
+---
+# Offset: 107573
+You really mean that?! I bet a big back like yours would
+take some washing!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 107690
+Oh, but... Is it okay to get your hand wet?
+---
+# Offset: 107734
+'Course it is! It'd rust to bits in the rain if it weren't
+waterproof.
+---
+# Offset: 107806
+Ha ha, you're right. That really is some getup you have
+there, though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 107918
+I'm too beat to even answer that...
+---
+# Offset: 107954
+You like period dramas, huh? Thought you'd be more into
+anime or somethin'. You got old-man tastes, girl.
+---
+# Offset: 108061
+Tee hee. Everyone's into learning history right now. Some
+girls even go to see historic sites.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 108197
+Oh yeah? Nothin' beats Osaka Castle. You been there yet?
+---
+# Offset: 108254
+No, I've been too busy...
+---
+# Offset: 108280
+That's no good. Want me to give ya the tour?
+---
+# Offset: 108325
+Seriously?! I'd love that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 108392
+You're talkin' centuries ago. Ya don't really see married
+folks doin' that these days.
+---
+# Offset: 108480
+Huh? I'm sure they share baths together, though.
+---
+# Offset: 108529
+Maybe with the kids. Never get me in the bath with the old
+woman, though. I don't take back-washin' lightly.
+---
+# Offset: 108639
+You're a hard-headed man, Mr. Goda. But I bet you'd enjoy
+having your back washed.
+---
+# Offset: 108723
+Yeah, I got a few. No gettin' rid of blade 'n bullet holes.
+I'm stuck with 'em for good.
+---
+# Offset: 108813
+Wow... I guess your body tells the story of your life, huh,
+Mr. Goda?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 108924
+Somethin' like that.
+---
+# Offset: 108945
+You shouldn't hide such a beautiful thing. Why not leave
+your shirt off all the time?
+---
+# Offset: 109032
+Cause they'd lock me up. Mopin' about half-naked like an
+idiot. Tch.
+---
+# Offset: 109102
+I don't think they would. You're an artisan, so just wrap
+some cloth around your waist and you'd blend in fine!
+---
+# Offset: 109215
+You see any other takoyaki chefs gettin' naked? Who wants
+to eat food from a guy like that? The job's gotta come first
+in this game.
+---
+# Offset: 109350
+I see now. I know how proud you are of your work.<Color:255,200,200,255>⑮<Color:Default>
+Sorry if I offended.
+---
+# Offset: 109462
+Heh, as long as we're clear.
+---
+# Offset: 109491
+I ain't a freak show. This thing on my back only comes out
+when the time is right.
+---
+# Offset: 109575
+I'm not taking it lightly, Mr. Goda. I just don't think it
+would hurt to strip down and show the world you mean
+business!
+---
+# Offset: 109699
+What?! You gotta be kiddin' me. I'm startin' to lose it
+here...
+---
+# Offset: 109764
+Huh? Is the heat getting to you? Come on now, Mr. Goda!
+---
+# Offset: 109820
+Maybe at the beach. Nothin' to be ashamed of there. I bet
+all eyes would be on you.
+---
+# Offset: 109905
+Really? Let's go to the beach together, then! I bet all eyes
+would be on you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 110024
+I think they'd be more interested in your bikini than me.
+---
+# Offset: 110082
+Tee hee. There are lots of girls in bikinis at the beach.
+I think you'd stand out more!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 110211
+Yeah, and not in a good way. Bet they'd run screamin', in
+fact.
+---
+# Offset: 110281
+Whew... Love these hot springs. Takes all the pain away.
+---
+# Offset: 110338
+You sound like an old man, Mr. Goda!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 110415
+Come 'n pay yer respects to the elderly, then! You can wash
+my back.
+---
+# Offset: 110485
+Ha ha.<Color:255,200,200,255>⑮<Color:Default> No need to play the old-man card.
+---
+# Offset: 110566
+Besides, I serve only my masters, you know.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 110650
+Heh, nicely played.
+---
+# Offset: 110670
+(Ai washing my back, huh?)
+---
+# Offset: 110697
+Watch yer mouth there. I ain't dead yet, ya know.
+---
+# Offset: 110747
+Ha ha. You're too old to try anything fresh like peeking
+through at me, though!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 110868
+Who, me? I'd never do that. I ain't no snot-nosed kid.
+---
+# Offset: 110923
+Sorry! I was only joking.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 110989
+(Peeking through at Ai, huh...)
+---
+# Offset: 111024
+(Hold on, what am I thinkin'?)
+---
+# Offset: 111055
+Mr. Goda? I'm about ready to get out.
+---
+# Offset: 111096
+Hey! Mr. Goda! Are you listening?
+---
+# Offset: 111130
+Oh, yeah. Sure I am.
+---
+# Offset: 111151
+I'm heading in now.
+---
+# Offset: 111171
+All right. Guess I will, too.
+---
+# Offset: 111204
+Whew...
+---
+# Offset: 111214
+How's the water on your side, Mr. Kiryu?
+---
+# Offset: 111255
+Is that you, Yuria? It's great.
+---
+# Offset: 111289
+Mmm mmm mmm mmmhmm.
+---
+# Offset: 111309
+...
+---
+# Offset: 111313
+Are you singing something?
+---
+# Offset: 111340
+Oh, could you hear me? I can't help singin' in the bath.
+---
+# Offset: 111397
+Well, I guess that's pretty common.
+---
+# Offset: 111433
+I practice singin' in the bath for when I go out to karaoke.
+---
+# Offset: 111494
+Everyone can hear you, you know. You might want to tone it
+down a bit.
+---
+# Offset: 111566
+Huh? Who cares about that? You can hear other people at
+karaoke too.
+---
+# Offset: 111636
+Some people just want to relax in peace. You're not a kid,
+so you should act your age.
+---
+# Offset: 111724
+I don't think anyone'd mind. I bet they'd sing along with
+me even!
+---
+# Offset: 111792
+Whatever... You do want you want.
+---
+# Offset: 111826
+They should have a bath at karaoke as well. It'd feel good
+singing while relaxing in a tub.
+---
+# Offset: 111919
+That's a great idea! They could rent out bathin' suits.
+I bet lots of people would go for that.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 112056
+Heh heh... If you threw in some drinks and a few hostesses,
+it'd be perfect.
+---
+# Offset: 112134
+You're a naughty man, Mr. Kiryu. I think I'd really like
+that, though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 112246
+It sounds even better than at karaoke. The sound has a nice
+echo to it.
+---
+# Offset: 112319
+Huh? I'm a pretty good singer, for your information!
+---
+# Offset: 112372
+How come you're just humming, then? Did you forget the
+lyrics?
+---
+# Offset: 112436
+Ha ha. Don't pick on me like that. At karaoke the lyrics
+come up on the screen.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 112557
+Heh, yeah, I guess so.
+---
+# Offset: 112580
+Hey, are you all right? You haven't fallen asleep in there,
+have you?
+---
+# Offset: 112651
+I'm fine. The heat's just gettin' to me.
+---
+# Offset: 112692
+My face goes beet red as soon as I get in a bath like this.
+---
+# Offset: 112752
+No kidding? We should probably get out, then.
+---
+# Offset: 112798
+You enjoy yourself a while longer, Mr. Kiryu! I don't want
+you to see me all pink and sweaty like this.
+---
+# Offset: 112903
+Sure, I'll stay here a while. You get out and wait for me.
+---
+# Offset: 112962
+Okay. Don't worry about me. Stay in another half hour or so
+if you want.
+---
+# Offset: 113036
+Half an hour? That's too long even for me.
+---
+# Offset: 113079
+You've got to wait at least that long! My face is gonna
+stay this way a while...
+---
+# Offset: 113161
+All right,
+if that's what I have to do...
+---
+# Offset: 113204
+That just shows you have good circulation. I think it's a
+sign you're in good shape.
+---
+# Offset: 113290
+That's not the problem. I just don't want to be seen like
+this.
+---
+# Offset: 113355
+How come? It's normal for people to get a bit red after a
+bath.
+---
+# Offset: 113420
+You're a man, you don't understand! I'll be gettin' out
+soon, but you stay in here, okay?
+---
+# Offset: 113511
+All right, then.
+---
+# Offset: 113528
+I think that sounds cute. Like a blushing beauty or
+something. Guys lap that up.
+---
+# Offset: 113610
+That'd only make me blush for real! I'd have to cake on the
+foundation to cover up!
+---
+# Offset: 113695
+No guy would mind you going red, whether it's from the bath
+or if you had a few drinks. You'd look pretty hot, I think.
+---
+# Offset: 113816
+Stop teasin' me, Mr. Kiryu...<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 113886
+Okay, I'm getting out soon, too.
+---
+# Offset: 113924
+Yeah, hot springs are great. You feel all your tension
+melting away.
+---
+# Offset: 113994
+You sound like an old man, Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 114072
+What about you, then? Youth doesn't last forever, you know.
+---
+# Offset: 114132
+Don't try that on me! I'm still a growin' girl.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 114220
+I even went up a cup size recently.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 114296
+Oh yeah?
+---
+# Offset: 114305
+(Wow... So Yuria's still getting bigger up there...)
+---
+# Offset: 114358
+You're right. I could have had kids by now.
+---
+# Offset: 114402
+Tee hee. I bet you'd have a blast with your kids in the
+bath, Mr. Kiryu.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 114516
+I always get hot so quickly, so I feel safer going in with
+someone else.
+---
+# Offset: 114590
+Really?
+---
+# Offset: 114598
+(So Yuria gets hot easy, huh?)
+---
+# Offset: 114632
+(Wait, no. What am I thinking?)
+---
+# Offset: 114664
+Mr. Kiryu. I'm going to get out now.
+---
+# Offset: 114704
+Mr. Kiryu! Are you listening?
+---
+# Offset: 114734
+Oh, yeah. I hear you.
+---
+# Offset: 114756
+I'll see you out there, then.
+---
+# Offset: 114786
+A-All right. I'll get out, too.
+---
+# Offset: 114821
+Whew...
+---
+# Offset: 114836
+(Whew... That date I came on here was pretty fun, come to
+think of it.)
+---
+# Offset: 114909
+(Miyabi said she got spied on...)
+---
+# Offset: 114943
+(Miyabi said she always used to take baths with her dad...)
+---
+# Offset: 115003
+(Yuria said she always gets hot too quickly...)
+---
+# Offset: 115051
+(Yuria said her bust is still getting bigger...)
+---
+# Offset: 115100
+(Whew... That date I came on here was pretty fun, come to
+think of it.)
+---
+# Offset: 115173
+(Erika said she gets hot really quickly...)
+---
+# Offset: 115217
+(Erika said she'd wash my back once I get older...)
+---
+# Offset: 115269
+(Yuna said she got spied on...)
+---
+# Offset: 115301
+(Yuna said her bust is still growing...)
+---
+# Offset: 115342
+(Whew... That date I came on here was pretty fun, come to
+think of it.)
+---
+# Offset: 115415
+(Ai told me not to peek through at her...)
+---
+# Offset: 115458
+(Ai said if I was her master, she'd wash my back for me...)
+---
+# Offset: 115518
+(Hina told me not to peek through at her...)
+---
+# Offset: 115563
+(Hina said her bust was still growing...)
+---
+# Offset: 115605
+(Whew... Had fun here the other day all right.)
+---
+# Offset: 115653
+(Saaya said she'd wash my back when I'm an old man...)
+---
+# Offset: 115708
+(Saaya said her old man used to give her a bath...)
+---
+# Offset: 115762
+(Wait, no. What am I thinking?)
+---
+# Offset: 115794
+(I guess I'll be getting out.)
+---
+# Offset: 115826
+(This place is good. I might come here on a <Color:7>date with a hostess<Color:Default>
+sometime. Guess I'll get out now.)
+---
+# Offset: 115950
+(This place ain't bad. Might bring a girl here someday.
+Well, guess I'll get out now.)
+---
+# Offset: 116038
+(This place ain't bad. I might come here on a <Color:7>date with a hostess<Color:Default>
+sometime. Guess I'll get out now.)
+---
+# Offset: 116167
+That'd be asking for trouble.
+---
+# Offset: 116197
+That'd be the ultimate luxury.
+---
+# Offset: 116228
+No fun drinking by yourself, though.
+---
+# Offset: 116265
+A five-star resort hotel.
+---
+# Offset: 116291
+An old Japanese inn.
+---
+# Offset: 116312
+A campsite in the mountains.
+---
+# Offset: 116341
+Don't be silly.
+---
+# Offset: 116357
+What about you?
+---
+# Offset: 116373
+Ikaho Hot Springs
+---
+# Offset: 116391
+Nasu Hot Springs
+---
+# Offset: 116408
+Hakone Hot Springs
+---
+# Offset: 116427
+I'd hate to see ya with no make-up on.
+---
+# Offset: 116466
+You think you can handle seein' this body?
+---
+# Offset: 116509
+I'd keep my eyes closed.
+---
+# Offset: 116534
+Ain't that the truth.
+---
+# Offset: 116556
+Go easy on an old guy.
+---
+# Offset: 116579
+You some kinda perv?
+---
+# Offset: 116600
+I'm jealous of your brother.
+---
+# Offset: 116629
+That sounds cramped.
+---
+# Offset: 116650
+But you have to count, huh?
+---
+# Offset: 116678
+You'll just get dizzy.
+---
+# Offset: 116701
+How 'bout puttin' some cold water in?
+---
+# Offset: 116739
+What about you?
+---
+# Offset: 116755
+Yeah, I guess I do.
+---
+# Offset: 116775
+Hey, we're still separated.
+---
+# Offset: 116803
+A "naked fellowship," as they say.
+---
+# Offset: 116838
+I'm nervous too, you know.
+---
+# Offset: 116865
+An inn with delicious food.
+---
+# Offset: 116893
+An inn that lets you choose your yukata.
+---
+# Offset: 116934
+An inn with a private open-air bath.
+---
+# Offset: 116971
+Don't say that.
+---
+# Offset: 116987
+You might be right.
+---
+# Offset: 117007
+You can quit wearing make-up, then.
+---
+# Offset: 117043
+No point unless you show some more skin.
+---
+# Offset: 117084
+That's no good.
+---
+# Offset: 117100
+That'll just make you more tired.
+---
+# Offset: 117134
+Don't fall asleep.
+---
+# Offset: 117153
+Shall we skip the table tennis, then?
+---
+# Offset: 117191
+I guess I do.
+---
+# Offset: 117205
+Can you wash my back for me?
+---
+# Offset: 117234
+You can wash me if ya want.
+---
+# Offset: 117262
+You like period dramas, huh?
+---
+# Offset: 117291
+You're talkin' centuries ago.
+---
+# Offset: 117321
+Cause they'd lock me up.
+---
+# Offset: 117346
+I ain't a freak show.
+---
+# Offset: 117368
+Maybe at the beach.
+---
+# Offset: 117388
+Watch yer mouth!
+---
+# Offset: 117405
+Wash my back for me!
+---
+# Offset: 117426
+Everyone can hear you, you know.
+---
+# Offset: 117459
+They should have a bath at karaoke, too.
+---
+# Offset: 117500
+It sounds even better than at karaoke.
+---
+# Offset: 117539
+Sure, I'll stay here a while.
+---
+# Offset: 117569
+That just shows you have good circulation.
+---
+# Offset: 117612
+I think that sounds cute.
+---
+# Offset: 117638
+What about you, then?
+---
+# Offset: 117660
+Yeah, you're right.
+---
+# Offset: 117680
+Remember Miyabi getting spied on.
+---
+# Offset: 117714
+Remember Miyabi's baths with her dad.
+---
+# Offset: 117752
+Remember Yuria talking about her bust.
+---
+# Offset: 117791
+Remember Yuria talking about getting too hot.
+---
+# Offset: 117837
+Remember Yuna getting spied on.
+---
+# Offset: 117869
+Remember Yuna talking about her bust.
+---
+# Offset: 117907
+Remember Erika talking about getting too hot.
+---
+# Offset: 117953
+Remember asking Erika to wash your back.
+---
+# Offset: 117994
+Remember Hina talking about getting too hot.
+---
+# Offset: 118039
+Remember Hina talking about her bust.
+---
+# Offset: 118077
+Remember Ai getting spied on.
+---
+# Offset: 118107
+Remember asking Ai to wash your back.
+---
+# Offset: 118145
+Remember Saaya's baths with her dad.
+---
+# Offset: 118182
+Remember Saaya talking about washing your back.
+---

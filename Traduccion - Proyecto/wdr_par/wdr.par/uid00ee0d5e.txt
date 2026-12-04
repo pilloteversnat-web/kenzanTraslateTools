@@ -1,0 +1,34 @@
+﻿# Offset: 1280
+Hey. You know, a few drinks'll take away your worries
+even in a shit storm like this.
+---
+# Offset: 1367
+Did you know that liquor does more than just make you
+feel happy?
+---
+# Offset: 1434
+When you drink alcohol, your character will become drunk.
+
+The duration depends on the amount consumed. Being drunk has the
+following effects.
+---
+# Offset: 1580
+1. Your Snipe Gauge fills up faster.
+2. Zombies attack more violently.
+3. Your hands are unsteady when playing darts.
+4. You can concentrate more when playing pool.
+---
+# Offset: 1748
+There are also items that cause you to become sober. Enjoy your
+liquor while weighing the benefits and drawbacks.
+---
+# Offset: 1863
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 2017
+Hoo-wee! I'm gonna hit another bar. Later!
+---
+# Offset: 2062
+You got 500 experience points.
+---

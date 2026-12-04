@@ -1,0 +1,138 @@
+﻿# Offset: 12485
+Gotta love a hot spring! Ooh, and we can play table tennis
+once we're done soakin'!<Color:7>⑮<Color:Default>
+---
+# Offset: 12596
+Sounds fun.
+---
+# Offset: 12608
+Let's hop in, then!
+---
+# Offset: 12629
+Gotta love a hot spring!<Color:7>⑮<Color:Default>
+---
+# Offset: 12680
+Let's hop on in.
+---
+# Offset: 12697
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 12766
+Wait, you're broke?
+---
+# Offset: 12786
+Sorry...
+---
+# Offset: 12795
+And here I had my hopes up... Well, guess I'll head home.
+---
+# Offset: 12853
+(Should've made sure I had enough.)
+---
+# Offset: 12897
+Whoa! You're a table tennis champ, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 12971
+I do all right.
+---
+# Offset: 12987
+That was super fun! Hafta play a rematch sometime!<Color:7>⑮<Color:Default>
+---
+# Offset: 13064
+See ya at the club soon!
+---
+# Offset: 13090
+Ya tied me! I'm impressed.
+---
+# Offset: 13117
+I am too! You're a pro.
+---
+# Offset: 13141
+That was fun! Hafta do this again soon.<Color:7>⑮<Color:Default>
+---
+# Offset: 13208
+So, ya impressed? I'm pretty good, right?<Color:7>⑮<Color:Default>
+---
+# Offset: 13276
+Pretty good? You're a demon with a paddle.
+---
+# Offset: 13319
+Any time ya fancy a rematch, I'll take ya on! Hee hee, see
+ya soon.<Color:7>⑮<Color:Default>
+---
+# Offset: 13415
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13481
+Gotta love a hot spring! Ooh, and we can play table tennis
+once we're done soakin'!<Color:7>⑮<Color:Default>
+---
+# Offset: 13592
+Sounds fun.
+---
+# Offset: 13604
+Let's hop in, then!
+---
+# Offset: 13625
+Gotta love a hot spring!<Color:7>⑮<Color:Default>
+---
+# Offset: 13676
+Let's hop on in.
+---
+# Offset: 13693
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13762
+Wait, you're broke?
+---
+# Offset: 13782
+Sorry...
+---
+# Offset: 13791
+And here I had my hopes up... Well, guess I'll head home.
+---
+# Offset: 13849
+(Should've made sure I had enough.)
+---
+# Offset: 13893
+Whoa! You're a table tennis champ, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 13967
+I do all right.
+---
+# Offset: 13983
+That was super fun! You about ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 14062
+Sure, let's go.
+---
+# Offset: 14079
+Ya tied me! I'm impressed.
+---
+# Offset: 14106
+I am too! You're a pro.
+---
+# Offset: 14130
+That was fun! You about ready to hit the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 14203
+Sure, let's go.
+---
+# Offset: 14220
+So, ya impressed? I'm pretty good, right?<Color:7>⑮<Color:Default>
+---
+# Offset: 14288
+Pretty good? You're a demon with a paddle.
+---
+# Offset: 14331
+Any time ya fancy a rematch, I'll take ya on! Let's head
+to the club for now.<Color:7>⑮<Color:Default>
+---
+# Offset: 14436
+Sure, let's go.
+---
+# Offset: 14453
+Serious error! No conversation selection flag has been set!
+---

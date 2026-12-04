@@ -1,0 +1,52 @@
+﻿# Offset: 2320
+All right. This oughta be far enough. Now talk.
+---
+# Offset: 2368
+Oh, right. You want to know where Isamu Sonoya is, huh?
+---
+# Offset: 2424
+We got him working security at an underground casino called
+Ryugujo. What with all this chaos, though, I don't know how
+he's doing.
+---
+# Offset: 2558
+Security at Ryugujo. Got it.
+---
+# Offset: 2587
+We're good now, right? Man, guys like you are enough to
+make our business go bust.
+---
+# Offset: 2671
+By the way, why did ya think ya could squeeze money outta me?
+---
+# Offset: 2733
+Not outta you.
+---
+# Offset: 2748
+Huh?
+---
+# Offset: 2753
+One of the people you rescued was a middle-aged man, right?
+I happened to recognize him.
+---
+# Offset: 2843
+Who is he?
+---
+# Offset: 2854
+You don't know? He's a big real estate mogul in North
+Kanto. Absolutely loaded. He was the one I thought I could
+squeeze.
+---
+# Offset: 2978
+Loaded, eh? That explains a few things.
+---
+# Offset: 3018
+Well, I'll be off. Hope I never see you again.
+---
+# Offset: 3069
+(Now that I know where Isamu is, I better go tell Kaori at
+Cafｲ Alps.)
+---
+# Offset: 3144
+You got 8ｽ000 experience points.
+---

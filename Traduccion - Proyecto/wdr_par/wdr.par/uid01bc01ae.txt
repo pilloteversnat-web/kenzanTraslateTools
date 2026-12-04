@@ -1,0 +1,65 @@
+﻿# Offset: 7084
+(Time to take a break from quarantine?)
+---
+# Offset: 7124
+(Nah, I ain't done here yet. Things are just gettin' good!)
+---
+# Offset: 7184
+(Yeah, I've done my bit for now. Time to head back.)
+---
+# Offset: 7243
+Maybe we'll do this again if I get bored. Later.
+---
+# Offset: 7295
+Call me anytime! I'll come running.
+---
+# Offset: 7334
+This sucksｽ but you're worth it. Just let me know if you
+need me again.
+---
+# Offset: 7410
+Can I go home? No? Oh...
+---
+# Offset: 7438
+This was good. If you ever want to go another roundｽ
+call me.
+---
+# Offset: 7504
+Good workｽ sir. Let me know if I can ever help.
+---
+# Offset: 7555
+...Later.
+---
+# Offset: 7568
+Nicely done. I'm always happy to helpｽ if you'll have me.
+---
+# Offset: 7629
+Yay! That was awesome. I'll see you again soonｽ all right?
+Call me!
+---
+# Offset: 7701
+You're really good at this! I'm happy to tag along any
+time you want. Let me know!
+---
+# Offset: 7788
+Whewｽ that was a wild ride! A little bit out-thereｽ sureｽ
+but I'm game for more if you need me.
+---
+# Offset: 7888
+That was super fun! Give me a buzz if you ever want to
+go again.
+---
+# Offset: 7957
+Nice work in there. I feel like the heroine in an anime or
+something! Just let me know if you need me again.
+---
+# Offset: 8070
+Yayｽ we're done! I think I'm getting better at thisｽ
+don't you? Anywayｽ call me!
+---
+# Offset: 8154
+Leave
+---
+# Offset: 8160
+Stay
+---

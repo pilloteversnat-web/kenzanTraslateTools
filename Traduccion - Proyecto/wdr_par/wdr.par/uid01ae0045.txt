@@ -1,0 +1,30 @@
+﻿# Offset: 1128
+You're not bad. So how about it? Wanna try and guess the
+number on one of the dice?
+---
+# Offset: 1213
+You're pretty good. So how about it? Wanna try and guess the
+numbers on both dice?
+---
+# Offset: 1297
+Nice one... If you can win again, do you wanna try playing
+against the house, one-on-one?
+---
+# Offset: 1388
+Heh, you're a tough one, aren't you?
+---
+# Offset: 1425
+Heh, you're a tough one, aren't you?
+---
+# Offset: 1462
+Heh, you're a tough one, aren't you?
+---
+# Offset: 1499
+Don't go and disappoint me now.
+---
+# Offset: 1531
+Don't go and disappoint me now.
+---
+# Offset: 1563
+Don't go and disappoint me now.
+---

@@ -1,0 +1,160 @@
+﻿# Offset: 12728
+Phew! We finally made it!
+---
+# Offset: 12755
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 12811
+Heh. Promise to go easy on me.
+---
+# Offset: 12842
+Let's go in, shall we?
+---
+# Offset: 12866
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 12922
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12989
+Huh? You're kidding, right?
+---
+# Offset: 13017
+Nope. Sorry.
+---
+# Offset: 13030
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13127
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13176
+Darn. I lost! You could've taken it easy on me!
+---
+# Offset: 13224
+Nah. Ya gotta do your best in everythin' ya do.
+---
+# Offset: 13272
+I had fun anyway, though. Maybe I should put in some more
+practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 13367
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13457
+Hee hee! It was a tie!<Color:7>⑮<Color:Default>
+---
+# Offset: 13506
+You're pretty good.
+---
+# Offset: 13526
+I could really get into this!<Color:7>⑮<Color:Default>
+Maybe I should put in some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 13651
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13741
+Yes! I did it! I won!<Color:7>⑮<Color:Default>
+---
+# Offset: 13789
+Heh. Pretty impressive.
+---
+# Offset: 13813
+I had such a great time! It's fun to go bowling every now
+and then.<Color:7>⑮<Color:Default>
+---
+# Offset: 13908
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13998
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14047
+Phew! We finally made it!
+---
+# Offset: 14074
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 14130
+Heh. Promise to go easy on me.
+---
+# Offset: 14161
+Let's go in, shall we?
+---
+# Offset: 14185
+All right, Mr. Goda! It's on!<Color:7>⑮<Color:Default>
+---
+# Offset: 14241
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 14308
+Huh? You're kidding, right?
+---
+# Offset: 14336
+Nope. Sorry.
+---
+# Offset: 14349
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 14446
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 14495
+Darn. I lost! You could've taken it easy on me!
+---
+# Offset: 14543
+Nah. Ya gotta do your best in everythin' ya do.
+---
+# Offset: 14591
+I had fun anyway, though. Maybe I should put in some more
+practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 14686
+Well, shall we head to Jewel now?
+---
+# Offset: 14720
+Okay, yeah.
+---
+# Offset: 14733
+Hee hee! It was a tie!<Color:7>⑮<Color:Default>
+---
+# Offset: 14782
+You're pretty good.
+---
+# Offset: 14802
+I could really get into this!<Color:7>⑮<Color:Default>
+Maybe I should put in some more practice.<Color:7>⑮<Color:Default>
+---
+# Offset: 14927
+Well, shall we head to Jewel now?
+---
+# Offset: 14961
+Okay, yeah.
+---
+# Offset: 14974
+Yes! I did it! I won!<Color:7>⑮<Color:Default>
+---
+# Offset: 15022
+Heh. Pretty impressive.
+---
+# Offset: 15046
+I had such a great time! It's fun to go bowling every now
+and then.<Color:7>⑮<Color:Default>
+---
+# Offset: 15141
+Well, shall we head to Jewel now?
+---
+# Offset: 15175
+Okay, yeah.
+---
+# Offset: 15188
+Critical error! Dialog selection flag not set.
+---

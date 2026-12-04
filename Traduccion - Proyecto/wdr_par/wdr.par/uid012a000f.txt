@@ -1,0 +1,10 @@
+﻿# Offset: 613
+You can now use the hideout.
+---
+# Offset: 642
+This makes it possible to Save, Move Items, Reminisce, and
+see Results.
+---
+# Offset: 715
+You recover health while in your hideout.
+---

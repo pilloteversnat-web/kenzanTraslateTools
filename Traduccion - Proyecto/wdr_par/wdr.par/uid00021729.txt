@@ -1,0 +1,68 @@
+﻿# Offset: 3777
+Come on, chief! Don't worry, our club's the real deal!
+---
+# Offset: 3832
+Sorry, but I think I'll pass.
+---
+# Offset: 3862
+Oh, too bad. Please come again sometime!
+---
+# Offset: 3903
+Sure, lead the way.
+---
+# Offset: 3923
+Thank you, sir! Right this way!
+---
+# Offset: 3956
+(What a complete waste of time.)
+---
+# Offset: 3991
+Hey, chief! Yeah, you!
+---
+# Offset: 4014
+Hm? What do you want?
+---
+# Offset: 4036
+You go to that hostess club over there?
+---
+# Offset: 4076
+Yeah.
+---
+# Offset: 4082
+They got zombies working there. Zombies! You gotta steer
+clear of that place.
+---
+# Offset: 4161
+I mean, this is still Kamurocho. There are still plenty of
+con artists around.
+---
+# Offset: 4241
+Now, our girls, on the other hand, are the cutest ones around!
+---
+# Offset: 4304
+So, what do you say? Just step right this way!
+---
+# Offset: 4351
+Sorry, but I think I'll pass.
+---
+# Offset: 4381
+Oh, too bad. Please come again sometime!
+---
+# Offset: 4426
+Sure, lead the way.
+---
+# Offset: 4446
+Thank you, sir! Right this way!
+---
+# Offset: 4479
+Sure, lead the way.
+---
+# Offset: 4499
+Sorry, but I think I'll pass.
+---
+# Offset: 4529
+Sure, lead the way.
+---
+# Offset: 4549
+Sorry, but I think I'll pass.
+---

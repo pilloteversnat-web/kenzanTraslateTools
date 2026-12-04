@@ -1,0 +1,25 @@
+﻿# Offset: 3989
+Thanks for seein' me to work! I had a great time.
+---
+# Offset: 4039
+Ready to grab some drinks at the club next?<Color:7>⑮<Color:Default>
+---
+# Offset: 4110
+Thanks for seein' me to work! I had a great time.
+---
+# Offset: 4160
+Ready to grab some drinks at the club next?<Color:7>⑮<Color:Default>
+---
+# Offset: 4230
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 4299
+Wait, you're broke?
+---
+# Offset: 4319
+Sorry...
+---
+# Offset: 4328
+I guess that's okay... Maybe next time, yeah?
+---

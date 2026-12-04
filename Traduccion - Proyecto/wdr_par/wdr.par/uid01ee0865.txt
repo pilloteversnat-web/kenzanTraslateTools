@@ -1,0 +1,15 @@
+﻿# Offset: 2380
+(I have Kendo with me right now...
+I guess I should head to Shichifuku Parking
+Lot before anything else.)
+---
+# Offset: 2490
+Entering the Prosthesis Shop will switch you from Premium
+Last Adventure mode to Premium Free Adventure mode.
+---
+# Offset: 2605
+Go in.
+---
+# Offset: 2612
+Stay here.
+---

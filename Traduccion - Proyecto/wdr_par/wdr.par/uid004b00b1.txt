@@ -1,0 +1,81 @@
+﻿# Offset: 3892
+Cut!
+---
+# Offset: 3897
+You did it!
+---
+# Offset: 3909
+I still can't believe it. You're amazing!
+---
+# Offset: 3951
+You get all that?
+---
+# Offset: 3969
+Perfect! That was some grade-A action! That's a wrap,
+Mr. Majima.
+---
+# Offset: 4036
+Kinda sad to see it end.
+---
+# Offset: 4061
+Me, too. It's really been a pleasure.
+---
+# Offset: 4099
+I was honored to film you, sir!
+---
+# Offset: 4131
+Can't wait to see the finished product. I'm a sucker for a
+good flick.
+---
+# Offset: 4203
+You and me both. That's why I do what I do!
+---
+# Offset: 4247
+You said it.
+---
+# Offset: 4260
+So, what's next for you two?
+---
+# Offset: 4289
+We've got a fair bit left to film. We're not leaving till the
+last shot's in the can.
+---
+# Offset: 4376
+That's our job, after all.
+---
+# Offset: 4403
+Just don't go dyin' before it's done.
+---
+# Offset: 4441
+It's a promise.
+---
+# Offset: 4457
+You stay safe too, Mr. Majima.
+---
+# Offset: 4488
+Can't kick it now. You need me for the sequel.
+---
+# Offset: 4535
+It kills me that I can't pay you. At least let me give you this.
+---
+# Offset: 4600
+You got an ｼ<Color:8>Eye of the Dragon<Color:Default>.ｼ
+---
+# Offset: 4657
+It's not much, I know.
+---
+# Offset: 4680
+No freakin' joke it ain't. But thanks.
+---
+# Offset: 4719
+I hope we'll get the chance to meet again.
+---
+# Offset: 4762
+Good luck out there.
+---
+# Offset: 4783
+To you as well!
+---
+# Offset: 4799
+Thanks again for everything!
+---

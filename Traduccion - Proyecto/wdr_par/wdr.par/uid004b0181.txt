@@ -1,0 +1,30 @@
+﻿# Offset: 1193
+So, that new place that just opened on Nakamichi Street.
+You hit them up yet?
+---
+# Offset: 1272
+My bad! I didn't hear straight away, so when I got there
+someone else had already beaten me to it.
+---
+# Offset: 1372
+Say what? You stupid little shit! How many times do I have
+to tell ya? Every second counts in this game!
+---
+# Offset: 1478
+The protection money from that place would've filled out my
+take real good.
+---
+# Offset: 1555
+Sorry...
+---
+# Offset: 1564
+Tch... So who beat us to the punch, then?
+---
+# Offset: 1606
+The Saejima Family. I don't know how they got word before
+us. You think they've got eyes on the street?
+---
+# Offset: 1711
+The Saejima Family, huh? Shit, they've been going strong
+lately. We can't start anything with them...
+---

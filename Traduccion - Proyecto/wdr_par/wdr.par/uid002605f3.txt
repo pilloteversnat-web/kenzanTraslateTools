@@ -1,0 +1,55 @@
+﻿# Offset: 2506
+(Looks like Akaishi's arguing with the SDF.
+Maybe I should see what's going on.)
+---
+# Offset: 2588
+(On second thought, I have other things to do.)
+---
+# Offset: 2636
+(I'll ask Akaishi what's going on.)
+---
+# Offset: 2672
+What's going on here, Akaishi?
+---
+# Offset: 2703
+Hm? Oh, Mr. Kiryu!
+---
+# Offset: 2723
+There are still people in there, goddamn you! We can't
+just forget about 'em!
+---
+# Offset: 2802
+No civilians are allowed past this point. Step away from
+the barricade!
+---
+# Offset: 2875
+(Hm? That's Akaishi from Kamurocho's Crimson Shield.)
+---
+# Offset: 2929
+(Looks like they're arguing about something. Maybe I
+should see what's going on.)
+---
+# Offset: 3012
+(On second thought, I have other things to do.)
+---
+# Offset: 3060
+(I'll go ask Akaishi what's going on.)
+---
+# Offset: 3099
+What's going on here, Akaishi?
+---
+# Offset: 3130
+Hm? Oh, Mr. Kiryu!
+---
+# Offset: 3150
+Not now.
+---
+# Offset: 3159
+Go talk to Akaishi.
+---
+# Offset: 3179
+Not now.
+---
+# Offset: 3188
+Go talk to Akaishi.
+---

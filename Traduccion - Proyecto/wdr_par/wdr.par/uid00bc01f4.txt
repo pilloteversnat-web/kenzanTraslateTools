@@ -1,0 +1,77 @@
+﻿# Offset: 3224
+You came! My hero!
+---
+# Offset: 3243
+Quit callin' me that already.
+---
+# Offset: 3273
+But I do want to thank you. If there's ever anything I can
+do for you, just say the word!
+---
+# Offset: 3364
+Did ya happen to see a skinny guy with glasses back there
+in the quarantine zone?
+---
+# Offset: 3447
+Somebody you know?
+---
+# Offset: 3466
+It's the brother of that woman who was nabbed.
+---
+# Offset: 3513
+I see. I'm sorry, but I was out of my mind with fear at the
+time. I'm afraid I don't remember much.
+---
+# Offset: 3614
+But what about those other people you rescued?
+---
+# Offset: 3661
+They might have the answers you need.
+---
+# Offset: 3699
+(Good point. I'll talk to 'em.)
+---
+# Offset: 3731
+Wait!
+---
+# Offset: 3737
+I'll be right here if you ever need me to do anything
+for you!
+---
+# Offset: 3802
+The other people you rescued may have an answer for you.
+---
+# Offset: 3859
+What would ya say if I asked to borrow three million yen?
+---
+# Offset: 3917
+Three million?! May I ask why?
+---
+# Offset: 3949
+Hmm. I see.
+---
+# Offset: 3961
+Could you wait here a moment?
+---
+# Offset: 3995
+Well, I can't get three million yen, but this gem is worth
+more than that. It's yours. Do with it what you will.
+---
+# Offset: 4109
+What kind of connections do ya have to be able to come
+up with somethin' like this so fast?!
+---
+# Offset: 4203
+I'm just your average guy, but I've been around a while.
+That bauble is nothing compared to the debt I owe you.
+---
+# Offset: 4316
+Oh, look at the time! Pardon me, but I have to go. Go rescue
+that lady friend of yours.
+---
+# Offset: 4405
+Well, ain't you one cool customer? Heh heh. Now I owe YOU one.
+---
+# Offset: 4472
+(I better get this to Millennium Tower fast.)
+---

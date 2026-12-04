@@ -1,0 +1,75 @@
+﻿# Offset: 13524
+Nice going! Here, this is for you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13599
+You got a ｼ<Color:8>Staminan X<Color:Default>.ｼ
+---
+# Offset: 13649
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13737
+Oh, that's right! I have a gift for you today, Mr. Majima. Here,
+this is for you.
+---
+# Offset: 13829
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 13887
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 13946
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 13997
+Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14070
+Nice going! It was a draw, huh?
+---
+# Offset: 14103
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14191
+Oh, that's right! I have a gift for you today, Mr. Majima. Here,
+this is for you.
+---
+# Offset: 14283
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 14341
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14400
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14451
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14538
+Nice going! I'm pretty good, aren't I?
+---
+# Offset: 14578
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14666
+Oh, that's right! I have a gift for you today, Mr. Majima. Here,
+this is for you.
+---
+# Offset: 14758
+You got some ｼ<Color:8>French Cologne<Color:Default>.ｼ
+---
+# Offset: 14816
+You got some ｼ<Color:8>Italian Cologne<Color:Default>.ｼ
+---
+# Offset: 14875
+You got a ｼ<Color:8>Swiss Watch<Color:Default>.ｼ
+---
+# Offset: 14926
+That was fun! Let's go out again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15014
+I'll try my very best.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15078
+Sorry to keep you waiting<Color:255,200,200,255>⑮<Color:Default>
+---

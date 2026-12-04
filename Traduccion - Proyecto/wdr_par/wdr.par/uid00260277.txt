@@ -1,0 +1,9 @@
+﻿# Offset: 653
+Oh no, a drive over the lake... Talk about major stress.
+---
+# Offset: 710
+No need to worry. I'll put it right on the green.
+---
+# Offset: 760
+I can always count on you, Mr. Kiryu. You're the best!<Color:255,200,200,255>⑮<Color:Default>
+---

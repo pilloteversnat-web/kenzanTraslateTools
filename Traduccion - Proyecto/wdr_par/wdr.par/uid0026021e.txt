@@ -1,0 +1,9 @@
+﻿# Offset: 528
+Sorry... I hit it into a bunker.
+---
+# Offset: 561
+Oh, don't worry about it. I'll take care of it.
+---
+# Offset: 609
+Okay, thank you!<Color:255,200,200,255>⑮<Color:Default>
+---

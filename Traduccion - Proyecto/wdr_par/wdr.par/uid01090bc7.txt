@@ -1,0 +1,69 @@
+﻿# Offset: 2892
+Shit. Too late.
+---
+# Offset: 2908
+Forgive me, pal. I gotta press on.
+---
+# Offset: 2944
+That was close.
+---
+# Offset: 2964
+You hurt?
+---
+# Offset: 2974
+No, thank you.
+---
+# Offset: 2989
+Good to hear.
+---
+# Offset: 3003
+You save my life.
+---
+# Offset: 3021
+Don't mention it. I did what I had to do.
+---
+# Offset: 3063
+Well, I thank you still.
+---
+# Offset: 3088
+Do me one favor. You know how I can get outta here? Outside
+the wall?
+---
+# Offset: 3159
+Hmm, kitchen should be open. To the south.
+---
+# Offset: 3202
+That's where I'll head, then.
+---
+# Offset: 3232
+Go in here and the way is blocked.
+---
+# Offset: 3267
+Go left before that. Chinese restaurant. You go up
+the stairs.
+---
+# Offset: 3331
+A little complicated, but should still be open.
+---
+# Offset: 3379
+I appreciate it.
+---
+# Offset: 3396
+Least I can do after you save me.
+---
+# Offset: 3430
+Heh, then I'm double glad I did it.
+---
+# Offset: 3466
+Where you headed now? Want to come with me?
+---
+# Offset: 3510
+Little Asia is our home. I stay here with the others.
+Protect it.
+---
+# Offset: 3577
+Awright. Just be careful, yeah?
+---
+# Offset: 3609
+You do the same.
+---

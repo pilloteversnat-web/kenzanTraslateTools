@@ -1,0 +1,116 @@
+﻿# Offset: 5811
+Oh, Mr. Goda! Are you ready to hear us out?!
+---
+# Offset: 5856
+Oh, Mr. Goda! Won't you please reconsider starring in our movie?
+---
+# Offset: 5921
+Fine. Let's talk.
+---
+# Offset: 5939
+Oh, thank you!
+---
+# Offset: 5954
+We were working under a certain production company, but it
+was wiped out when all this commotion broke out.
+---
+# Offset: 6063
+So now we don't have a budget, and can't spend another
+single yen to complete our film.
+---
+# Offset: 6152
+So I'm afraid we can't pay you to appear in it.
+---
+# Offset: 6200
+That's a pretty one-sided deal. Why the hell should I?
+---
+# Offset: 6255
+I'm afraid the only thing we have to offer you is our passion
+and enthusiasm for filmmaking.
+---
+# Offset: 6349
+You're the only one who'll do. We're begging you, Mr. Goda.
+---
+# Offset: 6409
+...
+---
+# Offset: 6413
+Won't you please star in our movie?
+---
+# Offset: 6449
+All right. I'll do it.
+---
+# Offset: 6472
+Y-You will?!
+---
+# Offset: 6485
+Really?!
+---
+# Offset: 6494
+I can feel the fire ya have for your art. You inspired me.
+---
+# Offset: 6553
+This means so much to us!
+---
+# Offset: 6579
+Thank you very much!
+---
+# Offset: 6600
+But I'm a perfectionist. If we're gonna do this, we gotta
+do it right.
+---
+# Offset: 6672
+Oh, of course! Couldn't agree more!
+---
+# Offset: 6708
+Thank you again!
+---
+# Offset: 6725
+So where do we start?
+---
+# Offset: 6747
+Let's begin with Scene 46. We'll need a little time to set up.
+---
+# Offset: 6810
+Please come to Tenkaichi Street a little later.
+---
+# Offset: 6858
+Okay, fine.
+---
+# Offset: 6870
+Thank you for doing this! We'll see you soon.
+---
+# Offset: 6920
+I don't have that kind of time.
+---
+# Offset: 6952
+Not even to hear us out? What a shame.
+---
+# Offset: 6991
+I don't have that kind of time. And you aren't even gonna
+pay me.
+---
+# Offset: 7058
+No? What a shame. But we won't give up!
+---
+# Offset: 7098
+We'll be right here until you say yes!
+---
+# Offset: 7138
+Fine. Let's talk.
+---
+# Offset: 7156
+I don't have that kind of time.
+---
+# Offset: 7188
+All right. I'll do it.
+---
+# Offset: 7211
+I don't have that kind of time.
+---
+# Offset: 7243
+All right. I'll do it.
+---
+# Offset: 7266
+I don't have that kind of time.
+---

@@ -1,0 +1,163 @@
+﻿# Offset: 12264
+Phew! We finally made it!
+---
+# Offset: 12291
+Huh. I'm not really into red meat.
+---
+# Offset: 12326
+Let's just go in.
+---
+# Offset: 12344
+All right. Fine.
+---
+# Offset: 12362
+Huh. I'm not really into red meat.
+---
+# Offset: 12397
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12464
+Huh? You're kidding, right?
+---
+# Offset: 12492
+Nope. Sorry.
+---
+# Offset: 12505
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 12602
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 12650
+Mmm. That was so good! Thank goodness they had seafood,
+too.<Color:7>⑮<Color:Default>
+---
+# Offset: 12738
+Glad ya liked it.
+---
+# Offset: 12756
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 12814
+I had such a good time! Let's go out to eat again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 12900
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12990
+That wasn't too bad. I'm just glad they had something
+I could eat.
+---
+# Offset: 13058
+Me too.
+---
+# Offset: 13066
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13156
+...
+---
+# Offset: 13160
+What'sa matter?
+---
+# Offset: 13176
+I didn't care too much for some of the food.
+---
+# Offset: 13221
+Sorry 'bout that.
+---
+# Offset: 13239
+Well, I guess I'll be heading home now.
+---
+# Offset: 13279
+(Poor thing. I made her eat somethin' she doesn't like.)
+---
+# Offset: 13337
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13386
+Phew! We finally made it!
+---
+# Offset: 13413
+Huh. I'm not really into red meat.
+---
+# Offset: 13448
+Let's just go in.
+---
+# Offset: 13466
+All right. Fine.
+---
+# Offset: 13484
+Huh. I'm not really into red meat.
+---
+# Offset: 13519
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13586
+Huh? You're kidding, right?
+---
+# Offset: 13614
+Nope. Sorry.
+---
+# Offset: 13627
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13724
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13772
+Mmm. That was so good! Thank goodness they had seafood,
+too.<Color:7>⑮<Color:Default>
+---
+# Offset: 13860
+Glad ya liked it.
+---
+# Offset: 13878
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 13936
+I had such a good time! Well, shall we head to Jewel now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14020
+Okay, yeah.
+---
+# Offset: 14033
+That wasn't too bad. I'm just glad they had something
+I could eat.
+---
+# Offset: 14101
+Me too.
+---
+# Offset: 14109
+Well, shall we head to Jewel now?
+---
+# Offset: 14143
+Okay, yeah.
+---
+# Offset: 14156
+...
+---
+# Offset: 14160
+What'sa matter?
+---
+# Offset: 14176
+I didn't care too much for some of the food.
+---
+# Offset: 14221
+Sorry 'bout that.
+---
+# Offset: 14239
+Anyway, shall we head to Jewel now?
+---
+# Offset: 14275
+(Poor thing. I made her eat somethin' she doesn't like.)
+---
+# Offset: 14333
+Critical error! Dialog selection flag not set.
+---

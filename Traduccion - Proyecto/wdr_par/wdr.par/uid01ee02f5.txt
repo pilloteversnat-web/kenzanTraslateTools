@@ -1,0 +1,18 @@
+﻿# Offset: 928
+(It's a fishing pole. Maybe I'll fish a little.)
+---
+# Offset: 978
+(I'll try my luck.)
+---
+# Offset: 999
+(I don't have anything to use for bait.)
+---
+# Offset: 1040
+Actually, I'll pass.
+---
+# Offset: 1062
+Fish.
+---
+# Offset: 1068
+Never mind.
+---

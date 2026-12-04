@@ -1,0 +1,44 @@
+﻿# Offset: 2811
+Oh, Mr. Kiryu! We got attacked by zombies!
+---
+# Offset: 2854
+What?! Are you all right?!
+---
+# Offset: 2881
+Yes. We managed to fight them off somehow. But Mr. Senba
+got hurt.
+---
+# Offset: 2949
+Did he get bitten?
+---
+# Offset: 2968
+No, but his leg got injured so bad he can't walk.
+---
+# Offset: 3018
+Okay, got it. I'll come get you. Do you know where you are?
+---
+# Offset: 3078
+We're in the vacant lot on the southern end of the Champion
+District!
+---
+# Offset: 3149
+All right. I'll be there soon. Just hang tight!
+---
+# Offset: 3200
+(The vacant lot on the south end of the Champion District,
+huh? Miyabi's in danger. I better get there fast!)
+---
+# Offset: 3316
+Hello, Mr. Kiryu? I'm going out on a date with Mr. Senba
+now.
+---
+# Offset: 3379
+I see. Well, watch out for the zombies.
+---
+# Offset: 3419
+I will.<Color:255,200,200,255>⑮<Color:Default> I'll talk to you later, then!
+---
+# Offset: 3500
+(A date in the quarantine zone, huh? But that Senba seems
+like a pretty capable guy. I'm sure Miyabi will be all right.)
+---

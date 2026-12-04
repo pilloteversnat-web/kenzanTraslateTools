@@ -1,0 +1,164 @@
+﻿# Offset: 13285
+Watami is such a great place to relax. The food is great,
+too.
+---
+# Offset: 13349
+Yep. Let's go in.
+---
+# Offset: 13367
+All right.<Color:7>⑮<Color:Default>
+---
+# Offset: 13405
+Watami is such a great place to relax. The food is great,
+too.
+---
+# Offset: 13469
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 13539
+What?! Really?!
+---
+# Offset: 13555
+Sorry.
+---
+# Offset: 13562
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 13663
+(No money, no date, huh?)
+---
+# Offset: 13697
+That was delicious. The great service really made the
+whole experience wonderful, too.<Color:7>⑮<Color:Default>
+---
+# Offset: 13811
+I couldn't agree more.
+---
+# Offset: 13834
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 13892
+I had a really good time. Let's go out again sometime.<Color:7>⑮<Color:Default>
+Well, I'll be going now.
+---
+# Offset: 14000
+We were having such a nice conversation, I didn't eat very
+much.
+---
+# Offset: 14066
+We'll just have to come again sometime, then.
+---
+# Offset: 14112
+That sounds wonderful. And let's have another date
+sometime soon.
+---
+# Offset: 14180
+...
+---
+# Offset: 14184
+Is something wrong?
+---
+# Offset: 14204
+Well, the food was great, but there was one dish that
+didn't agree with me.
+---
+# Offset: 14281
+Oh. I'm sorry about that.
+---
+# Offset: 14307
+I guess I'll be going now. I'll see you at the club again
+sometime.
+---
+# Offset: 14376
+(Looks like I made her eat something she really didn't
+like. Now I feel bad.)
+---
+# Offset: 14456
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14509
+Watami is such a great place to relax. The food is great,
+too.
+---
+# Offset: 14573
+Yep. Let's go in.
+---
+# Offset: 14591
+All right.<Color:7>⑮<Color:Default>
+---
+# Offset: 14629
+Watami is such a great place to relax. The food is great,
+too.
+---
+# Offset: 14693
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 14763
+What?! Really?!
+---
+# Offset: 14779
+Sorry.
+---
+# Offset: 14786
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 14887
+(No money, no date, huh?)
+---
+# Offset: 14921
+That was delicious. The great service really made the
+whole experience wonderful, too.<Color:7>⑮<Color:Default>
+---
+# Offset: 15035
+I couldn't agree more.
+---
+# Offset: 15058
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 15116
+I had a really good time. We should head to the club now
+for my shift, though.
+---
+# Offset: 15196
+Oh, you're right. Okay.
+---
+# Offset: 15221
+You know, I think I forgot to eat a few of my favorites.
+---
+# Offset: 15278
+We'll just have to come again sometime, then.
+---
+# Offset: 15324
+That sounds wonderful. Well, I guess we should head to the
+club now for my shift.
+---
+# Offset: 15407
+Oh, you're right. Okay.
+---
+# Offset: 15432
+...
+---
+# Offset: 15436
+Is something wrong?
+---
+# Offset: 15456
+Well, the food was great, but there was one dish that
+didn't agree with me.
+---
+# Offset: 15533
+Oh. I'm sorry about that.
+---
+# Offset: 15559
+We should head to the club now for my shift.
+---
+# Offset: 15604
+(Looks like I made her eat something she really didn't
+like. Now I feel bad.)
+---
+# Offset: 15684
+Critical error! Dialog selection flag not set.
+---

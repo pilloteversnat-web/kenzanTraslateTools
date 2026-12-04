@@ -1,0 +1,35 @@
+﻿# Offset: 2258
+I have you to thank for all this, Mr. Akiyama. Now I can
+die a happy man.
+---
+# Offset: 2333
+I didn't do anything special. This is all your work.
+---
+# Offset: 2386
+There's got to be something I can do to repay you.
+Here, take this.
+---
+# Offset: 2455
+Huh? What is it?
+---
+# Offset: 2472
+You got ｼ<Color:8>An Assassin's Anguish<Color:Default>.ｼ
+---
+# Offset: 2530
+Just take it. An old man like me doesn't have much to offer.
+---
+# Offset: 2591
+Okay. If you say so.
+---
+# Offset: 2612
+Sorry for all the trouble I put you through.
+---
+# Offset: 2657
+I hope you live a long and happy life, gramps.
+---
+# Offset: 2704
+Be seeing you, then.
+---
+# Offset: 2730
+You got 2ｽ000 experience points.
+---

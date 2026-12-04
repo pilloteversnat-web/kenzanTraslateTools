@@ -1,0 +1,15 @@
+﻿# Offset: 1200
+Who do you want to call?
+---
+# Offset: 1225
+(I think I'll call Erika.)
+---
+# Offset: 1256
+(I think I'll call Yuna.)
+---
+# Offset: 1286
+Yuna
+---
+# Offset: 1291
+Erika Mizushima
+---

@@ -1,0 +1,53 @@
+﻿# Offset: 2424
+(Hmm. That zombie dropped something.)
+---
+# Offset: 2464
+You picked up an <Color:8>envelope<Color:Default>.
+---
+# Offset: 2516
+A letter and an envelope?
+---
+# Offset: 2543
+ｼPlease deliver these to Akiyama of Sky Finance.ｼ
+---
+# Offset: 2593
+(Huh?!)
+---
+# Offset: 2601
+ｼMr. Akiyama. It's Kazami. I'm sorry I couldn't tell you
+this myself.ｼ
+---
+# Offset: 2673
+ｼIf you hadn't made it a condition of my loan, I don't
+think I'd have ever gathered the courage to see my
+daughter again.ｼ
+---
+# Offset: 2798
+ｼThanks to you, I saw my baby smile for the first time.ｼ
+---
+# Offset: 2855
+ｼI can't find the words to thank you enough.ｼ
+---
+# Offset: 2901
+ｼI wanted to thank you in person, but it doesn't look like
+that will be possible.ｼ
+---
+# Offset: 2985
+ｼI was bitten by one of those things. I don't think I'll be
+myself much longer.ｼ
+---
+# Offset: 3067
+ｼThe money I owe you is in the envelope.ｼ
+---
+# Offset: 3109
+ｼBefore I go, let me say it one more time.ｼ
+---
+# Offset: 3153
+ｼThank you.ｼ
+---
+# Offset: 3166
+...
+---
+# Offset: 3170
+Got it, Kazami.
+---

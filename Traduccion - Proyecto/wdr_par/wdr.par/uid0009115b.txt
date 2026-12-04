@@ -1,0 +1,55 @@
+﻿# Offset: 2745
+Mr. Goda?
+---
+# Offset: 2755
+Yeah. Who're you?
+---
+# Offset: 2773
+It's me, sir! ...I suppose that's little help. You don't
+remember me, then?
+---
+# Offset: 2850
+Yeah, I remember ya. I helped you out back on Tenkaichi
+Street, yeah?
+---
+# Offset: 2921
+Indeed you did! And I can't begin to thank you for that!
+---
+# Offset: 2978
+Or perhaps I can. Begin, at least. Please, take this.
+---
+# Offset: 3032
+You got a ｼ<Color:8>Silver Plate<Color:Default>.ｼ
+---
+# Offset: 3083
+Hey, thanks.
+---
+# Offset: 3096
+Nope. Sorry, I got no clue.
+---
+# Offset: 3124
+I was one of the people you rescued on Tenkaichi Street,
+Mr. Goda.
+---
+# Offset: 3192
+(Aw, dammit!)
+---
+# Offset: 3206
+Here. A token of my thanks, sir.
+---
+# Offset: 3239
+You got a ｼ<Color:8>Staminan X<Color:Default>.ｼ
+---
+# Offset: 3288
+I'll try to become the sort of man who can help others as
+you've helped me, Mr. Goda. Take care, sir.
+---
+# Offset: 3391
+Don't push yerself too hard, now.
+---
+# Offset: 3428
+I remember ya.
+---
+# Offset: 3443
+Nope, sorry.
+---

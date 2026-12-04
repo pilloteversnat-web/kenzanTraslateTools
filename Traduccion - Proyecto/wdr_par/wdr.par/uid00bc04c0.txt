@@ -1,0 +1,279 @@
+﻿# Offset: 13037
+Hey, help me out here! They won't let me send money to
+my son!
+---
+# Offset: 13101
+So it seems.
+---
+# Offset: 13114
+Let me guess. It's your son's friend calling, saying your
+son needs the money right away?
+---
+# Offset: 13205
+Someone's trying to pull a fast one on you. I'm telling you
+for your own good!
+---
+# Offset: 13286
+I don't need anyone to tell me what to do!
+---
+# Offset: 13334
+Hello? It's no good, sorry. They won't let me send him the
+money. What should I do?
+---
+# Offset: 13419
+That's right. I can't get it through their thick skulls. Nobody
+believes me.
+---
+# Offset: 13497
+Yes. I have some cash on me right now. About one and
+a half million yen. Will that be enough?
+---
+# Offset: 13592
+...
+---
+# Offset: 13596
+Okay. I'll see what I can do to get it to him.
+---
+# Offset: 13643
+...
+---
+# Offset: 13647
+Got it. Tell him to hang in there now, okay? I'll see him
+soon.
+---
+# Offset: 13713
+There's a zero percent chance that's actually your son's
+friend, you know. I give up.
+---
+# Offset: 13805
+Hey, are you planning to go and hand over the money in
+person?
+---
+# Offset: 13869
+What else can I do? Nobody believes this is real.
+---
+# Offset: 13919
+Are you sure it's not someone pretending to be your
+son's friend?
+---
+# Offset: 13986
+It's not a scam! I can feel it in my bones that it's real.
+My son is in trouble!
+---
+# Offset: 14068
+Either way, it's dangerous to walk around with that much
+cash on you. You could get robbed.
+---
+# Offset: 14161
+I can take care of myself. And besides...
+---
+# Offset: 14203
+It's a matter of life or death for my son! His friend told
+me so!
+---
+# Offset: 14270
+Sorry to hear that. Can you tell me what this is all about?
+---
+# Offset: 14330
+Hmm. The name's Ishikura. I get the feeling I know you
+from somewhere.
+---
+# Offset: 14402
+I'm Akiyama. I run a place called Sky Finance on Tenkaichi
+Street.
+---
+# Offset: 14470
+I see. I guess I must have seen you around there.
+---
+# Offset: 14520
+So what's this matter of life or death?
+---
+# Offset: 14560
+Well, you know about the barricades all over town, right?
+---
+# Offset: 14618
+Uh huh.
+---
+# Offset: 14626
+My son is stuck in the quarantine zone. His friend tells me
+he's hurt and he can't move. He was doing my son a favor
+by calling.
+---
+# Offset: 14757
+I see.
+---
+# Offset: 14764
+He needs the money to bribe the Self Defense Force to let
+him out of there.
+---
+# Offset: 14841
+Hmm, that part sounds a little fishy.
+---
+# Offset: 14879
+What? So you don't believe me either?
+---
+# Offset: 14917
+It's a pretty unlikely story.
+---
+# Offset: 14947
+And here's me thinking you would understand.
+---
+# Offset: 14992
+You said you were going into the quarantine zone to hand
+over the money. Isn't the way blocked?
+---
+# Offset: 15089
+Well, that's what I need to figure out. How to get past the
+barricade.
+---
+# Offset: 15161
+Right.
+---
+# Offset: 15168
+But I have to go. I can't just let my son die!
+---
+# Offset: 15215
+(I'd better not get involved.)
+---
+# Offset: 15246
+You'll never get past the barricade. You'd better think of
+another way. Good luck.
+---
+# Offset: 15330
+What?! So you're giving me the cold shoulder, too?
+---
+# Offset: 15385
+(I guess I'd better show him the way.)
+---
+# Offset: 15424
+I could take you there if you want, Mr. Ishikura.
+---
+# Offset: 15474
+What? You could?!
+---
+# Offset: 15492
+Yeah. But it's pretty dangerous in there.
+---
+# Offset: 15534
+Dangerous?
+---
+# Offset: 15545
+The quarantine zone is... um... infested with zombies.
+---
+# Offset: 15600
+Zombies? You mean the living dead?
+---
+# Offset: 15635
+Hah! Exactly. I see you know your monsters.
+---
+# Offset: 15679
+Are you having fun at my expense?
+---
+# Offset: 15713
+Look me in the eyes. Do they look like the eyes of a liar?
+---
+# Offset: 15773
+Well, your eyes just look like eyes to me. But if what you
+say is true, we need to get to my son, and fast.
+---
+# Offset: 15882
+Right. As long as your son is actually there.
+---
+# Offset: 15928
+I need to take him the money. Let me go and get it. I'll
+meet you later, Mr. Akiyama.
+---
+# Offset: 16015
+Let's meet by the elevator behind Millennium Tower. It'll
+take us into the quarantine zone.
+---
+# Offset: 16108
+Understood. I won't be long, so wait for me!
+---
+# Offset: 16154
+(He's pretty spritely for his age. I can't let him go and
+get himself killed.)
+---
+# Offset: 16243
+Oh, it's you again.
+---
+# Offset: 16263
+Are you still trying to get past the barricade?
+---
+# Offset: 16311
+Of course! I can't let my son die in there.
+---
+# Offset: 16355
+(I'd better not get involved.)
+---
+# Offset: 16386
+You'll never get past the barricade. You'd better think of
+another way. Good luck.
+---
+# Offset: 16470
+What?! So you're giving me the cold shoulder, too?
+---
+# Offset: 16525
+(I guess I'd better show him the way.)
+---
+# Offset: 16564
+I could take you there if you want, Mr. Ishikura.
+---
+# Offset: 16614
+What? You could?!
+---
+# Offset: 16632
+Yeah. But it's pretty dangerous in there.
+---
+# Offset: 16674
+Dangerous?
+---
+# Offset: 16685
+The quarantine zone is... um... infested with zombies.
+---
+# Offset: 16740
+Zombies? You mean the living dead?
+---
+# Offset: 16775
+Hah! Exactly. I see you know your monsters.
+---
+# Offset: 16819
+Are you having fun at my expense?
+---
+# Offset: 16853
+Look me in the eyes. Do they look like the eyes of a liar?
+---
+# Offset: 16913
+Well, your eyes just look like eyes to me. But if what you
+say is true we need to get to my son, and fast.
+---
+# Offset: 17021
+Right. As long as your son is actually there.
+---
+# Offset: 17067
+I need to take him the money. Let me go and get it. I'll
+meet you later, Mr. Akiyama.
+---
+# Offset: 17154
+Let's meet by the elevator behind Millennium Tower. It'll
+take us into the quarantine zone.
+---
+# Offset: 17247
+Understood. I won't be long, so wait for me!
+---
+# Offset: 17293
+(He's pretty spritely for his age. I can't let him go and
+get himself killed.)
+---
+# Offset: 17377
+(I'd better not get involved.)
+---
+# Offset: 17408
+(I guess I'd better show him the way.)
+---
+# Offset: 17447
+(I'd better not get involved.)
+---
+# Offset: 17478
+(I guess I'd better show him the way.)
+---

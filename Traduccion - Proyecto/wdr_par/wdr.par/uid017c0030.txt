@@ -1,0 +1,89 @@
+﻿# Offset: 3268
+Do you want to go fishing?
+---
+# Offset: 3295
+(Maybe I'll do some fishing.)
+---
+# Offset: 3326
+(Not right now.)
+---
+# Offset: 3343
+Select your bait, then decide where to cast the line.
+
+Each type of bait has a range of effect. The fish
+won't bite if they're beyond the range. Items in your
+possession that can be used as bait will be shown
+in a list.
+---
+# Offset: 3568
+The gauge shows where the most fish are. Use bait
+that is effective in those areas.
+---
+# Offset: 3653
+Cast your line and wait for a fish to bite.
+
+The <Sign:D> icon appears when you have a bite.
+Quickly press <Sign:D> and reel it in.
+---
+# Offset: 3788
+<Sign:4> reels in, while <Sign:6> adds slack.
+Pay attention to the tension gauge to make sure
+the fish won't snap your line. Tilt <Sign:12> left/right
+with the fish's movement and up/down to raise or
+lower the pole.
+---
+# Offset: 4008
+You will catch the fish if you skillfully control
+line tension and reel it all the way in.
+---
+# Offset: 4100
+(I bet there's lots of fish over there...)
+---
+# Offset: 4144
+(Okay, now for some bait. This is what I've got with me...)
+---
+# Offset: 4204
+(I'll check the instructions.)
+---
+# Offset: 4235
+(Maybe later.)
+---
+# Offset: 4250
+(I didn't get a bite.)
+---
+# Offset: 4273
+(My cast was off.)
+---
+# Offset: 4292
+(The line broke.)
+---
+# Offset: 4310
+(The fish got away.)
+---
+# Offset: 4332
+(I should use some new bait.)
+---
+# Offset: 4362
+(That's enough for now.)
+---
+# Offset: 4387
+Go fishing.
+---
+# Offset: 4399
+Not now.
+---
+# Offset: 4408
+Go fishing.
+---
+# Offset: 4420
+Read fishing instructions.
+---
+# Offset: 4447
+Not now.
+---
+# Offset: 4456
+Keep fishing.
+---
+# Offset: 4470
+Stop fishing.
+---

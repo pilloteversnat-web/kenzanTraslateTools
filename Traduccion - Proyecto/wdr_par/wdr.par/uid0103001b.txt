@@ -1,0 +1,37 @@
+﻿# Offset: 1308
+Let's choose the banker to start with.
+---
+# Offset: 1347
+So I'm the banker, right?
+---
+# Offset: 1373
+How much will you bet?
+---
+# Offset: 1396
+Ready to get started?
+---
+# Offset: 1418
+It's my turn, right?
+---
+# Offset: 1439
+(This line should not appear.)
+---
+# Offset: 1470
+Can we settle the bets now?
+---
+# Offset: 1498
+You're the banker.
+---
+# Offset: 1517
+Now we change the banker, right?
+---
+# Offset: 1550
+Would you like to play again?
+---
+# Offset: 1580
+Oh, no, I'm broke... You mind if I head home?
+---
+# Offset: 1626
+You're out of money, right? Can you come back when you get
+some more?
+---

@@ -1,0 +1,56 @@
+﻿# Offset: 2740
+Let's get this started. Winner takes double the losses!
+---
+# Offset: 2797
+(Wait, I don't have enough points to play. I need at least
+25,000.)
+---
+# Offset: 2867
+(Still, I better think this through. If I can't win, it's
+better to just back out now.)
+---
+# Offset: 2956
+(Maybe I should give that<Color:255,200,200,255>lucky mahjong marker<Color:Default> I got out
+front a try...)
+---
+# Offset: 3067
+(No, better not. A real man wouldn't cheat.)
+---
+# Offset: 3112
+Ready when you are.
+---
+# Offset: 3133
+(No harm in asking for a little divine boost.)
+---
+# Offset: 3180
+The <Color:255,200,200,255>lucky mahjong marker<Color:Default> glowed eerily!
+---
+# Offset: 3258
+...Or maybe it's just the lighting.
+---
+# Offset: 3294
+Ready when you are.
+---
+# Offset: 3315
+Just a second. I remembered something I've got to take
+care of right away. I'll be back as soon as I'm done.
+---
+# Offset: 3425
+Runnin' after all, huh? Well, we're keepin' Erika here
+'til ya get back!
+---
+# Offset: 3499
+All right. I won't be long.
+---
+# Offset: 3528
+Ready when you are.
+---
+# Offset: 3548
+Just a second.
+---
+# Offset: 3563
+Don't use it.
+---
+# Offset: 3577
+Use it.
+---

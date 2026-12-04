@@ -1,0 +1,128 @@
+﻿# Offset: 4756
+Welcome, sir. Please go easy on me.
+---
+# Offset: 4792
+Nice to see you again. Go easy on me this time, will you?
+---
+# Offset: 4850
+Nice to see you again. Shall we get started?
+---
+# Offset: 4895
+I've been waiting for you. Shall we get started?
+---
+# Offset: 4944
+Ready? Here we go.
+---
+# Offset: 4963
+What's it gonna be?!
+---
+# Offset: 4984
+The bets are in.
+---
+# Offset: 5001
+Game on!
+---
+# Offset: 5010
+Hmph, not bad.
+---
+# Offset: 5025
+You're pretty good.
+---
+# Offset: 5045
+Nice one!
+---
+# Offset: 5055
+I knew you'd get it!
+---
+# Offset: 5076
+Heh, that's the way it goes.
+---
+# Offset: 5105
+Better luck next time.
+---
+# Offset: 5128
+Something wrong? This isn't like you.
+---
+# Offset: 5166
+Relax, you'll make it up with the next roll.
+---
+# Offset: 5211
+So, what'll it be?
+---
+# Offset: 5230
+So, what'll it be?
+---
+# Offset: 5249
+So, what'll it be?
+---
+# Offset: 5268
+So, what'll it be?
+---
+# Offset: 5287
+Heh, try again some other day.
+---
+# Offset: 5318
+Come again.
+---
+# Offset: 5330
+Hold on now...
+---
+# Offset: 5345
+P-Promise me you'll be back.
+---
+# Offset: 5374
+Hold on now...
+---
+# Offset: 5389
+I have a thing for strong men, you know.
+---
+# Offset: 5430
+Try again some other day!
+---
+# Offset: 5456
+Wh-What're you talking about? Just place your bet already,
+will you?!
+---
+# Offset: 5527
+Heh... Fine by me.
+---
+# Offset: 5546
+Heh... Sure thing.
+---
+# Offset: 5565
+Hmph, whatever.
+---
+# Offset: 5581
+Hmph, all right, then.
+---
+# Offset: 5604
+Hmph. You don't have a shred of evidence. Just place your
+bet!
+---
+# Offset: 5668
+...
+---
+# Offset: 5672
+(She's not even fazed. Was I wrong?)
+---
+# Offset: 5709
+(Not even fazed... Did I get the wrong idea?)
+---
+# Offset: 5755
+(Ain't even fazed. Was I wrong?)
+---
+# Offset: 5788
+(She ain't even fazed. Was I wrong?)
+---
+# Offset: 5825
+Want to bet your winnings and play the house?
+---
+# Offset: 5871
+Want to bet your winnings and play the house?
+---
+# Offset: 5917
+Want to bet your winnings and play the house?
+---
+# Offset: 5963
+Want to bet your winnings and play the house?
+---

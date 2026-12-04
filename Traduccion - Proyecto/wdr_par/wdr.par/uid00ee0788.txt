@@ -1,0 +1,136 @@
+﻿# Offset: 8068
+Oh, Mr. Goda. You going into quarantine?
+---
+# Offset: 8109
+Nope. Not ready yet.
+---
+# Offset: 8130
+Okay...
+---
+# Offset: 8138
+Yeah, let's go.
+---
+# Offset: 8154
+All right.
+---
+# Offset: 8169
+Mr. Goda! Did you get that stuff I asked for?
+---
+# Offset: 8215
+Oh, Mr. Goda. Did you buy that Light Breastplate for me?
+---
+# Offset: 8272
+Oh, Mr. Goda. Did you buy that Staminan XX for me?
+---
+# Offset: 8323
+Oh, Mr. Goda. Did you buy that Protective Amulet for me?
+---
+# Offset: 8380
+Let's see, so that leaves the Light Breastplate and
+Staminan XX. Did you get them for me?
+---
+# Offset: 8471
+Let's see, so that leaves the Light Breastplate and
+Protective Amulet. Did you get them for me?
+---
+# Offset: 8568
+Let's see, so that leaves the Staminan XX and
+Protective Amulet. Did you get them for me?
+---
+# Offset: 8660
+Mr. Goda! Good to see you!
+---
+# Offset: 8687
+Real sorry to put you out. I don't deserve your help...
+---
+# Offset: 8743
+So, did you get that stuff I asked for?
+---
+# Offset: 8784
+Thanks! Oh, wait. This isn't it. Come on, Mr. Goda, I'm
+counting on you here.
+---
+# Offset: 8863
+You don't have anything for me, huh? I'll be waiting, so
+take your time!
+---
+# Offset: 8937
+Okay... I'll be waiting, so take your time!
+---
+# Offset: 8982
+Ah, this is it. A Light Breastplate. Now I'm ready to
+take on anything! Thanks!
+---
+# Offset: 9063
+You handed over a ｼ<Color:8>Light Breastplate<Color:Default>.ｼ
+---
+# Offset: 9129
+This is great. A Staminan XX. This always helps after
+those all-night sessions. Thanks!
+---
+# Offset: 9218
+You handed over a ｼ<Color:8>Staminan XX<Color:Default>.ｼ
+---
+# Offset: 9278
+This is great. A Protective Amulet. Can't overlook things like
+this, right? Thanks!
+---
+# Offset: 9363
+You handed over a ｼ<Color:8>Protective Amulet<Color:Default>.ｼ
+---
+# Offset: 9428
+Mr. Goda... You already gave me one of those. Did you
+forget?
+---
+# Offset: 9493
+Did you bring me anything else?
+---
+# Offset: 9525
+Now I'm all ready to go! Let's do this!
+---
+# Offset: 9565
+Not yet. I'm not ready.
+---
+# Offset: 9589
+Okay. Just say the word when you're good to go!
+---
+# Offset: 9638
+Okay, ready when you are.
+---
+# Offset: 9664
+Let's go help Koichi, then!
+---
+# Offset: 9694
+I still need to work on my skills, Mr. Goda. Take me into
+quarantine again sometime.
+---
+# Offset: 9780
+I don't need any more training. I can't wait to get into
+the action.
+---
+# Offset: 9850
+Just a bit more training and I think I'll be ready. Can you
+work with me a bit?
+---
+# Offset: 9932
+The name's Junya. I'm a host.
+---
+# Offset: 9962
+I don't need any more training. Show me some real fighting.
+---
+# Offset: 10022
+Just a bit more training and I think I'll be ready. Can you
+work with me some?
+---
+# Offset: 10102
+Nope.
+---
+# Offset: 10108
+Yeah.
+---
+# Offset: 10114
+Not yet.
+---
+# Offset: 10123
+Okay.
+---

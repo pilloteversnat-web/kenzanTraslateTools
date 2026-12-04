@@ -1,0 +1,24 @@
+﻿# Offset: 1183
+Hey, are you all right?
+---
+# Offset: 1207
+Please help! There are monsters outside.
+---
+# Offset: 1248
+These things, huh? Should be no problem.
+---
+# Offset: 1289
+Can you clear them out for me? I'd really appreciate it.
+---
+# Offset: 1347
+Sure, I can do that. Leave it to me.
+---
+# Offset: 1384
+Okay, I got it. Leave it to me.
+---
+# Offset: 1416
+Yeah, no problem. I got this.
+---
+# Offset: 1446
+No sweat. Gimme a minute.
+---

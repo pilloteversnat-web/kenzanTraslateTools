@@ -1,0 +1,10 @@
+﻿# Offset: 532
+Hostess substory cleared. When you get an email from her, you'll
+be able to enjoy co-op battles with her as your partner.
+
+Talk to Igita in Kamiyama's truck to see if he has anything that
+might help the hostess combat the zombie horde.
+---
+# Offset: 775
+You got 10ｽ000 experience points.
+---

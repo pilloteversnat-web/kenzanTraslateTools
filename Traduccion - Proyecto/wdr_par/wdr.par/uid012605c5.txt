@@ -1,0 +1,12 @@
+﻿# Offset: 851
+Mr. Akiyama! Someone saw Alicia!
+---
+# Offset: 884
+She was taking a nap at <Color:255,200,200,255>Kamurocho Hills<Color:Default>!
+---
+# Offset: 963
+She loves to snooze sprawled out on her back!
+---
+# Offset: 1009
+Kamurocho Hills? Got it. I'll head over there now.
+---

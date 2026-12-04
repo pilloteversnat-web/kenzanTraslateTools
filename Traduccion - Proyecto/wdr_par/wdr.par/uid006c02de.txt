@@ -1,0 +1,157 @@
+﻿# Offset: 12220
+Phew, finally!
+---
+# Offset: 12236
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 12325
+Heh, let's do it.
+---
+# Offset: 12344
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 12433
+Let's do this!
+---
+# Offset: 12448
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12504
+Mm? Wait, seriously?!
+---
+# Offset: 12526
+Sorry.
+---
+# Offset: 12533
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12595
+(I better be sure I've got enough next time.)
+---
+# Offset: 12646
+I should have figured you'd be a pool shark!<Color:7>⑮<Color:Default>
+---
+# Offset: 12717
+I'm not as good as all that.
+---
+# Offset: 12746
+You sure beat me, anyway. That was super fun, though!<Color:7>⑮<Color:Default>
+Think we could do this again sometime?
+---
+# Offset: 12866
+Of course.
+---
+# Offset: 12877
+Awesome! I'll see you soon, yeah?<Color:7>⑮<Color:Default>
+---
+# Offset: 12938
+Looks like we're an even match!
+---
+# Offset: 12970
+Looks like it.
+---
+# Offset: 12985
+Even without a clear winner, this was super fun! We should
+do it again sometime.
+---
+# Offset: 13067
+Sure.
+---
+# Offset: 13073
+I'll see you soon, then!<Color:7>⑮<Color:Default>
+---
+# Offset: 13125
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 13168
+Heh, I surrender.
+---
+# Offset: 13186
+That was super fun! We should do it again sometime.
+---
+# Offset: 13238
+Sure.
+---
+# Offset: 13244
+I'll see you soon, then!<Color:7>⑮<Color:Default>
+---
+# Offset: 13296
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13358
+Phew, finally!
+---
+# Offset: 13374
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 13463
+Heh, let's do it.
+---
+# Offset: 13482
+All right, ready to get schooled by a nursery school
+teacher?<Color:7>⑮<Color:Default>
+---
+# Offset: 13571
+Let's do this!
+---
+# Offset: 13586
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13642
+Mm? Wait, seriously?!
+---
+# Offset: 13664
+Sorry.
+---
+# Offset: 13671
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13733
+(I better be sure I've got enough next time.)
+---
+# Offset: 13787
+I should have figured you'd be a pool shark!<Color:7>⑮<Color:Default>
+---
+# Offset: 13858
+I'm not as good as all that.
+---
+# Offset: 13887
+You sure beat me, anyway. That was super fun! Ready to hit
+the club?
+---
+# Offset: 13957
+Sure, let's go.
+---
+# Offset: 13974
+Looks like we're an even match!
+---
+# Offset: 14006
+Looks like it.
+---
+# Offset: 14021
+Even without a clear winner, this was super fun! We should
+do it again sometime.
+---
+# Offset: 14103
+Sure, let's go.
+---
+# Offset: 14120
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 14163
+Heh, I surrender.
+---
+# Offset: 14181
+That was super fun! Ready to hit the club?
+---
+# Offset: 14224
+Sure, let's go.
+---
+# Offset: 14241
+Serious error! No conversation selection flag has been set!
+---

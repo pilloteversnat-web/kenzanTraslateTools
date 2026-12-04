@@ -1,0 +1,36 @@
+﻿# Offset: 1973
+(Looks like a dead end.)
+---
+# Offset: 1998
+(Guess this is a dead end.)
+---
+# Offset: 2026
+(No way through here.)
+---
+# Offset: 2049
+(Can't go any further.)
+---
+# Offset: 2074
+(Looks like a dead end.)
+---
+# Offset: 2099
+(Guess this is a dead end.)
+---
+# Offset: 2127
+(No way through here.)
+---
+# Offset: 2150
+(Can't go any further.)
+---
+# Offset: 2177
+(It won't open.)
+---
+# Offset: 2194
+(No getting through this way.)
+---
+# Offset: 2225
+(Ain't gonna budge.)
+---
+# Offset: 2246
+(Guess it's shut tight.)
+---

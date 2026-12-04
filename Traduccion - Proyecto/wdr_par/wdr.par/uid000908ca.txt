@@ -1,0 +1,42 @@
+﻿# Offset: 2430
+Come on inside. You'll be safe in here.
+---
+# Offset: 2470
+Thanks, don't mind if I do.
+---
+# Offset: 2498
+You did well to stay alive out there. Get some rest.
+---
+# Offset: 2552
+I'm fine. I have a gun.
+---
+# Offset: 2576
+Yeah? Suit yourself, then.
+---
+# Offset: 2605
+Come on inside. You'll be safe in here.
+---
+# Offset: 2645
+Thanks. Don't mind if I do.
+---
+# Offset: 2673
+You did well to stay alive out there. Get some rest.
+---
+# Offset: 2727
+I'm fine. I have a gun.
+---
+# Offset: 2751
+Yeah? Suit yourself, then.
+---
+# Offset: 2778
+Thanks. Don't mind if I do.
+---
+# Offset: 2806
+I'm fine. I have a gun.
+---
+# Offset: 2830
+Thanks. Don't mind if I do.
+---
+# Offset: 2858
+I'm fine. I have a gun.
+---

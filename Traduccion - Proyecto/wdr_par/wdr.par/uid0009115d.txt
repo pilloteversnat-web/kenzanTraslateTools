@@ -1,0 +1,35 @@
+﻿# Offset: 1821
+Hold up! You deaf or something?!
+---
+# Offset: 1854
+Haw? What's your problem?
+---
+# Offset: 1880
+You makin' me chase after you is my problem. I'm freakin'
+tired here.
+---
+# Offset: 1951
+You got a point?
+---
+# Offset: 1968
+Yeah I got a point. Take this.
+---
+# Offset: 1999
+You got a ｼ<Color:8>Toughness Infinity<Color:Default>.ｼ
+---
+# Offset: 2056
+Haw? What the hell's goin' on here?
+---
+# Offset: 2092
+That's payback, for inside the wall. I ain't thanking you,
+but I do pay my debts.
+---
+# Offset: 2175
+(Oh, right. One of the two punks in front of the Tower.)
+---
+# Offset: 2232
+Now get lost! I'm tired of looking at you!
+---
+# Offset: 2275
+Heh, later, kid. And you're welcome.
+---

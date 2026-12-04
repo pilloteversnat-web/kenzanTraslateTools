@@ -1,0 +1,305 @@
+﻿# Offset: 12072
+Controls
+---
+# Offset: 12081
+Use <Sign:12> to control which part of her body you want to
+look at.
+---
+# Offset: 12151
+Press <Sign:D> to stare intently at a particular part. Hold <Sign:D> to
+increase the intensity of your gaze.
+---
+# Offset: 12261
+Her reaction will depend on what you focus on.
+---
+# Offset: 12309
+(Eyesｽ maybe?)
+---
+# Offset: 12324
+(Lips're pretty thick...)
+---
+# Offset: 12350
+(Got nice hands.)
+---
+# Offset: 12368
+(Legs ain't badｽ either.)
+---
+# Offset: 12394
+(How's about brains?)
+---
+# Offset: 12416
+(Right about here...)
+---
+# Offset: 12438
+(Hmm...)
+---
+# Offset: 12447
+Yer eyesｽ maybe? They're big. Ya look like one of them
+anime characters.
+---
+# Offset: 12521
+Ohｽ hardly! Mine are fairly averageｽ I think. Anime
+character eyes are enormous.
+---
+# Offset: 12603
+Maybe make 'em look bigger with some makeup?
+---
+# Offset: 12648
+Not a bad idea! If I could get them to look as big as an
+anime character'sｽ that'd certainly be distinctive.
+---
+# Offset: 12758
+Thank youｽ Mr. Goda!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12819
+Can't say if it'd be distinctive good or distinctive
+weirdｽ but knock yerself out.
+---
+# Offset: 12903
+Ya got nice lips. Kinda thick. They're sexy.
+---
+# Offset: 12948
+Hmmｽ I could be the lip girl. That's just the sort of
+focus I was looking for!
+---
+# Offset: 13028
+Instead of signing autographsｽ I could put on lipstick and
+give people a big kiss mark. It could be like a trademark!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13187
+Hehｽ have fun with that.
+---
+# Offset: 13212
+Ya got nice hands. Why not run with that?
+---
+# Offset: 13254
+There's a whole industry of hand models. That's all they
+do. I don't think I could break in...
+---
+# Offset: 13350
+Yeah?
+---
+# Offset: 13356
+Unfortunately. Plus that's all they do: just model their
+hands. It's hardly a glamorous celebrity lifestyle.
+---
+# Offset: 13466
+Guess that's outｽ then.
+---
+# Offset: 13490
+Ya got nice stems. Why not show a little more leg?
+---
+# Offset: 13541
+Hmmｽ there's definitely a market for thatｽ but I don't
+know that I can really compete in the leg department...
+---
+# Offset: 13653
+Not if ya never tryｽ ya can't. You start sayin' they're
+prettyｽ other folks'll start believin' ya.
+---
+# Offset: 13753
+You think so? All rightｽ then. I'll take it under
+consideration!
+---
+# Offset: 13819
+There ya go.
+---
+# Offset: 13832
+Fer all the crazyｽ you're pretty smart. Why not play up
+the brains?
+---
+# Offset: 13901
+What? No way! Maybe if I were a Toto University graduate
+or somethingｽ but I never went anywhere fancy.
+---
+# Offset: 14006
+Then start studyin' now. Make that yer thing.
+---
+# Offset: 14052
+Oohｽ the entrance exam beauty! I kind of like the sound of
+that! Might be worth a try!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14180
+Right?
+---
+# Offset: 14187
+Mr. Goda? Before you say what you're thinkingｽ let me just
+say boobs are out.
+---
+# Offset: 14266
+Why? Yours're nice.
+---
+# Offset: 14286
+Forget it! The bosoms growing on these models today are
+insane. Next to themｽ I'm practically invisible.
+---
+# Offset: 14392
+Yeah? Guess ya gotta go another routeｽ then...
+---
+# Offset: 14439
+*sigh* Maybe I'll just go become a zombie. That would set
+me apart.
+---
+# Offset: 14508
+More like tear ya apart. Quit talkin' crazy.
+---
+# Offset: 14553
+Mr. Goda? Is something wrong?
+---
+# Offset: 14583
+Nh?
+---
+# Offset: 14587
+Or were you thinking about what my key trait might be?
+---
+# Offset: 14642
+Yeahｽ but... Sorryｽ I got nothin'.
+---
+# Offset: 14677
+I see... I suppose that's further proof that I'm bland.
+---
+# Offset: 14733
+*sigh* Maybe I'll just go become a zombie. That would set
+me apart.
+---
+# Offset: 14802
+More like tear ya apart. Quit talkin' crazy.
+---
+# Offset: 14847
+(Wonder if she gets eye strain...)
+---
+# Offset: 14882
+(Vocal trainin'ｽ maybe?)
+---
+# Offset: 14907
+(Push ups are a classic.)
+---
+# Offset: 14933
+(How fast is she?)
+---
+# Offset: 14952
+(Oughta give that brain a workout.)
+---
+# Offset: 14988
+(Gotta get that heart beatin'.)
+---
+# Offset: 15020
+(Workout ideasｽ huh...?)
+---
+# Offset: 15045
+Ya ever get eye strain? Maybe you could do some eye
+workouts. Might improve yer visionｽ too.
+---
+# Offset: 15139
+Hmmｽ I've never really had a problem. I own glassesｽ but
+they're fakeｽ for cosplaying.
+---
+# Offset: 15227
+Yeah? I might wanna see that.
+---
+# Offset: 15257
+Hee hee! Unfortunatelyｽ even I don't walk around with my
+costume props on me. Maybe some other time!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15399
+How's about vocal trainin'? It don't take any special
+equipmentｽ and you can do it anywhere.
+---
+# Offset: 15493
+Hmmｽ it has been awhile. I took formal lessons at an
+academy for a timeｽ though.
+---
+# Offset: 15575
+No kiddin'? Got yer fingers in all sorts of piesｽ don't
+ya?
+---
+# Offset: 15636
+A hostess's voice is one of her more important toolsｽ
+you know. Maybe I'll go back through some of my old
+exercises.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15795
+Push ups are a classic. Even girls gotta have a bit of
+upper body strength.
+---
+# Offset: 15872
+I was sort of avoiding those... I don't think I could do
+more than a few.
+---
+# Offset: 15947
+Don't matter if you can only do one. Push 'til ya can't do
+another oneｽ then stop. That's all workin' out is.
+---
+# Offset: 16058
+I suppose you're right. Maybe I'll give it a goｽ then! Ha
+haｽ maybe I'll grow some biceps!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16190
+Good luck with that.
+---
+# Offset: 16211
+You a fast runner? Why not try joggin'?
+---
+# Offset: 16251
+Whatｽ outside? With zombies crawling around?!
+---
+# Offset: 16297
+It'd be good motivation.
+---
+# Offset: 16322
+It would be suicide! Running for my life is not what I had
+in mind!
+---
+# Offset: 16391
+Ughｽ I was obviously wrong to ask your advice.
+---
+# Offset: 16438
+Try givin' that brain a workout. Keep yer mind flexible
+solvin' puzzles and such.
+---
+# Offset: 16521
+Oohｽ you read a lot about brain training these days!
+---
+# Offset: 16574
+Easy to do it on yer phone during breaks and stuffｽ too.
+---
+# Offset: 16631
+That's true. I'll have to give it a try!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16712
+First step's to get that heart beatin'.
+---
+# Offset: 16752
+Whatｽ should I start running and doing
+aerobics?
+---
+# Offset: 16802
+Nawｽ just head out back and tag a zombie. Get yer pulse
+up. After a whileｽ you'll get used to it.
+---
+# Offset: 16901
+I have no interest in getting used to touching zombies! Or
+in giving myself a heart attack.
+---
+# Offset: 16994
+Ughｽ I was obviously wrong to ask your advice.
+---
+# Offset: 17041
+If there's nothin' jumpin' out at yaｽ why force yerself?
+---
+# Offset: 17098
+Why do you say that?
+---
+# Offset: 17119
+Even just sittin' around hereｽ you've gotta be worn out by
+now. Rest up. Save yer energy.
+---
+# Offset: 17210
+Awwｽ that's so sweet of you to worry! And it's true that I
+can take things to extremes. I'd probably run myself
+ragged.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17372
+That saidｽ exercise asideｽ I still need something to pass
+the time...
+---

@@ -1,0 +1,39 @@
+﻿# Offset: 1629
+(A shooting game called Boxcelios...)
+---
+# Offset: 1667
+In Boxcelios you must try to defeat as many enemies as
+possible before time runs out.
+
+Fly with <Sign:12> and use <Sign:D> to fire. Destroy
+enemies with your beam to progress.
+---
+# Offset: 1847
+You can either target the glowing core of enemies or
+destroy the fuselage around it.
+---
+# Offset: 1933
+Time freezes for 2 seconds after enemies appear. Try to
+shoot for the core in this time frame.
+---
+# Offset: 2029
+(Boxcelios, huh? It's \100 a go. Worth a shot?)
+---
+# Offset: 2078
+(All right, let's try this out.)
+---
+# Offset: 2112
+(Haven't got the cash.)
+---
+# Offset: 2136
+(Think I'll pass.)
+---
+# Offset: 2155
+Play.
+---
+# Offset: 2161
+Read the instructions.
+---
+# Offset: 2184
+Forget it.
+---

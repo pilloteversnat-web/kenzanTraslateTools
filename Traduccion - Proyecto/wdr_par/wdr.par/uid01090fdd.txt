@@ -1,0 +1,35 @@
+﻿# Offset: 1655
+This is Kiryu.
+---
+# Offset: 1670
+It's Hasegawa. Got a minute?
+---
+# Offset: 1699
+Yeah, what's up?
+---
+# Offset: 1716
+I just wanted to let you know I got a special reward for
+you.
+---
+# Offset: 1779
+A special reward?
+---
+# Offset: 1797
+Yeah. You'll understand when you see it.
+---
+# Offset: 1838
+Come see me when you can.
+---
+# Offset: 1864
+Okay. Got it.
+---
+# Offset: 1878
+Be seeing you, then. Later.
+---
+# Offset: 1906
+Later.
+---
+# Offset: 1917
+(A new reward for me, huh? I guess I'll go see her when I get
+the chance.)
+---

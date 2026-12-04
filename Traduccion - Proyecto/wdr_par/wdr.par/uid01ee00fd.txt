@@ -1,0 +1,701 @@
+﻿# Offset: 45256
+Hello there.
+---
+# Offset: 45270
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 45344
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 45385
+This way, please.
+---
+# Offset: 45407
+Welcome! What can I make you?
+---
+# Offset: 45437
+(I guess I should do the ordering.)
+---
+# Offset: 45477
+Huh? You want me to order? That's your job, Mr. Akiyama!
+---
+# Offset: 45534
+Oh yeah. Sorry.
+---
+# Offset: 45553
+Here is your bill, sir.
+---
+# Offset: 45578
+Thank you. Hope to see you here again soon.
+---
+# Offset: 45623
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 45698
+Hello there.
+---
+# Offset: 45712
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 45786
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 45827
+This way, please.
+---
+# Offset: 45849
+Welcome! What can I make you?
+---
+# Offset: 45879
+(I guess I should do the ordering.)
+---
+# Offset: 45919
+Huh? It's up to me to choose? I can't make up my mind! You
+order for us, Mr. Akiyama!
+---
+# Offset: 46006
+Oh yeah. Sorry.
+---
+# Offset: 46025
+Here is your bill, sir.
+---
+# Offset: 46050
+Thank you. Hope to see you here again soon.
+---
+# Offset: 46095
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 46170
+Hello there.
+---
+# Offset: 46184
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 46258
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 46299
+This way, please.
+---
+# Offset: 46321
+Welcome! What can I make you?
+---
+# Offset: 46351
+(Guess I should order.)
+---
+# Offset: 46379
+Huh? You want me to do it? Why don't you order for us,
+Mr. Majima?
+---
+# Offset: 46447
+Okay, then...
+---
+# Offset: 46464
+Here is your bill, sir.
+---
+# Offset: 46489
+Thank you. Hope to see you here again soon.
+---
+# Offset: 46534
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 46609
+Hello there.
+---
+# Offset: 46623
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 46697
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 46738
+This way, please.
+---
+# Offset: 46760
+Welcome! What can I make you?
+---
+# Offset: 46790
+(Guess I should order.)
+---
+# Offset: 46818
+Huh? You want me to order? Can't you order for us,
+Mr. Goda?
+---
+# Offset: 46880
+All right...
+---
+# Offset: 46896
+Here is your bill, sir.
+---
+# Offset: 46921
+Thank you. Hope to see you here again soon.
+---
+# Offset: 46966
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 47041
+Hello there.
+---
+# Offset: 47055
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 47129
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 47170
+This way, please.
+---
+# Offset: 47192
+Welcome! What can I make you?
+---
+# Offset: 47222
+(Guess I should order.)
+---
+# Offset: 47250
+Huh? Do I have to order? I can't make up my mind. You
+should order for us, Mr. Goda!
+---
+# Offset: 47336
+All right...
+---
+# Offset: 47352
+Here is your bill, sir.
+---
+# Offset: 47377
+Thank you. Hope to see you here again soon.
+---
+# Offset: 47422
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 47497
+Hello there.
+---
+# Offset: 47511
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 47585
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 47626
+This way, please.
+---
+# Offset: 47648
+Welcome! What can I make you?
+---
+# Offset: 47678
+(I guess I should do the ordering.)
+---
+# Offset: 47718
+Huh? Do I have to order? I can't make up my mind. You
+do it, Mr. Kiryu!
+---
+# Offset: 47791
+All right...
+---
+# Offset: 47807
+Here is your bill, sir.
+---
+# Offset: 47832
+Thank you. Hope to see you here again soon.
+---
+# Offset: 47877
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 47952
+Hello there.
+---
+# Offset: 47966
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 48040
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 48081
+This way, please.
+---
+# Offset: 48103
+Welcome! What can I make you?
+---
+# Offset: 48133
+(I guess I should do the ordering.)
+---
+# Offset: 48173
+Huh? I have to order? I can't make up my mind! You do it,
+Mr. Kiryu!
+---
+# Offset: 48243
+All right...
+---
+# Offset: 48259
+Here is your bill, sir.
+---
+# Offset: 48284
+Thank you. Hope to see you here again soon.
+---
+# Offset: 48329
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 48404
+Hello there.
+---
+# Offset: 48417
+This way, please.
+---
+# Offset: 48440
+Welcome! What can I make you?
+---
+# Offset: 48470
+Uncle Kaz! I'd love some <Color:8>Uni<Color:Default>!
+---
+# Offset: 48524
+(Haruka wants some <Color:8>Uni<Color:Default>.)
+---
+# Offset: 48574
+Thanks, Uncle Kaz! Time to eat!
+---
+# Offset: 48611
+Wow, that was great!<Color:7>⑮<Color:Default> I couldn't eat another bite!
+---
+# Offset: 48687
+(Haruka looks happy.)
+---
+# Offset: 48709
+Check, please.
+---
+# Offset: 48724
+Sure! Thanks!
+---
+# Offset: 48741
+Sorry, I have to get going. You'll have to excuse me.
+---
+# Offset: 48795
+Oh yeah? Stay a while longer next time, huh?
+---
+# Offset: 48840
+I really wanted some <Color:8>Uni<Color:Default>...
+---
+# Offset: 48898
+Thank you, sir. That comes to %s.
+---
+# Offset: 48932
+Hope to see you here again.
+---
+# Offset: 48963
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 49012
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 49066
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 49136
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 49211
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 49260
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 49311
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 49360
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 49419
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 49468
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 49516
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 49565
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 49617
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 49666
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 49721
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 49770
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 49825
+Thank you. Hope to see you here again soon.
+---
+# Offset: 49870
+Hello there.
+---
+# Offset: 49889
+(I don't have enough cash on me.)
+---
+# Offset: 49924
+(I'm not hungry now.)
+---
+# Offset: 49947
+Sorry, I have to be somewhere.
+---
+# Offset: 49978
+Sorry, I have to be somewhere.
+---
+# Offset: 50009
+My bad. I got places to be.
+---
+# Offset: 50037
+Sorry, I gotta get going.
+---
+# Offset: 50063
+All right. We hope you stop by again sometime.
+---
+# Offset: 50112
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 50186
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 50227
+This way, please.
+---
+# Offset: 50249
+Hi there. What'll it be?
+---
+# Offset: 50277
+Sorry, I have to get going. You'll have to excuse me.
+---
+# Offset: 50331
+Sorry, I have to get going. Bye.
+---
+# Offset: 50364
+Sorry, I have to get going. Later.
+---
+# Offset: 50399
+Sorry, I got places to be. Later.
+---
+# Offset: 50433
+Oh yeah? Stay a while longer next time, huh?
+---
+# Offset: 50481
+Thank you, sir. That comes to %s.
+---
+# Offset: 50516
+Thank you. Hope to see you here again soon.
+---
+# Offset: 50561
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 50639
+Thank you. Hope to see you here again soon.
+---
+# Offset: 50684
+Thanks for your patronage. Oh, say, do you like sake?
+---
+# Offset: 50738
+Sake? Yeah, smooth sake with a dry finish is a perfect
+match for sushi.
+---
+# Offset: 50811
+I couldn't agree more. But you know, sweeter sake is
+getting pretty popular these days as well.
+---
+# Offset: 50908
+Is that right?
+---
+# Offset: 50923
+Sake is traditionally dry, but in the last few years I've
+started to see more and more sake with a crisp, fresh,
+fruity flavor.
+---
+# Offset: 51053
+It has lower alcohol content and can be used in cooking.
+Maybe that's why the ladies love it.
+---
+# Offset: 51148
+Usually when people want to drink in style, they go with
+cocktails, but sake is pretty trendy these days, too.
+---
+# Offset: 51260
+(Sweet sake, huh? They might want to hear about that at the
+the hostess club.)
+---
+# Offset: 51340
+Thanks for your patronage. Oh, say, do you like sake?
+---
+# Offset: 51394
+Sake? Yeah, smooth sake with a dry finish is a perfect
+match for sushi.
+---
+# Offset: 51467
+I couldn't agree more. But you know, sweeter sake is
+getting pretty popular these days as well.
+---
+# Offset: 51564
+Is that right?
+---
+# Offset: 51579
+Sake is traditionally dry, but in the last few years I've
+started to see more and more sake with a crisp, fresh,
+fruity flavor.
+---
+# Offset: 51709
+It has lower alcohol content and can be used in cooking.
+Maybe that's why the ladies love it.
+---
+# Offset: 51804
+Usually when people want to drink in style, they go with
+cocktails, but sake is pretty trendy these days, too.
+---
+# Offset: 51916
+(Sweet sake, huh? They might want to hear about that at the
+the hostess club.)
+---
+# Offset: 51996
+Thanks for your patronage. Oh, say, do you like sake?
+---
+# Offset: 52050
+Sake? Yeah, smooth sake with a dry finish is a perfect
+match for sushi.
+---
+# Offset: 52123
+I couldn't agree more. But you know, sweeter sake is
+getting pretty popular these days as well.
+---
+# Offset: 52220
+Is that right?
+---
+# Offset: 52235
+Sake is traditionally dry, but in the last few years I've
+started to see more and more sake with a crisp, fresh,
+fruity flavor.
+---
+# Offset: 52365
+It has lower alcohol content and can be used in cooking.
+Maybe that's why the ladies love it.
+---
+# Offset: 52460
+Usually when people want to drink in style, they go with
+cocktails, but sake is pretty trendy these days, too.
+---
+# Offset: 52572
+(Sweet sake, huh? They might want to hear about that at the
+hostess club.)
+---
+# Offset: 52649
+Hello there.
+---
+# Offset: 52668
+(I don't have enough cash on me.)
+---
+# Offset: 52703
+(I'm not hungry now.)
+---
+# Offset: 52725
+Sorry. I just remembered I have other business.
+---
+# Offset: 52773
+All right. We hope you stop by again sometime.
+---
+# Offset: 52822
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 52896
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 52937
+This way, please.
+---
+# Offset: 52959
+Hi there. What'll it be?
+---
+# Offset: 52986
+Sorry, I have to get going. You'll have to excuse me.
+---
+# Offset: 53040
+Oh yeah? Stay a while longer next time, huh?
+---
+# Offset: 53090
+Thank you, sir. That comes to %s.
+---
+# Offset: 53125
+Thank you. Hope to see you here again soon.
+---
+# Offset: 53170
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 53248
+Thank you. Hope to see you here again soon.
+---
+# Offset: 53293
+Thanks for your patronage. Oh, say, do you like sake?
+---
+# Offset: 53347
+Sake? Yeah, smooth sake with a dry finish is a perfect
+match for sushi.
+---
+# Offset: 53420
+I couldn't agree more. But you know, sweeter sake is
+getting pretty popular these days as well.
+---
+# Offset: 53517
+Is that right?
+---
+# Offset: 53532
+Sake is traditionally dry, but in the last few years I've
+started to see more and more sake with a crisp, fresh,
+fruity flavor.
+---
+# Offset: 53662
+It has lower alcohol content and can be used in cooking.
+Maybe that's why the ladies love it.
+---
+# Offset: 53757
+Usually when people want to drink in style, they go with
+cocktails, but sake is pretty trendy these days, too.
+---
+# Offset: 53869
+(Sweet sake, huh? They might want to hear about that at the
+hostess club.)
+---
+# Offset: 53945
+Thanks for your patronage. Oh, say, do you like sake?
+---
+# Offset: 53999
+Sake? Yeah, smooth sake with a dry finish is a perfect
+match for sushi.
+---
+# Offset: 54072
+I couldn't agree more. But you know, sweeter sake is
+getting pretty popular these days as well.
+---
+# Offset: 54169
+Is that right?
+---
+# Offset: 54184
+Sake is traditionally dry, but in the last few years I've
+started to see more and more sake with a crisp, fresh,
+fruity flavor.
+---
+# Offset: 54314
+It has lower alcohol content and can be used in cooking.
+Maybe that's why the ladies love it.
+---
+# Offset: 54409
+Usually when people want to drink in style, they go with
+cocktails, but sake is pretty trendy these days, too.
+---
+# Offset: 54521
+(Sweet sake, huh? They might want to hear about that at the
+hostess club.)
+---
+# Offset: 54597
+Thanks for your patronage. Oh, say, do you like sake?
+---
+# Offset: 54651
+Sake? Yeah, smooth sake with a dry finish is a perfect
+match for sushi.
+---
+# Offset: 54724
+I couldn't agree more. But you know, sweeter sake is
+getting pretty popular these days as well.
+---
+# Offset: 54821
+Is that right?
+---
+# Offset: 54836
+Sake is traditionally dry, but in the last few years I've
+started to see more and more sake with a crisp, fresh,
+fruity flavor.
+---
+# Offset: 54966
+It has lower alcohol content and can be used in cooking.
+Maybe that's why the ladies love it.
+---
+# Offset: 55061
+Usually when people want to drink in style, they go with
+cocktails, but sake is pretty trendy these days, too.
+---
+# Offset: 55173
+(Sweet sake, huh? They might want to hear about that at the
+hostess club.)
+---
+# Offset: 55249
+Yes
+---
+# Offset: 55253
+No
+---
+# Offset: 55256
+Yes
+---
+# Offset: 55260
+No
+---
+# Offset: 55263
+Yes
+---
+# Offset: 55267
+No
+---
+# Offset: 55270
+Yes
+---
+# Offset: 55274
+No
+---
+# Offset: 55277
+Yes
+---
+# Offset: 55281
+No
+---
+# Offset: 55284
+Yes
+---
+# Offset: 55288
+No
+---
+# Offset: 55291
+Yes
+---
+# Offset: 55295
+No
+---
+# Offset: 55298
+Yes
+---
+# Offset: 55302
+No
+---
+# Offset: 55305
+Yes
+---
+# Offset: 55309
+No
+---

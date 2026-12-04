@@ -1,0 +1,17 @@
+﻿# Offset: 1209
+Well? Believe me now?
+---
+# Offset: 1231
+Absolutely!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 1283
+You plan to keep fighting too, don't you? I have a feeling
+this won't be the last time we break out of quarantine
+together.
+---
+# Offset: 1409
+Count on it. And that's a promise.
+---
+# Offset: 1444
+Oh, I love you, Ryuji Goda!<Color:255,200,200,255>⑮<Color:Default>
+---

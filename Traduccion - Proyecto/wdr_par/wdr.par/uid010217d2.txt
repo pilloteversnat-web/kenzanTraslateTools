@@ -1,0 +1,56 @@
+﻿# Offset: 2792
+(This is between me and Miyabi. I better do this when I'm
+alone.)
+---
+# Offset: 2863
+Miyabi! Are you all right?
+---
+# Offset: 2890
+Oh, Mr. Kiryu! I'm all right. Mr. Senba's been looking out
+for me.
+---
+# Offset: 2958
+Are you okay?
+---
+# Offset: 2972
+Yeah, I think so. Damn it! I must be a sorry sight.
+---
+# Offset: 3024
+Try to take it easy.
+---
+# Offset: 3045
+You really hung in there. Thank you, for Miyabi's sake.
+---
+# Offset: 3101
+Heh. I was gonna show Miyabi I was tougher than you, but
+I only ended up putting her in harm's way.
+---
+# Offset: 3202
+...
+---
+# Offset: 3206
+With these zombies all over the place, I figured taking 'em
+out would be the best way to win her heart.
+---
+# Offset: 3311
+That's why I decided to try and show Miyabi how tough I was
+instead of sinking money into the club. I thought I could
+steal her from you.
+---
+# Offset: 3451
+Gee, Mr. Senba...
+---
+# Offset: 3469
+But this makes it all clear. I don't have any right to
+Miyabi. I'm throwing in the towel.
+---
+# Offset: 3560
+And you're okay with that?
+---
+# Offset: 3587
+Yeah. Just promise me one thing. Promise me you'll keep her
+safe.
+---
+# Offset: 3654
+I will. I promise.
+---

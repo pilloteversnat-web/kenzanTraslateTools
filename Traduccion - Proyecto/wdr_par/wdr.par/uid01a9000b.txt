@@ -1,0 +1,131 @@
+﻿# Offset: 5788
+This is a rhythm game where you press buttons in time with a song.
+When the bar below the lyrics reaches a button icon, press that
+button.
+---
+# Offset: 5929
+If your timing is way off or if you press the wrong button, it will
+count against you.
+---
+# Offset: 6017
+Well-timed, accurate button presses score lots of points, but make
+too many mistakes and your karaoke performance will come to an
+abrupt end.
+---
+# Offset: 6161
+Complete the game by singing (or enabling your partner to sing)
+a song from start to finish. Familiarize yourself with each song
+and perfect your technique as you aim for a new high score.
+---
+# Offset: 6352
+I'm afraid your time is up. Please bring your microphones
+and check to the register when you leave.
+---
+# Offset: 6453
+I'm afraid your time is up. Please bring your microphones
+and check to the register when you leave.
+---
+# Offset: 6554
+I'm afraid your time is up. Please bring your microphones
+and check to the register when you leave.
+---
+# Offset: 6655
+I'm afraid your time is up. Please bring your microphones
+and check to the register when you leave.
+---
+# Offset: 6756
+I'm afraid your time is up. Would you like to stay
+a little longer for \500?
+---
+# Offset: 6835
+(I don't have any cash on me, so...)
+No, thanks.
+---
+# Offset: 6885
+Yeah, sounds good.
+---
+# Offset: 6904
+Yes, sir. Thank you very much. Please enjoy yourselves.
+---
+# Offset: 6960
+Thank you very much. Please bring your microphones and
+check to the front desk when you leave.
+---
+# Offset: 7056
+I'm afraid your time is up. Would you like to stay
+a little longer for \500?
+---
+# Offset: 7135
+(Ain't got much money, so...)
+Nah, I'm gonna pass.
+---
+# Offset: 7187
+Sure, let's do it.
+---
+# Offset: 7206
+Yes, sir. Thank you very much. Please enjoy yourselves.
+---
+# Offset: 7262
+Thank you very much. Please bring your microphones and
+check to the front desk when you leave.
+---
+# Offset: 7358
+I'm afraid your time is up. Would you like to stay
+a little longer for \500?
+---
+# Offset: 7437
+(Ain't got much money, so...)
+Nah, I'm gonna pass.
+---
+# Offset: 7489
+Why the hell not?
+---
+# Offset: 7507
+Yes, sir. Thank you very much. Please enjoy yourselves.
+---
+# Offset: 7563
+Thank you very much. Please bring your microphones and
+check to the front desk when you leave.
+---
+# Offset: 7659
+I'm afraid your time is up. Would you like to stay
+a little longer for \500?
+---
+# Offset: 7738
+(I'm a little light on cash, so...)
+I don't think so.
+---
+# Offset: 7793
+Okay, just a little longer.
+---
+# Offset: 7821
+Yes, sir. Thank you very much. Please enjoy yourselves.
+---
+# Offset: 7877
+Thank you very much. Please bring your microphones and
+check to the front desk when you leave.
+---
+# Offset: 7973
+Yeah.
+---
+# Offset: 7979
+No, thanks.
+---
+# Offset: 7991
+Sure.
+---
+# Offset: 7997
+No, thanks.
+---
+# Offset: 8009
+Why not?
+---
+# Offset: 8018
+Nah.
+---
+# Offset: 8023
+Okay.
+---
+# Offset: 8029
+I don't think so.
+---

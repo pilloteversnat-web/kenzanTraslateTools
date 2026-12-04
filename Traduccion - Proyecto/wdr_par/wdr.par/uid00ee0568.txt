@@ -1,0 +1,131 @@
+﻿# Offset: 6137
+If you want to play oicho-kabu, you need at least 100
+points. You can buy 'em at the front desk.
+---
+# Offset: 6235
+Hey, how about a game of oicho-kabu?
+---
+# Offset: 6273
+Uncle Kaz! See if you can win 300 points at oicho-kabu!
+---
+# Offset: 6329
+(Win 300 points at oicho-kabu, huh? What should I do?)
+---
+# Offset: 6384
+Yeah, I'll do it.
+---
+# Offset: 6402
+Great! Here we go, then!
+---
+# Offset: 6427
+Good luck, Uncle Kaz!
+---
+# Offset: 6450
+Actually, I'll pass.
+---
+# Offset: 6471
+I see. Perhaps another time.
+---
+# Offset: 6500
+Aww, I wanted you to play oicho-kabu...
+---
+# Offset: 6540
+Uncle Kaz! See if you can win 600 points at oicho-kabu!
+---
+# Offset: 6596
+(Win 600 points at oicho-kabu, huh? What should I do?)
+---
+# Offset: 6651
+Yeah, I'll do it.
+---
+# Offset: 6669
+Great! Here we go, then!
+---
+# Offset: 6694
+Good luck, Uncle Kaz!
+---
+# Offset: 6717
+Actually, I'll pass.
+---
+# Offset: 6738
+I see. Perhaps another time.
+---
+# Offset: 6767
+Aww, I wanted you to play oicho-kabu...
+---
+# Offset: 6808
+If you want to play oicho-kabu, you need at least 100
+points. You can buy 'em at the front desk.
+---
+# Offset: 6906
+You can play oicho-kabu here. Want to play?
+---
+# Offset: 6950
+You can play oicho-kabu here. Want to play?
+---
+# Offset: 6994
+You can play oicho-kabu here. Want to play?
+---
+# Offset: 7038
+Yeah, I'll play.
+---
+# Offset: 7055
+Okay. Let's get started.
+---
+# Offset: 7081
+Yeah, I'll play.
+---
+# Offset: 7098
+Okay. Let's get started.
+---
+# Offset: 7124
+Yeah, I'll play.
+---
+# Offset: 7141
+Okay. Let's get started.
+---
+# Offset: 7167
+I'll pass.
+---
+# Offset: 7178
+I see. Come back again sometime.
+---
+# Offset: 7211
+Give it a try.
+---
+# Offset: 7226
+Forget it.
+---
+# Offset: 7237
+Give it a try.
+---
+# Offset: 7252
+Forget it.
+---
+# Offset: 7263
+Play at the Beginner level.
+---
+# Offset: 7291
+Forget it.
+---
+# Offset: 7302
+Play at the Beginner level.
+---
+# Offset: 7330
+Play at the Intermediate level.
+---
+# Offset: 7362
+Forget it.
+---
+# Offset: 7373
+Play at the Beginner level.
+---
+# Offset: 7401
+Play at the Intermediate level.
+---
+# Offset: 7433
+Play at the Advanced level.
+---
+# Offset: 7461
+Forget it.
+---

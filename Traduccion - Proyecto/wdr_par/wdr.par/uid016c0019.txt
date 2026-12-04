@@ -1,0 +1,327 @@
+﻿# Offset: 12424
+Controls
+---
+# Offset: 12433
+Use <Sign:12> to control which part of her body you want to
+look at.
+---
+# Offset: 12503
+Press <Sign:D> to stare intently at a particular part. Hold <Sign:D> to
+increase the intensity of your gaze.
+---
+# Offset: 12613
+Her reaction will depend on what you focus on.
+---
+# Offset: 12661
+(She has bigｽ bright eyes.)
+---
+# Offset: 12689
+(She can sure talk with the best of 'em.)
+---
+# Offset: 12731
+(What tiny hands she has.)
+---
+# Offset: 12758
+(She has beautiful legs.)
+---
+# Offset: 12784
+(She puts a lotta effort into her hairstyle.)
+---
+# Offset: 12830
+(Pretty nice.)
+---
+# Offset: 12845
+(Best featureｽ huh?)
+---
+# Offset: 12866
+Your eyes are big and bright. They're really cute when
+you smile.
+---
+# Offset: 12933
+But that's just makeup. People tell me I have small eyes
+when I take off all my makeup.
+---
+# Offset: 13022
+That don't matter. The important thing is how they usually
+lookｽ right?
+---
+# Offset: 13095
+But I agree big eyes are really cute. I wish mine
+were bigger.
+---
+# Offset: 13159
+I'm tryin' to pay ya a compliment here.
+---
+# Offset: 13199
+I like the way ya ain't shy about talkin'. Guess Kansai
+folks don't really like quiet girls. Outspoken and upbeat
+is better in my book.
+---
+# Offset: 13337
+Really? It doesn't make you want to cover your ears?
+---
+# Offset: 13390
+'Course not. It makes ya fun to be around.
+---
+# Offset: 13433
+Really?! Wowｽ I'm thrilled! If that's what you likeｽ I'm
+going to talk even more!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13556
+Good. You do that.
+---
+# Offset: 13575
+You have such tiny hands. They're only about half the size
+of mine.
+---
+# Offset: 13644
+I know. They look like a child'sｽ right? I bet a tallｽ
+beautiful model type would be a better match for someone
+like you.
+---
+# Offset: 13768
+I don't care what size ya are. Besidesｽ height don't matter
+when we're sittin' down talkin'ｽ right?
+---
+# Offset: 13869
+I guess you're right! I'm really glad you don't mind how
+little I am.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13980
+Heh.
+---
+# Offset: 13985
+You have beautiful legs. You should show 'em off!
+---
+# Offset: 14035
+Heh heh! I'm somewhat of an exhibitionistｽ so I don't mind
+showing them off at all!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14160
+That just goes to show how nice they are. Ya wouldn't feel
+that way if they weren't so beautiful.
+---
+# Offset: 14259
+Now I'm starting to feel a little embarrassed! You know how
+to make a girl feel goodｽ don't you?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14397
+Yeahｽ wellｽ Kansai folks have a way with words. I ain't
+bashful about payin' compliments.
+---
+# Offset: 14488
+I can tell ya spend a lotta time on your hair. The very
+picture of a chicｽ stylish hostess.
+---
+# Offset: 14581
+Really? Thank you! But I had this style even before
+I became a hostess. I've always been interested
+in hairstyling.
+---
+# Offset: 14699
+Ohｽ yeah? I like that even moreｽ then. It's not just for
+show. It's the real you.
+---
+# Offset: 14782
+It really is. That's why it makes me so glad that you
+like it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 14886
+Yeah? Heh heh.
+---
+# Offset: 14901
+Hey! Where exactly are you looking?
+---
+# Offset: 14937
+What? They're my favorite feature.
+---
+# Offset: 14972
+Ha ha ha! Wellｽ at least you're man enough to be
+honest.<Color:255,200,200,255>⑮<Color:Default> I like that in a person.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15135
+And you must not mind men lookin'ｽ or ya wouldn't be
+flauntin' 'em like that.
+---
+# Offset: 15214
+That's true. I'm a bit of an exhibitionistｽ actually. But
+don't stare too muchｽ or I'll get embarrassed!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15360
+Heh. That'll be hard to do.
+---
+# Offset: 15388
+You can't even find one thingｽ Mr. Goda?
+---
+# Offset: 15429
+Huh? Oh. Sorry.
+---
+# Offset: 15445
+I guess you don't like me very much.
+---
+# Offset: 15482
+Why do ya have to say that? It ain't any one feature. It's
+all of youｽ together.
+---
+# Offset: 15564
+But that's too vague. It actually makes me feel even more
+uncertain than before.
+---
+# Offset: 15646
+It does? Sorry 'bout that.
+---
+# Offset: 15673
+(Maybe she doesn't have dark circles anymore?)
+---
+# Offset: 15720
+(Her lips look softer and plumperｽ maybe?)
+---
+# Offset: 15763
+(Her skin looks like it's glowin'.)
+---
+# Offset: 15799
+(Maybe her legs are slimmer?)
+---
+# Offset: 15829
+(Her hair sure is shiny.)
+---
+# Offset: 15855
+(Did her bust get bigger?)
+---
+# Offset: 15882
+(What looks healthier?)
+---
+# Offset: 15906
+Ya don't have dark circles under your eyes no more. Ya must
+be gettin' lots of rest.
+---
+# Offset: 15992
+Did I used to have dark circles?
+---
+# Offset: 16025
+Didn't ya?
+---
+# Offset: 16036
+I don't think so. Maybe you just saw me when my eye makeup
+was a little too heavy or something.
+---
+# Offset: 16133
+If I had dark circlesｽ I would've hidden them
+with concealer.
+---
+# Offset: 16196
+Guess I was wrongｽ then.
+---
+# Offset: 16221
+Hmph. I always get plenty of sleep. I can't believe you
+thought my makeup was dark circles!
+---
+# Offset: 16314
+I think maybe your lips look softerｽ plumper. Does that
+mean you're healthier?
+---
+# Offset: 16394
+You noticed? I've been keeping them moisturized.
+---
+# Offset: 16443
+Wellｽ they're really nice. Sexy.
+---
+# Offset: 16476
+Hee hee! Wellｽ just because they're niceｽ that doesn't
+mean you get to kiss them.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16599
+I wasn't gonna.
+---
+# Offset: 16615
+Your skin looks like it's glowin'. You're youngｽ so I
+guess that's normalｽ but it looks so fresh and healthy.
+---
+# Offset: 16726
+Does it? Thank you. It's all thanks to hyaluronic acid.
+---
+# Offset: 16782
+Hya... What?
+---
+# Offset: 16795
+Apparentlyｽ it's found in shark's fin. I take a
+supplement for it.
+---
+# Offset: 16863
+Wow. Ya sure do know a lot about this stuff.
+---
+# Offset: 16908
+I think maybe your legs are slimmer. Did ya lose weight?
+---
+# Offset: 16965
+Hmmｽ maybe it's because I'm getting all my vitamins
+and minerals?
+---
+# Offset: 17032
+Apparentlyｽ if your vitamins and minerals are out of
+balanceｽ your legs can swell. I guess I'm in balance
+right now.
+---
+# Offset: 17151
+Swellingｽ eh? And so that can make legs look biggerｽ
+is that it?
+---
+# Offset: 17217
+Mr. Godaｽ you have a very critical eyeｽ don't you? I'm
+sure glad I take care of myself!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17346
+Heh.
+---
+# Offset: 17351
+Your hair is real shiny. I bet ya don't have any split
+endsｽ do ya?
+---
+# Offset: 17420
+Hee hee! I give my hair the proper nutrientsｽ too.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17511
+Smells goodｽ too. Is that your shampoo?
+---
+# Offset: 17551
+That's right. Men notice hairｽ so I like to keep it as
+attractive as possible.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17671
+Your bust got biggerｽ maybe? Is that thanks to
+supplementsｽ too?
+---
+# Offset: 17737
+There aren't any supplements for that. They got this size
+on their own!
+---
+# Offset: 17810
+But ain't they bigger than before?
+---
+# Offset: 17845
+I don't think so. Are you trying to say I've gained
+weight? Honestlyｽ Mr. Goda!
+---
+# Offset: 17926
+I didn't say that.
+---
+# Offset: 17945
+I dunno what looks healthier. Ya always look healthy
+to me.
+---
+# Offset: 18006
+Thank you. Even when I'm feeling under the weather every
+now and thenｽ I take care not to let it show.
+---
+# Offset: 18110
+Really? Ya don't hafta go through all that. I'd feel bad
+if ya got sicker because of it.
+---
+# Offset: 18200
+If ya ain't feelin' wellｽ you should just stay home
+and rest.
+---
+# Offset: 18263
+That's very kind of you. Thank you. I'll do that from
+now on.<Color:255,200,200,255>⑮<Color:Default>
+---

@@ -1,0 +1,36 @@
+﻿# Offset: 1212
+We gotta pick the banker.
+---
+# Offset: 1238
+I'm banker.
+---
+# Offset: 1250
+(How much am I gonna bet?)
+---
+# Offset: 1277
+Here we go.
+---
+# Offset: 1289
+My turn.
+---
+# Offset: 1298
+I'm goin' again.
+---
+# Offset: 1315
+Settle up.
+---
+# Offset: 1326
+(You're the banker.)
+---
+# Offset: 1347
+We're changin' bankers.
+---
+# Offset: 1371
+(Play again?)
+---
+# Offset: 1385
+(I'm broke.)
+---
+# Offset: 1398
+(Try again next time.)
+---

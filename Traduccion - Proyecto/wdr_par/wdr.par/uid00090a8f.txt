@@ -1,0 +1,2495 @@
+﻿# Offset: 94084
+(I have Kendo with me right now...
+I guess I should head to Shichifuku Parking
+Lot before anything else.)
+---
+# Offset: 94192
+Hey, Kiryu. How are things going?
+---
+# Offset: 94230
+Not that I've missed you or anything, but it's good to see
+you again. So what'll it be?
+---
+# Offset: 94319
+Thanks for stopping by. So, what's up?
+---
+# Offset: 94358
+Been busy lately? You really should come and see me more
+often, you know. So what can I do for you?
+---
+# Offset: 94459
+I think I've earned a reward.
+---
+# Offset: 94489
+Of course. You've done a good job so far.
+---
+# Offset: 94531
+What strikes your fancy?
+---
+# Offset: 94557
+Anything I can do for you?
+---
+# Offset: 94584
+Sure. This is about all I've got for you now, Kiryu.
+---
+# Offset: 94637
+Incinerating 300 zombies sounds doable.
+---
+# Offset: 94677
+Not a bad choice. I need samples showing how zombies react
+to fire.
+---
+# Offset: 94746
+I'll give you 200 points if you make it.
+Go kill 300 zombies with fire-based attacks.
+---
+# Offset: 94833
+Okay, should be a piece of cake.
+---
+# Offset: 94866
+Confident as usual, I see. Be careful out there.
+---
+# Offset: 94916
+Hold on. I need more time to think.
+---
+# Offset: 94952
+What's up? You coming down with something?
+---
+# Offset: 94995
+I'll take out that group of Aggros.
+---
+# Offset: 95031
+A fair choice. Aggros aren't usually all that aggressive,
+but there's a large group of them gathering in one place.
+---
+# Offset: 95148
+If you can defeat them, I'll award you 50 points. Just
+don't leave any standing, got it? And be careful out there.
+---
+# Offset: 95264
+Got it. Leave it to me.
+---
+# Offset: 95288
+Nothing seems to scare you, does it? Don't take too many
+chances, though.
+---
+# Offset: 95364
+Hold on. I think I'll pass for now.
+---
+# Offset: 95400
+Fair enough. Well, maybe some other time, then.
+---
+# Offset: 95448
+I like the sound of wiping out some zombies.
+---
+# Offset: 95493
+All right. I located an area where the zombie infestation
+is particularly bad.
+---
+# Offset: 95573
+I'll give you 200 points if you clear them all out. Make
+sure you don't miss any, okay? We don't want them causing
+any more trouble.
+---
+# Offset: 95708
+Got it. I'll mop them up for you, no problem.
+---
+# Offset: 95754
+Still confident in your skills, I see. Don't screw it up,
+okay? You need to wipe them out completely.
+---
+# Offset: 95858
+Hold on. I think I'll pass for now.
+---
+# Offset: 95894
+Oh yeah? It's not like you to wimp out. Oh well, I guess
+you know your own limits.
+---
+# Offset: 95978
+Sorry, I'll get back to you another time.
+---
+# Offset: 96020
+Oh? Okay.
+---
+# Offset: 96030
+I just came to see a friendly face.
+---
+# Offset: 96070
+Hey, don't give me that look. You're making me blush. Quit
+fooling around, okay?
+---
+# Offset: 96152
+I was just thinking about you, too. I'd love to grab a
+drink sometime.
+---
+# Offset: 96224
+Yeah, sounds good.
+---
+# Offset: 96243
+I know you have a lot on your plate, Kiryu. I guess I'll
+see you around, then.
+---
+# Offset: 96323
+Say, do you have anyone special in your life, Kiryu?
+---
+# Offset: 96376
+Yes, I do.
+---
+# Offset: 96387
+I see... Lucky girl.
+---
+# Offset: 96408
+No, not right now.
+---
+# Offset: 96427
+I see... Just curious. I didn't mean to pry.
+---
+# Offset: 96472
+I get my fair share of women.
+---
+# Offset: 96502
+Oh, I see... Good for you, I guess.
+---
+# Offset: 96538
+I think I'm good for now.
+---
+# Offset: 96564
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 96608
+Was there anything else?
+---
+# Offset: 96634
+Oh, it's you, Kiryu. So you're still alive, huh?
+---
+# Offset: 96687
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 96768
+Good to see you're doing okay, I guess. So, why are you
+here and not out there?
+---
+# Offset: 96849
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 96939
+I think I've earned a reward.
+---
+# Offset: 96969
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 97103
+So what do you want?
+---
+# Offset: 97125
+Anything I can do for you?
+---
+# Offset: 97152
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 97211
+Incinerating 300 zombies sounds doable.
+---
+# Offset: 97251
+Not a bad choice. I need samples showing how zombies react
+to fire.
+---
+# Offset: 97320
+I'll give you 200 points if you make it. Go kill 300
+zombies with fire-based attacks.
+---
+# Offset: 97407
+Okay, should be a piece of cake.
+---
+# Offset: 97440
+You seem confident. Show me what you can do, then.
+---
+# Offset: 97492
+Hold on. I need more time to think.
+---
+# Offset: 97528
+What's up? Are you chickening out?
+---
+# Offset: 97563
+I'll take out that group of Aggros.
+---
+# Offset: 97599
+A fair choice. Aggros aren't usually all that aggressive,
+but there's a large group of them gathering in one place.
+---
+# Offset: 97716
+If you can defeat them, I'll award you 50 points. It should
+be no problem for you. Just don't leave any standing, got
+it?
+---
+# Offset: 97840
+Got it. Leave it to me.
+---
+# Offset: 97864
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 97927
+Hold on. I think I'll pass for now.
+---
+# Offset: 97963
+Wimping out on me, huh?
+---
+# Offset: 97987
+I like the sound of wiping out some zombies.
+---
+# Offset: 98032
+Good. I located an area where the zombie infestation is
+particularly bad.
+---
+# Offset: 98107
+I'll give you 200 points if you clear them all out. Make
+sure you don't miss any, okay? We don't want them causing
+any more trouble.
+---
+# Offset: 98242
+Got it. I'll mop them up, no problem.
+---
+# Offset: 98280
+Well, at least you sound confident. Don't screw it up,
+okay? You need to wipe them out completely.
+---
+# Offset: 98381
+Hold on. I think I'll pass for now.
+---
+# Offset: 98417
+Scared of a little zombie infestation, huh?
+---
+# Offset: 98461
+Sorry, I'll get back to you another time.
+---
+# Offset: 98503
+Oh? Okay.
+---
+# Offset: 98513
+I just came to see a friendly face.
+---
+# Offset: 98553
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 98658
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 98707
+(Wh-What?)
+---
+# Offset: 98718
+Heh, that stumped you, huh? Don't worry about it, I'm just
+messing with you.
+---
+# Offset: 98796
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 98863
+I wouldn't say that.
+---
+# Offset: 98884
+Yeah, you're right. Guess I couldn't fool you. At least
+you accept your own shortcomings.
+---
+# Offset: 98975
+Please, you're embarrassing me.
+---
+# Offset: 99007
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 99085
+I hear that a lot.
+---
+# Offset: 99104
+Then truly, these are the end times.
+---
+# Offset: 99141
+I'll go with the special directive.
+---
+# Offset: 99177
+The special directive, huh? I had a feeling you might make
+it this far when you got that Special Order.
+---
+# Offset: 99282
+This isn't something you can take on half-heartedly.
+There's no going back. Are you sure you want to go ahead
+with this?
+---
+# Offset: 99405
+(Am I sure...?)
+---
+# Offset: 99421
+Yeah, I'm good with it.
+---
+# Offset: 99445
+All right. Let's get things rolling, then.
+---
+# Offset: 99488
+Where are we going?
+---
+# Offset: 99508
+Oh, didn't I tell you already?
+---
+# Offset: 99539
+No, I haven't heard a thing.
+---
+# Offset: 99568
+We're going to the other side of the wall. We'll be there
+in no time.
+---
+# Offset: 99639
+The other side of the wall? You mean...?
+---
+# Offset: 99680
+Let's get going.
+---
+# Offset: 99697
+Okay.
+---
+# Offset: 99704
+No, give me a little more time.
+---
+# Offset: 99736
+Oh, so you're playing it safe now, huh? Well, just say the
+word when you're ready.
+---
+# Offset: 99820
+Okay, got it.
+---
+# Offset: 99834
+I think I'm good for now.
+---
+# Offset: 99860
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 99904
+Was there anything else?
+---
+# Offset: 99929
+Oh, it's you, Kiryu. So you're still alive, are you?
+---
+# Offset: 99986
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 100067
+It's good to see you're doing okay, I guess. So, why are
+you here and not out there?
+---
+# Offset: 100153
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 100243
+I think I've earned a reward.
+---
+# Offset: 100273
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 100407
+So what do you want?
+---
+# Offset: 100429
+Anything I can do for you?
+---
+# Offset: 100456
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 100515
+Incinerating 300 zombies sounds doable.
+---
+# Offset: 100555
+Not a bad choice. I need samples showing how zombies react
+to fire.
+---
+# Offset: 100624
+I'll give you 200 points if you make it. Go kill 300
+zombies with fire-based attacks.
+---
+# Offset: 100711
+Okay, should be a piece of cake.
+---
+# Offset: 100744
+You seem confident. Show me what you can do, then.
+---
+# Offset: 100796
+Hold on. I need more time to think.
+---
+# Offset: 100832
+What's up? Are you chickening out?
+---
+# Offset: 100867
+I'll take out that group of Aggros.
+---
+# Offset: 100903
+A fair choice. Aggros aren't usually all that aggressive,
+but there's a large group of them gathering in one place.
+---
+# Offset: 101020
+If you can defeat them, I'll award you 50 points. It should
+be no problem for you. Just don't leave any standing, got
+it?
+---
+# Offset: 101144
+Got it. Leave it to me.
+---
+# Offset: 101168
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 101231
+Hold on. I think I'll pass for now.
+---
+# Offset: 101267
+Wimping out on me, huh?
+---
+# Offset: 101291
+I like the sound of wiping out some zombies.
+---
+# Offset: 101336
+Good. I located an area where the zombie infestation is
+particularly bad.
+---
+# Offset: 101411
+I'll give you 200 points if you clear them all out. Make
+sure you don't miss any, okay? We don't want them causing
+any more trouble.
+---
+# Offset: 101546
+Got it. I'll mop them up, no problem.
+---
+# Offset: 101584
+Well, at least you sound confident. Don't screw it up,
+okay? You need to wipe them out completely.
+---
+# Offset: 101685
+Hold on. I think I'll pass for now.
+---
+# Offset: 101721
+Scared of a little zombie infestation, huh?
+---
+# Offset: 101765
+Sorry, I'll get back to you another time.
+---
+# Offset: 101807
+Oh? Okay.
+---
+# Offset: 101817
+I just came to see a friendly face.
+---
+# Offset: 101857
+That's good of you. I like a man who shows dedication.
+You could even take me out sometime if you want.
+---
+# Offset: 101962
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 102011
+(Wh-What?)
+---
+# Offset: 102022
+Heh, that stumped you, huh? Don't worry about it, I'm just
+messing with you.
+---
+# Offset: 102100
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 102167
+I wouldn't say that.
+---
+# Offset: 102188
+Yeah, you're right. Guess I couldn't fool you. At least
+you accept your own shortcomings.
+---
+# Offset: 102279
+Please, you're embarrassing me.
+---
+# Offset: 102311
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 102389
+I hear that a lot.
+---
+# Offset: 102408
+Then truly, these are the end times.
+---
+# Offset: 102445
+I think I'm good for now.
+---
+# Offset: 102471
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 102515
+Was there anything else?
+---
+# Offset: 102540
+Oh, it's you. What are you doing here?
+---
+# Offset: 102579
+Is it a bad time?
+---
+# Offset: 102597
+No... It's okay. I did ask for your help, after all.
+---
+# Offset: 102650
+...
+---
+# Offset: 102654
+I know none of those people set out to become zombies. Of
+course it's not their fault.
+---
+# Offset: 102742
+Right.
+---
+# Offset: 102749
+But I don't want it to spread any further. We can't let
+this go on. Do you understand me?
+---
+# Offset: 102840
+Yeah, I do.
+---
+# Offset: 102852
+I just wanted to say that. I'm sorry...
+---
+# Offset: 102892
+Don't worry about it. Good to know I'm not the only one
+who feels that way.
+---
+# Offset: 102970
+So, what are you here for?
+---
+# Offset: 102997
+I think I've earned a reward.
+---
+# Offset: 103027
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 103161
+So what do you want?
+---
+# Offset: 103183
+Anything I can do for you?
+---
+# Offset: 103210
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 103269
+Incinerating 300 zombies sounds doable.
+---
+# Offset: 103309
+Not a bad choice. I need samples showing how zombies react
+to fire.
+---
+# Offset: 103378
+I'll give you 200 points if you make it. Go kill 300
+zombies with fire-based attacks.
+---
+# Offset: 103465
+Okay, should be a piece of cake.
+---
+# Offset: 103498
+You seem confident. Show me what you can do, then.
+---
+# Offset: 103550
+Hold on. I need more time to think.
+---
+# Offset: 103586
+What's up? Are you chickening out?
+---
+# Offset: 103621
+I'll take out that group of Aggros.
+---
+# Offset: 103657
+A fair choice. Aggros aren't usually all that aggressive,
+but there's a large group of them gathering in one place.
+---
+# Offset: 103774
+If you can defeat them, I'll award you 50 points. It should
+be no problem for you. Just don't leave any standing, got
+it?
+---
+# Offset: 103898
+Got it. Leave it to me.
+---
+# Offset: 103922
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 103985
+Hold on. I think I'll pass for now.
+---
+# Offset: 104021
+Wimping out on me, huh?
+---
+# Offset: 104045
+I like the sound of wiping out some zombies.
+---
+# Offset: 104090
+Good. I located an area where the zombie infestation is
+particularly bad.
+---
+# Offset: 104165
+I'll give you 200 points if you clear them all out. Make
+sure you don't miss any, okay? We don't want them causing
+any more trouble.
+---
+# Offset: 104300
+Got it. I'll mop them up, no problem.
+---
+# Offset: 104338
+Well, at least you sound confident. Don't screw it up,
+okay? You need to wipe them out completely.
+---
+# Offset: 104439
+Hold on. I think I'll pass for now.
+---
+# Offset: 104475
+Scared of a little zombie infestation, huh?
+---
+# Offset: 104519
+Sorry, I'll get back to you another time.
+---
+# Offset: 104561
+Oh? Okay.
+---
+# Offset: 104571
+I just came to see a friendly face.
+---
+# Offset: 104611
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 104716
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 104765
+...
+---
+# Offset: 104769
+Heh, that stumped you, huh? Don't worry about it, I'm just
+messing with you.
+---
+# Offset: 104847
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 104914
+I wouldn't say that.
+---
+# Offset: 104935
+Yeah, you're right. Guess I couldn't fool you. At least
+you accept your own shortcomings.
+---
+# Offset: 105026
+Please, you're embarrassing me.
+---
+# Offset: 105058
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 105136
+I hear that a lot.
+---
+# Offset: 105155
+Then truly, these are the end times.
+---
+# Offset: 105192
+I think I'm good for now.
+---
+# Offset: 105218
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 105262
+Was there anything else?
+---
+# Offset: 105287
+Well, if it isn't Goda. I'd given you up for dead.
+---
+# Offset: 105342
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 105423
+Good to see you're doing okay, I guess. So, why are you
+here and not out there?
+---
+# Offset: 105504
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 105594
+Thought it was about time I got a reward. I got some
+points saved up, right?
+---
+# Offset: 105672
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 105806
+So what do you want?
+---
+# Offset: 105828
+Anything I can help ya out with?
+---
+# Offset: 105861
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 105920
+I could handle blowing up 300 zombies.
+---
+# Offset: 105959
+Good. I need samples showing how explosions affect zombies.
+---
+# Offset: 106019
+I'll give you 200 points if you make it. Go kill 300
+zombies using explosions.
+---
+# Offset: 106099
+Got it. Piece o' cake.
+---
+# Offset: 106122
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 106185
+Hold on a sec. Gimme a little time to think it over.
+---
+# Offset: 106238
+What's up? Are you chickening out?
+---
+# Offset: 106273
+I could take out those Fatties and zombies.
+---
+# Offset: 106317
+All right, then. I need more samples to gauge the Fattie's
+ability to incite aggression.
+---
+# Offset: 106407
+I know a spot where lots of Fatties are on the prowl. Go
+wipe out the Fatties and any zombies with them. 100 points
+if you can pull it off.
+---
+# Offset: 106549
+Sure, no sweat.
+---
+# Offset: 106565
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 106628
+Hold on. I think I'll pass on this for now.
+---
+# Offset: 106672
+What? Afraid of a few bloodthirsty zombies?
+---
+# Offset: 106716
+Wiping out some zombies suits me good.
+---
+# Offset: 106755
+Good. I located an area where the zombie infestation is
+particularly bad.
+---
+# Offset: 106830
+I'll give you 200 points if you clear them all out. Make
+sure you don't miss any, okay? We don't want them causing
+any more trouble.
+---
+# Offset: 106965
+Sure, no sweat.
+---
+# Offset: 106981
+Well, at least you sound confident. Don't screw it up,
+okay? You need to wipe them out completely.
+---
+# Offset: 107082
+Hold on. I think I'll pass on this for now.
+---
+# Offset: 107126
+Scared of a little zombie infestation, huh?
+---
+# Offset: 107170
+Know what? I'll take a rain check.
+---
+# Offset: 107205
+Oh? Okay.
+---
+# Offset: 107215
+Just came to see ya.
+---
+# Offset: 107240
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 107345
+Yeah, sure thing.
+---
+# Offset: 107363
+(Kamurocho's still new to me. I gotta ask someone about a
+good place to take a date.)
+---
+# Offset: 107450
+(Who am I gonna ask, though? Damn... Can't think of anyone
+'cept Kamiyama around here.)
+---
+# Offset: 107539
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 107588
+A... a funny story?
+---
+# Offset: 107608
+(Gah, my mind's a blank...)
+---
+# Offset: 107636
+Sheesh, I thought you Kansai guys could talk up a storm.
+Don't worry, I'm just messing with you.
+---
+# Offset: 107734
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 107801
+Don't make me laugh. There's a million better lookin' guys
+out there.
+---
+# Offset: 107872
+Huh, I didn't figure you for the modest type. That's a
+plus in my book, though.
+---
+# Offset: 107953
+Hey, you're gonna get me flustered.
+---
+# Offset: 107989
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 108067
+I get that all the time. Better get in line, I'm hot
+property.
+---
+# Offset: 108131
+Ha! Dream on.
+---
+# Offset: 108145
+...
+---
+# Offset: 108149
+I'm all good for now.
+---
+# Offset: 108171
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 108215
+Was there anything else?
+---
+# Offset: 108240
+Well, if it isn't Goda. I'd given you up for dead.
+---
+# Offset: 108295
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 108376
+Good to see you're doing okay, I guess. So, why are you
+here and not out there?
+---
+# Offset: 108457
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 108547
+Thought it was about time I got a reward. I got some
+points saved up, right?
+---
+# Offset: 108625
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 108759
+So what do you want?
+---
+# Offset: 108781
+Anything I can help ya out with?
+---
+# Offset: 108814
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 108873
+I could handle blowing up 300 zombies.
+---
+# Offset: 108912
+Good. I need samples showing how explosions affect zombies.
+---
+# Offset: 108972
+I'll give you 200 points if you make it. Go kill 300
+zombies using explosions.
+---
+# Offset: 109052
+Got it. Piece o' cake.
+---
+# Offset: 109075
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 109138
+Hold on a sec. Gimme a little time to think it over.
+---
+# Offset: 109191
+What's up? Are you chickening out?
+---
+# Offset: 109226
+I could take out those Fatties and zombies.
+---
+# Offset: 109270
+All right, then. I need more samples to gauge the Fattie's
+ability to incite aggression.
+---
+# Offset: 109360
+I know a spot where lots of Fatties are on the prowl. Go
+wipe out the Fatties and any zombies with them. 100 points
+if you can pull it off.
+---
+# Offset: 109502
+Sure, no sweat.
+---
+# Offset: 109518
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 109581
+Hold on. I think I'll pass on this for now.
+---
+# Offset: 109625
+What? Afraid of a few bloodthirsty zombies?
+---
+# Offset: 109669
+Know what? I'll take a rain check.
+---
+# Offset: 109704
+Oh? Okay.
+---
+# Offset: 109714
+Just came to see ya.
+---
+# Offset: 109739
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 109844
+Yeah, sure thing.
+---
+# Offset: 109862
+(Kamurocho's still new to me. I gotta ask someone about a
+good place to take a date.)
+---
+# Offset: 109949
+(Who am I gonna ask, though? Damn... Can't think of anyone
+'cept Kamiyama around here.)
+---
+# Offset: 110038
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 110087
+A... a funny story?
+---
+# Offset: 110107
+(Gah, my mind's a blank...)
+---
+# Offset: 110135
+Sheesh, I thought you Kansai guys could talk up a storm.
+Don't worry, I'm just messing with you.
+---
+# Offset: 110233
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 110300
+Don't make me laugh. There's a million better lookin' guys
+out there.
+---
+# Offset: 110371
+Huh, I didn't figure you for the modest type. That's a
+plus in my book, though.
+---
+# Offset: 110452
+Hey, you're gonna get me flustered.
+---
+# Offset: 110488
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 110566
+I get that all the time. Better get in line, I'm hot
+property.
+---
+# Offset: 110630
+Ha! Dream on.
+---
+# Offset: 110644
+...
+---
+# Offset: 110648
+I'm all good for now.
+---
+# Offset: 110670
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 110714
+Was there anything else?
+---
+# Offset: 110739
+Hey, Majima. You're still alive and kicking, huh?
+---
+# Offset: 110793
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 110874
+Good to see you're doing okay, I guess. So, why are you
+here and not out there?
+---
+# Offset: 110955
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 111045
+Seems about time I got a reward, don't ya think? I done my
+fair share of zombie killin'.
+---
+# Offset: 111135
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 111269
+So what do you want?
+---
+# Offset: 111291
+Got any jobs that'll get my blood pumpin'?
+---
+# Offset: 111334
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 111393
+Think I'll take out those Cry Babies and zombies.
+---
+# Offset: 111443
+All right. I tracked down an area where Cry Babies seem to
+be congregating.
+---
+# Offset: 111520
+Cry Babies can summon zombies to battle when they feel
+threatened.
+---
+# Offset: 111588
+Take out their zombie minions so they keep summoning more.
+---
+# Offset: 111647
+See if you can get them to summon 100 zombies. Wipe them
+all out and come back. I'll give you 100 points if you
+make it.
+---
+# Offset: 111770
+Got it. No problem.
+---
+# Offset: 111790
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 111853
+Hold on. Gimme a sec to think it over.
+---
+# Offset: 111892
+What's up? Are you chickening out?
+---
+# Offset: 111927
+100 kills with a melee weapon sounds like fun.
+---
+# Offset: 111974
+Okay. I need samples from enemies killed with melee
+weapons.
+---
+# Offset: 112036
+If you can down 100 of them using melee weapons, I'll give
+you 200 points. Don't bother coming back until you're done.
+---
+# Offset: 112156
+Got it. Piece o' cake.
+---
+# Offset: 112179
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 112242
+Hold on. I think I'll pass on this for now.
+---
+# Offset: 112286
+Wimping out on me, huh?
+---
+# Offset: 112310
+Wiping out some zombies suits me good.
+---
+# Offset: 112349
+All right. I located an area where the zombie infestation
+is particularly bad.
+---
+# Offset: 112429
+I'll give you 100 points if you clear them all out. Make
+sure you don't miss any, okay? We don't want them causing
+any more trouble.
+---
+# Offset: 112564
+Got it. Piece o' cake.
+---
+# Offset: 112587
+Well, at least you sound confident. Don't screw it up,
+okay? You need to wipe them out completely.
+---
+# Offset: 112688
+Hold on. I think I'll pass on this for now.
+---
+# Offset: 112732
+Wimping out on me, huh?
+---
+# Offset: 112756
+I better pass. Gotta make this some other time.
+---
+# Offset: 112804
+Oh? Okay.
+---
+# Offset: 112814
+Just wanted to come by and see you, Hasegawa.
+---
+# Offset: 112864
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 112969
+(Straight to the point, this one.)
+---
+# Offset: 113004
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 113053
+Sure, no problem! I got the perfect one for ya!
+---
+# Offset: 113101
+Actually, that's okay. I think I'll pass.
+---
+# Offset: 113143
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 113210
+Don't make me laugh.
+---
+# Offset: 113231
+Yeah, that head doesn't do you any favors. You might be an
+acquired taste.
+---
+# Offset: 113307
+Hey, you're gonna get me flustered. I'm a shy guy at
+heart, ya know.
+---
+# Offset: 113377
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 113455
+(Now I look like an idiot. Uh oh. I gotta stop myself from
+bawlin'...)
+---
+# Offset: 113527
+I get that all the time.
+---
+# Offset: 113552
+Then truly, these are the end times.
+---
+# Offset: 113589
+No real reason, actually.
+---
+# Offset: 113615
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 113659
+Was there anything else?
+---
+# Offset: 113684
+Hey, Majima. You're still alive and kicking, huh?
+---
+# Offset: 113738
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 113819
+Good to see you're doing okay, I guess. So, why are you
+here and not out there?
+---
+# Offset: 113900
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 113990
+Seems about time I got a reward, don't ya think? I done my
+fair share of zombie killin'.
+---
+# Offset: 114080
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 114214
+So what do you want?
+---
+# Offset: 114236
+Got any jobs that'll get my blood pumpin'?
+---
+# Offset: 114279
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 114338
+Think I'll take out those Cry Babies and zombies.
+---
+# Offset: 114388
+All right. I tracked down an area where Cry Babies seem to
+be congregating.
+---
+# Offset: 114465
+Cry Babies can summon zombies to battle when they feel
+threatened.
+---
+# Offset: 114533
+Take out their zombie minions so they keep summoning more.
+---
+# Offset: 114592
+See if you can get them to summon 100 zombies. Wipe them
+all out and come back. I'll give you 100 points if you
+make it.
+---
+# Offset: 114715
+Got it. No problem.
+---
+# Offset: 114735
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 114798
+Hold on. Gimme a sec to think it over.
+---
+# Offset: 114837
+What's up? Are you chickening out?
+---
+# Offset: 114872
+100 kills with a melee weapon sounds like fun.
+---
+# Offset: 114919
+Okay. I need samples from enemies killed with melee
+weapons.
+---
+# Offset: 114981
+If you can down 100 of them using melee weapons, I'll give
+you 200 points. Don't bother coming back until you're done.
+---
+# Offset: 115101
+Got it. Piece o' cake.
+---
+# Offset: 115124
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 115187
+Hold on. I think I'll pass on this for now.
+---
+# Offset: 115231
+Wimping out on me, huh?
+---
+# Offset: 115255
+I better pass. Gotta make this some other time.
+---
+# Offset: 115303
+Oh? Okay.
+---
+# Offset: 115313
+Just wanted to come by and see you, Hasegawa.
+---
+# Offset: 115363
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 115468
+(Straight to the point, this one.)
+---
+# Offset: 115503
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 115552
+Sure, no problem! I got the perfect one for ya!
+---
+# Offset: 115600
+Actually, that's okay. I think I'll pass.
+---
+# Offset: 115642
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 115709
+Don't make me laugh.
+---
+# Offset: 115730
+Yeah, that head doesn't do you any favors. You might be an
+acquired taste.
+---
+# Offset: 115806
+Hey, you're gonna get me flustered. I'm a shy guy at
+heart, ya know.
+---
+# Offset: 115876
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 115954
+(Now I look like an idiot. Uh oh. I gotta stop myself from
+bawlin'...)
+---
+# Offset: 116026
+I get that all the time.
+---
+# Offset: 116051
+Then truly, these are the end times.
+---
+# Offset: 116088
+No real reason, actually.
+---
+# Offset: 116114
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 116158
+Was there anything else?
+---
+# Offset: 116183
+Oh, it's you, Akiyama. You haven't gotten yourself killed
+yet, then?
+---
+# Offset: 116257
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 116338
+Good to see you're doing okay, I guess. So, why are you
+here and not out there?
+---
+# Offset: 116419
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 116509
+I just thought I might pick up a reward.
+---
+# Offset: 116550
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 116684
+So what do you want?
+---
+# Offset: 116706
+Anything I can help out with?
+---
+# Offset: 116736
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 116795
+I could collect some dog tags.
+---
+# Offset: 116826
+Okay. Go and find the dog tags of an SDF officer who was
+helping me. They should be somewhere around Theater Square.
+---
+# Offset: 116944
+Go to the surface near the Kamurocho Underground Mall, and
+then head for Theater Square.
+---
+# Offset: 117034
+If you pull this off for me, I'll give you 100 points. The
+tags are important. Find them for me, and bring them back.
+---
+# Offset: 117153
+Got it. Leave it to me.
+---
+# Offset: 117177
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 117240
+Hold on. I need more time to think.
+---
+# Offset: 117276
+What's up? Are you chickening out?
+---
+# Offset: 117311
+I think I can manage 100 head shot kills.
+---
+# Offset: 117353
+Yeah? I'm looking for some samples that show how zombies
+are affected by damage to the head.
+---
+# Offset: 117447
+There's 100 points in it for you if you make it. Once you
+take this on, don't come back until you've got 100 head
+shot kills. No less.
+---
+# Offset: 117584
+Got it. Leave it to me.
+---
+# Offset: 117608
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 117671
+Hold on. I think I'll pass for now.
+---
+# Offset: 117707
+Wimping out on me, huh?
+---
+# Offset: 117731
+I guess I can handle clearing out some zombies.
+---
+# Offset: 117779
+Good. I located an area where the zombie infestation is
+particularly bad.
+---
+# Offset: 117854
+I'll give you 100 points if you clear them all out. Make
+sure you don't miss any, okay? We don't want them causing
+any more trouble.
+---
+# Offset: 117989
+Got it. Leave it to me.
+---
+# Offset: 118013
+Well, at least you sound confident. Don't screw it up,
+okay? You need to wipe them out completely.
+---
+# Offset: 118114
+Hold on. I think I'll pass for now.
+---
+# Offset: 118150
+Heh, not a fan of zombie infestations, huh?
+---
+# Offset: 118194
+I think I'll pass for now.
+---
+# Offset: 118221
+Oh? Okay.
+---
+# Offset: 118231
+I just wanted to see you.
+---
+# Offset: 118261
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 118366
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 118415
+Seriously? Well, you might not think it, but I've seen
+some interesting stuff in my time.
+---
+# Offset: 118506
+Next you'll be telling me how things were in the old days.
+You might as well stop now.
+---
+# Offset: 118594
+(If you say so...)
+---
+# Offset: 118613
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 118680
+I doubt that.
+---
+# Offset: 118694
+Yeah, you're right. You're not really my type at all.
+Thanks for setting me straight.
+---
+# Offset: 118781
+You're making me blush.
+---
+# Offset: 118805
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 118883
+I hear that a lot.
+---
+# Offset: 118902
+Then truly, these are the end times.
+---
+# Offset: 118939
+No real reason in particular.
+---
+# Offset: 118969
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 119013
+Was there anything else?
+---
+# Offset: 119038
+Oh, it's you, Akiyama. You haven't gotten yourself killed
+yet, then?
+---
+# Offset: 119112
+I was sure you'd be zombie food by now. So, why are you
+here and not out there?
+---
+# Offset: 119193
+Good to see you're doing okay, I guess. So, why are you
+here and not out there?
+---
+# Offset: 119274
+Better than ending up dead in a gutter, I guess. So, why
+are you here and not out there?
+---
+# Offset: 119364
+I just thought I might pick up a reward.
+---
+# Offset: 119405
+Hah! You're not exactly a pro at killing zombies yet. I'm
+keeping track of your points, though. What little you've
+earned, that is.
+---
+# Offset: 119539
+So what do you want?
+---
+# Offset: 119561
+Anything I can help out with?
+---
+# Offset: 119591
+Sure. These are the Spec-Op missions I've got for you now.
+---
+# Offset: 119650
+I think I can manage 100 head shot kills.
+---
+# Offset: 119692
+Yeah? I'm looking for some samples that show how zombies
+are affected by damage to the head.
+---
+# Offset: 119786
+There's 100 points in it for you if you make it. Once you
+take this on, don't come back until you've got 100 head
+shot kills. No less.
+---
+# Offset: 119923
+Got it. Leave it to me.
+---
+# Offset: 119947
+Well, at least you sound confident. Don't screw it up,
+okay?
+---
+# Offset: 120010
+Hold on. I think I'll pass for now.
+---
+# Offset: 120046
+Wimping out on me, huh?
+---
+# Offset: 120070
+I think I'll pass for now.
+---
+# Offset: 120097
+Oh? Okay.
+---
+# Offset: 120107
+I just wanted to see you.
+---
+# Offset: 120137
+That's good of you. I like a man who shows dedication. You
+could even take me out sometime if you want.
+---
+# Offset: 120242
+Yeah? How about you tell me a funny story, then?
+---
+# Offset: 120291
+Seriously? Well, you might not think it, but I've seen
+some interesting stuff in my time.
+---
+# Offset: 120382
+Next you'll be telling me how things were in the old days.
+You might as well stop now.
+---
+# Offset: 120470
+(If you say so...)
+---
+# Offset: 120489
+I see... You know, you're pretty handsome, in the right
+lighting.
+---
+# Offset: 120556
+I doubt that.
+---
+# Offset: 120570
+Yeah, you're right. You're not really my type at all.
+Thanks for setting me straight.
+---
+# Offset: 120657
+You're making me blush.
+---
+# Offset: 120681
+Oh? I was actually only joking, but I'm glad you got an
+ego boost out of it.
+---
+# Offset: 120759
+I hear that a lot.
+---
+# Offset: 120778
+Then truly, these are the end times.
+---
+# Offset: 120815
+No real reason in particular.
+---
+# Offset: 120845
+All right. Well, don't be a stranger, okay?
+---
+# Offset: 120889
+Was there anything else?
+---
+# Offset: 120914
+Rewards
+---
+# Offset: 120922
+Spec-Ops
+---
+# Offset: 120931
+I just came to see you.
+---
+# Offset: 120955
+Nothing in particular.
+---
+# Offset: 120978
+Rewards
+---
+# Offset: 120986
+Spec-Ops
+---
+# Offset: 120995
+I just came to see you.
+---
+# Offset: 121019
+Nothing in particular.
+---
+# Offset: 121042
+Rewards
+---
+# Offset: 121050
+Spec-Ops
+---
+# Offset: 121059
+I just came to see you.
+---
+# Offset: 121083
+Nothing in particular.
+---
+# Offset: 121106
+Incinerate 300 zombies.
+---
+# Offset: 121130
+Defeat a group of Aggros.
+---
+# Offset: 121156
+Clear an area of zombies.
+---
+# Offset: 121182
+Pass for now.
+---
+# Offset: 121196
+Got it.
+---
+# Offset: 121204
+Hold on.
+---
+# Offset: 121213
+Got it.
+---
+# Offset: 121221
+Hold on.
+---
+# Offset: 121230
+Got it.
+---
+# Offset: 121238
+Hold on.
+---
+# Offset: 121247
+Yes
+---
+# Offset: 121251
+No
+---
+# Offset: 121254
+I get my fair share of women.
+---
+# Offset: 121284
+Rewards
+---
+# Offset: 121292
+Spec-Ops
+---
+# Offset: 121301
+I just came to see you.
+---
+# Offset: 121325
+Nothing in particular.
+---
+# Offset: 121348
+Special directive
+---
+# Offset: 121366
+Rewards
+---
+# Offset: 121374
+Spec-Ops
+---
+# Offset: 121383
+I just came to see you.
+---
+# Offset: 121407
+No reason in particular.
+---
+# Offset: 121432
+Special Directive
+---
+# Offset: 121450
+Rewards
+---
+# Offset: 121458
+Spec-Ops
+---
+# Offset: 121467
+I just came to see you.
+---
+# Offset: 121491
+No reason in particular.
+---
+# Offset: 121516
+Special Directive
+---
+# Offset: 121534
+Rewards
+---
+# Offset: 121542
+Spec-Ops
+---
+# Offset: 121551
+I just came to see you.
+---
+# Offset: 121575
+No reason in particular.
+---
+# Offset: 121600
+Incinerate 300 zombies.
+---
+# Offset: 121624
+Defeat a group of Aggros.
+---
+# Offset: 121650
+Clear an area of zombies.
+---
+# Offset: 121676
+Pass for now.
+---
+# Offset: 121690
+Got it.
+---
+# Offset: 121698
+Hold on.
+---
+# Offset: 121707
+Got it.
+---
+# Offset: 121715
+Hold on.
+---
+# Offset: 121724
+Got it.
+---
+# Offset: 121732
+Hold on.
+---
+# Offset: 121741
+I wouldn't say that.
+---
+# Offset: 121762
+Please, you're embarrassing me.
+---
+# Offset: 121794
+I hear that a lot.
+---
+# Offset: 121813
+Yeah, I'm good with it.
+---
+# Offset: 121837
+Give me a little more time.
+---
+# Offset: 121865
+Special Directive
+---
+# Offset: 121883
+Rewards
+---
+# Offset: 121891
+Spec-Ops
+---
+# Offset: 121900
+I just came to see you.
+---
+# Offset: 121924
+Nothing in particular.
+---
+# Offset: 121947
+Rewards
+---
+# Offset: 121955
+Spec-Ops
+---
+# Offset: 121964
+I just came to see you.
+---
+# Offset: 121988
+No reason in particular.
+---
+# Offset: 122013
+Rewards
+---
+# Offset: 122021
+Spec-Ops
+---
+# Offset: 122030
+I just came to see you.
+---
+# Offset: 122054
+No reason in particular.
+---
+# Offset: 122079
+Rewards
+---
+# Offset: 122087
+Spec-Ops
+---
+# Offset: 122096
+I just came to see you.
+---
+# Offset: 122120
+No reason in particular.
+---
+# Offset: 122145
+Incinerate 300 zombies.
+---
+# Offset: 122169
+Defeat a group of Aggros.
+---
+# Offset: 122195
+Clear an area of enemies.
+---
+# Offset: 122221
+Pass for now.
+---
+# Offset: 122235
+Got it.
+---
+# Offset: 122243
+Hold on.
+---
+# Offset: 122252
+Got it.
+---
+# Offset: 122260
+Hold on.
+---
+# Offset: 122269
+Got it.
+---
+# Offset: 122277
+Hold on.
+---
+# Offset: 122286
+I wouldn't say that.
+---
+# Offset: 122307
+Please, you're embarrassing me.
+---
+# Offset: 122339
+I hear that a lot.
+---
+# Offset: 122358
+Rewards
+---
+# Offset: 122366
+Spec-Ops
+---
+# Offset: 122375
+I just came to see you.
+---
+# Offset: 122399
+Nothing in particular.
+---
+# Offset: 122422
+Rewards
+---
+# Offset: 122430
+Spec-Ops
+---
+# Offset: 122439
+Nothing in particular.
+---
+# Offset: 122462
+Incinerate 300 zombies.
+---
+# Offset: 122486
+Defeat a group of Aggros.
+---
+# Offset: 122512
+Clear an area of enemies.
+---
+# Offset: 122538
+Pass for now.
+---
+# Offset: 122552
+Got it.
+---
+# Offset: 122560
+Hold on.
+---
+# Offset: 122569
+Got it.
+---
+# Offset: 122577
+Hold on.
+---
+# Offset: 122586
+Got it.
+---
+# Offset: 122594
+Hold on.
+---
+# Offset: 122603
+I wouldn't say that.
+---
+# Offset: 122624
+Please, you're embarrassing me.
+---
+# Offset: 122656
+I hear that a lot.
+---
+# Offset: 122675
+Rewards
+---
+# Offset: 122683
+Spec-Ops
+---
+# Offset: 122692
+Nothing in particular.
+---
+# Offset: 122715
+Rewards
+---
+# Offset: 122723
+Spec-Ops
+---
+# Offset: 122732
+Just came to see ya.
+---
+# Offset: 122753
+I'm all good, actually.
+---
+# Offset: 122777
+Rewards
+---
+# Offset: 122785
+Spec-Ops
+---
+# Offset: 122794
+Just came to see ya.
+---
+# Offset: 122815
+I'm all good, actually.
+---
+# Offset: 122839
+Rewards
+---
+# Offset: 122847
+Spec-Ops
+---
+# Offset: 122856
+Just came to see ya.
+---
+# Offset: 122877
+I'm all good, actually.
+---
+# Offset: 122901
+Blow up 300 zombies.
+---
+# Offset: 122922
+Defeat a group of Fatties and zombies.
+---
+# Offset: 122961
+Clear an area of enemies.
+---
+# Offset: 122987
+Pass for now.
+---
+# Offset: 123001
+Got it.
+---
+# Offset: 123009
+Hold on.
+---
+# Offset: 123018
+Got it.
+---
+# Offset: 123026
+Hold on.
+---
+# Offset: 123035
+Got it.
+---
+# Offset: 123043
+Hold on.
+---
+# Offset: 123052
+Don't make me laugh.
+---
+# Offset: 123073
+Hey, you're gonna get me flustered.
+---
+# Offset: 123109
+I get that all the time.
+---
+# Offset: 123134
+Rewards
+---
+# Offset: 123142
+Spec-Ops
+---
+# Offset: 123151
+Just came to see ya.
+---
+# Offset: 123172
+I'm all good, actually.
+---
+# Offset: 123196
+Rewards
+---
+# Offset: 123204
+Spec-Ops
+---
+# Offset: 123213
+Just came to see ya.
+---
+# Offset: 123234
+I'm all good, actually.
+---
+# Offset: 123258
+Rewards
+---
+# Offset: 123266
+Spec-Ops
+---
+# Offset: 123275
+Just came to see ya.
+---
+# Offset: 123296
+I'm all good, actually.
+---
+# Offset: 123320
+Rewards
+---
+# Offset: 123328
+Spec-Ops
+---
+# Offset: 123337
+Just came to see ya.
+---
+# Offset: 123358
+I'm all good, actually.
+---
+# Offset: 123382
+Blow up 300 zombies.
+---
+# Offset: 123403
+Defeat a group of Fatties and zombies.
+---
+# Offset: 123442
+Pass for now.
+---
+# Offset: 123456
+Got it.
+---
+# Offset: 123464
+Hold on.
+---
+# Offset: 123473
+Got it.
+---
+# Offset: 123481
+Hold on.
+---
+# Offset: 123490
+Don't make me laugh.
+---
+# Offset: 123511
+Hey, you're gonna get me flustered.
+---
+# Offset: 123547
+I get that all the time.
+---
+# Offset: 123572
+Rewards
+---
+# Offset: 123580
+Spec-Ops
+---
+# Offset: 123589
+Just came to see ya.
+---
+# Offset: 123610
+I'm all good, actually.
+---
+# Offset: 123634
+Rewards
+---
+# Offset: 123642
+Spec-Ops
+---
+# Offset: 123651
+Just wanted to see ya.
+---
+# Offset: 123674
+No real reason.
+---
+# Offset: 123690
+Rewards
+---
+# Offset: 123698
+Spec-Ops
+---
+# Offset: 123707
+Just wanted to see ya.
+---
+# Offset: 123730
+No real reason.
+---
+# Offset: 123746
+Rewards
+---
+# Offset: 123754
+Spec-Ops
+---
+# Offset: 123763
+Just wanted to see ya.
+---
+# Offset: 123786
+No real reason.
+---
+# Offset: 123802
+Defeat Cry Babies and their zombies.
+---
+# Offset: 123839
+Defeat 100 enemies using melee weapons.
+---
+# Offset: 123879
+Clear an area of enemies.
+---
+# Offset: 123905
+Pass for now.
+---
+# Offset: 123919
+Got it.
+---
+# Offset: 123927
+Hold on.
+---
+# Offset: 123936
+Got it.
+---
+# Offset: 123944
+Hold on.
+---
+# Offset: 123953
+Got it.
+---
+# Offset: 123961
+Hold on.
+---
+# Offset: 123970
+Don't make me laugh.
+---
+# Offset: 123991
+Hey, you're gonna get me flustered.
+---
+# Offset: 124027
+I get that all the time.
+---
+# Offset: 124052
+Rewards
+---
+# Offset: 124060
+Spec-Ops
+---
+# Offset: 124069
+Just wanted to see ya.
+---
+# Offset: 124092
+No real reason.
+---
+# Offset: 124108
+Rewards
+---
+# Offset: 124116
+Spec-Ops
+---
+# Offset: 124125
+Just wanted to see ya.
+---
+# Offset: 124148
+No real reason.
+---
+# Offset: 124164
+Rewards
+---
+# Offset: 124172
+Spec-Ops
+---
+# Offset: 124181
+Just wanted to see ya.
+---
+# Offset: 124204
+No real reason.
+---
+# Offset: 124220
+Rewards
+---
+# Offset: 124228
+Spec-Ops
+---
+# Offset: 124237
+Just wanted to see ya.
+---
+# Offset: 124260
+No real reason.
+---
+# Offset: 124276
+Defeat Cry Babies and their zombies.
+---
+# Offset: 124313
+Defeat 100 enemies using melee weapons.
+---
+# Offset: 124353
+Pass for now.
+---
+# Offset: 124367
+Got it.
+---
+# Offset: 124375
+Hold on.
+---
+# Offset: 124384
+Got it.
+---
+# Offset: 124392
+Hold on.
+---
+# Offset: 124401
+Don't make me laugh.
+---
+# Offset: 124422
+Hey, you're gonna get me flustered.
+---
+# Offset: 124458
+I get that all the time.
+---
+# Offset: 124483
+Rewards
+---
+# Offset: 124491
+Spec-Ops
+---
+# Offset: 124500
+Just wanted to see ya.
+---
+# Offset: 124523
+No real reason.
+---
+# Offset: 124539
+Rewards
+---
+# Offset: 124547
+Spec-Ops
+---
+# Offset: 124556
+I just wanted to see you.
+---
+# Offset: 124582
+No reason in particular.
+---
+# Offset: 124607
+Rewards
+---
+# Offset: 124615
+Spec-Ops
+---
+# Offset: 124624
+I just wanted to see you.
+---
+# Offset: 124650
+No reason in particular.
+---
+# Offset: 124675
+Rewards
+---
+# Offset: 124683
+Spec-Ops
+---
+# Offset: 124692
+I just wanted to see you.
+---
+# Offset: 124718
+No reason in particular.
+---
+# Offset: 124743
+Collect dog tags.
+---
+# Offset: 124761
+Kill 100 enemies with head shots.
+---
+# Offset: 124795
+Clear an area of zombies.
+---
+# Offset: 124821
+Pass for now.
+---
+# Offset: 124835
+Got it.
+---
+# Offset: 124843
+Hold on.
+---
+# Offset: 124852
+Got it.
+---
+# Offset: 124860
+Hold on.
+---
+# Offset: 124869
+Got it.
+---
+# Offset: 124877
+Hold on.
+---
+# Offset: 124886
+I doubt that.
+---
+# Offset: 124900
+You're making me blush.
+---
+# Offset: 124924
+I hear that a lot.
+---
+# Offset: 124943
+Rewards
+---
+# Offset: 124951
+Spec-Ops
+---
+# Offset: 124960
+I just wanted to see you.
+---
+# Offset: 124986
+No reason in particular.
+---
+# Offset: 125011
+Rewards
+---
+# Offset: 125019
+Spec-Ops
+---
+# Offset: 125028
+I just wanted to see you.
+---
+# Offset: 125054
+No reason in particular.
+---
+# Offset: 125079
+Rewards
+---
+# Offset: 125087
+Spec-Ops
+---
+# Offset: 125096
+I just wanted to see you.
+---
+# Offset: 125122
+No reason in particular.
+---
+# Offset: 125147
+Rewards
+---
+# Offset: 125155
+Spec-Ops
+---
+# Offset: 125164
+I just wanted to see you.
+---
+# Offset: 125190
+No reason in particular.
+---
+# Offset: 125215
+Kill 100 enemies with head shots.
+---
+# Offset: 125249
+Pass for now.
+---
+# Offset: 125263
+Got it.
+---
+# Offset: 125271
+Hold on.
+---
+# Offset: 125280
+I doubt that.
+---
+# Offset: 125294
+You're making me blush.
+---
+# Offset: 125318
+I hear that a lot.
+---
+# Offset: 125337
+Rewards
+---
+# Offset: 125345
+Spec-Ops
+---
+# Offset: 125354
+I just wanted to see you.
+---
+# Offset: 125380
+No reason in particular.
+---

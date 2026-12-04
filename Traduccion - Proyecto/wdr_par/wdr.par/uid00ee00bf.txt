@@ -1,0 +1,491 @@
+﻿# Offset: 22644
+(I have Kendo with me right now...
+I guess I should head to Shichifuku Parking
+Lot before anything else.)
+---
+# Offset: 22752
+Would you like to play some darts? It's only \200 a game.
+---
+# Offset: 22810
+Uncle Kaz! See if you can finish 901 in 15 rounds or less!
+---
+# Offset: 22869
+(901 in 15 rounds or less, huh? Shall I give it a try?)
+---
+# Offset: 22926
+It's \200 for a game of darts, but it seems you're
+running low on funds. Perhaps another day.
+---
+# Offset: 23021
+Aww, I wanted to see you play darts.
+---
+# Offset: 23058
+Solo 901 it is. All right. Have fun.
+---
+# Offset: 23095
+Good luck, Uncle Kaz!
+---
+# Offset: 23118
+Of course. Perhaps another day.
+---
+# Offset: 23150
+Aww, I wanted to see you play darts.
+---
+# Offset: 23188
+You don't seem to have a <Color:8>Darts Live Membership Card<Color:Default> yet, sir.
+---
+# Offset: 23274
+No, I don't.
+---
+# Offset: 23287
+It'll store data on each game of darts you play.
+---
+# Offset: 23336
+We're offering them to new customers free of charge at the
+moment.
+---
+# Offset: 23404
+Here you are.
+---
+# Offset: 23418
+You got a <Color:8>Darts Live Membership Card<Color:Default>.
+---
+# Offset: 23481
+You can set the player name displayed during the game on
+the card.
+---
+# Offset: 23550
+That's all there is to it.
+---
+# Offset: 23577
+Thanks.
+---
+# Offset: 23585
+Not at all. Enjoy your game of darts!
+---
+# Offset: 23627
+Can I interest you in a game of darts? It's only \200 a game. 
+---
+# Offset: 23692
+(Seems I'm broke.)
+---
+# Offset: 23713
+I see you don't have a "<Color:8>Darts Live Membership Card<Color:Default>" yet.
+---
+# Offset: 23794
+What do I need that for?
+---
+# Offset: 23819
+This handy little card lets you keep track of your darts
+results.
+---
+# Offset: 23886
+We give them away free to our customers. Here you go.
+---
+# Offset: 23940
+Don't forget to use it.
+---
+# Offset: 23964
+You got a "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 24029
+If you look at the cardｽ you'll notice that you can set the
+player name displayed during games. Please take a moment to
+do that.
+---
+# Offset: 24161
+Okayｽ you're all done.
+---
+# Offset: 24185
+(All this booze is starting to make the room spin. Darts
+might not be a good idea right now.)
+---
+# Offset: 24284
+Will you be inviting a friend to play? A two-player game
+will cost \400. Is that all right?
+---
+# Offset: 24377
+(I don't have enough money to invite anyone.)
+---
+# Offset: 24423
+(A two-player game costs \400. Hmｽ maybe I'll call someone
+up.)
+---
+# Offset: 24488
+(Let's see if Erika's interested.)
+---
+# Offset: 24525
+(Let's see if Saaya's interested.)
+---
+# Offset: 24562
+(Let's see if Ai's interested.)
+---
+# Offset: 24596
+(Let's see if Yuna's interested.)
+---
+# Offset: 24632
+(Let's see if Miyabi's interested.)
+---
+# Offset: 24670
+(Let's see if Hina's interested.)
+---
+# Offset: 24707
+(Let's see if Yuria's interested.)
+---
+# Offset: 24744
+(...)
+---
+# Offset: 24751
+//
+---
+# Offset: 24754
+(I might as well play a game with Yuria.)
+---
+# Offset: 24797
+//
+---
+# Offset: 24800
+Please enjoy yourself.
+---
+# Offset: 24826
+Very wellｽ sir. Please come again.
+---
+# Offset: 24863
+A new card will cost \500. Which card would you like?
+---
+# Offset: 24918
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25010
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25102
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25194
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25286
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25378
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25470
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25562
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25654
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25746
+If you get a new card nowｽ your existing darts records will
+be deleted. Is that all right?
+---
+# Offset: 25838
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 25912
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 25986
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26060
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26134
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26208
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26282
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26356
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26430
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26504
+You traded in your "<Color:8>Darts Live Membership Card<Color:Default>."
+---
+# Offset: 26578
+Please enter a player name on your new card.
+---
+# Offset: 26624
+Please come again.
+---
+# Offset: 26643
+I'm sorryｽ but a new card costs \500.
+---
+# Offset: 26681
+(Seems I'm broke.)
+---
+# Offset: 26700
+We have three different gamesｽ plus another game with a
+special set of rules. Which game's rules would you like to
+read?
+---
+# Offset: 26823
+In this gameｽ the numbers you hit are added to your score.
+The player with the highest score at the end of the 
+designated number of rounds wins. 
+
+In Count-Upｽ both the single bull and the double bull are 
+worth 50 points.
+---
+# Offset: 27052
+Try to reduce your score from a fixed number until you
+reach exactly zero.
+
+Scores can begin at 301 or 501.
+
+In 01 Gamesｽ both the single bull and the double bull are
+worth 50 points.
+---
+# Offset: 27242
+You bust if you go under zeroｽ at which point your opponent
+gets to play and your points revert to what they were when
+the round started.
+---
+# Offset: 27382
+The first player to reach exactly zero at the end of the
+designated number of rounds wins.
+
+If neither players reaches zero during the designated
+number of roundsｽ the one with the least points remaining
+wins.
+---
+# Offset: 27597
+In Cricketｽ only the numbers 15 to 20 and the bull's-eye
+are used.
+
+Hitting numbers in the single ring counts as one hitｽ the
+double ring as two hitsｽ and the triple ring as three hits.
+---
+# Offset: 27787
+Three hits on a number closes it.
+
+The points from subsequent hits on a number you closed are
+added to your score.
+---
+# Offset: 27905
+Howeverｽ if your opponent closes that number as wellｽ you
+will no longer get points for hitting it.
+---
+# Offset: 28006
+The player with the highest score at the end of the
+designated number of rounds wins.
+
+You can also win if you close all the numbers before the
+end of the assigned number of rounds and your score is
+higher than your opponent's.
+---
+# Offset: 28239
+Another rule in Cricket states that when there's at least a
+200-point difference in the scoresｽ the winning player
+stops earning points.
+
+This rule is known as ｼoverkill.ｼ
+---
+# Offset: 28415
+Once you've entered overkillｽ hitting closed numbers will
+have no effect on your count or score.
+
+Howeverｽ hit counts that do not involve points will remain
+in effect.
+---
+# Offset: 28587
+Example:
+You're winning by more than 200 points and you aim for a
+brand-new number 15. Your first and second throws hit a
+single 15. If your third hits a double 15ｽ it only counts
+as a single. The total count for the round would be 3.
+---
+# Offset: 28826
+Note that if the score gap is 199 or lessｽ points exceeding
+200 are awarded and the hit count is also valid.
+
+Example:
+You're winning by 199 points and you hit a triple 20. It
+counts 3 times for 60 pointsｽ bringing your total score
+to 259.
+---
+# Offset: 29072
+Bull Hunter is a darts game unique to the Yakuza series.
+
+Players compete to see who can hit the most consecutive
+bulls or bull's-eyes.
+---
+# Offset: 29211
+You can register in the online rankings if you score your
+personal best. Howeverｽ even if you score your personal
+bestｽ it must be high enough to place in the rankings
+before you can register.
+---
+# Offset: 29407
+Registering takes just a matter of secondsｽ but depending
+on server loadｽ it may take a few minutes to tabulate the
+data. (Your ranking will be displayed as ｼTabulating...ｼ)
+---
+# Offset: 29583
+Once you have registered your scoreｽ it will remain on the
+server even after you quit the game or leave the ranking
+screen.
+---
+# Offset: 29709
+You can also view all online rankings at your hideout.
+
+We hope you will give it a try.
+---
+# Offset: 29799
+You must be signed into PlayStationNetwork to
+submit/receive scores. Howeverｽ your score will be retained
+even after you finish playing in Online Ranking Mode.
+The next time you sign inｽ only your personal best will be
+submitted.
+---
+# Offset: 30034
+In additionｽ your score will be included in your save data
+whenever you save a game.
+---
+# Offset: 30120
+I'm sorry, sir. Darts isn't available right now.
+---
+# Offset: 30169
+Give it a try.
+---
+# Offset: 30184
+Forget it.
+---
+# Offset: 30195
+Play darts.
+---
+# Offset: 30207
+Play Bull Hunter Ranking.
+---
+# Offset: 30233
+Read the rules.
+---
+# Offset: 30249
+Trade in card.
+---
+# Offset: 30264
+Never mind.
+---
+# Offset: 30276
+Play alone.
+---
+# Offset: 30288
+Call Yuna.
+---
+# Offset: 30299
+Call Erika Mizushima.
+---
+# Offset: 30321
+Call Saaya Kawai.
+---
+# Offset: 30339
+Call Hina Sakuragi.
+---
+# Offset: 30359
+Call Ai Sakura.
+---
+# Offset: 30375
+Call Miyabi Tateishi.
+---
+# Offset: 30397
+Call Yuria Hayashida.
+---
+# Offset: 30419
+Play alone.
+---
+# Offset: 30431
+No
+---
+# Offset: 30434
+Yes
+---
+# Offset: 30438
+No
+---
+# Offset: 30441
+Yes
+---
+# Offset: 30445
+No
+---
+# Offset: 30448
+Yes
+---
+# Offset: 30452
+No
+---
+# Offset: 30455
+Yes
+---
+# Offset: 30459
+No
+---
+# Offset: 30462
+Yes
+---
+# Offset: 30466
+No
+---
+# Offset: 30469
+Yes
+---
+# Offset: 30473
+No
+---
+# Offset: 30476
+Yes
+---
+# Offset: 30480
+No
+---
+# Offset: 30483
+Yes
+---
+# Offset: 30487
+No
+---
+# Offset: 30490
+Yes
+---
+# Offset: 30494
+No
+---
+# Offset: 30497
+Yes
+---
+# Offset: 30501
+01 Games
+---
+# Offset: 30510
+Cricket
+---
+# Offset: 30518
+Count-Up
+---
+# Offset: 30527
+Bull Hunter Ranking
+---
+# Offset: 30547
+Never mind.
+---

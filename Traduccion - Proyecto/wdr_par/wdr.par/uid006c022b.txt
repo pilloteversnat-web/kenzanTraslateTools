@@ -1,0 +1,146 @@
+﻿# Offset: 11860
+Whew! We finally made it!
+---
+# Offset: 11887
+Are you ready for this? You won't beat me!
+---
+# Offset: 11930
+You sound pretty confident.
+---
+# Offset: 11958
+Shall we go in?
+---
+# Offset: 11975
+Are you ready for this? You won't beat me!
+---
+# Offset: 12018
+Well, Shall we go in?
+---
+# Offset: 12040
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12111
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12183
+...
+---
+# Offset: 12187
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12239
+(Hmm. I should've brought more money.)
+---
+# Offset: 12283
+Wow, you're a really great bowler! I got walloped!
+---
+# Offset: 12334
+Heh.
+---
+# Offset: 12339
+That was a blast! So, do you think we could go out again
+sometime?
+---
+# Offset: 12407
+Yeah, sure. Absolutely.
+---
+# Offset: 12431
+Well, I guess I should be heading back.
+---
+# Offset: 12472
+Hee hee! It was a tie!
+---
+# Offset: 12495
+Yeah, I guess so.
+---
+# Offset: 12513
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 12627
+Hee hee! I won! Sorry about that, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 12698
+Heh, you beat me, fair and square.
+---
+# Offset: 12733
+I hope we can go out together again sometime!<Color:7>⑮<Color:Default> Well, I guess
+I should be heading back.
+---
+# Offset: 12847
+Critical error! Dialog selection flag not set.
+---
+# Offset: 12896
+Whew! We finally made it!
+---
+# Offset: 12923
+Are you ready for this? You won't beat me!
+---
+# Offset: 12966
+You sound pretty confident.
+---
+# Offset: 12994
+Shall we go in?
+---
+# Offset: 13011
+Are you ready for this? You won't beat me!
+---
+# Offset: 13054
+Well, Shall we go in?
+---
+# Offset: 13076
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13147
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13219
+...
+---
+# Offset: 13223
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13280
+Wow, you're a really great bowler! I got walloped!
+---
+# Offset: 13331
+Heh.
+---
+# Offset: 13336
+That was a blast! Anyway, shall we head to the club now?
+---
+# Offset: 13393
+That sounds good.
+---
+# Offset: 13412
+Hee hee! It was a tie!
+---
+# Offset: 13435
+Yeah, I guess so.
+---
+# Offset: 13453
+I really got into that! Anyway, shall we head to the club
+now?
+---
+# Offset: 13517
+That sounds good.
+---
+# Offset: 13536
+Hee hee! I won! Sorry about that, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 13607
+Heh, you beat me, fair and square.
+---
+# Offset: 13642
+Anyway, shall we head to the club now?
+---
+# Offset: 13681
+That sounds good.
+---
+# Offset: 13700
+Critical error! Dialog selection flag not set.
+---

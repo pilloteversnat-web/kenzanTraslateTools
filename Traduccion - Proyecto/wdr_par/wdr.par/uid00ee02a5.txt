@@ -1,0 +1,38 @@
+﻿# Offset: 2088
+Thank you. We opened up for business again.
+---
+# Offset: 2132
+Under the circumstances, I'd rather stay busy and keep my
+mind off things. If you need to take a break from fighting,
+come have a rest here.
+---
+# Offset: 2276
+Hello there. Would you like to order?
+---
+# Offset: 2315
+Oh, you have the 3 Times Press? Would you like to use the
+coupon inside?
+---
+# Offset: 2389
+Okay, I'll apply the coupon. No problem.
+---
+# Offset: 2433
+It seems you've had too much to drink, sir. You should
+probably call it quits.
+---
+# Offset: 2513
+Would you care for another, sir?
+---
+# Offset: 2546
+Of course. Stop by again sometime.
+---
+# Offset: 2582
+You used the 3 Times Press and it has been removed from
+your inventory.
+---
+# Offset: 2657
+Yes
+---
+# Offset: 2661
+No
+---

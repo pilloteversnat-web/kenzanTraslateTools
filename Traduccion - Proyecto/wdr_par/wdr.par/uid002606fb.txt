@@ -1,0 +1,100 @@
+﻿# Offset: 5995
+Sorry, Kiryu. Took a while to report what happened to
+Karasu.
+---
+# Offset: 6058
+No problem. Besides, it was the first time I got to see you
+working.
+---
+# Offset: 6128
+Hey, it sounds like I never get anything done when you say
+it like that.
+---
+# Offset: 6202
+Heh.
+---
+# Offset: 6207
+Anyway, my work's done here. Your turn now.
+---
+# Offset: 6251
+Hm?
+---
+# Offset: 6255
+I'm sure Haruka's just fine. Now go get her.
+---
+# Offset: 6300
+Just say the word if there's anything I can do.
+---
+# Offset: 6348
+I'll do that.
+---
+# Offset: 6363
+Excuse me.
+---
+# Offset: 6374
+Hm?
+---
+# Offset: 6378
+I'm the manager of Le Marche.
+---
+# Offset: 6408
+The employee who was killed, Mizuno, he was one of my best.
+He worked for me a long time.
+---
+# Offset: 6499
+I heard you apprehended the men responsible, so I wanted to
+give you this to say thanks.
+---
+# Offset: 6590
+Don't look at me. Cops can't accept gifts like this. You
+take it, Kiryu.
+---
+# Offset: 6664
+Don't mind if I do.
+---
+# Offset: 6685
+You got a ｼ<Color:8>Seal of the Dragon<Color:Default>.ｼ
+---
+# Offset: 6743
+Oh, thank you. I'm sure Mizuno would've wanted it this way.
+---
+# Offset: 6803
+Thank you so much. I really mean it.
+---
+# Offset: 6844
+So many lives lost over the last few days.
+---
+# Offset: 6887
+And so many friends and loved ones crying over those they
+lost to the zombies.
+---
+# Offset: 6967
+Yeah.
+---
+# Offset: 6973
+It's like Kamurocho's been plunged into a nightmare. Let's
+hurry up and end this, Kiryu.
+---
+# Offset: 7063
+Date...
+---
+# Offset: 7071
+You've got to save Haruka and put an end to this zombie
+outbreak. If anyone could pull it off, it's you, Kiryu.
+---
+# Offset: 7184
+This town needs you. Always has, always will.
+---
+# Offset: 7230
+...
+---
+# Offset: 7234
+Let me know if you need anything. I'll help you in any way
+I can.
+---
+# Offset: 7301
+Well, see you, Kiryu.
+---
+# Offset: 7323
+Okay, Date. See you.
+---

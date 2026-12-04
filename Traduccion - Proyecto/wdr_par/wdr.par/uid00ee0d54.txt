@@ -1,0 +1,69 @@
+﻿# Offset: 2140
+Sometimes you find that it's too late to do the things you
+always meant to do.
+---
+# Offset: 2220
+With Kamurocho in the state it is now, there are already
+many people you won't ever see again.
+---
+# Offset: 2316
+In Premium Adventure mode, you begin at the last point at which you
+can freely explore with the character you select.
+
+
+This means you will start at different points in the story depending
+on the character you choose.
+---
+# Offset: 2539
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 2693
+Everybody wishes they had done some things differently
+in their life.
+---
+# Offset: 2764
+If you can think of any battles you want to do over,
+tell me about it.
+---
+# Offset: 2836
+It's never too late to try again in life. You can always
+use Scenario Battle Select to go back and have
+another go.
+---
+# Offset: 2954
+Want to start Scenario Battle Select?
+---
+# Offset: 2992
+Just say the word if you ever want to use Scenario Battle
+Select.
+---
+# Offset: 3059
+Items and experience gained or used in Scenario Battle
+Select reset to <Color:255,255,0,255>pre-game values<Color:Default>.
+---
+# Offset: 3184
+You receive a special experience bonus if your total score
+is <Color:255,255,0,255>higher than your previous record<Color:Default>.
+---
+# Offset: 3317
+Your Heat Sniping trigger status is maintained only <Color:255,255,0,255>when<Color:Default>
+<Color:255,255,0,255>you win a battle<Color:Default>. (It is lost if you leave a battle.)
+---
+# Offset: 3501
+Scores are not saved automatically in Scenario Battle
+Select mode. <Color:255,255,0,255>Save<Color:Default> at your hideout, etc.
+---
+# Offset: 3632
+Let's begin, then.
+---
+# Offset: 3652
+Just say the word if you ever want to use Scenario Battle
+Select mode.
+---
+# Offset: 3724
+Start
+---
+# Offset: 3730
+Cancel
+---

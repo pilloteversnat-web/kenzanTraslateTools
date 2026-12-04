@@ -1,0 +1,326 @@
+﻿# Offset: 18451
+Hello? It's me, Erika from Shine.
+---
+# Offset: 18485
+Oh, hey, Erika. What's up?
+---
+# Offset: 18512
+Just wonderin' if you were free. I was thinkin' we could
+meet up after hours.
+---
+# Offset: 18591
+Sure, I'd love to.
+---
+# Offset: 18610
+Great! Let's meet out front of Millennium Tower.
+---
+# Offset: 18659
+You got it.
+---
+# Offset: 18671
+Don't forget, now! I'll see ya there!<Color:7>⑮<Color:Default>
+---
+# Offset: 18742
+Hey there. It's Erika.
+---
+# Offset: 18765
+Hey, Erika. What's up?
+---
+# Offset: 18788
+Can ya come to the club today? I was hopin' maybe you'd
+escort me there.
+---
+# Offset: 18862
+Sure, I'm game.
+---
+# Offset: 18878
+Remember where we met up before? I'll wait for ya there.
+---
+# Offset: 18935
+Out in front of Millennium Tower, right?
+---
+# Offset: 18976
+Yup! See ya there. Don't be late, now!<Color:7>⑮<Color:Default>
+---
+# Offset: 19048
+Hello? This is Yuria, from Shine.
+---
+# Offset: 19082
+Oh yeah. Hi. What's up?
+---
+# Offset: 19106
+Just feelin' a little lonely today.
+---
+# Offset: 19142
+I thought maybe we could go out after hours tonight.
+Whaddya say?
+---
+# Offset: 19209
+Sure, let's do it.
+---
+# Offset: 19228
+Yay! I'll be waiting for you outside the club!
+---
+# Offset: 19275
+See you outside Shine, then.
+---
+# Offset: 19304
+I can't wait. Don't forget!<Color:7>⑮<Color:Default>
+---
+# Offset: 19365
+Hello, Mr. Kiryu? It's Yuria!
+---
+# Offset: 19395
+What's up?
+---
+# Offset: 19406
+Want to go out with me before my shift today?
+---
+# Offset: 19452
+Sure.
+---
+# Offset: 19458
+Yeah?! I thought it might be too last minute. Great, then!
+Meet you outside Shine?
+---
+# Offset: 19542
+Sounds good.
+---
+# Offset: 19555
+Thanks, Mr. Kiryu! I'll see you in a bit!<Color:7>⑮<Color:Default>
+---
+# Offset: 19630
+Hello, Mr. Goda? This is Ai, from Shine.
+---
+# Offset: 19671
+Yeah, Ai?
+---
+# Offset: 19681
+Um... Are you free after hours tonight?
+---
+# Offset: 19721
+You lookin' for a date?
+---
+# Offset: 19745
+Hee hee, maybe.<Color:7>⑮<Color:Default> I'd like the chance to speak with you
+some more!
+---
+# Offset: 19837
+Unless you already have plans?
+---
+# Offset: 19868
+Naw, I'll pick ya up. Should I come by Shine, then?
+---
+# Offset: 19920
+That works fine. I'm sorry to put you through the trouble
+on a whim...
+---
+# Offset: 19992
+Don't worry about it. Times like these, it's important to
+have some fun. You sit tight.
+---
+# Offset: 20081
+I will.<Color:7>⑮<Color:Default>And you be careful!
+---
+# Offset: 20141
+Hello, Mr. Goda? Ai here.<Color:7>⑮<Color:Default>
+---
+# Offset: 20193
+Hey. What's up?
+---
+# Offset: 20209
+Just missing you. Might I ask you to escort me this
+evening?
+---
+# Offset: 20271
+Yeah, why not? Should I meet ya at Shine?
+---
+# Offset: 20313
+Sure! I'll be waiting, then.<Color:7>⑮<Color:Default>
+---
+# Offset: 20375
+Hello? This is Miyabi, from Jewel.
+---
+# Offset: 20410
+Oh, it's you. What's up?
+---
+# Offset: 20435
+Oh, I don't know. I'm free after my shift tonight, so I
+was wondering if you'd like to go out with me.
+---
+# Offset: 20539
+Yeah, sure.
+---
+# Offset: 20551
+Really?! All right. I'll be waiting for you in front of
+Jewel, then!
+---
+# Offset: 20621
+Okay. I'll see you there.
+---
+# Offset: 20647
+<Color:7>⑮<Color:Default>
+---
+# Offset: 20681
+Hello? This is Miyabi, from Jewel.
+---
+# Offset: 20716
+Oh, it's you. What's up?
+---
+# Offset: 20741
+I just wanted to see you. Would you like to go out with
+me today before my shift?
+---
+# Offset: 20824
+A date? Yeah, okay.
+---
+# Offset: 20844
+Oh good! All right. How about if I wait for you in front
+of Jewel?
+---
+# Offset: 20912
+That sounds good.
+---
+# Offset: 20930
+I can't wait!<Color:7>⑮<Color:Default>
+---
+# Offset: 20977
+Hello? This is Yuna, from Jewel.
+---
+# Offset: 21010
+Oh, hi, Yuna. What's up?
+---
+# Offset: 21035
+I was wondering if you'd like to go out with me tonight.
+My shift's ending now, so...
+---
+# Offset: 21122
+Sure, that'd be great.
+---
+# Offset: 21145
+Shall we meet in front of Millennium Tower?
+---
+# Offset: 21189
+Millennium Tower. Got it.
+---
+# Offset: 21215
+I'll see you there. I can't wait!<Color:7>⑮<Color:Default>
+---
+# Offset: 21282
+Hello? It's me, Yuna.
+---
+# Offset: 21304
+Oh, hi, Yuna. What's up?
+---
+# Offset: 21329
+I'd like to see you. If you're not busy, I was wondering
+if you'd like to go out with me today before the club.
+---
+# Offset: 21442
+A date? That sounds good.
+---
+# Offset: 21468
+Shall we meet in front of Millennium Tower again, like last
+time?
+---
+# Offset: 21535
+Millennium Tower it is.
+---
+# Offset: 21559
+I can't wait! I'll see you there.<Color:7>⑮<Color:Default>
+---
+# Offset: 21626
+Hello? This is Saaya, from Jewel. Is this Mr. Majima, by
+any chance?
+---
+# Offset: 21696
+Yeah, who else would it be? Whaddya want?
+---
+# Offset: 21738
+Would you like to go out with me tonight after my shift? I
+would just love it if you would.<Color:7>⑮<Color:Default>
+---
+# Offset: 21857
+Tonight? You really are a pain in my ass, ya know that,
+woman?
+---
+# Offset: 21921
+Oh, don't be that way! What do you say? I'll be waiting in
+front of Smile Burger.
+---
+# Offset: 22004
+Yeah, fine. Smile Burger.
+---
+# Offset: 22030
+Don't forget, now!<Color:7>⑮<Color:Default>
+---
+# Offset: 22082
+Hello? Mr. Majima? It's Saaya.
+---
+# Offset: 22113
+Saaya. What's up?
+---
+# Offset: 22131
+Would you like to go out with me today before my shift?
+I'd really love to see you.
+---
+# Offset: 22216
+Nah. Can't. I'm goin' on a trip overseas.
+---
+# Offset: 22258
+Oh, you big tease! I know you wouldn't go away and leave
+Saaya behind.
+---
+# Offset: 22330
+I'll be waiting in front of Smile Burger.
+---
+# Offset: 22372
+All right. What the hell. Smile Burger.
+---
+# Offset: 22412
+I'm looking forward to it already!<Color:7>⑮<Color:Default>
+---
+# Offset: 22480
+Hello? Mr. Goda? It's Hina, from Jewel.
+---
+# Offset: 22520
+Oh, hey. What's up?
+---
+# Offset: 22540
+I was wondering if you'd like to go out with me after work
+tonight?
+---
+# Offset: 22609
+Yeah. Sure.
+---
+# Offset: 22621
+All right. Let's meet in front of Jewel, then, okay?<Color:7>⑮<Color:Default>
+---
+# Offset: 22700
+Got it. In front of Jewel.
+---
+# Offset: 22727
+Great! I'll see you tonight!
+---
+# Offset: 22763
+Hello? Mr. Goda? It's Hina.
+---
+# Offset: 22791
+Hey.
+---
+# Offset: 22796
+Would you like to get together now? We could go out and
+then head to the club together after.
+---
+# Offset: 22891
+Sounds good.
+---
+# Offset: 22904
+Terrific! I'll be waiting in front of Jewel, then, okay?
+---
+# Offset: 22961
+Sure. Jewel. Got it.
+---
+# Offset: 22982
+Don't forget, now! It's a date.<Color:7>⑮<Color:Default>
+---

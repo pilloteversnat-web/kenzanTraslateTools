@@ -1,0 +1,660 @@
+﻿# Offset: 25141
+Sorry to keep you waiting.
+---
+# Offset: 25169
+This is Miyabi.
+---
+# Offset: 25186
+Hello.
+---
+# Offset: 25195
+Sorry to keep you waiting.
+---
+# Offset: 25223
+This is Miyabi.
+---
+# Offset: 25240
+Hello.
+---
+# Offset: 25249
+Sorry to keep you waiting.
+---
+# Offset: 25277
+This is Miyabi.
+---
+# Offset: 25294
+Hello.
+---
+# Offset: 25302
+Hello.
+---
+# Offset: 25310
+I'm Miyabi.
+---
+# Offset: 25322
+Hello.
+---
+# Offset: 25330
+I'm Miyabi.
+---
+# Offset: 25342
+Hello.
+---
+# Offset: 25350
+I'm Miyabi.
+---
+# Offset: 25362
+Hello.
+---
+# Offset: 25369
+I'm Miyabi.
+---
+# Offset: 25383
+Hello.
+---
+# Offset: 25390
+I'm so happy you're here!
+---
+# Offset: 25418
+Hello.
+---
+# Offset: 25425
+Ohｽ Mr. Kiryu! You didn't request me todayｽ huh?
+---
+# Offset: 25474
+Ohｽ I'm sorry. Someone has requested me.
+---
+# Offset: 25515
+Please stay and enjoy yourself.
+---
+# Offset: 25547
+Nowｽ if you'll excuse me.
+---
+# Offset: 25573
+Hello! I'm Miyabi Tateishi.
+---
+# Offset: 25601
+I'm Kazuma Kiryu.
+---
+# Offset: 25619
+Mr. Kiryu? It's very nice to meet you.
+---
+# Offset: 25658
+I've been coming to this club off and on for a whileｽ but
+I've never seen you before. Are you new?
+---
+# Offset: 25758
+Yesｽ I haven't been here very longｽ and I don't work that
+many hours.
+---
+# Offset: 25829
+I'm a college studentｽ and I really have to buckle down if
+I want to graduate this year.
+---
+# Offset: 25919
+Are you showing up for your classes? You don't just roll in
+for the testsｽ do you?
+---
+# Offset: 26003
+Don't worry. I don't skip classes. But because I work so
+late hereｽ I just make sure I don't take any morning
+classes.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26164
+Ohｽ you can pick and choose that kind of thing? Good for
+youｽ Miyabi!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 26275
+Sounds like you got it all worked out. All you have to do
+is make sure you don't get hung over.
+---
+# Offset: 26372
+That's right! But what with everything that's been going on
+in Kamurochoｽ I haven't even been able go to school lately.
+---
+# Offset: 26493
+I don't know what I'm going to do if I fall short of the
+attendance requirement.
+---
+# Offset: 26575
+That's rough.
+---
+# Offset: 26589
+Just make sure you keep up with your studies. You don't
+want your work to get in the way of you graduating.
+---
+# Offset: 26698
+Yesｽ I'm pretty worried about not graduating already.
+I can't get homeｽ so I can't do my reports. I can't even
+attend classes.
+---
+# Offset: 26827
+Never in my wildest dreams did I ever think something like
+this was going to happen.
+---
+# Offset: 26913
+I know! Right?! I wonder if the people outside the zone
+even know what's going on in here?
+---
+# Offset: 27005
+Wellｽ there's nothing you can do about it right now. Just
+stay strong and wait patiently. It'll all work out in the
+end.
+---
+# Offset: 27128
+Thank you. You're so kind. You've really cheered me up!
+I wish all customers were like you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27261
+Heh.
+---
+# Offset: 27266
+Why don't you try to keep your mind off it? Being at work
+enjoying a few drinks might be a nice diversion for you.
+---
+# Offset: 27382
+That's true. But I'm not really used to this job yet. I'm
+nervous and on edge pretty much all of the time.
+---
+# Offset: 27490
+Awｽ you have to find an outlet somewhere! It's not good to
+be so stressed out all the time.
+---
+# Offset: 27583
+That's right. The town's in crisis. I'm pretty stressed
+outｽ myself. But let's try to find a way to relax and have
+some fun.
+---
+# Offset: 27710
+You're right. I'm sorry to be so stiff and nervous. From
+now onｽ I'll try to be as relaxed and open as I can!
+---
+# Offset: 27821
+Good. But don't stress over it.
+---
+# Offset: 27853
+*sigh* All the other girls are so pretty.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 27935
+What's this now?
+---
+# Offset: 27952
+Mr. Kiryuｽ do you think I have sex appeal?
+---
+# Offset: 27995
+Sex appeal? Why do you ask that?
+---
+# Offset: 28028
+Wellｽ I'm about the same age as the other hostesses hereｽ
+but they're all so beautiful and look so much more grown
+up.
+---
+# Offset: 28149
+Take Hina hereｽ for example. She's so sexyｽ but she's
+younger than I am!
+---
+# Offset: 28223
+Hee hee! You really think I look grown up?
+---
+# Offset: 28266
+I wish I could be more like the other girls. I bet my lack
+of sex appeal is why I don't get requested very often.
+---
+# Offset: 28381
+It's probably all in your head. The other girls are more
+used to this jobｽ so you probably mistake their polish for
+appearing grown up.
+---
+# Offset: 28519
+Maybe you're right. I'm still always flusteredｽ so I
+probably do seem childlike in comparison.
+---
+# Offset: 28615
+I bet a lot of the other girls felt just like you do at
+first. Don't worry. You'll get used to things in time.
+---
+# Offset: 28727
+Hee hee! You knowｽ you've really made me feel better. I'll
+do my best to get used to this hostessing thing!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 28876
+Good for you.
+---
+# Offset: 28890
+Sex appeal isn't the most important thing. That's not what
+I go on when I request a hostess.
+---
+# Offset: 28984
+Really? Then what do you go on?
+---
+# Offset: 29016
+Hmm. I guess I look for somebody I think I can relax and
+enjoy a drink with. It doesn't matter how pretty a girl is
+if she's no fun to talk to.
+---
+# Offset: 29162
+Wow. You meanｽ even someone like me?
+---
+# Offset: 29199
+Of course.
+---
+# Offset: 29210
+Hee hee! In that caseｽ I'll do my best to be the kind of
+hostess that's fun to talk toｽ so you'll request me!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 29361
+Getting requested isn't everything. Not getting requests
+might not make you the best hostessｽ but it doesn't
+determine your worth as a person.
+---
+# Offset: 29506
+I guess you're right. Stillｽ it does hurt a little when the
+customers don't choose me.
+---
+# Offset: 29594
+In that caseｽ you'll just have to do your best to transform
+yourself into the kind of hostess you want to be.
+---
+# Offset: 29705
+You're right! I'll put some thought into itｽ do some
+researchｽ and be a great hostess in no time! Promise
+you'll come back and see?
+---
+# Offset: 29839
+All right. I promise. I'll be looking forward to it.
+---
+# Offset: 29892
+Great! I might not be able to do my school studies right
+nowｽ but at least I can do this! Wish me luck!
+---
+# Offset: 29997
+Mr. Kiryuｽ we meet again!
+---
+# Offset: 30023
+Miyabiｽ right? Are you used to hostessing yet?
+---
+# Offset: 30070
+Noｽ I'm afraid I'm not! I'm still nervous the whole time!
+---
+# Offset: 30128
+Wellｽ don't worry. You'll get there. It takes time.
+---
+# Offset: 30180
+You're so kind to me. When I'm with youｽ I don't feel
+nervous like I usually do. You must be magic.
+---
+# Offset: 30281
+Hehｽ maybe.
+---
+# Offset: 30293
+The dialog will end after one round if you enter the club
+more than once. Please report if this message is displayed.
+---
+# Offset: 30412
+Mr. Kiryu... What is it about me I need to change?
+---
+# Offset: 30463
+Wait a minuteｽ what are you talking about?
+---
+# Offset: 30506
+You didn't request me today. I figure you got sick of me.
+---
+# Offset: 30564
+Noｽ that's not it at all. I just dropped in for a quick
+drink. I thought I'd try something differentｽ that's all.
+---
+# Offset: 30679
+Really? Does that mean you'll request me again sometime?
+---
+# Offset: 30736
+Of course. I'll request you next time for sure.
+---
+# Offset: 30784
+Hee hee! You promise?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 30846
+The dialog will end after one round if you enter the club
+more than once. Please report if this message is displayed.
+---
+# Offset: 30965
+Miyabi Tateishi doesn't appear as Kiryu's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31077
+Miyabi Tateishi doesn't appear as Kiryu's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31189
+Miyabi Tateishi doesn't appear as Kiryu's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31301
+Miyabi Tateishi doesn't appear as Kiryu's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31413
+Miyabi Tateishi doesn't appear as Kiryu's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31525
+Miyabi Tateishi doesn't appear as Kiryu's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31637
+Miyabi Tateishi doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31749
+Miyabi Tateishi doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31861
+Miyabi Tateishi doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 31973
+Miyabi Tateishi doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 32085
+Can't talk to Miyabi Tateishi after requesting her as
+Akiyama. Contact the programmer if this message is
+displayed.
+---
+# Offset: 32203
+Can't talk to Miyabi Tateishi after requesting her as
+Akiyama. Contact the programmer if this message is
+displayed.
+---
+# Offset: 32321
+You really know your way around a hostess clubｽ don't youｽ
+Mr. Akiyama?
+---
+# Offset: 32394
+Yeahｽ wellｽ to tell the truthｽ I have a hostess club of my
+own.
+---
+# Offset: 32459
+You do?! What's it called?
+---
+# Offset: 32486
+Elise. Have you heard of it?
+---
+# Offset: 32515
+I have! It's that one on Taihei Boulevardｽ isn't it?
+---
+# Offset: 32568
+That's the one!
+---
+# Offset: 32584
+I went there for an interview onceｽ but I didn't get hired.
+I thought I did pretty wellｽ tooｽ so I was really
+disappointed.
+---
+# Offset: 32710
+Hmm. That must've been back when we didn't have as many
+customers. We weren't hiring as muchｽ then. It's nothing
+for you to feel bad about.
+---
+# Offset: 32852
+Really? Hee hee. I have to admitｽ that does make me feel a
+little bit better.
+---
+# Offset: 32931
+What made you decide to work at a hostess club?
+---
+# Offset: 32979
+Wellｽ I needed the moneyｽ of courseｽ but more importantlyｽ
+I wanted the chance to get used to talking to men.
+---
+# Offset: 33090
+Do men make you nervous?
+---
+# Offset: 33115
+I have to admit that they do. I go to a women's collegeｽ so
+I don't have much experience interacting with them.
+---
+# Offset: 33228
+Wellｽ good for you. It's nice you have a good motive for
+choosing this job. I bet you'll go far.
+---
+# Offset: 33326
+You think so? Thank you. You give me hope.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33409
+Heh heh. Good luck!
+---
+# Offset: 33429
+Are you used to hostessing yetｽ Miyabi?
+---
+# Offset: 33469
+It's hard to say. I think I'm pretty used to itｽ but I
+don't know how the customers feel.
+---
+# Offset: 33560
+Heh heh. It looks like you've at least learned to show
+proper humility.
+---
+# Offset: 33633
+It's not false modestyｽ believe me. I'm fine with the
+customers who request me oftenｽ but when it's someone newｽ
+I still get nervous.
+---
+# Offset: 33769
+But that freshｽ unspoiled quality is what makes you
+special. I don't think you need to change one bit.
+---
+# Offset: 33873
+You really think so? But I'd still like to be a more
+professional hostess.
+---
+# Offset: 33949
+The dialog will end after one round if you enter the club
+more than once. Please report if this message is displayed.
+---
+# Offset: 34068
+This dialog appears after requesting Miyabi Tateishi. Does
+not appear for Akiyama. Contact the programmer if this
+message is displayed.
+---
+# Offset: 34206
+This dialog appears after requesting Miyabi Tateishi. Does
+not appear for Akiyama. Contact the programmer if this
+message is displayed.
+---
+# Offset: 34344
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 34447
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 34550
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 34653
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 34756
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 34859
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 34962
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 35065
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 35168
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 35271
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 35374
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 35477
+Majima can't enter without requesting a hostess. Contact
+the programmer if this message is displayed.
+---
+# Offset: 35580
+I-It's very nice to meet you!
+---
+# Offset: 35610
+I'm Ryuji Goda. Ya don't gotta be so nervousｽ ya know. You
+ain't scared of meｽ are ya?
+---
+# Offset: 35698
+Umｽ n-no. I really like guys who look like the bad boy
+type. I just love your style!
+---
+# Offset: 35784
+I didn't expect thatｽ comin' from you. But make no
+mistake. I don't just ｼlook like the type.ｼ I am the type.
+---
+# Offset: 35895
+That's even better. I bet you have some really exciting
+stories to tell.
+---
+# Offset: 35969
+Yeahｽ I got a few. Is that the kind of thing ya like to
+hear about?
+---
+# Offset: 36038
+Yesｽ please! I'm fascinated by that kind of thing.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 36129
+All rightｽ if you say so. Let's see. Where should I start?
+Hm...
+---
+# Offset: 36195
+What kind of girl do you likeｽ Mr. Goda?
+---
+# Offset: 36236
+Huh?
+---
+# Offset: 36241
+I meanｽ didn't you go to MEB or something and tell them
+you wanted to go to a club with a specific kind of girl?
+---
+# Offset: 36355
+Nah. I don't got a specific preference. I like to just sit
+down and see what kind of girl is gonna show up.
+---
+# Offset: 36464
+Hee hee. You like to gamble thenｽ is that it?
+---
+# Offset: 36510
+I don't really care that much. I can always have 'em
+switch if I don't care for the girl I getｽ or I can request
+somebody else. No problem.
+---
+# Offset: 36652
+That's a very philosophical way to enjoy a club! Don't most
+men want to find a girl they really like and get close to
+her?
+---
+# Offset: 36777
+I don't come to try and get close to a girl. As long as I
+can drink in a fun atmosphereｽ that's enough for me.
+---
+# Offset: 36889
+Wowｽ Mr. Godaｽ you're pretty straight-laced when it comes
+to womenｽ aren't you? I'll have to do my best to get you to
+request me next time!
+---
+# Offset: 37031
+Soｽ we meet again.
+---
+# Offset: 37050
+Your expression looks grim. Did you have a hard time with
+the zombies?
+---
+# Offset: 37122
+About the same as usual. But I'm gettin' used to it.
+---
+# Offset: 37175
+You are? I'm still scared stiff. I meanｽ just a few days
+agoｽ everything was peaceful and normal in Kamurocho.
+---
+# Offset: 37287
+I dunno. If the zombies suddenly disappearedｽ I think I
+might miss all the excitement.
+---
+# Offset: 37375
+Ha ha ha! Wowｽ Mr. Godaｽ you're a wild man! I doubt I'll
+ever get to that point.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 37497
+The dialog will end after one round if you enter the club
+more than once. Please report if this message is displayed.
+---
+# Offset: 37616
+Can't talk to Miyabi Tateishi after requesting her as Goda.
+Contact the programmer if this message is displayed.
+---
+# Offset: 37730
+Can't talk to Miyabi Tateishi after requesting her as Goda.
+Contact the programmer if this message is displayed.
+---
+# Offset: 37844
+Miyabi Tateishi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 37955
+Miyabi Tateishi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 38066
+Miyabi Tateishi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 38177
+Miyabi Tateishi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 38288
+Miyabi Tateishi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 38399
+Miyabi Tateishi doesn't appear as Goda's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 38510
+Cheers!
+---
+# Offset: 38518
+Cheers!
+---
+# Offset: 38526
+Are you showing up for your classes?
+---
+# Offset: 38563
+Just make sure you keep up with your studies.
+---
+# Offset: 38609
+Why don't you try to keep your mind off it?
+---
+# Offset: 38653
+It's probably all in your head.
+---
+# Offset: 38685
+Sex appeal isn't the most important thing.
+---
+# Offset: 38728
+Getting requested isn't everything.
+---

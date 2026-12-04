@@ -1,0 +1,140 @@
+﻿# Offset: 6509
+Hello, sir. Welcome to Shine.
+---
+# Offset: 6539
+Would you like to enter our establishment?
+---
+# Offset: 6582
+Hello, sir.
+---
+# Offset: 6594
+(Uh oh. I don't have enough money.)
+---
+# Offset: 6630
+Um, hold on.
+---
+# Offset: 6643
+Is something wrong?
+---
+# Offset: 6663
+Sorry. I'll be back later.
+---
+# Offset: 6690
+(I'll need at least \20,000.)
+---
+# Offset: 6723
+I see you have a copy of Naimaga. Would you like to
+use it?
+---
+# Offset: 6784
+All right, sir. Using Naimaga will get you a discount
+of \1,000.
+---
+# Offset: 6850
+Very well, sir.
+---
+# Offset: 6866
+Would you like to request a specific hostess?
+---
+# Offset: 6917
+Error.
+---
+# Offset: 6926
+Let's see.
+---
+# Offset: 6937
+Let's see.
+---
+# Offset: 6948
+Hmm.
+---
+# Offset: 6953
+Hmm.
+---
+# Offset: 6958
+I see. Please come again.
+---
+# Offset: 6985
+No request? Certainly, sir. Right this way.
+---
+# Offset: 7030
+Erika? Certainly, sir.
+---
+# Offset: 7054
+I'm sorry. Erika isn't here at the moment.
+---
+# Offset: 7099
+Yuria? Certainly, sir.
+---
+# Offset: 7123
+I'm sorry. Yuria isn't here at the moment.
+---
+# Offset: 7168
+Ai? Certainly, sir.
+---
+# Offset: 7189
+I'm sorry. Ai isn't here at the moment.
+---
+# Offset: 7230
+Please come again.
+---
+# Offset: 7250
+Here is your bill.
+---
+# Offset: 7269
+Okay, thanks.
+---
+# Offset: 7283
+Thank you very much, sir.
+---
+# Offset: 7309
+We look forward to seeing you again.
+---
+# Offset: 7346
+Now, then...
+---
+# Offset: 7359
+Enter.
+---
+# Offset: 7366
+Don't enter.
+---
+# Offset: 7379
+Use it.
+---
+# Offset: 7387
+Don't use it.
+---
+# Offset: 7401
+Yuria Hayashida
+---
+# Offset: 7417
+No request.
+---
+# Offset: 7429
+Actually, I have to go.
+---
+# Offset: 7453
+Erika Mizushima
+---
+# Offset: 7469
+No request.
+---
+# Offset: 7481
+Actually, I gotta go.
+---
+# Offset: 7503
+No request.
+---
+# Offset: 7515
+Actually, I gotta go.
+---
+# Offset: 7537
+Ai Sakura
+---
+# Offset: 7547
+No request.
+---
+# Offset: 7559
+Actually, I gotta go.
+---

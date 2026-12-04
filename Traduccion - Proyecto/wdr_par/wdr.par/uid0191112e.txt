@@ -1,0 +1,19 @@
+﻿# Offset: 1096
+(Those punks who sold me the serum should be up there
+somewhere.)
+---
+# Offset: 1163
+(I guess I oughta go and sort 'em out.)
+---
+# Offset: 1203
+(Eh, it can wait.)
+---
+# Offset: 1222
+(Yeah, they got it coming!)
+---
+# Offset: 1255
+Go after them.
+---
+# Offset: 1270
+Some other time.
+---

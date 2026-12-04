@@ -1,0 +1,66 @@
+﻿# Offset: 2845
+Open the door! It's me!
+---
+# Offset: 2869
+I'll pay the rent I owe! I'll stop going to girly shows! I'll quit
+sleeping around! Hell, I'll stop smoking! I'll do your laundry!
+---
+# Offset: 3001
+Gettin' kinda desperate there, ain't ya?
+---
+# Offset: 3042
+And who the hell are you? You mind your own goddamn
+business and I'll handle mine, asshole!
+---
+# Offset: 3135
+Yeah, and how's that goin' for ya? What even happened,
+anyway?
+---
+# Offset: 3199
+Rgh... My woman kicked me out.
+---
+# Offset: 3230
+I go to blow off some steam, maybe get a happy ending, and
+some damn zombies attack me.
+---
+# Offset: 3319
+I made a deal with God or whoever that if I got out of there alive
+I'd clean up and be good to my woman, and sure enough...
+---
+# Offset: 3444
+Sure enough?
+---
+# Offset: 3457
+Wait aｷ
+---
+# Offset: 3465
+You! You're the guy who rescued me! Holy shit, I've been
+looking for you, Mr. Goda!
+---
+# Offset: 3550
+Figured you forgot me completely.
+---
+# Offset: 3584
+No way, man! I owe you everything! Here, I want to give
+you this.
+---
+# Offset: 3651
+You got a ｼ<Color:8>Tauriner Maximum<Color:Default>.ｼ
+---
+# Offset: 3706
+Thanks.
+---
+# Offset: 3714
+You're seriously my hero, man. Just seeing you now has
+totally chilled me out.
+---
+# Offset: 3794
+Good. Lose yer cool and you'll lose yer head.
+---
+# Offset: 3840
+Truth, man. Now that I take a minute to reflect on it, my
+apartment's a block further down.
+---
+# Offset: 3933
+...
+---

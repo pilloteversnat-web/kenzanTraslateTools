@@ -1,0 +1,3 @@
+﻿# Offset: 228
+We should be able to bypass the barricade through there.
+---

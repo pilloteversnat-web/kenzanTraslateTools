@@ -1,0 +1,162 @@
+﻿# Offset: 12136
+Phew, finally!
+---
+# Offset: 12152
+Ooh, this looks good! What should we get?
+---
+# Offset: 12194
+Let's head in and see.
+---
+# Offset: 12218
+Ooh, this looks good! What should we get?
+---
+# Offset: 12260
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12316
+Mm? Wait, seriously?!
+---
+# Offset: 12338
+Sorry.
+---
+# Offset: 12345
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12407
+(I better be sure I've got enough next time.)
+---
+# Offset: 12457
+Mmm, that was great! I'm super full.<Color:7>⑮<Color:Default>
+---
+# Offset: 12520
+I'm glad to hear it.
+---
+# Offset: 12541
+Thanks for treating, Mr. Kiryu!<Color:7>⑮<Color:Default> Think we can do this
+again sometime?
+---
+# Offset: 12637
+Of course.
+---
+# Offset: 12648
+Awesome! I should be heading back, but I'll see you at
+the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12746
+That was pretty decent. I'd have liked to try some other
+things, too.
+---
+# Offset: 12817
+Yeah?
+---
+# Offset: 12823
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12918
+...
+---
+# Offset: 12922
+Are you okay?
+---
+# Offset: 12936
+Oh, I'm just not used to that sort of thing...
+---
+# Offset: 12983
+Sorry, I didn't know.
+---
+# Offset: 13005
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13099
+(I guess I got her something she didn't like.)
+---
+# Offset: 13147
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13209
+Phew, finally!
+---
+# Offset: 13225
+Ooh, this looks good! What should we get?
+---
+# Offset: 13267
+Let's head in and see.
+---
+# Offset: 13291
+Ooh, this looks good! What should we get?
+---
+# Offset: 13333
+Let's head inside!
+---
+# Offset: 13352
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13408
+Mm? Wait, seriously?!
+---
+# Offset: 13430
+Sorry.
+---
+# Offset: 13437
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13499
+(I better be sure I've got enough next time.)
+---
+# Offset: 13549
+Mmm, that was great! I'm super full.<Color:7>⑮<Color:Default>
+---
+# Offset: 13612
+I'm glad to hear it.
+---
+# Offset: 13633
+Thanks for treating, Mr. Kiryu!<Color:7>⑮<Color:Default> Think we can do this
+again sometime?
+---
+# Offset: 13729
+Of course.
+---
+# Offset: 13740
+Awesome! Ready to hit the club?
+---
+# Offset: 13772
+Sure, let's go.
+---
+# Offset: 13789
+That was pretty decent. I'd have liked to try some other
+things, too.
+---
+# Offset: 13860
+Yeah?
+---
+# Offset: 13866
+Anyway, ready to hit the club?
+---
+# Offset: 13897
+Sure, let's go.
+---
+# Offset: 13914
+...
+---
+# Offset: 13918
+Are you okay?
+---
+# Offset: 13932
+Oh, I'm just not used to that sort of thing...
+---
+# Offset: 13979
+Sorry, I didn't know.
+---
+# Offset: 14001
+It's fine. Let's just head to the club.
+---
+# Offset: 14041
+Okay.
+---
+# Offset: 14048
+Serious error! No conversation selection flag has been set!
+---

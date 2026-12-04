@@ -1,0 +1,14 @@
+﻿# Offset: 524
+Press the right and left directional buttons before
+releasing the ball to adjust the spin.
+---
+# Offset: 616
+Press <Sign:D> to set throwing power.
+---
+# Offset: 654
+Press <Sign:D> to determine the direction.
+---
+# Offset: 697
+Use the right and left directional buttons to adjust your
+position, then press <Sign:D> to enter.
+---

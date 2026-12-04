@@ -1,0 +1,338 @@
+﻿# Offset: 12712
+Controls
+---
+# Offset: 12721
+Use <Sign:12> to control which part of her body you want to
+look at.
+---
+# Offset: 12791
+Press <Sign:D> to stare intently at a particular part. Hold <Sign:D> to
+increase the intensity of your gaze.
+---
+# Offset: 12901
+Her reaction will depend on what you focus on.
+---
+# Offset: 12949
+(Her face is pretty round.)
+---
+# Offset: 12977
+(Her face is pretty round.)
+---
+# Offset: 13005
+(Lotta stuff goin' on with her nails.)
+---
+# Offset: 13044
+(Girl's got skinny legs.)
+---
+# Offset: 13070
+(What about that hairstyle?)
+---
+# Offset: 13099
+(How about her rack?)
+---
+# Offset: 13121
+(Whaddya meanｽ which part?)
+---
+# Offset: 13149
+That face of yours is pretty roundｽ like a baby's. When you
+grow up a little you'll probably get some cheekbones.
+---
+# Offset: 13264
+Ouch. My face? You're so brutally honestｽ I can't even get
+mad at you. I wonder if I could tone my face up or
+something?
+---
+# Offset: 13387
+Take meｽ for example. All my features are sharpｽ like a
+knife!
+---
+# Offset: 13451
+You're way too gaunt-looking! You should quit smoking and
+eat a healthier diet.
+---
+# Offset: 13532
+I take plenty good care of myself. Don't you gimme none of
+that!
+---
+# Offset: 13598
+That face of yours is pretty roundｽ like a baby's. When you
+grow up a little you'll probably get some cheekbones.
+---
+# Offset: 13713
+Ouch. My face? You're so brutally honestｽ I can't even get
+mad at you. I wonder if I could tone my face up or
+something?
+---
+# Offset: 13836
+Take meｽ for example. All my features are sharpｽ like a
+knife!
+---
+# Offset: 13900
+You're way too gaunt-looking! You should quit smoking and
+eat a healthier diet.
+---
+# Offset: 13981
+I take plenty good care of myself. Don't you gimme none of
+that!
+---
+# Offset: 14047
+Ya got a lotta stuff goin' on with those nails. If ya keep
+playin' dress up like thatｽ you're never gonna look like a
+grownup.
+---
+# Offset: 14176
+What?! Now I'm really insulted! I'm studying to be a
+manicuristｽ you know! These nails are a fabulousｽ
+artistic creation!
+---
+# Offset: 14300
+Maybe with the kids. But look at normal adult women. You
+won't see one of 'em with glitter and doodads drippin' off
+their fingers.
+---
+# Offset: 14433
+I'm not trying to be a middle-aged housewife! I just want
+to be a young adult woman!
+---
+# Offset: 14519
+I never should've asked you in the first place.
+---
+# Offset: 14567
+Manｽ those legs are skinny! A girl with a little more meat
+on her bones is sexier.
+---
+# Offset: 14651
+It's not just my legs. I'm pretty thin all over.
+---
+# Offset: 14700
+If ya wanna be sexyｽ ya hafta have curvesｽ like an
+hourglass! You're more like a straw.
+---
+# Offset: 14789
+Wellｽ I don't do a lick of exerciseｽ and I can't gain
+weight no matter how much I eat. What's a girl to do?
+---
+# Offset: 14898
+Tsk! Listen to you and yer champagne problems.
+---
+# Offset: 14945
+What about yer hairstyle? You could try somethin' more
+mature with it.
+---
+# Offset: 15017
+Mature? You meanｽ like straight hairｽ maybe?
+---
+# Offset: 15062
+Yeahｽ that'd be good. Or maybe cut it short.
+---
+# Offset: 15107
+Ohｽ a short hairstyle! I think that would make me look more
+grown up!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 15218
+Thank you for the advice!
+---
+# Offset: 15244
+What about yer rack? Young chicks are a lot bustier
+nowadays. Big boobs alone ain't gonna make a girl look
+grown upｽ though.
+---
+# Offset: 15371
+In that caseｽ I don't even look like a ｼyoung chick.ｼ And
+I'm past my growing period...
+---
+# Offset: 15460
+Don't give up so easy! You can do anythin' ya put yer mind
+to! Likeｽ you could do a hundred push-ups a day or
+somethin'.
+---
+# Offset: 15583
+Excuse me? I hardly think that'll work.
+---
+# Offset: 15623
+Ya don't know until ya try! I'm the type that doesn't
+believe somethin' unless I test it out myself.
+---
+# Offset: 15725
+I never should've asked you in the first place.
+---
+# Offset: 15773
+Whaddya meanｽ which part? Ya look like a little kid all
+over.
+---
+# Offset: 15836
+Huh? That's way too vague!
+---
+# Offset: 15863
+It's an overall impression. Not just the way ya lookｽ but
+the way you moveｽ the way ya talk and stuff.
+---
+# Offset: 15967
+Okayｽ I think I'm starting to see what you mean.
+---
+# Offset: 16016
+If ya don't work on those thingsｽ you're never gonna look
+like a grownup.
+---
+# Offset: 16091
+All right. Thank you. I'll see what I can do!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 16177
+(Maybe I'd kiss her eyes.)
+---
+# Offset: 16204
+(Kisses are usually on the lipsｽ right?)
+---
+# Offset: 16245
+(The back of her handｽ maybe?)
+---
+# Offset: 16276
+(I'd probably kiss her knees.)
+---
+# Offset: 16307
+(Her forehead. Definitely her forehead.)
+---
+# Offset: 16348
+(Not there!)
+---
+# Offset: 16361
+(Hmm. Where should I kiss her?)
+---
+# Offset: 16393
+Meｽ I'd kiss her eyes. Like that old song. Remember that
+one?
+---
+# Offset: 16456
+Song? How old is this song?
+---
+# Offset: 16484
+I dunno. Thirty yearsｽ maybe?
+---
+# Offset: 16514
+How should I know an ancient song like that?! I wasn't even
+born yet!
+---
+# Offset: 16585
+Ya gotta get to know the old songsｽ tooｽ ya know. When the
+Majima Family has its karaoke tournamentｽ we sing
+everythin'ｽ new and old!
+---
+# Offset: 16721
+Kisses are usually on the lipsｽ right? That's what I'd do.
+Pucker uuup! Smooch!
+---
+# Offset: 16802
+What? So your daughter's ｼfirst kissｼ would be her own dad?
+---
+# Offset: 16862
+Whatｽ a dad can't give his own daughter a kiss? Besidesｽ
+kids these days have already had their first kiss by the
+time they're in kindergarten.
+---
+# Offset: 17008
+I think I'd be traumatized if it were me. If you ever have
+a daughter somedayｽ please promise me you won't do that.
+---
+# Offset: 17125
+Manｽ you're way too uptight.
+---
+# Offset: 17154
+Meｽ I'd kiss her on the back of the hand. You know. I'd get
+down on my kneeｽ and look into her eyes.
+---
+# Offset: 17256
+But that's so theatrical! That doesn't seem like you!
+---
+# Offset: 17310
+A girl is still a ladyｽ even if she's just a little kid!
+---
+# Offset: 17367
+Ha ha ha! You're quite the gentlemanｽ aren't you?<Color:255,200,200,255>⑮<Color:Default>
+I never would've suspected!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17526
+Heh heh. Right?
+---
+# Offset: 17542
+I think I'd probably kiss her knees. Just a little kiss on
+each one.
+---
+# Offset: 17612
+Her knees?! Isn't that kind of weird? Do you have some kind
+of thing for legs or something?
+---
+# Offset: 17705
+What? No! Don't be disgustin'. Little kids are always
+scrapin' their kneesｽ right? So it'd be like a good-luck
+spellｽ to keep her safe.
+---
+# Offset: 17843
+Awｽ that's so sweet! It's so sweetｽ it doesn't even seem
+like you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 17951
+Heyｽ shaddup! I know how to take care of kids! And I'd
+especially be able to take care of my own kid!
+---
+# Offset: 18054
+I'd kiss her forehead. I meanｽ that's standard when it
+comes to kissin' yer kidｽ right?
+---
+# Offset: 18143
+I guess you're right. But if it were meｽ I'd want my dad to
+kiss me on the cheek.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 18266
+Yeahｽ that'd be goodｽ too. Heyｽ you sure sound like a real
+daddy's girl.
+---
+# Offset: 18340
+And what's wrong with that? You'll understand if you ever
+have a daughter someday.
+---
+# Offset: 18424
+Me? I dunno. That's hard to picture.
+---
+# Offset: 18461
+Mr. Majima? Where are you looking?
+---
+# Offset: 18496
+Huh?
+---
+# Offset: 18501
+Don't ｼhuh?ｼ me! We're talking about kissing a daughterｽ
+and you're staring at some very odd places.
+---
+# Offset: 18603
+Wait a minute... Don't tell me...?! Your own daughter?!
+---
+# Offset: 18659
+Don't be an idiot! What kind of sicko perv do ya think
+I am?!
+---
+# Offset: 18722
+Okay. Of course notｽ right? Oh my goodness. I was worried
+there for a minute.
+---
+# Offset: 18801
+Hmm. I wonder where?
+---
+# Offset: 18822
+What's the matterｽ Mr. Majima? Your eyes have been darting
+all around.
+---
+# Offset: 18894
+I ain't never thought about where I'd kiss a daughter
+before. That's a tough one.
+---
+# Offset: 18977
+Ha ha ha! So even you have trouble deciding things
+sometimes? That's cute.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 19093
+Just give her a little kiss on the cheek. That's your best
+betｽ I'd say.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 19207
+Ya think so? Hmm.
+---

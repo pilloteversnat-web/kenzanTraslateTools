@@ -1,0 +1,49 @@
+﻿# Offset: 2224
+Mr. Akiyama! Anything I can help you with?
+---
+# Offset: 2267
+No, nothing right now. I guess we could get some practice
+in case something happens, though.
+---
+# Offset: 2361
+Yeah! You're right! Let's head to the quarantine zone!
+---
+# Offset: 2416
+Hold on a sec. I've got other stuff on my plate right now.
+---
+# Offset: 2475
+Ah, right. Well, I'll be here.
+---
+# Offset: 2506
+Yeah, sounds good.
+---
+# Offset: 2527
+Hey, Mr. Akiyama. Let's go out and kick some more ass! It'd
+be good to train with you.
+---
+# Offset: 2615
+Hey, Mr. Akiyama. I'm done with training. Let's go out and
+kick some more ass!
+---
+# Offset: 2695
+Hey, Mr. Akiyama. Just a bit more training and I think I'll
+be ready.
+---
+# Offset: 2767
+I'm Kendo. Let's go kick some butt sometime. It'd be good
+to train with you, too.
+---
+# Offset: 2850
+I'm done with training. I'm looking forward to fighting by
+your side.
+---
+# Offset: 2921
+Just a bit more training and I think I'll be ready. Can you
+help me out a bit?
+---
+# Offset: 3001
+Hold on a sec.
+---
+# Offset: 3016
+Yeah, sounds good.
+---

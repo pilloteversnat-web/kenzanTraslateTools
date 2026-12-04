@@ -1,0 +1,45 @@
+﻿# Offset: 2281
+Oh, it's you, Akiyama. What's the matter?
+---
+# Offset: 2323
+I don't suppose you've come back to help my patient, have
+you? Will you lend a hand?
+---
+# Offset: 2409
+I can't say no to you, Doc Emoto.
+---
+# Offset: 2443
+Thank you. You're a better man than you look.
+---
+# Offset: 2489
+And you're less tactful than you look.
+---
+# Offset: 2528
+Ha ha. I guess we know each other a little better now.
+---
+# Offset: 2583
+So it seems.
+---
+# Offset: 2596
+So, Doc. Where's your patient?
+---
+# Offset: 2627
+I'll lead the way. Follow me.
+---
+# Offset: 2660
+Sorry, but I really have to get going. You'll have to ask
+someone else.
+---
+# Offset: 2733
+Hmm. I thought you might say that. Sorry to take up your
+time.
+---
+# Offset: 2797
+You're in a hurry, right? Don't worry about me.
+---
+# Offset: 2846
+Of course. No problem.
+---
+# Offset: 2869
+Sorry, I really have to get going.
+---

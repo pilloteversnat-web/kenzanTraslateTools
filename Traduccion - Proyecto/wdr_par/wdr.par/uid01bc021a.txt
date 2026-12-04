@@ -1,0 +1,43 @@
+﻿# Offset: 1814
+Ryuji, what's your sister like?
+---
+# Offset: 1846
+Huh? My sister?
+---
+# Offset: 1862
+You said I look like her. It made me curious.
+---
+# Offset: 1908
+Well, she's pretty different from you. Kinda opposite,
+actually. She's tough and prickly.
+---
+# Offset: 1999
+Where is she now?
+---
+# Offset: 2017
+Good question. I don't really know.
+---
+# Offset: 2053
+What?!
+---
+# Offset: 2060
+We grew up apart. I finally got to see her not too long ago,
+but we went our separate ways again, and I haven't seen
+her since then.
+---
+# Offset: 2195
+Oh, I see. So you and your sister are separated, too.
+---
+# Offset: 2249
+And what about your brother? What's he like?
+---
+# Offset: 2294
+Well, he's quiet and gentle, and he's kind.
+---
+# Offset: 2338
+He's kind of slight of build, and wears glasses. He's
+pretty much the opposite of you, too.
+---
+# Offset: 2431
+Huh.
+---

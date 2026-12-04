@@ -1,0 +1,21 @@
+﻿# Offset: 1129
+Are you ready to take me to Isamu now?
+---
+# Offset: 1168
+Not yet. Got a few things to do first.
+---
+# Offset: 1207
+All right. I'll be right here.
+---
+# Offset: 1238
+Sure. Let's get goin'.
+---
+# Offset: 1261
+Yes, please!
+---
+# Offset: 1277
+Not yet. Got a few things to do first.
+---
+# Offset: 1316
+Sure. Let's get goin'.
+---

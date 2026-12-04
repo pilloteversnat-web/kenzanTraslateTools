@@ -1,0 +1,51 @@
+﻿# Offset: 3024
+Uh, boss?
+---
+# Offset: 3034
+Yeah? What's up?
+---
+# Offset: 3051
+I just want to say thanks. I know you're going out of your
+way to help me.
+---
+# Offset: 3127
+I hope I'm holding up my end of the bargain.
+---
+# Offset: 3172
+You're doing fine. I can tell you have my back out there.
+---
+# Offset: 3230
+I'm happy to hear it.
+---
+# Offset: 3252
+What's wrong?
+---
+# Offset: 3266
+Can you go back without me, boss? There's something
+I have to finish up here.
+---
+# Offset: 3345
+Finish up?
+---
+# Offset: 3356
+Yeah. And I have to do it by myself.
+---
+# Offset: 3393
+So you don't want me to come?
+---
+# Offset: 3423
+Thanks, but no. But you know I appreciate all of your
+help, though.
+---
+# Offset: 3492
+But this is my problem now.
+---
+# Offset: 3520
+Okay. I'll head back, then.
+---
+# Offset: 3548
+But you make sure to stay safe. Okay?
+---
+# Offset: 3586
+Got it. Thanks, boss!
+---

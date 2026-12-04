@@ -1,0 +1,85 @@
+﻿# Offset: 3732
+Karaoke with Mr. A... This is going to be great!
+Now, what should I sing?
+---
+# Offset: 3807
+"Raindrops" sounds good. I just love the lyrics.
+They're so tragic.
+---
+# Offset: 3876
+Hm, not bad, I guess. But you're a pretty good
+mood-maker, Mr. A.
+---
+# Offset: 3943
+Aren't you going to sing, Mr. A? Oh, I know!
+How about a duet?!
+----Change e----.
+---
+# Offset: 4027
+A duet, eh? Good idea. How about "Pure Love in Kamurocho"?
+---
+# Offset: 4086
+Great idea! I can hardly wait!
+---
+# Offset: 4117
+Sorry, but I'll take a rain check on that.
+---
+# Offset: 4160
+What? All right, maybe next time.
+---
+# Offset: 4194
+Mr. A, you made me mess up.
+---
+# Offset: 4222
+Sorry about that.
+---
+# Offset: 4240
+That felt incredible! The best ever! You're a great
+mood-maker, Mr. A!
+---
+# Offset: 4312
+Aren't you going to sing, Mr. A? Oh, I know!
+How about a duet?!
+---
+# Offset: 4377
+A duet, eh? Good idea. How about "Pure Love in Kamurocho"?
+---
+# Offset: 4436
+Great idea! I can hardly wait!
+---
+# Offset: 4467
+Sorry, but I'll take a rain check on that.
+---
+# Offset: 4510
+What? All right, maybe next time.
+---
+# Offset: 4544
+We were in perfect harmony, don't you think?
+---
+# Offset: 4589
+Heh, I suppose we were.
+---
+# Offset: 4613
+Mr. A... Stop dragging me down.
+---
+# Offset: 4645
+Sorry about that.
+---
+# Offset: 4663
+That was perfect! Maybe I should put out a CD!<Color:7>⑮<Color:Default>
+---
+# Offset: 4736
+Heh, I suppose we were.
+---
+# Offset: 4760
+Good idea.
+---
+# Offset: 4771
+Sorry.
+---
+# Offset: 4778
+Good idea.
+---
+# Offset: 4789
+Sorry.
+---

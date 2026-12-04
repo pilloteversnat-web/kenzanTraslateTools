@@ -1,0 +1,33 @@
+﻿# Offset: 1858
+Hey, I took care of all those things that were outside.
+---
+# Offset: 1914
+You did? You got rid of them for me?
+---
+# Offset: 1951
+Yeah.
+---
+# Offset: 1957
+Thank you! Can you come inside for a minute?
+---
+# Offset: 2007
+Hey, is somebody in there?
+---
+# Offset: 2034
+Please help! I need you to kill those monsters outside!
+---
+# Offset: 2090
+Monsters? These things, huh?
+---
+# Offset: 2120
+All right. Let's do this.
+---
+# Offset: 2146
+Sure, I'll give it a shot!
+---
+# Offset: 2173
+All right, I'll have a stab!
+---
+# Offset: 2202
+Okay, I'll see what I can do!
+---

@@ -1,0 +1,146 @@
+﻿# Offset: 6989
+Hello, sir. Welcome to Jewel.
+---
+# Offset: 7019
+Would you like to enter our establishment?
+---
+# Offset: 7062
+Hello, sir.
+---
+# Offset: 7074
+(Uh oh. I don't have enough money.)
+---
+# Offset: 7110
+Um, hold on.
+---
+# Offset: 7123
+Is something wrong?
+---
+# Offset: 7143
+Sorry. I'll be back later.
+---
+# Offset: 7170
+(I'll need at least \20,000.)
+---
+# Offset: 7203
+I see you have a copy of Naimaga. Would you like to
+use it?
+---
+# Offset: 7264
+All right, sir. Using Naimaga will get you
+a discount of \1,000.
+---
+# Offset: 7330
+Very well, sir.
+---
+# Offset: 7346
+Would you like to request a specific hostess?
+---
+# Offset: 7397
+Error.
+---
+# Offset: 7405
+Let's see.
+---
+# Offset: 7416
+Let's see.
+---
+# Offset: 7427
+Hmm.
+---
+# Offset: 7432
+Hmm.
+---
+# Offset: 7437
+I see. Please come again.
+---
+# Offset: 7464
+No request? Certainly, sir. Right this way.
+---
+# Offset: 7509
+Yuna? Certainly, sir.
+---
+# Offset: 7532
+I'm sorry. Yuna isn't here at the moment.
+---
+# Offset: 7576
+Saaya? Certainly, sir.
+---
+# Offset: 7600
+I'm sorry. Saaya isn't here at the moment.
+---
+# Offset: 7645
+Hina? Certainly, sir.
+---
+# Offset: 7668
+I'm sorry. Hina isn't here at the moment.
+---
+# Offset: 7712
+Miyabi? Certainly, sir.
+---
+# Offset: 7737
+I'm sorry. Miyabi isn't here at the moment.
+---
+# Offset: 7782
+Please come again. And please stay safe out there.
+---
+# Offset: 7834
+Here is your bill.
+---
+# Offset: 7853
+Okay, thanks.
+---
+# Offset: 7867
+Thank you very much, sir.
+---
+# Offset: 7893
+We look forward to seeing you again.
+---
+# Offset: 7930
+Now, then...
+---
+# Offset: 7943
+Enter.
+---
+# Offset: 7950
+Don't enter.
+---
+# Offset: 7963
+Use it.
+---
+# Offset: 7971
+Don't use it.
+---
+# Offset: 7985
+Miyabi Tateishi
+---
+# Offset: 8001
+No request.
+---
+# Offset: 8013
+Actually, I have to go.
+---
+# Offset: 8037
+Yuna
+---
+# Offset: 8042
+No request.
+---
+# Offset: 8054
+Actually, I gotta go.
+---
+# Offset: 8076
+Saaya Kawai
+---
+# Offset: 8088
+Actually, I gotta go.
+---
+# Offset: 8110
+Hina Sakuragi
+---
+# Offset: 8124
+No request.
+---
+# Offset: 8136
+Actually, I gotta go.
+---

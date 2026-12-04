@@ -1,0 +1,125 @@
+﻿# Offset: 5933
+Mr. Akiyama! I'm so sorry...
+---
+# Offset: 5962
+I heard everything. Why'd you take on a crazy bet like
+that?
+---
+# Offset: 6024
+I... I thought I could win! But they cheated! That had to
+be cheatin'!
+---
+# Offset: 6096
+Now just a second, hot stuff! Just 'cause ya went and lost
+more than ya got, that don't make us cheaters.
+---
+# Offset: 6203
+...
+---
+# Offset: 6207
+Ya came to cover her debt, buddy. Let's get down to
+business.
+---
+# Offset: 6270
+My thoughts exactly.
+---
+# Offset: 6291
+Have a seat and let's get the first round started.
+---
+# Offset: 6342
+Haw?! The hell're ya talkin' about?!
+---
+# Offset: 6379
+I'm going to play in Erika's stead and make back her
+losses. You have a problem with that?
+---
+# Offset: 6471
+Hell yeah, I got a problem! What kinda idiot's gonna go
+for that?!
+---
+# Offset: 6539
+Then how about we sweeten the pot? Forget about rates.
+Winner takes double Erika's debt.
+---
+# Offset: 6629
+Double? Wait, two million points?! You serious?
+---
+# Offset: 6677
+Deadly.
+---
+# Offset: 6685
+Heh, it's your funeral, pal. Let's get to it! Don't go
+thinkin' about runnin' off, now!
+---
+# Offset: 6775
+(Wait, I don't have enough points to play. I need at least
+25,000.)
+---
+# Offset: 6845
+(Still, I better think this through. If I can't win, it's
+better to just back out now.)
+---
+# Offset: 6934
+(Maybe I should give that <Color:255,200,200,255>lucky mahjong marker<Color:Default> I got out
+front a try...)
+---
+# Offset: 7046
+(No, better not. A real man wouldn't cheat.)
+---
+# Offset: 7091
+Ready when you are.
+---
+# Offset: 7112
+(No harm in asking for a little divine boost.)
+---
+# Offset: 7159
+The <Color:255,200,200,255>lucky mahjong marker<Color:Default> glowed eerily!
+---
+# Offset: 7237
+...Or maybe it's just the lighting.
+---
+# Offset: 7273
+Ready when you are.
+---
+# Offset: 7294
+Just a second. I remembered something I've got to take
+care of right away. I'll be back as soon as I'm done.
+---
+# Offset: 7404
+Runnin' after all, huh? Well, we're keepin' Erika here
+'til ya get back!
+---
+# Offset: 7478
+All right. I won't be long.
+---
+# Offset: 7506
+Woo hoo! Another win for us! And for double!
+---
+# Offset: 7551
+Mr. Akiyama...
+---
+# Offset: 7566
+All right, time for the next round!
+---
+# Offset: 7602
+Haw? The hell kinda game ya playin' here?
+---
+# Offset: 7644
+Mahjong. Winner takes double the new pot!
+---
+# Offset: 7686
+Hah! Seriously? Fine! We'll roll ya as many times as ya
+want!
+---
+# Offset: 7751
+Ready when you are.
+---
+# Offset: 7771
+Just a second.
+---
+# Offset: 7786
+Don't use it.
+---
+# Offset: 7800
+Use it.
+---

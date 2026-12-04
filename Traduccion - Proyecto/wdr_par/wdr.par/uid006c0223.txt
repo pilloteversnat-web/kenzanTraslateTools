@@ -1,0 +1,158 @@
+﻿# Offset: 11364
+Phew, we made it!
+---
+# Offset: 11383
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 11419
+Heh, ya won't have to.
+---
+# Offset: 11442
+Let's head inside.
+---
+# Offset: 11462
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 11498
+Let's head inside.
+---
+# Offset: 11517
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11562
+What? Really?
+---
+# Offset: 11576
+Sorry...
+---
+# Offset: 11585
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11672
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11717
+You're a really good bowler!<Color:7>⑮<Color:Default>
+---
+# Offset: 11772
+Aw, that was just playin' around. I ain't even got serious
+yet.
+---
+# Offset: 11837
+Well, I had fun! We'll have to do this again.<Color:7>⑮<Color:Default>
+---
+# Offset: 11909
+I should be getting back, but I'll see you soon!
+---
+# Offset: 11959
+Ha ha, we tied!
+---
+# Offset: 11975
+I was so close...
+---
+# Offset: 11993
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 12082
+For now, I should be getting back.
+---
+# Offset: 12118
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 12179
+Eh, everybody's got their off days.
+---
+# Offset: 12215
+Still, I had a good time! Bowling is fun every once in a
+While.<Color:7>⑮<Color:Default>
+---
+# Offset: 12306
+For now, I should be getting back.
+---
+# Offset: 12342
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12404
+Phew, we made it!
+---
+# Offset: 12423
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 12459
+Heh, ya won't have to.
+---
+# Offset: 12482
+Let's head inside.
+---
+# Offset: 12502
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 12538
+Let's head inside.
+---
+# Offset: 12557
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12602
+What? Really?
+---
+# Offset: 12616
+Sorry...
+---
+# Offset: 12625
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 12712
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12760
+You're a really good bowler!<Color:7>⑮<Color:Default>
+---
+# Offset: 12815
+Aw, that was just playin' around. I ain't even got serious
+yet.
+---
+# Offset: 12880
+Well, I had fun! Shall we head back to the club?
+---
+# Offset: 12929
+Sure.
+---
+# Offset: 12936
+Ha ha, we tied!
+---
+# Offset: 12952
+I was so close...
+---
+# Offset: 12970
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 13059
+Still, I had fun! Shall we head back to the club?
+---
+# Offset: 13109
+Sure.
+---
+# Offset: 13116
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 13177
+Eh, everybody's got their off days.
+---
+# Offset: 13213
+Still, I had a good time! Bowling is fun every once in a
+While.<Color:7>⑮<Color:Default>
+---
+# Offset: 13304
+Shall we head back to the club?
+---
+# Offset: 13336
+Sure.
+---
+# Offset: 13343
+Serious error! No conversation selection flag has been set!
+---

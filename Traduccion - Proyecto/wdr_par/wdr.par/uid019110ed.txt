@@ -1,0 +1,28 @@
+﻿# Offset: 1690
+Hey! It's all over now! The zombies are gone.
+---
+# Offset: 1736
+No kidding?! That's great news!
+---
+# Offset: 1773
+Hey, are you all right? Did you get attacked?
+---
+# Offset: 1819
+No, the shop's okay. But they won't go away, and I get the
+feeling I could be next on the menu.
+---
+# Offset: 1916
+These things, huh?
+---
+# Offset: 1936
+(All right, time to clean up.)
+---
+# Offset: 1967
+(All right, time to clean up!)
+---
+# Offset: 1998
+(Alrighty, I'll mop 'em up in no time!)
+---
+# Offset: 2038
+(Alrighty, I'll mop 'em up in no time!)
+---

@@ -1,0 +1,80 @@
+﻿# Offset: 4528
+Grragh! This is not over yet. This does not end here!
+---
+# Offset: 4582
+Remember this face... Sear it into your mind!
+---
+# Offset: 4633
+You guys okay?
+---
+# Offset: 4648
+I can't believe we owe our lives to the likes of you. It
+is a shame worse than death.
+---
+# Offset: 4735
+What were you doing here?
+---
+# Offset: 4761
+I would ask the same of you. This is the Amon Clan
+training grounds.
+---
+# Offset: 4831
+No place for just anyone to come traipsing in.
+---
+# Offset: 4878
+I see. But why are there zombies here?
+---
+# Offset: 4917
+Our master, Jo Amon, lured them in to provide a challenge,
+so we could train to defeat you.
+---
+# Offset: 5010
+Jo Amon? He did this?!
+---
+# Offset: 5033
+That's right. We're done talking now. Get out of here.
+---
+# Offset: 5088
+Hold on. There's one more thing.
+---
+# Offset: 5121
+Don't expect any thanks for saving us.
+---
+# Offset: 5160
+I don't need your thanks. I want to know about the guy
+who disappeared after fighting me.
+---
+# Offset: 5251
+Huh?!
+---
+# Offset: 5257
+He is one of us.
+---
+# Offset: 5274
+What? You said before he should be dead...
+---
+# Offset: 5317
+It's true. He lived during the war. He should have died in
+the incident here.
+---
+# Offset: 5396
+It's been decades. No water or food. Even an Amon wouldn't
+have a chance of surviving.
+---
+# Offset: 5484
+...
+---
+# Offset: 5488
+We'll go and tell our master of this. You must leave as
+well, Kazuma Kiryu.
+---
+# Offset: 5569
+A man who should be dead... Wait, what's that?
+---
+# Offset: 5618
+What is this?
+---
+# Offset: 5632
+I should get back to the Florist to try to sort everything
+out.
+---

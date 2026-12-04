@@ -1,0 +1,1204 @@
+﻿# Offset: 53566
+Still at it, huh? You got some balls.
+---
+# Offset: 53604
+This isn't going to work. I can't do b-business like this.
+---
+# Offset: 53664
+What's up?
+---
+# Offset: 53675
+Th-This guy says he wants me to lend him a gun free of
+charge.
+---
+# Offset: 53739
+Hey, can you talk to this guy for me?! Someone's life is at
+stake here!
+---
+# Offset: 53812
+Same goes for lots people these days. Ain't nobody safe
+around here.
+---
+# Offset: 53882
+I just need it for a little while! I gotta act quick or my
+boy's done for!
+---
+# Offset: 53958
+Please! I'm begging you! Do something! If I had a gun,
+I could help him out!
+---
+# Offset: 54036
+This isn't going to work. I can't do b-business like this.
+---
+# Offset: 54095
+I'll buy this guy a piece, then. Gimme your cheapest one.
+---
+# Offset: 54153
+Yeah? Even the cheapest c-costs \32,000, you know? That
+okay?
+---
+# Offset: 54216
+Gotta get this guy outta my way, right? No sweat as long as
+you got nothin' cheaper.
+---
+# Offset: 54303
+I'm s-sorry... Even my cheapest model costs more than you
+have.
+---
+# Offset: 54368
+Yeah? My bad.
+---
+# Offset: 54382
+That'll be \32,000, then. A-Are you sure you're okay with
+this?
+---
+# Offset: 54447
+Yeah, no problem.
+---
+# Offset: 54465
+You paid ｼ<Color:8>\32ｽ000<Color:Default>.ｼ
+---
+# Offset: 54509
+Thanks a lot!
+---
+# Offset: 54523
+Eh, it's nothing. Go on. Go help your boy.
+---
+# Offset: 54566
+Oh, I'm Junya by the way. I'm a host at a place called
+Stardust.
+---
+# Offset: 54632
+I won't forget this! I owe you big!
+---
+# Offset: 54673
+Y-You're very generous.
+---
+# Offset: 54697
+Nah, I changed my mind.
+---
+# Offset: 54721
+R-Right, of course...
+---
+# Offset: 54743
+Hey...
+---
+# Offset: 54750
+Now get rid of this punk.
+---
+# Offset: 54776
+I've tried, but... Anyway, back to work.
+---
+# Offset: 54817
+What'll it be today?
+---
+# Offset: 54838
+What do you want to mod?
+---
+# Offset: 54863
+What do you need?
+---
+# Offset: 54881
+What do want to sell?
+---
+# Offset: 54910
+Oh, it seems you're out of cash. M-Maybe some other time...
+---
+# Offset: 54970
+Of course... S-Stop by again when you have the chance.
+---
+# Offset: 55025
+Thanks for helping out.
+---
+# Offset: 55049
+S-So far you've invested %s... I can give the
+truck an overhaul once it hits \100,000. How much do you
+want to invest this time?
+---
+# Offset: 55181
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 55229
+Once I have \100,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 55334
+Catch you later, then.
+---
+# Offset: 55357
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 55429
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 55475
+This'll help me work faster, so just say the word and I can
+mod your partners' equipment as well.
+---
+# Offset: 55574
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 55679
+Th-Thanks for helping out.
+---
+# Offset: 55706
+So far you've invested %s... I can overhaul the truck once
+it hits \300,000. How much do you want to invest this time?
+---
+# Offset: 55827
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 55875
+Once I have \300,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 55980
+Catch you later, then.
+---
+# Offset: 56003
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 56075
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 56121
+Because I can work faster now, I think I can offer mods
+at a lower price, too.
+---
+# Offset: 56201
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 56306
+Thanks for helping out.
+---
+# Offset: 56330
+S-So far you've invested %s... I can overhaul the truck once
+it hits \1,000,000. How much do you want to invest this time?
+---
+# Offset: 56455
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 56527
+N-Now I can make the highest grade equipment!
+---
+# Offset: 56573
+As a token of my appreciation, I'll give you a discount on
+my wares.
+---
+# Offset: 56643
+Check them out when you have some time. Y-You're a great
+customer.
+---
+# Offset: 56711
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 56759
+Once I have \1,000,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 56866
+Th-Thank you so much. Stop by anytime.
+---
+# Offset: 56905
+Wow, that's quite a collection... You looking to start a war
+or something?
+---
+# Offset: 56981
+I-I think it's gonna turn into a warzone soon enough.
+I'm sure you have an idea of what I'm t-talking about,
+Mr. Akiyama.
+---
+# Offset: 57105
+...
+---
+# Offset: 57109
+Th-This truck may look like overkill, but I'm sure it'll
+come in handy.
+---
+# Offset: 57182
+W-We go way back, Mr. Akiyama. I-I'll be here to help
+when you need me.
+---
+# Offset: 57255
+Help?
+---
+# Offset: 57261
+R-Right. I can t-tune up your weapons as usual, and sell
+you equipment.
+---
+# Offset: 57334
+I-I'll even take anything you don't want off your hands for
+a fair price.
+---
+# Offset: 57409
+Like a pawnshop, you mean? That could come in handy.
+---
+# Offset: 57462
+Y-Yeah. I'll pay good money even for things you couldn't
+pawn if it looks like I could use them for modding.
+---
+# Offset: 57572
+B-But you might get better cash at a pawnshop for things
+they deal in.
+---
+# Offset: 57644
+You can even stay the night here if you want. Take a break
+here when you need a rest.
+---
+# Offset: 57731
+Hmm... You mean like a hideout?
+---
+# Offset: 57763
+Yeah, I guess. Make yourself at home, Mr. Akiyama.
+---
+# Offset: 57814
+You now have a hideout to use.
+---
+# Offset: 57845
+This makes it possible to Save, Move Items, Reminisce,
+and see Results.
+---
+# Offset: 57918
+You recover health while in your hideout.
+---
+# Offset: 57960
+U-Use it whenever you want. J-Just go right in the door.
+---
+# Offset: 58017
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 58171
+S-So, what can I do for you today? A-Anything I can help you
+with?
+---
+# Offset: 58239
+Wh-What do you want to mod?
+---
+# Offset: 58267
+Wh-What do you need?
+---
+# Offset: 58288
+Wh-What do you have to offer?
+---
+# Offset: 58325
+Oh, it s-seems you're out of cash. M-Maybe some other time...
+---
+# Offset: 58387
+Of course... S-Stop by again when you have the chance.
+---
+# Offset: 58442
+Th-Thanks for helping out.
+---
+# Offset: 58469
+S-So far you've invested %s... I can get a new kit
+once it hits \100,000. How much do you want to invest
+this time?
+---
+# Offset: 58588
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 58636
+Once I have \100,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 58741
+Catch you later, then.
+---
+# Offset: 58764
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 58836
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 58882
+This'll h-help me work faster, so just say the word and
+I can mod your buddies' equipment as well.
+---
+# Offset: 58982
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 59087
+Th-Thanks for helping out.
+---
+# Offset: 59114
+S-So far you've invested %s... I can get a new kit
+once it hits \300,000. How much do you want to invest
+this time?
+---
+# Offset: 59233
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 59281
+Once I have \300,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 59386
+Catch you later, then.
+---
+# Offset: 59409
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 59481
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 59527
+Because I can work faster now, I th-think I can offer mods
+at a lower price.
+---
+# Offset: 59605
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 59710
+Th-Thanks for helping out.
+---
+# Offset: 59737
+S-So far you've invested %s... I can get a new kit
+once it hits \1,000,000. How much do you want to invest
+this time?
+---
+# Offset: 59858
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 59930
+N-Now I can make the highest grade equipment!
+---
+# Offset: 59976
+As a token of my appreciation, I'll give you a discount on
+my wares.
+---
+# Offset: 60046
+Check them out when you have some time. Y-You're a great
+customer.
+---
+# Offset: 60114
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 60162
+Once I have \1,000,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 60269
+Th-Th-Thank you so much. Oh, one other thing. I'm still
+not happy with the gear on this truck.
+---
+# Offset: 60365
+I-If I could give it an overhaul, I reckon I could do some
+more advanced modding and maybe stock up on some
+better gear.
+---
+# Offset: 60488
+But I'm strapped for cash... So I'm asking for donations
+for the cause. I-I'd appreciate any cash you can spare.
+---
+# Offset: 60602
+Oh, M-Mr. Kiryu. It's been a while.
+---
+# Offset: 60638
+F-Feel free to take anything you find in the hideout.
+Kamurocho needs your help.
+---
+# Offset: 60720
+S-So, what can I do for you today? Anything I can help you
+with?
+---
+# Offset: 60786
+What do you want to mod?
+---
+# Offset: 60811
+What do you need?
+---
+# Offset: 60829
+What do you have to offer?
+---
+# Offset: 60863
+Oh, it seems you're out of cash. M-Maybe some other time...
+---
+# Offset: 60923
+Of course... S-Stop by again when you have the chance.
+---
+# Offset: 60978
+Thanks for helping out.
+---
+# Offset: 61002
+S-So far you've invested %s... I can overhaul the truck once
+it hits \100,000. How much do you want to invest this time?
+---
+# Offset: 61125
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 61173
+Once I have \100,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 61278
+Catch you later, then.
+---
+# Offset: 61301
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 61373
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 61419
+This'll help me work faster, so just say the word and I can
+mod your partners' equipment as well.
+---
+# Offset: 61518
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 61623
+Thanks for helping out.
+---
+# Offset: 61647
+S-So far you've invested %s... I can overhaul the truck once
+it hits \300,000. How much do you want to invest this time?
+---
+# Offset: 61770
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 61818
+Once I have \300,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 61923
+Catch you later, then.
+---
+# Offset: 61946
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 62018
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 62064
+Because I can work faster now, I th-think I can offer mods
+at a lower price.
+---
+# Offset: 62142
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 62247
+Thanks for helping out.
+---
+# Offset: 62271
+S-So far you've invested %s... I can overhaul the truck once
+it hits \1,000,000. How much do you want to invest this time?
+---
+# Offset: 62396
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 62468
+N-Now I can make the highest grade equipment!
+---
+# Offset: 62514
+As a token of my appreciation, I'll give you a discount on
+my wares.
+---
+# Offset: 62584
+Check them out when you have some time. Y-You're a great
+customer.
+---
+# Offset: 62652
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 62700
+Once I have \1,000,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 62807
+Th-Thank you so much. Stop by anytime.
+---
+# Offset: 62846
+Mr. Majima, isn't it? I-I've heard a lot about you.
+---
+# Offset: 62898
+F-Feel free to take anything you find in the hideout.
+It'll come in handy defending Kamurocho.
+---
+# Offset: 62994
+S-So, what can I do for you today? Anything I can help you
+with?
+---
+# Offset: 63060
+What do you want to mod?
+---
+# Offset: 63085
+What do you need?
+---
+# Offset: 63103
+What do you want to sell?
+---
+# Offset: 63136
+Oh, it seems you're out of cash. M-Maybe some other time...
+---
+# Offset: 63196
+Of course... S-Stop by again when you have the chance.
+---
+# Offset: 63251
+Th-Thanks for helping out.
+---
+# Offset: 63278
+So far you've invested %s... I can overhaul the truck once
+it hits \100,000. How much do you want to invest this time?
+---
+# Offset: 63399
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 63447
+Once I have \100,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 63552
+Catch you later, then.
+---
+# Offset: 63575
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 63647
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 63693
+This'll help me work faster, so just say the word and I can
+mod your partners' equipment as well.
+---
+# Offset: 63792
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 63897
+Th-Thanks for helping out.
+---
+# Offset: 63924
+So far you've invested %s... I can overhaul the truck once
+it hits \300,000. How much do you want to invest this time?
+---
+# Offset: 64045
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 64093
+Once I have \300,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 64198
+Catch you later, then.
+---
+# Offset: 64221
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 64293
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 64339
+Because I can work faster now, I th-think I can offer mods
+at a lower price, too.
+---
+# Offset: 64422
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 64527
+Th-Thanks for helping out.
+---
+# Offset: 64554
+So far you've invested %s... I can overhaul the truck once
+it hits \1,000,000. How much do you want to invest this time?
+---
+# Offset: 64677
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 64749
+N-Now I can make the highest grade equipment!
+---
+# Offset: 64795
+As a token of my appreciation, I'll give you a discount on
+my wares.
+---
+# Offset: 64865
+Check them out when you have some time. Y-You're a great
+customer.
+---
+# Offset: 64933
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 64981
+Once I have \1,000,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 65088
+Th-Thank you so much. Stop by anytime.
+---
+# Offset: 65127
+You're Mr. Goda, aren't you? You're fighting to protect
+this town as well, I hear.
+---
+# Offset: 65211
+F-Feel free to take anything you find in the hideout.
+It'll come in handy defending Kamurocho.
+---
+# Offset: 65307
+S-So, what can I do for you today? Anything I can help you
+with?
+---
+# Offset: 65373
+What do you want to mod?
+---
+# Offset: 65398
+What do you need?
+---
+# Offset: 65416
+What do you have to offer?
+---
+# Offset: 65450
+Oh, it s-seems you're out of cash. M-Maybe some other time...
+---
+# Offset: 65512
+Of course... S-Stop by again when you have the chance.
+---
+# Offset: 65567
+Th-Thanks for helping out.
+---
+# Offset: 65594
+So far you've invested %s... I can overhaul the truck once
+it hits \100,000. How much do you want to invest this time?
+---
+# Offset: 65715
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 65763
+Once I have \100,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 65868
+Catch you later, then.
+---
+# Offset: 65891
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 65963
+N-Now I can make the highest grade equipment!
+---
+# Offset: 66009
+This'll help me work faster, so just say the word and I can
+mod your partners' equipment as well.
+---
+# Offset: 66108
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 66213
+Th-Thanks for helping out.
+---
+# Offset: 66240
+So far you've invested %s... I can overhaul the truck once
+it hits \300,000. How much do you want to invest this time?
+---
+# Offset: 66361
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 66409
+Once I have \300,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 66514
+Catch you later, then.
+---
+# Offset: 66537
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 66609
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 66655
+Because I can work faster now, I th-think I can offer mods
+at a lower price, too.
+---
+# Offset: 66738
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 66843
+Th-Thanks for helping out.
+---
+# Offset: 66870
+So far you've invested %s... I can overhaul the truck once
+it hits \1,000,000. How much do you want to invest this time?
+---
+# Offset: 66993
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 67065
+N-Now I can make the highest grade equipment!
+---
+# Offset: 67111
+As a token of my appreciation, I'll give you a discount on
+my wares.
+---
+# Offset: 67181
+Check them out when you have some time. Y-You're a great
+customer.
+---
+# Offset: 67249
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 67297
+Once I have \1,000,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 67404
+Th-Thank you so much. Stop by anytime.
+---
+# Offset: 67443
+Mr. %s, I'm just wondering... H-Have you equipped your
+weapons and gear?
+---
+# Offset: 67517
+Items that can be equipped include weapons, gear, and accessories.
+These equippable items have no effect on your abilities while you
+are just carrying them. By equipping them on the left-hand side of
+the Items menu you can use them or activate effects.
+---
+# Offset: 67773
+Equipment may have a variety of effects.
+
+You may come across items in unexpected places, buy them at the
+Kamiyama Gunworks, or mod new items by collecting materials, so try a
+range of approaches to build up your collection.
+---
+# Offset: 68002
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 68156
+I-I guess that goes w-without saying...
+---
+# Offset: 68198
+You got 500 experience points.
+---
+# Offset: 68230
+Say, isn't that...? Mr. %s, I-It's one of those
+rare figures!
+---
+# Offset: 68293
+I-I've been collecting the series, but I could never get
+hold of that one!
+---
+# Offset: 68369
+Y-You couldn't sell me it, could you? I-I'll pay a good
+price for it...
+---
+# Offset: 68442
+\50,000 for the "<Color:8>Cutie Girl Figure<Color:Default>." Or \150,000 for the
+"<Color:8>SR Love Shine Figure<Color:Default>."
+---
+# Offset: 68572
+I-I doubt anyplace else would recognize their value, s-so
+I hope you'll sell them to me!
+---
+# Offset: 68662
+W-Welcome. What can I do for you?
+---
+# Offset: 68696
+Wh-What do you want to mod?
+---
+# Offset: 68724
+Wh-What do you need?
+---
+# Offset: 68745
+Wh-What do you have to offer?
+---
+# Offset: 68782
+Oh, it s-seems you're out of cash. M-Maybe some other time...
+---
+# Offset: 68844
+Of course... S-Stop by again when you have the chance.
+---
+# Offset: 68899
+Th-Thanks for helping out.
+---
+# Offset: 68926
+S-So far you've invested %s... I can get a new kit
+once it hits \100,000. How much do you want to invest
+this time?
+---
+# Offset: 69045
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 69093
+Once I have \100,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 69198
+Catch you later, then.
+---
+# Offset: 69221
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 69293
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 69339
+This'll h-help me work faster, so just say the word and I
+can mod your buddies' equipment as well.
+---
+# Offset: 69439
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 69544
+Th-Thanks for helping out.
+---
+# Offset: 69571
+S-So far you've invested %s... I can get a new kit
+once it hits \300,000. How much do you want to invest
+this time?
+---
+# Offset: 69690
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 69738
+Once I have \300,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 69843
+Catch you later, then.
+---
+# Offset: 69866
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 69938
+N-Now I can mod even more advanced equipment.
+---
+# Offset: 69984
+Because I can work faster now, I th-think I can offer mods
+at a lower price.
+---
+# Offset: 70062
+I also stocked up on some new items. Check them out when
+you have some time. Y-You're a great customer.
+---
+# Offset: 70167
+Th-Thanks for helping out.
+---
+# Offset: 70194
+S-So far you've invested %s... I can get a new kit
+once it hits \1,000,000. How much do you want to invest
+this time?
+---
+# Offset: 70315
+W-With this I can get some new equipment! I'll have it ready
+soon.
+---
+# Offset: 70387
+N-Now I can make the highest grade equipment!
+---
+# Offset: 70433
+As a token of my appreciation, I'll give you a discount on
+my wares.
+---
+# Offset: 70503
+Check them out when you have some time. Y-You're a great
+customer.
+---
+# Offset: 70571
+Th-Thanks a lot! You've invested %s in total...
+---
+# Offset: 70619
+Once I have \1,000,000, I can give this truck an overhaul.
+Th-That should let me offer some new services.
+---
+# Offset: 70726
+I-I see... W-Well, come by again sometime...
+---
+# Offset: 70772
+I'll buy this guy a piece.
+---
+# Offset: 70799
+Get rid of him already.
+---
+# Offset: 70823
+I'll buy this guy a piece.
+---
+# Offset: 70850
+Get rid of him already.
+---
+# Offset: 70874
+Yeah, no problem.
+---
+# Offset: 70892
+Nah, I changed my mind.
+---
+# Offset: 70916
+Mod equipment.
+---
+# Offset: 70931
+Buy something.
+---
+# Offset: 70946
+Sell something.
+---
+# Offset: 70962
+Invest in the place.
+---
+# Offset: 70983
+Never mind.
+---
+# Offset: 70995
+Mod weapon.
+---
+# Offset: 71007
+Mod armor.
+---
+# Offset: 71018
+Never mind.
+---
+# Offset: 71030
+Buy items.
+---
+# Offset: 71041
+Buy weapons.
+---
+# Offset: 71054
+Never mind.
+---
+# Offset: 71066
+Sell items.
+---
+# Offset: 71078
+Sell weapons.
+---
+# Offset: 71092
+Never mind.
+---
+# Offset: 71104
+Mod equipment.
+---
+# Offset: 71119
+Buy something.
+---
+# Offset: 71134
+Sell something.
+---
+# Offset: 71150
+Invest in the place.
+---
+# Offset: 71171
+Never mind.
+---
+# Offset: 71183
+Mod weapon.
+---
+# Offset: 71195
+Mod gear.
+---
+# Offset: 71205
+Never mind.
+---
+# Offset: 71217
+I want to buy items.
+---
+# Offset: 71238
+I want to buy weapons.
+---
+# Offset: 71261
+Never mind.
+---
+# Offset: 71273
+I want to sell items.
+---
+# Offset: 71295
+I want to sell weapons.
+---
+# Offset: 71319
+Never mind.
+---
+# Offset: 71331
+Mod equipment.
+---
+# Offset: 71346
+Buy something.
+---
+# Offset: 71361
+Sell something.
+---
+# Offset: 71377
+Invest in the place.
+---
+# Offset: 71398
+Never mind.
+---
+# Offset: 71410
+Mod weapon.
+---
+# Offset: 71422
+Mod armor.
+---
+# Offset: 71433
+Never mind.
+---
+# Offset: 71445
+Buy items.
+---
+# Offset: 71456
+Buy weapons.
+---
+# Offset: 71469
+Never mind.
+---
+# Offset: 71481
+Sell items.
+---
+# Offset: 71493
+Sell weapons.
+---
+# Offset: 71507
+Never mind.
+---
+# Offset: 71519
+Mod equipment.
+---
+# Offset: 71534
+Buy something.
+---
+# Offset: 71549
+Sell something.
+---
+# Offset: 71565
+Invest in the place.
+---
+# Offset: 71586
+Never mind.
+---
+# Offset: 71598
+Mod weapon.
+---
+# Offset: 71610
+Mod armor.
+---
+# Offset: 71621
+Never mind.
+---
+# Offset: 71633
+Buy items.
+---
+# Offset: 71644
+Buy weapons.
+---
+# Offset: 71657
+Never mind.
+---
+# Offset: 71669
+Sell items.
+---
+# Offset: 71681
+Sell weapons.
+---
+# Offset: 71695
+Never mind.
+---
+# Offset: 71707
+Mod equipment.
+---
+# Offset: 71722
+Buy something.
+---
+# Offset: 71737
+Sell something.
+---
+# Offset: 71753
+Invest in the place.
+---
+# Offset: 71774
+Never mind.
+---
+# Offset: 71786
+Mod weapon.
+---
+# Offset: 71798
+Mod armor.
+---
+# Offset: 71809
+Never mind.
+---
+# Offset: 71821
+Buy items.
+---
+# Offset: 71832
+Buy weapons.
+---
+# Offset: 71845
+Never mind.
+---
+# Offset: 71857
+Sell items.
+---
+# Offset: 71869
+Sell weapons.
+---
+# Offset: 71883
+Never mind.
+---
+# Offset: 71895
+Mod equipment.
+---
+# Offset: 71910
+Buy something.
+---
+# Offset: 71925
+Sell something.
+---
+# Offset: 71941
+Invest in the place.
+---
+# Offset: 71962
+Never mind.
+---
+# Offset: 71974
+Mod weapon.
+---
+# Offset: 71986
+Mod gear.
+---
+# Offset: 71996
+Never mind.
+---
+# Offset: 72008
+I want to buy items.
+---
+# Offset: 72029
+I want to buy weapons.
+---
+# Offset: 72052
+Never mind.
+---
+# Offset: 72064
+I want to sell items.
+---
+# Offset: 72086
+I want to sell weapons.
+---
+# Offset: 72110
+Never mind.
+---

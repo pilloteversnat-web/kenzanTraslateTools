@@ -1,0 +1,38 @@
+﻿# Offset: 1788
+Hello, sir. Would you like to play roulette?
+---
+# Offset: 1834
+Yeah, that sounds good.
+---
+# Offset: 1859
+Would you like to play me one-on-one? No outside bets can
+be made, but the odds are doubled for the set of 5 games.
+---
+# Offset: 1976
+Hmm...
+---
+# Offset: 1984
+Excellent. Have fun and good luck!
+---
+# Offset: 2020
+I'm afraid you don't have enough chips to play roulette,
+sir.
+---
+# Offset: 2083
+Actually, I'll pass.
+---
+# Offset: 2104
+I see. I hope you change your mind later.
+---
+# Offset: 2146
+Play.
+---
+# Offset: 2152
+Never mind.
+---
+# Offset: 2164
+Play one-on-one.
+---
+# Offset: 2181
+Play normally.
+---

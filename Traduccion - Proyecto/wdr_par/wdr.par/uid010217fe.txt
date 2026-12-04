@@ -1,0 +1,25 @@
+﻿# Offset: 1697
+So, this is Purgatory. I've heard rumors about it, but
+never thought I'd actually set foot here.
+---
+# Offset: 1795
+Kiryu, I'll be fine on my own now. Here's that money
+I promised.
+---
+# Offset: 1862
+You got ｼ<Color:8>\50ｽ000<Color:Default>.ｼ
+---
+# Offset: 1905
+Thanks.
+---
+# Offset: 1913
+I was supposed to give that to my contact from the Majima
+Family, but since he never showed...
+---
+# Offset: 2009
+Well, I'm going to conduct some interviews down here.
+Thanks again, Kiryu.
+---
+# Offset: 2088
+You got 13ｽ000 experience points.
+---

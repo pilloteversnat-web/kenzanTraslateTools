@@ -1,0 +1,44 @@
+﻿# Offset: 2132
+You need to buy wooden tags to play here. How many do you
+need? Each point is \100.
+---
+# Offset: 2217
+I'll take 50 points worth.
+---
+# Offset: 2245
+All right! Have yourself a good time.
+---
+# Offset: 2284
+I'll take 100 points worth.
+---
+# Offset: 2313
+All right! Have yourself a good time.
+---
+# Offset: 2352
+I'll take 1,000 points worth.
+---
+# Offset: 2383
+All right! Have yourself a good time.
+---
+# Offset: 2422
+No, I don't need any now.
+---
+# Offset: 2448
+Oh yeah? Well, maybe pick some up next time.
+---
+# Offset: 2493
+You don't have enough cash, sir! Come back when you have
+some more money.
+---
+# Offset: 2568
+Buy 50 points for \5,000
+---
+# Offset: 2593
+Buy 100 points for \10,000
+---
+# Offset: 2620
+Buy 1,000 points for \100,000
+---
+# Offset: 2650
+Never mind.
+---

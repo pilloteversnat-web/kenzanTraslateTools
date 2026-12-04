@@ -1,0 +1,33 @@
+﻿# Offset: 1734
+Hey! I got rid of them!
+---
+# Offset: 1758
+...
+---
+# Offset: 1762
+(Nobody around, huh? Well, he did say to come on in.)
+---
+# Offset: 1820
+Hey, is someone in there?
+---
+# Offset: 1846
+Is that a voice I hear? Please kill those monsters outside!
+---
+# Offset: 1906
+(These monsters, huh?)
+---
+# Offset: 1929
+You can come in once they're gone.
+---
+# Offset: 1965
+I'll take care of them. Wait there.
+---
+# Offset: 2001
+I'll take care of them. Wait there!
+---
+# Offset: 2037
+I'll get 'em for ya. Just a sec!
+---
+# Offset: 2070
+I'll clean 'em up. Sit tight!
+---

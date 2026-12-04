@@ -1,0 +1,28 @@
+﻿# Offset: 1384
+Oh, it's you!
+---
+# Offset: 1398
+Thank you! You saved my life.
+---
+# Offset: 1428
+No problem. But I have a question for you. Did ya see
+anybody else there, a man?
+---
+# Offset: 1510
+Well, there was you, and that other middle-aged man.
+---
+# Offset: 1563
+Me and that OTHER middle-aged man?!
+---
+# Offset: 1599
+I didn't see any other men.
+---
+# Offset: 1627
+I-I see.
+---
+# Offset: 1636
+Oh, leaving so soon? Well, thank you for everything you did!
+---
+# Offset: 1701
+(Middle-aged... Hmph. And no leads, either.)
+---

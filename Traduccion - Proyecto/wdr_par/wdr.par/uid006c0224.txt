@@ -1,0 +1,156 @@
+﻿# Offset: 11380
+Phew, we made it!
+---
+# Offset: 11399
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 11435
+Awright, let's head in.
+---
+# Offset: 11459
+Sure!
+---
+# Offset: 11466
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 11502
+Let's head inside.
+---
+# Offset: 11521
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11566
+What? Really?
+---
+# Offset: 11580
+Sorry...
+---
+# Offset: 11589
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11676
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11721
+Oof, you beat me... You're too good at darts!
+---
+# Offset: 11767
+Heh.
+---
+# Offset: 11772
+That was so much fun! We'll have to play again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 11855
+I should be getting back, but I'll see you soon!
+---
+# Offset: 11905
+Ha ha, we tied!
+---
+# Offset: 11921
+I was so close...
+---
+# Offset: 11939
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 12028
+For now, I should be getting back.
+---
+# Offset: 12064
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 12125
+Eh, everybody's got their off days.
+---
+# Offset: 12161
+I had a good time, anyway! Darts is such a pure test of
+skill, it's fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 12261
+For now, I should be getting back.
+---
+# Offset: 12297
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12359
+Phew, we made it!
+---
+# Offset: 12378
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 12414
+Awright, let's head in.
+---
+# Offset: 12438
+Sure!
+---
+# Offset: 12445
+I won't pull any punches, Mr. Goda!
+---
+# Offset: 12481
+Let's head inside.
+---
+# Offset: 12500
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12545
+What? Really?
+---
+# Offset: 12559
+Sorry...
+---
+# Offset: 12568
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 12655
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12703
+Oof, you beat me... You're too good at darts!
+---
+# Offset: 12749
+Heh.
+---
+# Offset: 12754
+Well, I had fun! Shall we head back to the club?
+---
+# Offset: 12803
+Sure.
+---
+# Offset: 12810
+Ha ha, we tied!
+---
+# Offset: 12826
+I was so close...
+---
+# Offset: 12844
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 12933
+Still, I had fun! Shall we head back to the club?
+---
+# Offset: 12983
+Sure.
+---
+# Offset: 12990
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 13051
+Eh, everybody's got their off days.
+---
+# Offset: 13087
+I had a good time, anyway! Darts is such a pure test of
+skill, it's fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 13187
+Shall we head back to the club?
+---
+# Offset: 13219
+Sure.
+---
+# Offset: 13226
+Serious error! No conversation selection flag has been set!
+---

@@ -1,0 +1,6 @@
+﻿# Offset: 368
+Congratulations! You've won some <Color:8>Staminan Royale<Color:Default>.
+---
+# Offset: 442
+You got some <Color:8>Staminan Royale<Color:Default>.
+---

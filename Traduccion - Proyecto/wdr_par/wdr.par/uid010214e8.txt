@@ -1,0 +1,114 @@
+﻿# Offset: 6401
+Mr. Akiyama.
+---
+# Offset: 6414
+Huh? Do I know you?
+---
+# Offset: 6434
+The name's Nomoto. We're in the same game.
+---
+# Offset: 6477
+You're a money lender, then?
+---
+# Offset: 6506
+You could say that.
+---
+# Offset: 6526
+So what do you want with me?
+---
+# Offset: 6555
+Actually, it's your friend there I want to talk to.
+---
+# Offset: 6607
+Me? I never borrowed anything from you.
+---
+# Offset: 6647
+That's not it. I just want to ask you a question.
+---
+# Offset: 6697
+So ask.
+---
+# Offset: 6705
+Do you know Akira Mitani?
+---
+# Offset: 6731
+Oh man, what's he done now?
+---
+# Offset: 6759
+I've been trying to get hold of him since last night. His
+payment is overdue, so we need to settle up.
+---
+# Offset: 6863
+I just got outta the joint. I don't see the guy anymore.
+---
+# Offset: 6920
+But you were in there for something he did, weren't you?
+---
+# Offset: 6977
+What?
+---
+# Offset: 6983
+What's it to you?
+---
+# Offset: 7001
+If you see Mitani, just tell him I said he can't run forever.
+---
+# Offset: 7063
+Sorry, man, but I don't plan on seeing him.
+---
+# Offset: 7107
+He's in with me for 2 million yen, so I'd wager he'll hit
+you up for some cash eventually.
+---
+# Offset: 7199
+...
+---
+# Offset: 7203
+Anyway, that's the message. Later.
+---
+# Offset: 7239
+You took the rap for Mitani? Kazumi mentioned something
+about that, come to think of it.
+---
+# Offset: 7329
+I wish she hadn't.
+---
+# Offset: 7348
+What happened?
+---
+# Offset: 7363
+Nothing for you to worry about. Forget about it, all right?
+---
+# Offset: 7423
+Okay. I was just asking.
+---
+# Offset: 7450
+Yeah? Kazumi? I'm with Mr. Akiyama right now.
+---
+# Offset: 7496
+Yeah. Uh huh. What?!
+---
+# Offset: 7517
+Are you okay? Stay there! I'm on my way!
+---
+# Offset: 7558
+What's up?
+---
+# Offset: 7569
+Mitani paid a visit to Kazumi.
+---
+# Offset: 7600
+What?!
+---
+# Offset: 7607
+He's shaking her down for money!
+---
+# Offset: 7640
+Where?
+---
+# Offset: 7647
+At Kazumi's work. Nakamichi Street! Sorry, I gotta go!
+---
+# Offset: 7703
+(Nakamichi Street? I wonder what's going on.)
+---

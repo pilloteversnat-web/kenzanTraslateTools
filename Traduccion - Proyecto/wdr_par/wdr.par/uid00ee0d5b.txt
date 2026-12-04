@@ -1,0 +1,24 @@
+﻿# Offset: 952
+Everybody's got something they hold precious. Something
+they take out just to look at and can't bear to throw away.
+---
+# Offset: 1069
+View your valuables up close using <Sign:D>.
+
+You can also display the text in documents using <Sign:D>, allowing
+you to view the information within whenever it's necessary.
+---
+# Offset: 1246
+The items in your valuables cannot be discarded.
+---
+# Offset: 1295
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 1449
+My photo of Il Yu-Jin is my most treasured possession.
+I could stare into his eyes forever.
+---
+# Offset: 1544
+You got 500 experience points.
+---

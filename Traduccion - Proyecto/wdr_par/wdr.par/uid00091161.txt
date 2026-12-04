@@ -1,0 +1,31 @@
+﻿# Offset: 1753
+S-Sorry to bother you, but aren't you... No. No, I'm sure
+it's my mistake.
+---
+# Offset: 1829
+I'm the guy who helped you out inside the wall. Remember me?
+---
+# Offset: 1890
+Yes, of course! I could never forget it!
+---
+# Offset: 1931
+Just yer neighborhood takoyaki guy, pal.
+---
+# Offset: 1972
+Don't try to be modest! I'll never forget what you did for me!
+---
+# Offset: 2035
+Here. It isn't much, but please accept it.
+---
+# Offset: 2078
+You got a ｼ<Color:8>Silver Plate<Color:Default>.ｼ
+---
+# Offset: 2129
+Thank you again, sir. For everything!
+---
+# Offset: 2170
+I'm the guy who saved you.
+---
+# Offset: 2197
+Just yer neighborhood takoyaki guy.
+---

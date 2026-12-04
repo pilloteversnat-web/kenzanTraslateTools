@@ -1,0 +1,344 @@
+﻿# Offset: 16117
+This is the other side of the wall, but...
+---
+# Offset: 16163
+What's up? Something the matter?
+---
+# Offset: 16196
+No, not exactly.
+---
+# Offset: 16213
+I thought you'd be happier. This is on me, you know. Is
+anything wrong?
+---
+# Offset: 16286
+Not at all. Thanks.
+---
+# Offset: 16306
+Good. What'll it be, then? I think I'll have the Bowmore
+12 Years Old.
+---
+# Offset: 16378
+You have good taste.
+---
+# Offset: 16399
+Did you expect me to order a Brown Cow or something? That's
+not me at all.
+---
+# Offset: 16475
+Yeah, you're right.
+---
+# Offset: 16495
+Hey, I'm right here in front of you, you know?
+---
+# Offset: 16542
+Heh, I'm just playing with you.
+---
+# Offset: 16574
+I don't know... You have a charming side to you, as well.
+---
+# Offset: 16632
+Flattery will get you nowhere.
+---
+# Offset: 16663
+Heh, I'm just playing with you.
+---
+# Offset: 16695
+Yeah, you could say that.
+---
+# Offset: 16721
+I see... Sorry.
+---
+# Offset: 16737
+That's not what I mean. It's just I'm not used to getting
+treated to drinks by a woman. Don't take it the wrong way.
+---
+# Offset: 16855
+Oh, I didn't think of that. I've never done this before, so
+I don't know the rules.
+---
+# Offset: 16940
+What'll it be, then? I think I'll have the Hibiki 30 Years
+Old.
+---
+# Offset: 17005
+You have good taste.
+---
+# Offset: 17026
+You're getting the tab, right? I might as well go with
+something good.
+---
+# Offset: 17098
+Yeah, why not?
+---
+# Offset: 17117
+This is some town, huh? Places are still open even with
+everything that's happening.
+---
+# Offset: 17203
+There's always something going on in Kamurocho. If they
+close up shop for a little thing like this, they don't
+belong here.
+---
+# Offset: 17329
+I see.
+---
+# Offset: 17337
+Heh. You're full of surprises, you know?
+---
+# Offset: 17378
+What do you mean?
+---
+# Offset: 17396
+The Legendary Yakuza is just a regular guy underneath it all.
+---
+# Offset: 17458
+I expected a guy with a mean beard, shades, and a shaved
+head, followed around by his crew.
+---
+# Offset: 17551
+I don't know who told you that, but that's not how it is.
+I'm not yakuza anymore, anyway.
+---
+# Offset: 17642
+Right... Can I ask you something?
+---
+# Offset: 17676
+Sure. What?
+---
+# Offset: 17688
+What made you become a yakuza? You don't seem like the type.
+---
+# Offset: 17749
+I was raised by one.
+---
+# Offset: 17770
+He's dead now, but he was like a father to me. I had no
+family of my own.
+---
+# Offset: 17845
+A father, huh?
+---
+# Offset: 17860
+I guess I was lucky. I had a mother and father. Other
+relatives, too.
+---
+# Offset: 17931
+None of them seemed to show much interest in me though.
+---
+# Offset: 17987
+Too busy with work?
+---
+# Offset: 18007
+Something like that. Both my parents lived for their jobs.
+I lived with my grandmother here while they worked in the
+States.
+---
+# Offset: 18134
+My grandmother died when I was in elementary school. I ended
+up bouncing between relatives.
+---
+# Offset: 18227
+Maybe my parents felt their research was more important than
+their daughter. So much for blood being thicker than water.
+---
+# Offset: 18349
+They were scientists, huh? That sounds like a cush life.
+---
+# Offset: 18406
+Maybe. If things went as planned, at least.
+---
+# Offset: 18450
+I guess that means they didn't.
+---
+# Offset: 18482
+They were researching bacterium for controlling metabolism,
+but it wasn't working out.
+---
+# Offset: 18570
+Apparently they could have given everyone on earth long,
+healthy lives if they succeeded.
+---
+# Offset: 18661
+They couldn't find a way around the last thing holding them
+back.
+---
+# Offset: 18728
+Are they still around?
+---
+# Offset: 18751
+They disappeared. Both of them vanished off the face of the
+earth a few years ago.
+---
+# Offset: 18835
+What happened?
+---
+# Offset: 18850
+I'd started going to university over in the U.S., so I moved
+in with them.
+---
+# Offset: 18926
+Then one day they just never came home.
+---
+# Offset: 18966
+The police over there put out a missing persons search, but
+came up with nothing.
+---
+# Offset: 19049
+So they didn't find out what happened?
+---
+# Offset: 19088
+No, and call me crazy, but I didn't get the impression that
+they wanted to dig too deep.
+---
+# Offset: 19178
+In the end, I found out three things on my own.
+---
+# Offset: 19226
+What were they?
+---
+# Offset: 19242
+First, the company my parents worked for sold them and their
+research to a weapons dealer.
+---
+# Offset: 19334
+Second, that weapons dealer was developing bacteriological
+weapons.
+---
+# Offset: 19403
+Last of all, it was rumored those bacteriological weapons
+were completed through the discovery of a new kind of
+bacteria.
+---
+# Offset: 19527
+You don't mean...?
+---
+# Offset: 19546
+I came to Kamurocho to find out.
+---
+# Offset: 19579
+If there is a link, this whole mess could be because of my
+parents. I have a responsibility to put a stop to these
+zombies.
+---
+# Offset: 19705
+I was with the U.S. Army Medical Research Institute of
+Infectious Diseases at one point, so I think I have the
+skills required.
+---
+# Offset: 19835
+That's why I need your help to gather data.
+---
+# Offset: 19879
+Sorry for not being more upfront earlier.
+---
+# Offset: 19921
+No, that's okay. Thanks for sharing.
+---
+# Offset: 19958
+It's good to get it off my chest.
+---
+# Offset: 19993
+There's something I'd like to ask you. Will you hear me out?
+---
+# Offset: 20054
+Sure.
+---
+# Offset: 20060
+I hid a pendant in the sewer with my supplies. It's one of
+the few keepsakes I have to remember my parents by, and now
+I can't get to it.
+---
+# Offset: 20200
+It's in a small room off the main passage, at the top of a
+flight of stairs.
+---
+# Offset: 20278
+That area's pretty deadly now, but do you think you could
+go and get my pendant for me?
+---
+# Offset: 20367
+Yeah, sure. Leave it to me.
+---
+# Offset: 20395
+Really?! Thanks. I'll be forever in your debt.
+---
+# Offset: 20442
+Once I'm in the sewer, where do I go?
+---
+# Offset: 20480
+I'll be monitoring you like usual, so I'll get in touch once
+you're there.
+---
+# Offset: 20556
+Got it.
+---
+# Offset: 20564
+Oh, and take these with you.
+---
+# Offset: 20593
+You got ｼ<Color:8>Anti-Materiel Ammo<Color:Default>.ｼ
+---
+# Offset: 20648
+You got some ｼ<Color:8>Staminan Spark<Color:Default>.ｼ
+---
+# Offset: 20704
+Good luck. Be careful.
+---
+# Offset: 20727
+Yeah, don't worry about me.
+---
+# Offset: 20755
+Can it wait? I need some more time to get ready.
+---
+# Offset: 20809
+Huh? Did you say something? I didn't catch that.
+---
+# Offset: 20859
+The Legendary Yakuza can be surprisingly cowardly, it seems.
+---
+# Offset: 20921
+What am I going to do...?
+---
+# Offset: 20948
+I see. What am I going to do now...?
+---
+# Offset: 20990
+(I might have to step up here.)
+---
+# Offset: 21022
+(My worth as a man is at stake here.)
+---
+# Offset: 21060
+(This is bad... I'm stuck.)
+---
+# Offset: 21088
+(I'd better watch what I say next.)
+---
+# Offset: 21124
+So... Can you go and get that pendant in the sewer for me?
+---
+# Offset: 21186
+Not at all.
+---
+# Offset: 21198
+Yeah, you could say that.
+---
+# Offset: 21224
+Yeah, you're right.
+---
+# Offset: 21244
+I don't know...
+---
+# Offset: 21260
+Yeah, sure.
+---
+# Offset: 21272
+Can it wait?
+---
+# Offset: 21285
+Yeah, sure.
+---
+# Offset: 21297
+Can it wait?
+---

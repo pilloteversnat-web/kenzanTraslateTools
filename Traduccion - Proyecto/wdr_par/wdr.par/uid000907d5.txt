@@ -1,0 +1,102 @@
+﻿# Offset: 3980
+Go barging in now, and they're liable to kill
+you. You sure you want that kind of trouble?
+---
+# Offset: 4072
+I think I can handle it.
+---
+# Offset: 4097
+Hey, it's your funeral. I won't stop you.
+---
+# Offset: 4139
+Oh! Here. Some SDF guys just left these lying
+around on the street.
+---
+# Offset: 4209
+You got some ｼ<Color:8>Grenades<Color:Default>.ｼ
+---
+# Offset: 4259
+My grandpa was in the war. He'd say shit like,
+ｼIf you can't see your enemy, use a grenade!ｼ
+---
+# Offset: 4353
+And I'd always be like, "Sorry, I'm fresh out."
+Never thought I'd see the day.
+---
+# Offset: 4433
+Anyway, I don't know if they'll help, but no
+harm in bringing them along, right?
+---
+# Offset: 4515
+Yeah. Thanks, pal.
+---
+# Offset: 4535
+Maybe not just yet.
+---
+# Offset: 4555
+Right? I'd just keep walking, if I were you.
+---
+# Offset: 4600
+(Tetsu's in there. I better be ready before I
+head in.)
+---
+# Offset: 4657
+If you're here for a show, I'd hold off.
+---
+# Offset: 4698
+There's a bunch of guys with guns in there. They kicked me
+out, and I run the place!
+---
+# Offset: 4784
+Go barging in now, and they're liable to kill you. You sure
+you want that kind of trouble?
+---
+# Offset: 4876
+I think I can handle it.
+---
+# Offset: 4901
+Hey, it's your funeral. I won't stop you.
+---
+# Offset: 4943
+Oh! Here. Some SDF guys just left these lying around on
+the street.
+---
+# Offset: 5013
+You got some ｼ<Color:8>Grenades<Color:Default>.ｼ
+---
+# Offset: 5063
+My grandpa was in the war. He'd say shit like, ｼIf you can't
+see your enemy, use a grenade!ｼ
+---
+# Offset: 5157
+And I'd always be like, ｼSorry, I'm fresh out.ｼ Never thought
+I'd see the day.
+---
+# Offset: 5237
+Anyway, I don't know if they'll help, but no harm in bringing
+them along, right?
+---
+# Offset: 5319
+Yeah. Thanks, pal.
+---
+# Offset: 5339
+Maybe not just yet.
+---
+# Offset: 5359
+Right? I'd just keep walking, if I were you.
+---
+# Offset: 5404
+(Tetsu's in there. I better be ready before I head in.)
+---
+# Offset: 5460
+I can handle it.
+---
+# Offset: 5477
+Maybe later.
+---
+# Offset: 5490
+I can handle it.
+---
+# Offset: 5507
+Maybe later.
+---

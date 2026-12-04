@@ -1,0 +1,27 @@
+﻿# Offset: 2128
+(There are the Crimson Shield members.)
+---
+# Offset: 2168
+(Anything could happen in there. I'd better go in prepared.)
+---
+# Offset: 2229
+(Rushing in unprepared will only make things worse.)
+---
+# Offset: 2283
+Hey! You guys okay?
+---
+# Offset: 2303
+Mr. Kiryu?! You need to stay back!
+---
+# Offset: 2339
+What theｷ?
+---
+# Offset: 2353
+(Shit. Looks like more zombie skulls to crack.)
+---
+# Offset: 2404
+Get ready first.
+---
+# Offset: 2421
+Help them now.
+---

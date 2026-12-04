@@ -1,0 +1,50 @@
+﻿# Offset: 2355
+Mr. Kiryu! Mr. Kiryuuu!
+---
+# Offset: 2379
+What? What's wrong?
+---
+# Offset: 2399
+I just got a call from Koichi's mom, and he's gone! She
+can't find him anywhere!
+---
+# Offset: 2481
+This is the little boy who said he liked you? Any guesses
+where he might be?
+---
+# Offset: 2559
+I... I think he's here in Kamurocho.
+---
+# Offset: 2596
+What? Why?
+---
+# Offset: 2607
+Before, he asked me where I was, and I told him I was in
+Kamurocho working...
+---
+# Offset: 2686
+All right, let's think. It's possible a kid could slip past
+the barricade...
+---
+# Offset: 2764
+You think he's inside the quarantine?! What should we do?
+---
+# Offset: 2822
+I'll find him. If you have a picture of him, send it to me.
+---
+# Offset: 2882
+I'll be right there!
+---
+# Offset: 2903
+No way. It's too dangerous.
+---
+# Offset: 2931
+That's why I have to go! I can't let anything happen to
+him!
+---
+# Offset: 2993
+...All right. I'll meet you in front of Shine.
+---
+# Offset: 3040
+Okay!
+---

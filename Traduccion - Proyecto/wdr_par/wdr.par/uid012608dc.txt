@@ -1,0 +1,27 @@
+﻿# Offset: 1424
+(There they are!)
+---
+# Offset: 1442
+(Anything could happen in there. Better go in prepared.)
+---
+# Offset: 1499
+(Rushing in unprepared will only make things worse.)
+---
+# Offset: 1553
+Hey, you guys all right?!
+---
+# Offset: 1579
+Mr. Kiryu?! What're you doing here?!
+---
+# Offset: 1616
+No time to explain. We have to get out of here.
+---
+# Offset: 1664
+I'll second that!
+---
+# Offset: 1685
+Get ready first.
+---
+# Offset: 1702
+Help them now.
+---

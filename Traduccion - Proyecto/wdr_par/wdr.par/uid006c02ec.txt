@@ -1,0 +1,166 @@
+﻿# Offset: 12980
+Whew! We finally made it!
+---
+# Offset: 13007
+Ooh, I love this place! It's always like one big party!<Color:7>⑮<Color:Default>
+---
+# Offset: 13089
+Yeah, I like it, too.
+---
+# Offset: 13111
+Let's go in!<Color:7>⑮<Color:Default>
+---
+# Offset: 13151
+Ooh, I love this place! It's always like one big party!<Color:7>⑮<Color:Default>
+---
+# Offset: 13233
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13304
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13376
+...
+---
+# Offset: 13380
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13432
+(Hmm. I should've brought more money.)
+---
+# Offset: 13476
+Mmm. That was so yummy!<Color:7>⑮<Color:Default>
+---
+# Offset: 13526
+I'm glad you liked it.
+---
+# Offset: 13549
+Thank you for the meal, Mr. Kiryu.<Color:7>⑮<Color:Default> So, do you think we
+could go out again sometime?
+---
+# Offset: 13660
+Yeah, sure. Absolutely.
+---
+# Offset: 13684
+Well, I guess I should be heading back.
+---
+# Offset: 13725
+Thank you for the meal.
+---
+# Offset: 13749
+Sure.
+---
+# Offset: 13755
+That was better than I thought it was going to be.
+---
+# Offset: 13806
+Well, I guess I should be heading back.
+---
+# Offset: 13847
+...
+---
+# Offset: 13851
+Is something wrong?
+---
+# Offset: 13871
+Well, the food was good, but to be honest, one of the
+dishes was something I've never cared for.
+---
+# Offset: 13969
+Oh. I'm sorry to hear that.
+---
+# Offset: 13997
+Well, I guess I should be heading back.
+---
+# Offset: 14037
+(Poor thing. I made her eat something she doesn't like.)
+---
+# Offset: 14095
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14144
+Whew! We finally made it!
+---
+# Offset: 14171
+Ooh, I love this place! It's always like one big party!<Color:7>⑮<Color:Default>
+---
+# Offset: 14253
+Yeah, I like it, too.
+---
+# Offset: 14275
+Let's go in!<Color:7>⑮<Color:Default>
+---
+# Offset: 14315
+Ooh, I love this place! It's always like one big party!<Color:7>⑮<Color:Default>
+---
+# Offset: 14397
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 14468
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 14540
+...
+---
+# Offset: 14544
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 14596
+(Hmm. I should've brought more money.)
+---
+# Offset: 14640
+Mmm. That was so yummy!<Color:7>⑮<Color:Default>
+---
+# Offset: 14690
+I'm glad you liked it.
+---
+# Offset: 14713
+Thank you for the meal, Mr. Kiryu.<Color:7>⑮<Color:Default>
+---
+# Offset: 14774
+Anyway, shall we head to the club now?
+---
+# Offset: 14813
+That sounds good.
+---
+# Offset: 14832
+Thank you for the meal.
+---
+# Offset: 14856
+Sure.
+---
+# Offset: 14862
+That was better than I thought it was going to be.
+---
+# Offset: 14913
+Anyway, shall we head to the club now?
+---
+# Offset: 14952
+That sounds good.
+---
+# Offset: 14971
+...
+---
+# Offset: 14975
+Is something wrong?
+---
+# Offset: 14995
+Well, the food was good, but to be honest, one of the
+dishes was something I've never cared for.
+---
+# Offset: 15093
+Oh. I'm sorry to hear that.
+---
+# Offset: 15121
+Anyway, shall we head to the club now?
+---
+# Offset: 15160
+That sounds good.
+---
+# Offset: 15179
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,32 @@
+﻿# Offset: 1640
+Go to Purgatory Underground?
+---
+# Offset: 1675
+(This is where those punks who sold me the serum are holed
+up.)
+---
+# Offset: 1740
+(I guess I oughta go and sort 'em out.)
+---
+# Offset: 1780
+(Eh, it can wait.)
+---
+# Offset: 1799
+(Yeah, they got it coming!)
+---
+# Offset: 1829
+(I better wait till Asagi is with me before I go into
+Kamurocho Hills.)
+---
+# Offset: 1905
+Yes
+---
+# Offset: 1909
+No
+---
+# Offset: 1912
+Go after them.
+---
+# Offset: 1927
+Some other time.
+---

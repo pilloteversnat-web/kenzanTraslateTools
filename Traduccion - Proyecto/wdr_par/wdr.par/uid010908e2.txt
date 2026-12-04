@@ -1,0 +1,81 @@
+﻿# Offset: 4368
+Phew!
+---
+# Offset: 4374
+I can't take much more of this.
+---
+# Offset: 4406
+Mr. Akiyama, was it? Thanks for saving our asses. Here,
+take this.
+---
+# Offset: 4474
+You got some ｼ<Color:8>Staminan Royale<Color:Default>.ｼ
+---
+# Offset: 4531
+You're pretty good with that thing, huh? You've gotta help
+me, please! Get me out of here!
+---
+# Offset: 4623
+You don't give up, do you?
+---
+# Offset: 4650
+I'm begging you! I'll give you all this money!
+---
+# Offset: 4697
+Yeah, right. Money's real useful at a time like this.
+---
+# Offset: 4751
+Oh well, I guess these clichｲs have their roles to play.
+---
+# Offset: 4808
+Hey! Who you calling a clichｲ?
+---
+# Offset: 4839
+I'm fed up with this! My little girl is only four. If I
+don't make it out, what's going to happen to her?
+---
+# Offset: 4946
+Hey, Mr. Akiyama!
+---
+# Offset: 4964
+We got trouble! That old bag is flipping out!
+---
+# Offset: 5010
+Old bag?
+---
+# Offset: 5019
+The old lady who kept saying we ought to repent! She
+opened the door mumblin' something about asking the
+zombies for forgiveness!
+---
+# Offset: 5151
+What?!
+---
+# Offset: 5158
+The zombies'll get in!
+---
+# Offset: 5181
+It's too late! They're already here!
+---
+# Offset: 5218
+Akiyama!
+---
+# Offset: 5227
+Let me guess, you could see this coming, too?
+---
+# Offset: 5273
+Heh heh. I knew that old lady was trouble.
+---
+# Offset: 5316
+You should've said something sooner!
+---
+# Offset: 5357
+Forgive them for their sins, oh great one! I place my soul
+in your hands.
+---
+# Offset: 5432
+Damn, this is all kinds of messed up!
+---
+# Offset: 5470
+Akiyama! Shoot them! Shoot them all!
+---

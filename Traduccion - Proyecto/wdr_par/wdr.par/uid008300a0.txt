@@ -1,0 +1,7 @@
+﻿# Offset: 576
+You want me to pose like a panther?
+---
+# Offset: 612
+Well, if you say so... But this is a special treat just for
+you, Mr. %s.<Color:255,200,200,255>⑮<Color:Default>
+---

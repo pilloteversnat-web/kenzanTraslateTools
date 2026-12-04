@@ -1,0 +1,148 @@
+﻿# Offset: 6281
+Mr. Goda! Did you get it? The sign?!
+---
+# Offset: 6319
+Yeah. A restaurant is nothin' without its sign, right? Don't
+let it wander away again.
+---
+# Offset: 6407
+I-I never thought you could get our sign back to us so fast.
+You're amazing!
+---
+# Offset: 6485
+Mr. Goda, thank you very much!
+---
+# Offset: 6516
+Boss! Do you think we should ask him? I think he could do it!
+---
+# Offset: 6578
+Hmm, yes. I'm sure he could. But we really have no right to
+ask such a thing, do we?
+---
+# Offset: 6664
+What is it?
+---
+# Offset: 6676
+Well, the thing is, the zombies attacked the delivery truck
+the food was in.
+---
+# Offset: 6754
+They did, eh?
+---
+# Offset: 6768
+It was on Tenkaichi Street, toward the north end. Fortunately,
+the driver managed to get away unharmed.
+---
+# Offset: 6873
+Well, that's somethin', anyway.
+---
+# Offset: 6905
+Poor Hanada here was just about to come up with a new recipe,
+too.
+---
+# Offset: 6973
+Yeah?
+---
+# Offset: 6979
+We thought it might bring some cheer to the people of this
+town if we could serve something new, something different,
+you see.
+---
+# Offset: 7108
+A caring gesture toward the people who made it out of
+the quarantine zone alive.
+---
+# Offset: 7190
+So I asked Hanada here to come up with a new dish with
+stewed giblets.
+---
+# Offset: 7262
+I knew he could come up with a completely new taste,
+something truly unique.
+---
+# Offset: 7340
+I told him it was impossible under these circumstances,
+but I decided to give it a try, anyway, as a matter of
+professional pride.
+---
+# Offset: 7473
+Besides, it was the only thing I could do for the poor
+people of this town.
+---
+# Offset: 7550
+Thank you, Hanada.
+---
+# Offset: 7569
+Once I got started, it went surprisingly well. I even amazed
+myself.
+---
+# Offset: 7639
+And I thought to myself, these stewed giblets are so good,
+they just might lift the people's spirits.
+---
+# Offset: 7742
+But the dish still lacks something, we feel. Maybe if we had
+one of the ingredients on the truck, Hanada could complete
+it.
+---
+# Offset: 7868
+It all comes back to Watamin-chi's three principles:
+atmosphere, delicious food, and service.
+---
+# Offset: 7963
+And this falls under the "delicious food" part, yeah?
+---
+# Offset: 8017
+Exactly! But the delivery truck is destroyed, and each
+ingredient would have to be brought by hand. What I need
+right now is a certain taste.
+---
+# Offset: 8161
+And what's that?
+---
+# Offset: 8178
+It needs to be new but comforting, and solid and filling.
+That's the certain something Hanada's new dish lacks.
+---
+# Offset: 8291
+Please help me, Mr. Goda! Please get the ingredient from the
+truck! If we don't hurry, the vision I have in my head will
+disappear!
+---
+# Offset: 8425
+Could you please find this "certain something" on the truck
+and bring it to us?
+---
+# Offset: 8506
+Hmm. I dunno.
+---
+# Offset: 8520
+With your skills, I'm sure you'll find the very thing we need.
+---
+# Offset: 8583
+Ya give me too much credit.
+---
+# Offset: 8611
+It'll be a dangerous task, but do you think you could do
+this for us?
+---
+# Offset: 8682
+It ain't Watamin-chi until ya have all three principles, right?
+I'll do it.
+---
+# Offset: 8759
+Mr. Goda, you are very kind.
+---
+# Offset: 8788
+I have a takoyaki stand myself. Trust me. I know what it's
+like to go for a certain taste.
+---
+# Offset: 8880
+We're kindred spirits, then.
+---
+# Offset: 8909
+It's a fair distance to Tenkaichi Street. Do be careful.
+---
+# Offset: 8966
+Good luck!
+---

@@ -1,0 +1,213 @@
+﻿# Offset: 10508
+Be careful. There's something dangerous in that event
+space.
+---
+# Offset: 10570
+Did you find Nishida's notebook?
+---
+# Offset: 10603
+Yeah.
+---
+# Offset: 10609
+Oh, good. This way, then.
+---
+# Offset: 10640
+The combination's in here?
+---
+# Offset: 10667
+Should be, yes. Have a look, sir.
+---
+# Offset: 10701
+All right.
+---
+# Offset: 10712
+(Let's see...)
+---
+# Offset: 10727
+I bought a safe like the boss said. Why he wants it, I got
+no idea. All I know's it weighs a freaking ton. Got it
+upstairs eventually though.
+
+Manual says the default combination's "9999."
+---
+# Offset: 10920
+Figured I couldn't leave it set to the default, so I changed
+the code. Made it "5701," same as the room number.
+
+I figure that'll be easy to remember.
+---
+# Offset: 11074
+The boss punched me. Said there was no way he
+could remember a combination that complicated.
+
+I changed it to "4649" to match the boss's phone number.
+---
+# Offset: 11228
+The boss doesn't know his own phone number!
+Punched me again. Hurts like a bitch.
+
+This time I wrote out the combination and gave him a copy.
+---
+# Offset: 11373
+Huh? All the digits are bumped down by one.
+Must've happened when the boss kicked it
+yesterday.
+
+I bet you anything he lost the memo I gave him.
+---
+# Offset: 11522
+The boss hasn't said another word about the safe.
+Maybe he just forgot?
+
+We've got spares of the event hall key, so that's no biggie,
+but the drinks he had in there are gonna rot so hard...
+---
+# Offset: 11717
+Well? You got the code?
+---
+# Offset: 11741
+Quit screwin' around.
+---
+# Offset: 11763
+Last chance, Kiryu.
+---
+# Offset: 11783
+Yeah, it's...
+---
+# Offset: 11797
+Yeah, it's...
+---
+# Offset: 11813
+Nh? That's not it?
+---
+# Offset: 11832
+C'mon, Kiryu. We ain't got time for this.
+---
+# Offset: 11874
+(Guess that wasn't it. Hmm...)
+---
+# Offset: 11905
+Not that either.
+---
+# Offset: 11922
+I said we ain't got time! Quit dickin' around!
+---
+# Offset: 11969
+(I have to get this one right. Okay...)
+---
+# Offset: 12009
+Sorry.
+---
+# Offset: 12016
+For fuck's sake! Move yer ass!
+---
+# Offset: 12051
+There, it's open.
+---
+# Offset: 12069
+R-Right...
+---
+# Offset: 12080
+Oh, man. The boss'd flip if he saw what you did to his
+drink stash...
+---
+# Offset: 12151
+You got the ｼ<Color:8>Event Hall Key<Color:Default>.ｼ
+---
+# Offset: 12206
+That thing upstairs is dangerous. I mean it. Please, be
+careful.
+---
+# Offset: 12275
+I'm in.
+---
+# Offset: 12287
+You got the ｼ<Color:8>Event Hall Key<Color:Default>.ｼ
+---
+# Offset: 12342
+You got a ｼ<Color:8>Staminan Spark<Color:Default>.ｼ
+---
+# Offset: 12395
+You got a ｼ<Color:8>Staminan Royale<Color:Default>.ｼ
+---
+# Offset: 12449
+That thing upstairs is dangerous. I mean it. Please, be
+careful.
+---
+# Offset: 12518
+Nishida's notebook has to be upstairs in the storage room,
+sir.
+---
+# Offset: 12584
+Youｷ Fourth Chairman?!
+---
+# Offset: 12607
+Majima's boys? Good to see you're okay.
+---
+# Offset: 12647
+Just barely, sir, but yes. Can I ask what brings you here?
+---
+# Offset: 12706
+I've got business in the penthouse.
+---
+# Offset: 12742
+I'm not sure there's a clear way up, sir.
+---
+# Offset: 12784
+I think we can force a door, kid.
+---
+# Offset: 12818
+That's not what I mean. Just above us is an event space,
+and there's some... Some thing in there. Something big.
+---
+# Offset: 12932
+Big?
+---
+# Offset: 12937
+I haven't seen it, but it's got to be huge, sir. A whole
+team of boys went up there seriously strapped, and that
+thing tore through them.
+---
+# Offset: 13077
+We locked it in there, but a door won't hold it for long.
+I've been waiting here, pissing my pants...
+---
+# Offset: 13180
+We'd better take care of it on our way, then.
+---
+# Offset: 13226
+Let's have that key, kid. We'll handle it.
+---
+# Offset: 13269
+I'm afraid the guy with the key got bit, sir.
+---
+# Offset: 13315
+There's a spare in that safe, but I don't know the
+combination.
+---
+# Offset: 13380
+Nishida was in charge of it. I think he left his notebook
+upstairs in the storage room.
+---
+# Offset: 13469
+Tch. So we get to haul ass up there hopin' he wrote down
+the combination?
+---
+# Offset: 13544
+We'll get the notebook. You guys stay here.
+---
+# Offset: 13588
+Yes, sir. Sorry to make you jump through hoops.
+---
+# Offset: 13637
+Check the notebook.
+---
+# Offset: 13657
+Enter the code.
+---
+# Offset: 13673
+Check the notebook.
+---
+# Offset: 13693
+Enter the code.
+---

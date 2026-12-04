@@ -1,0 +1,54 @@
+﻿# Offset: 2536
+I asked someone from the club to take care of Mr. Senba.
+His injury wasn't as bad as we thought, so it looks like he'll
+be okay.
+---
+# Offset: 2667
+Are you all right? That was a pretty scary end to what was
+supposed to be a fun date.
+---
+# Offset: 2754
+I'm fine. And it wasn't quite as scary as it could've been,
+with Mr. Senba looking out for me.
+---
+# Offset: 2850
+But when we really got in trouble, you came running. You
+were so cool!
+---
+# Offset: 2922
+I'm just glad I made it in time.
+---
+# Offset: 2955
+And then when two men who were fighting over me
+acknowledged each other's strength and shook hands! Ooh, it
+was just like a romance manga!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3136
+Tsk. Do you even realize how much danger you were
+really in?
+---
+# Offset: 3198
+Hee hee! And now to the victor, I award the prize: me!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3293
+Slow down a minute. You're not really taking Senba's whole
+contest thing to heart, are you?
+---
+# Offset: 3386
+Maybe. Maybe not. But in any case, I can't hold my feelings
+back anymore. I want to be your girl!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 3525
+Youｷ Heh, you finally learned to speak your mind. You've
+really grown up.
+---
+# Offset: 3600
+And that's all thanks to you. I never would have gained
+this kind of confidence just working at the hostess club.
+---
+# Offset: 3715
+Well, you know I feel the same way about you.
+---
+# Offset: 3761
+Then let's go have a date right away!<Color:255,200,200,255>⑮<Color:Default>
+---

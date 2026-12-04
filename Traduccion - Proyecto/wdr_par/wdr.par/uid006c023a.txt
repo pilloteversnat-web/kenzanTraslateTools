@@ -1,0 +1,154 @@
+﻿# Offset: 13277
+Oh, boy! I wonder what you're going to buy me!
+---
+# Offset: 13324
+Let's just go in.
+---
+# Offset: 13343
+Oh, boy! I wonder what you're going to buy me!
+---
+# Offset: 13390
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 13429
+What? Are you serious?
+---
+# Offset: 13452
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 13536
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 13599
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 13668
+Oh, I'm so happy! Thank you, Mr. Majima!<Color:7>⑮<Color:Default>
+---
+# Offset: 13735
+Yeah, well, ya acted like somebody buys ya a present every
+day of yer life. Kinda killed my buzz.
+---
+# Offset: 13834
+But I really love this! I'll treasure it always.<Color:7>⑮<Color:Default>
+---
+# Offset: 13909
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 14000
+Are you really sure about this? I won't give it back later,
+even if you beg me to, you know!
+---
+# Offset: 14094
+What kinda cheap bastard do ya think I am?!
+---
+# Offset: 14138
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 14229
+...
+---
+# Offset: 14233
+What's the matter with you?
+---
+# Offset: 14261
+Mr. Majima, you have absolutely no sense of style. I mean,
+what am I supposed to do with this?
+---
+# Offset: 14357
+What are ya talkin' about? I think it's cool.
+---
+# Offset: 14403
+About the only thing it's good for is bringing it to Ebisu
+Pawn. Anyway, I'll be going now.
+---
+# Offset: 14496
+(What was I supposed to buy her?)
+---
+# Offset: 14531
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14584
+Oh, boy! I wonder what you're going to buy me!
+---
+# Offset: 14631
+Let's just go in.
+---
+# Offset: 14650
+Oh, boy! I wonder what you're going to buy me!
+---
+# Offset: 14697
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 14736
+What? Are you serious?
+---
+# Offset: 14759
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 14843
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 14906
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 14975
+Oh, I'm so happy! Thank you, Mr. Majima!<Color:7>⑮<Color:Default>
+---
+# Offset: 15042
+Yeah, well, ya acted like somebody buys ya a present every
+day of yer life. Kinda killed my buzz.
+---
+# Offset: 15141
+But I really love this! I'll treasure it always.<Color:7>⑮<Color:Default>
+---
+# Offset: 15216
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 15306
+Yeah, okay.
+---
+# Offset: 15319
+Are you really sure about this? I won't give it back later,
+even if you beg me to, you know!
+---
+# Offset: 15413
+What kinda cheap bastard do ya think I am?!
+---
+# Offset: 15457
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 15547
+Yeah, okay.
+---
+# Offset: 15560
+...
+---
+# Offset: 15564
+What's the matter with you?
+---
+# Offset: 15592
+Mr. Majima, you have absolutely no sense of style. I mean,
+what am I supposed to do with this?
+---
+# Offset: 15688
+What are ya talkin' about? I think it's cool.
+---
+# Offset: 15734
+About the only thing it's good for is bringing it to Ebisu
+Pawn. Anyway, I'll be going now.
+---
+# Offset: 15827
+(What was I supposed to buy her?)
+---
+# Offset: 15862
+Critical error! Dialog selection flag not set.
+---

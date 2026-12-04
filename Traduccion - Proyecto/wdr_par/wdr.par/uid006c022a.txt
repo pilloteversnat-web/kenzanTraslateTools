@@ -1,0 +1,154 @@
+﻿# Offset: 12248
+Whew! We finally made it!
+---
+# Offset: 12275
+Oh boy! What are you going to buy me?
+---
+# Offset: 12313
+Let's just go in.
+---
+# Offset: 12332
+Oh boy! What are you going to buy me?
+---
+# Offset: 12370
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 12441
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 12513
+...
+---
+# Offset: 12517
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 12569
+(Hmm. I should've brought more money.)
+---
+# Offset: 12613
+I love what you bought me! I could never buy anything like
+this on my own, so you don't know how happy I am!<Color:7>⑮<Color:Default>
+---
+# Offset: 12749
+I'm glad.
+---
+# Offset: 12759
+Thank you so much! I'll always treasure it.<Color:7>⑮<Color:Default>
+---
+# Offset: 12829
+Well, I guess I should be heading back.
+---
+# Offset: 12870
+I can't believe you really bought this for me! Thank you
+very much.<Color:7>⑮<Color:Default>
+---
+# Offset: 12965
+You're welcome.
+---
+# Offset: 12981
+Well, I guess I should be heading back.
+---
+# Offset: 13022
+...
+---
+# Offset: 13026
+Is something wrong?
+---
+# Offset: 13046
+Um, I don't think this really suits me.
+---
+# Offset: 13086
+You don't?
+---
+# Offset: 13097
+Well, I guess I should be heading back.
+---
+# Offset: 13137
+(I bought her something she doesn't care for. Now I feel
+bad...)
+---
+# Offset: 13204
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13253
+Whew! We finally made it!
+---
+# Offset: 13280
+Oh boy! What are you going to buy me?
+---
+# Offset: 13318
+Let's just go in.
+---
+# Offset: 13337
+Oh boy! What are you going to buy me?
+---
+# Offset: 13375
+Hold on a second. Come to think of it, I don't have much
+money on me.
+---
+# Offset: 13446
+Huh? But don't most grownups at least have a credit card or
+something?
+---
+# Offset: 13518
+...
+---
+# Offset: 13522
+Wait a minute. Seriously? But we came all this way!
+---
+# Offset: 13574
+(Hmm. I should've brought more money.)
+---
+# Offset: 13618
+I love what you bought me! I could never buy anything like
+this on my own, so you don't know how happy I am!<Color:7>⑮<Color:Default>
+---
+# Offset: 13754
+I'm glad.
+---
+# Offset: 13764
+Thank you so much! I'll always treasure it.<Color:7>⑮<Color:Default>
+---
+# Offset: 13834
+Anyway, shall we head to the club now?
+---
+# Offset: 13873
+That sounds good.
+---
+# Offset: 13892
+I can't believe you really bought this for me! Thank you
+very much.<Color:7>⑮<Color:Default>
+---
+# Offset: 13987
+You're welcome.
+---
+# Offset: 14003
+Anyway, shall we head to the club now?
+---
+# Offset: 14042
+That sounds good.
+---
+# Offset: 14061
+...
+---
+# Offset: 14065
+Is something wrong?
+---
+# Offset: 14085
+Um, I don't think this really suits me.
+---
+# Offset: 14125
+You don't?
+---
+# Offset: 14136
+Anyway, shall we head to the club now?
+---
+# Offset: 14175
+(I bought her something she doesn't care for. Now I feel
+bad...)
+---
+# Offset: 14242
+Critical error! Dialog selection flag not set.
+---

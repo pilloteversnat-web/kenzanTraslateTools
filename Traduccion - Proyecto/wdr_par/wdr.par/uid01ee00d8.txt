@@ -1,0 +1,92 @@
+﻿# Offset: 3065
+----Change e----.
+----Change e----.
+---
+# Offset: 3102
+----Change e----.
+----Change e----.
+
+----Change e----.
+---
+# Offset: 3160
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.<Color:14>----Change e----.<Color:Default>----Change e----.
+----Change e----.
+---
+# Offset: 3646
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+<Sign:0>----Change e----.
+
+----Change e----.
+----Change e----.
+---
+# Offset: 3775
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+----Change e----.
+<Sign:0>----Change e----.
+
+----Change e----.
+----Change e----.
+---
+# Offset: 3923
+<Color:14>----Change e----.<Color:Default>
+----Change e----.<Sign:0>----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+---
+# Offset: 4069
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4190
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4330
+<Color:14>----Change e----.<Color:Default>
+----Change e----.
+----Change e----.
+
+----Change e----.
+----Change e----.
+----Change e----.
+---
+# Offset: 4470
+----Change e----.
+----Change e----.
+---
+# Offset: 4508
+----Change e----.
+---
+# Offset: 4527
+----Change e----.
+---
+# Offset: 4545
+----Change e----.
+---
+# Offset: 4563
+----Change e----.
+---
+# Offset: 4581
+----Change e----.
+---
+# Offset: 4599
+----Change e----.
+---

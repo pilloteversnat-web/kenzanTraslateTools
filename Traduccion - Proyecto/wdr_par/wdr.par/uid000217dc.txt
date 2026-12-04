@@ -1,0 +1,98 @@
+﻿# Offset: 4071
+Oh, you again. That contact from the Majima Family still
+hasn't shown.
+---
+# Offset: 4143
+I just wish I could get into the quarantine zone somehow.
+---
+# Offset: 4202
+Hm? Say, you wouldn't happen to be from the Majima Family,
+would you?
+---
+# Offset: 4273
+What?
+---
+# Offset: 4279
+Oh, sorry, it must be my mistake.
+---
+# Offset: 4313
+Why did you think I'm part of the Majima Family?
+---
+# Offset: 4362
+Oh, no, it's just... I was waiting for someone. It's already
+been two hours.
+---
+# Offset: 4440
+You see, I'm a director from a local TV station. I was told
+I could shoot some footage of the zombies here.
+---
+# Offset: 4549
+An anonymous source told me he could get me into the
+quarantine zone. I later learned that he's in the Majima
+Family.
+---
+# Offset: 4669
+But he never showed. We were supposed to meet a couple of
+hours ago.
+---
+# Offset: 4739
+So you thought I might be your contact from the Majima Family?
+---
+# Offset: 4802
+Yes, well, sorry to have bothered you.
+---
+# Offset: 4841
+Two hours late, and no call? Maybe he ran into some kind of
+a problem.
+---
+# Offset: 4913
+I suppose so. But if this zombie scare is really true, it'll
+be quite a scoop for our station.
+---
+# Offset: 5009
+Isn't there some way I could get into the quarantine zone?
+---
+# Offset: 5068
+Don't look at me.
+---
+# Offset: 5086
+I didn't think so. I guess I'll wait a bit longer for my
+contact from the Majima Family.
+---
+# Offset: 5176
+I'll get you in.
+---
+# Offset: 5193
+Really? You know how to get past the barricade?
+---
+# Offset: 5241
+Yeah.
+---
+# Offset: 5247
+Great! I'll gladly pay you once I get the footage I need.
+---
+# Offset: 5305
+Fine.
+---
+# Offset: 5311
+Oh, and by the way, my name is Anzai.
+---
+# Offset: 5349
+Kiryu.
+---
+# Offset: 5356
+Nice to meet you, Kiryu. Looking forward to working with
+you.
+---
+# Offset: 5420
+I'll get you in.
+---
+# Offset: 5437
+Don't look at me.
+---
+# Offset: 5455
+I'll get you in.
+---
+# Offset: 5472
+Don't look at me.
+---

@@ -1,0 +1,154 @@
+﻿# Offset: 13061
+So what kind of present are you going to give me?
+---
+# Offset: 13111
+You'll have to wait and see.
+---
+# Offset: 13140
+Ooh, I can't wait! Shall we go in?
+---
+# Offset: 13176
+So what kind of present are you going to give me?
+---
+# Offset: 13226
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 13296
+What?! Really?!
+---
+# Offset: 13312
+Sorry.
+---
+# Offset: 13319
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 13420
+(No money, no date, huh?)
+---
+# Offset: 13454
+What a lovely gift!<Color:7>⑮<Color:Default>
+---
+# Offset: 13500
+It really suits you.
+---
+# Offset: 13521
+I'll treasure it. Thank you very much.<Color:7>⑮<Color:Default>
+---
+# Offset: 13586
+Let's go out again sometime.<Color:7>⑮<Color:Default>
+Well, I'll be going now.
+---
+# Offset: 13668
+Are you sure? Thank you very much.
+---
+# Offset: 13703
+You're welcome.
+---
+# Offset: 13719
+I'll treasure it. Well, I'll be going now.
+---
+# Offset: 13763
+...
+---
+# Offset: 13767
+Is something wrong?
+---
+# Offset: 13787
+I don't think this really suits me...
+---
+# Offset: 13825
+You don't?
+---
+# Offset: 13836
+I guess I'll be going now. I'll see you at the club again
+sometime.
+---
+# Offset: 13905
+(I gave her something that isn't her taste. Now I feel
+bad.)
+---
+# Offset: 13968
+Critical error! Dialog selection flag not set.
+---
+# Offset: 14021
+So what kind of present are you going to give me?
+---
+# Offset: 14071
+You'll have to wait and see.
+---
+# Offset: 14100
+Ooh, I can't wait! Shall we go in?
+---
+# Offset: 14136
+So what kind of present are you going to give me?
+---
+# Offset: 14186
+Hold on a second. Come to think of it, I don't have much
+cash on me.
+---
+# Offset: 14256
+What?! Really?!
+---
+# Offset: 14272
+Sorry.
+---
+# Offset: 14279
+Well, that's too bad. Let's just try again another time,
+shall we? I'll be seeing you, Mr. Akiyama.
+---
+# Offset: 14380
+(No money, no date, huh?)
+---
+# Offset: 14414
+What a lovely gift!<Color:7>⑮<Color:Default>
+---
+# Offset: 14460
+It really suits you.
+---
+# Offset: 14481
+I'll treasure it. Thank you very much.<Color:7>⑮<Color:Default>
+---
+# Offset: 14546
+I had such a good time. We should head to the club now for
+my shift, though.
+---
+# Offset: 14624
+Oh, you're right. Okay.
+---
+# Offset: 14649
+Are you sure? Thank you very much.
+---
+# Offset: 14684
+You're welcome.
+---
+# Offset: 14700
+I'll treasure it. We should head to the club now for my
+shift, though.
+---
+# Offset: 14772
+Oh, you're right. Okay.
+---
+# Offset: 14797
+...
+---
+# Offset: 14801
+Is something wrong?
+---
+# Offset: 14821
+I don't think this really suits me...
+---
+# Offset: 14859
+You don't?
+---
+# Offset: 14870
+Let's just go to the club now for my shift.
+---
+# Offset: 14914
+(I gave her something that isn't her taste. Now I feel
+bad.)
+---
+# Offset: 14977
+Critical error! Dialog selection flag not set.
+---

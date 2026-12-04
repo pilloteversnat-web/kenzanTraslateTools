@@ -1,0 +1,91 @@
+﻿# Offset: 4905
+H-Help me... I don't wanna become a... a zombie!
+---
+# Offset: 4954
+It took all I had to get this far. Please, don't kill me!
+---
+# Offset: 5012
+You really get bit?
+---
+# Offset: 5032
+I did... But I'm still alive! Don't shoot! Please, help me!
+---
+# Offset: 5092
+...
+---
+# Offset: 5096
+Hey! Get away from him, man!
+---
+# Offset: 5125
+He could turn any second!
+---
+# Offset: 5151
+Hurry up and kill him! We can't let a zombie in here!
+---
+# Offset: 5205
+All right, everybody calm down! I've got a cure right here!
+---
+# Offset: 5266
+A cure?
+---
+# Offset: 5274
+That's right! A counternecrotic, developed by the SDF. One shot
+neutralizes the zombie toxin!
+---
+# Offset: 5369
+You serious?
+---
+# Offset: 5382
+Hang in there one more minute, buddy. Let's get the serum
+in you!
+---
+# Offset: 5453
+There, see that? Good as new!
+---
+# Offset: 5483
+I... I feel fine. No, I feel great! I'm not gonna be a zombie
+after all!
+---
+# Offset: 5557
+It's not public knowledge, but these are being issued to all
+SDF personnel.
+---
+# Offset: 5634
+I can't sit by and let civilians suffer, though. I'll risk
+the consequences if it means saving lives!
+---
+# Offset: 5737
+I've been giving out my share for free, but now I'm down to
+my last vial!
+---
+# Offset: 5812
+What?! Only one left?!
+---
+# Offset: 5835
+The only fair thing is to put it up for auction.
+---
+# Offset: 5884
+How much do you want?! I'll pay anything!
+---
+# Offset: 5926
+No, me! Give it to me!
+---
+# Offset: 5949
+There's really only one left?!
+---
+# Offset: 5980
+Can't you get any more?!
+---
+# Offset: 6005
+I understand your frustration, folks, but I'm afraid
+that's the reality of it.
+---
+# Offset: 6085
+Now, let's start the bidding at... \100,000!
+---
+# Offset: 6130
+Only a hundred grand?! Are you kidding?
+---
+# Offset: 6170
+100,000 folks! Do I hear 100 grand?!
+---

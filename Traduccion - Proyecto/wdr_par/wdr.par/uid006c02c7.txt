@@ -1,0 +1,162 @@
+﻿# Offset: 11364
+Phew, we made it!
+---
+# Offset: 11383
+I'm looking forward to a nice soak! Then maybe we can play
+some table tennis after?<Color:7>⑮<Color:Default>
+---
+# Offset: 11494
+I'm game.
+---
+# Offset: 11504
+Great! Let's head inside.
+---
+# Offset: 11531
+I'm looking forward to a nice soak! Then maybe we can play
+some table tennis after?<Color:7>⑮<Color:Default>
+---
+# Offset: 11642
+Let's head in!
+---
+# Offset: 11657
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11702
+What? Really?
+---
+# Offset: 11716
+Sorry...
+---
+# Offset: 11725
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11812
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11857
+You never told me you were a table tennis pro!<Color:7>⑮<Color:Default>
+---
+# Offset: 11930
+Heh, I ain't one to brag.
+---
+# Offset: 11956
+This was a lot of fun, Mr. Goda. We'll have to do this
+again!<Color:7>⑮<Color:Default>
+---
+# Offset: 12045
+Now that I'm all warm and refreshed, it's time to head
+back!
+---
+# Offset: 12108
+Ha ha, we tied!
+---
+# Offset: 12124
+I was so close...
+---
+# Offset: 12142
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 12231
+For now, I should be getting back.
+---
+# Offset: 12267
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 12328
+Bah. I got all distracted lookin' at ya.
+---
+# Offset: 12369
+Hee hee, what sort of excuse is that?<Color:7>⑮<Color:Default>
+---
+# Offset: 12433
+Now that I'm all warm and refreshed, it's time to head
+back!
+---
+# Offset: 12496
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12558
+Phew, we made it!
+---
+# Offset: 12577
+I'm looking forward to a nice soak! Then maybe we can play
+some table tennis after?<Color:7>⑮<Color:Default>
+---
+# Offset: 12688
+I'm game.
+---
+# Offset: 12698
+Great! Let's head inside.
+---
+# Offset: 12725
+I'm looking forward to a nice soak! Then maybe we can play
+some table tennis after?<Color:7>⑮<Color:Default>
+---
+# Offset: 12836
+Let's head in!
+---
+# Offset: 12851
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12896
+What? Really?
+---
+# Offset: 12910
+Sorry...
+---
+# Offset: 12919
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 13006
+(Gotta remember to bring enough dough.)
+---
+# Offset: 13054
+You never told me you were a table tennis pro!<Color:7>⑮<Color:Default>
+---
+# Offset: 13127
+Heh, I ain't one to brag.
+---
+# Offset: 13153
+This was a lot of fun, Mr. Goda. Ready to head back now
+that we're all warm and relaxed?
+---
+# Offset: 13243
+Sure.
+---
+# Offset: 13250
+Ha ha, we tied!
+---
+# Offset: 13266
+I was so close...
+---
+# Offset: 13284
+We both were. I suppose we'll have to come back and
+practice!<Color:7>⑮<Color:Default>
+---
+# Offset: 13373
+Still, it was fun! Shall we head back to the club?
+---
+# Offset: 13424
+Sure.
+---
+# Offset: 13431
+Sorry, Mr. Goda. I win this round!<Color:7>⑮<Color:Default>
+---
+# Offset: 13492
+Bah. I got all distracted lookin' at ya.
+---
+# Offset: 13533
+Hee hee, what sort of excuse is that?<Color:7>⑮<Color:Default>
+---
+# Offset: 13597
+Ready to head back now that we're all warm and relaxed?
+---
+# Offset: 13653
+Sure.
+---
+# Offset: 13660
+Serious error! No conversation selection flag has been set!
+---

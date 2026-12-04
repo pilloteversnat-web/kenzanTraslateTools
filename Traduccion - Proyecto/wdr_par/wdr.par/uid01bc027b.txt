@@ -1,0 +1,6 @@
+﻿# Offset: 644
+The office is in this building.
+---
+# Offset: 676
+We're goin' in, then.
+---

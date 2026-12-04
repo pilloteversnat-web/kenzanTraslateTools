@@ -1,0 +1,55 @@
+﻿# Offset: 3561
+I'm sorry, man. Honest. Here's your money!
+---
+# Offset: 3604
+You got back \200,000.
+---
+# Offset: 3627
+And here. This is for your trouble.
+---
+# Offset: 3663
+You got a ｼ<Color:8>Platinum Plate<Color:Default>.ｼ
+---
+# Offset: 3716
+Hmph, fine. I'll let ya go. This time.
+---
+# Offset: 3755
+You gotta be kidding me.
+---
+# Offset: 3780
+More of them?!
+---
+# Offset: 3795
+M-Majima! Mr. Majima!
+---
+# Offset: 3817
+You have to help us!
+---
+# Offset: 3838
+Why?
+---
+# Offset: 3843
+Why?!
+---
+# Offset: 3849
+Mr. Majima!
+---
+# Offset: 3861
+Hee hee... Ain't you guys adorable!
+---
+# Offset: 3897
+Why the hell should I lift a finger to save yer asses now
+that I got my money back?
+---
+# Offset: 3982
+What?! You can't...
+---
+# Offset: 4003
+W-Waaaaugh!
+---
+# Offset: 4015
+Graaaaah!
+---
+# Offset: 4025
+Poor bastards didn't stand a chance. *Snrk*
+---

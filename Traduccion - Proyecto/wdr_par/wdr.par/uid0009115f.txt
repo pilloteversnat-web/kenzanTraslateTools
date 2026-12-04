@@ -1,0 +1,25 @@
+﻿# Offset: 1337
+It IS you, Mr. Goda!
+---
+# Offset: 1358
+Yeah, uh...
+---
+# Offset: 1370
+You saved me back on Pink Street.
+---
+# Offset: 1404
+I swear, one more minute, and I'd have been zombie food.
+I owe you way more than this, but hey, it's a start.
+---
+# Offset: 1515
+You got a ｼ<Color:8>Tauriner ++<Color:Default>.ｼ
+---
+# Offset: 1565
+Thanks, pal.
+---
+# Offset: 1578
+I hope it helps you save more guys like me!
+---
+# Offset: 1622
+It just might.
+---

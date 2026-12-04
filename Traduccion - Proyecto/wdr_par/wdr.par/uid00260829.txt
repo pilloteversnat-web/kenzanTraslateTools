@@ -1,0 +1,38 @@
+﻿# Offset: 1768
+Excuse me, Miss. Do you know a fellow named Tezuka?
+---
+# Offset: 1820
+What? What do you want?
+---
+# Offset: 1844
+I'm looking for Tezuka. Do you have any idea where he is?
+---
+# Offset: 1902
+I'm just about to meet up with him, actually.
+---
+# Offset: 1948
+Oh, really? Are you by any chance about to give him some
+money?
+---
+# Offset: 2013
+What?! How did you know that?!
+---
+# Offset: 2044
+I wouldn't do it if I were you. He's a con artist.
+---
+# Offset: 2095
+WHAT?!
+---
+# Offset: 2102
+It's true. My friend was just scammed by him, as a matter
+of fact.
+---
+# Offset: 2170
+I don't know who you are, but you're the one who seems
+suspicious, quite frankly! I bet you're trying to scam me
+of my money yourself!
+---
+# Offset: 2308
+(I guess I can't blame her. Oh, well. I'll just follow
+her. I bet they'll be meeting up at a cafｲ, too.)
+---

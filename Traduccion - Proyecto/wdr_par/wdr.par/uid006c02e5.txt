@@ -1,0 +1,160 @@
+﻿# Offset: 12236
+Wh-What on earth was that thing?!
+---
+# Offset: 12270
+Ha ha! Just think of it as a little light entertainment
+before the main attraction.
+---
+# Offset: 12356
+I'm pretty good, you know. You'll see!
+---
+# Offset: 12395
+Oh, yeah? Bring it on. I like a good challenge!
+---
+# Offset: 12443
+Let's go in, then.
+---
+# Offset: 12463
+I'm pretty good, you know. You'll see!
+---
+# Offset: 12502
+Let's go in, then.
+---
+# Offset: 12521
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 12560
+What? Are you serious?
+---
+# Offset: 12583
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 12667
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 12730
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 12796
+I'm surprised you're so good at pool! Somehow, I didn't
+think you were the type.
+---
+# Offset: 12878
+I was just foolin' around, but the ball kept doin' pretty
+much what I wanted. Some call that luck. I call that skill!
+---
+# Offset: 12997
+I had so much fun! I hope you'll take me out again
+sometime.
+---
+# Offset: 13059
+Well, I'll be seeing you at the club!<Color:7>⑮<Color:Default>
+---
+# Offset: 13124
+Hee hee! A tie! Not bad, huh?
+---
+# Offset: 13154
+Hey, you are pretty damn good, girl!
+---
+# Offset: 13191
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 13282
+Poor Mr. Majima! You got trounced!<Color:7>⑮<Color:Default>
+---
+# Offset: 13343
+That's funny. The pool goddess always looked out for me
+before...
+---
+# Offset: 13410
+I had so much fun! Anyway, I guess I'll be going now.
+---
+# Offset: 13465
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13514
+Wh-What on earth was that thing?!
+---
+# Offset: 13548
+Ha ha! Just think of it as a little light entertainment
+before the main attraction.
+---
+# Offset: 13634
+I'm pretty good, you know. You'll see!
+---
+# Offset: 13673
+Oh, yeah? Bring it on. I like a good challenge!
+---
+# Offset: 13721
+Let's go in, then.
+---
+# Offset: 13741
+I'm pretty good, you know. You'll see!
+---
+# Offset: 13780
+Let's go in, then.
+---
+# Offset: 13799
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 13838
+What? Are you serious?
+---
+# Offset: 13861
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 13945
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 14008
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 14074
+I'm surprised you're so good at pool! Somehow, I didn't
+think you were the type.
+---
+# Offset: 14156
+I was just foolin' around, but the ball kept doin' pretty
+much what I wanted. Some call that luck. I call that skill!
+---
+# Offset: 14275
+I hope you'll take me out again sometime! Well, shall we
+head to the club now?
+---
+# Offset: 14355
+Yeah, okay.
+---
+# Offset: 14368
+Hee hee! A tie! Not bad, huh?
+---
+# Offset: 14398
+Hey, you are pretty damn good, girl!
+---
+# Offset: 14435
+I hope you'll take me out again sometime! Well, shall we
+head to the club now?
+---
+# Offset: 14515
+Yeah, okay.
+---
+# Offset: 14528
+Poor Mr. Majima! You got trounced!<Color:7>⑮<Color:Default>
+---
+# Offset: 14589
+That's funny. The pool goddess always looked out for me
+before...
+---
+# Offset: 14656
+I had so much fun! Well, shall we head to the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14738
+Yeah, okay.
+---
+# Offset: 14751
+Critical error! Dialog selection flag not set.
+---

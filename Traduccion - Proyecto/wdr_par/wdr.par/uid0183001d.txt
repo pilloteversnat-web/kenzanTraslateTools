@@ -1,0 +1,6 @@
+﻿# Offset: 641
+Hey, let's try this place! I'm starving.
+---
+# Offset: 683
+Hey, let's try this place! I'm hungry.
+---

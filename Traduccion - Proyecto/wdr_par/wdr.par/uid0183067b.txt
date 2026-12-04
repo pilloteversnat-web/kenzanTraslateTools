@@ -1,0 +1,28 @@
+﻿# Offset: 668
+How to Play Nine-Ball
+---
+# Offset: 690
+Try to sink balls into the table's pockets,
+starting with lowest-numbered ball.
+---
+# Offset: 771
+Sinking a ball allows you to shoot again,
+otherwise it's your opponent's turn.
+---
+# Offset: 851
+The first player to sink the 9 ball wins.
+---
+# Offset: 893
+Fouls
+---
+# Offset: 899
+A foul results if the cue ball falls into a
+pocket or does not strike an object ball.
+---
+# Offset: 986
+The opposing player may then take a shot by
+placing the cue ball anywhere on the table.
+---
+# Offset: 1075
+Now, let's give it a try.
+---

@@ -1,0 +1,34 @@
+﻿# Offset: 1858
+Hey, you don't need to worry about those things outside
+anymore.
+---
+# Offset: 1924
+Huh? Really? You mean you took care of them for me?
+---
+# Offset: 1976
+Yeah.
+---
+# Offset: 1982
+Oh, thank you so much!
+---
+# Offset: 2010
+Hey, you're not hurt? Everything okay?
+---
+# Offset: 2049
+Thank god! I need you to clear away those things!
+---
+# Offset: 2099
+These things, huh?
+---
+# Offset: 2119
+All right. I'll see what I can do.
+---
+# Offset: 2154
+Sure, I'll give it a shot!
+---
+# Offset: 2181
+All right, I'll have a stab!
+---
+# Offset: 2210
+Okay, I'll see what I can do!
+---

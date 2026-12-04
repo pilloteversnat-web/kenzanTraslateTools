@@ -1,0 +1,122 @@
+﻿# Offset: 6022
+I can't leave the scene yet.
+---
+# Offset: 6051
+Head on over to the quarantine zone. I'll catch up with
+you later.
+---
+# Offset: 6120
+(Do I go after them?)
+---
+# Offset: 6142
+(Now's not the time for distractions.)
+---
+# Offset: 6184
+Oh, Kiryu.
+---
+# Offset: 6195
+So what happened here?
+---
+# Offset: 6218
+A jewel heist. Five perps, all dressed like zombies.
+---
+# Offset: 6271
+You're kidding.
+---
+# Offset: 6287
+Nope. They shot an employee, nabbed the gems and fled into
+the quarantine, zombie getups and all.
+---
+# Offset: 6388
+Our victim was shot while trying to press the alarm button.
+---
+# Offset: 6448
+...
+---
+# Offset: 6452
+No doubt the perps planned on fleeing into the quarantine
+zone from the start.
+---
+# Offset: 6532
+You think they're safe in the quarantine zone as long as
+they wear those costumes?
+---
+# Offset: 6616
+Don't know, but it makes sense that zombies wouldn't attack
+them if they thought they were one of them.
+---
+# Offset: 6721
+Plus, ever since the Self-Defense Force sealed the area,
+we've had a hell of a time pursuing criminals that slip in
+there.
+---
+# Offset: 6846
+But I'm sure that was just another part of their plan.
+---
+# Offset: 6901
+Pretty sneaky.
+---
+# Offset: 6916
+They all wore suits. Zombies dressed for success.
+---
+# Offset: 6966
+And now that they've melted into the quarantine zone,
+I honestly don't know how we'll find them.
+---
+# Offset: 7064
+So, it's watch and wait now?
+---
+# Offset: 7093
+Like hell it is. Nothing's going to stop me from catching
+those guys, not even the quarantine.
+---
+# Offset: 7189
+I thought you might say that.
+---
+# Offset: 7219
+Well, don't worry about me. You go find Haruka.
+---
+# Offset: 7267
+Date, you can't do this alone.
+---
+# Offset: 7298
+It's right in the middle of the quarantine zone. Plus,
+we're talking about five armed thieves.
+---
+# Offset: 7394
+...
+---
+# Offset: 7398
+I'm going with you, whether you like it or not.
+---
+# Offset: 7446
+I hate to draw you in like this, Kiryu. Unfortunately, I can't
+leave the scene yet.
+---
+# Offset: 7531
+You go on ahead. I'll catch up with you later.
+---
+# Offset: 7578
+All right.
+---
+# Offset: 7592
+You got 12,000 experience points.
+---
+# Offset: 7626
+(Do I go after them?)
+---
+# Offset: 7648
+(Now's not the time for distractions.)
+---
+# Offset: 7689
+Now's not the time.
+---
+# Offset: 7709
+Better head for the barricade.
+---
+# Offset: 7740
+Now's not the time.
+---
+# Offset: 7760
+Better head for the barricade.
+---

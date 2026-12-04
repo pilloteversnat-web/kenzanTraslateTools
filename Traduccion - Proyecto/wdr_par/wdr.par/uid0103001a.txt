@@ -1,0 +1,38 @@
+﻿# Offset: 1260
+Why don't we start by choosing the banker?
+---
+# Offset: 1303
+All right, I'm the banker.
+---
+# Offset: 1330
+How much are you going to wager?
+---
+# Offset: 1363
+Ready to get started?
+---
+# Offset: 1385
+Looks like I'm up.
+---
+# Offset: 1404
+(This line should not appear.)
+---
+# Offset: 1435
+Let's settle the bets, eh?
+---
+# Offset: 1462
+You're the banker, kid.
+---
+# Offset: 1486
+Time to change bankers.
+---
+# Offset: 1510
+Care to play one more?
+---
+# Offset: 1533
+Hmph. So this is it? Guess you can't teach an old dog new
+tricks.
+---
+# Offset: 1600
+Seems your luck has run out, kid. Come back once you've
+learned a thing or two.
+---

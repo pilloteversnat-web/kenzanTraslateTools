@@ -1,0 +1,247 @@
+﻿# Offset: 6768
+In this mode you follow a series of directives and defeat
+mutants that appear around Kamurocho.
+
+You must complete 10 directives to win. The game ends if
+your health is reduced to 0 or if you fail to defeat a
+target within 3 minutes.
+---
+# Offset: 7007
+You start with just a 9mm Automatic, but you are supplied
+with other equipment at random when directives are
+assigned.
+Some are more powerful than others. Your equipment is
+taken away after completing the directives, so use it
+freely.
+---
+# Offset: 7247
+You receive a monetary reward when the game ends based on
+the number of directives completed and the amount of time
+used.
+Time to test your new skills and get rich quick in the
+process!
+---
+# Offset: 7438
+Defeat the Monkey Boy at Kamuro Theater.
+---
+# Offset: 7479
+Defeat the Hermit on Park Blvd.
+---
+# Offset: 7511
+Defeat the Monkey Boy and Fattie on Park Blvd.
+---
+# Offset: 7558
+Defeat the Meathead on Suppon St.
+---
+# Offset: 7592
+Defeat the Meathead in Nakamichi Alley.
+---
+# Offset: 7632
+Defeat the Monkey Boy in Hotel District.
+---
+# Offset: 7673
+Defeat the Diptera on Taihei Blvd.
+---
+# Offset: 7708
+Defeat the Cry Baby and Fattie on Park Blvd.
+---
+# Offset: 7753
+Defeat the Hermit on Shichifuku St. West.
+---
+# Offset: 7795
+Defeat the Meathead & Monkey Boy in Children's Park.
+---
+# Offset: 7848
+Defeat the Cry Baby on Tenkaichi St.
+---
+# Offset: 7885
+Defeat the Fattie and Meathead on Pink St. North.
+---
+# Offset: 7935
+Defeat the Diptera in Public Park 3.
+---
+# Offset: 7972
+Defeat the Meathead and Diptera in Theater Square.
+---
+# Offset: 8023
+Defeat the Aggro in Theater Alley.
+---
+# Offset: 8058
+Defeat the Diptera and Fattie on Theater Ave.
+---
+# Offset: 8104
+Defeat the Hermit and Monkey Boy on Shichifuku St.
+---
+# Offset: 8155
+Defeat the Meathead and Monkey Boy in the Shichifuku Parking
+Lot.
+---
+# Offset: 8222
+Defeat the Aggro in the New Serena Backlot.
+---
+# Offset: 8266
+Defeat the Meathead and Cry Baby on Taihei Blvd. East.
+---
+# Offset: 8321
+Defeat the Diptera and Fattie in the Champion District.
+---
+# Offset: 8377
+Defeat the Cry Baby and Fattie in Nakamichi Alley.
+---
+# Offset: 8428
+Defeat the two Cry Babies on Pink St. North.
+---
+# Offset: 8473
+Defeat the Aggro in the passage under Millennium Tower.
+---
+# Offset: 8529
+Defeat the Hermit and Meathead in Hotel District.
+---
+# Offset: 8579
+Defeat the two Dipteras in front of Millennium Tower.
+---
+# Offset: 8633
+Defeat the Diptera and Hermit on Millennium Tower East St.
+---
+# Offset: 8692
+Defeat the two Aggros in Park Alley.
+---
+# Offset: 8729
+Defeat the two Hermits in the Champion District.
+---
+# Offset: 8778
+Defeat the two Aggros in Nakamichi Alley.
+---
+# Offset: 8821
+Supplied with:
+BB Gun
+---
+# Offset: 8844
+Supplied with:
+Staminan XX
+---
+# Offset: 8872
+Supplied with:
+Staminan XX
+---
+# Offset: 8900
+Supplied with:
+Tauriner Maximum
+---
+# Offset: 8933
+Supplied with:
+Tauriner Maximum
+---
+# Offset: 8966
+Supplied with:
+Street Fighter's Bracelet
+Waste-Not Want-Not Charm
+---
+# Offset: 9034
+Supplied with:
+Street Fighter's Bracelet
+Waste-Not Want-Not Charm
+---
+# Offset: 9102
+Supplied with:
+HSG-GARO
+Rifle Ammo
+---
+# Offset: 9139
+Supplied with:
+HSG-GARO
+Rifle Ammo
+---
+# Offset: 9176
+Supplied with:
+Self-Defense Submachine Gun
+---
+# Offset: 9220
+Supplied with:
+Self-Defense Submachine Gun
+---
+# Offset: 9264
+Supplied with:
+Large Automatic Pistol
+---
+# Offset: 9303
+Supplied with:
+Large Automatic Pistol
+---
+# Offset: 9342
+Supplied with:
+Hunting Shotgun
+Shotgun Ammo
+---
+# Offset: 9388
+Supplied with:
+Hunting Shotgun
+Shotgun Ammo
+---
+# Offset: 9434
+Supplied with:
+Smoking Shotgun
+Shotgun Ammo
+---
+# Offset: 9480
+Supplied with:
+Smoking Shotgun
+Shotgun Ammo
+---
+# Offset: 9526
+Supplied with:
+Bloody Binding
+---
+# Offset: 9557
+Supplied with:
+Bloody Binding
+---
+# Offset: 9588
+Supplied with:
+Molotov Cocktails
+---
+# Offset: 9622
+Supplied with:
+Grenades
+---
+# Offset: 9647
+Supplied with:
+Path Maker
+---
+# Offset: 9674
+Supplied with:
+Path Maker
+---
+# Offset: 9701
+Supplied with:
+Heavy Grenades
+---
+# Offset: 9732
+Supplied with:
+Incendiary Grenades
+---
+# Offset: 9768
+Supplied with:
+Grenade Launcher
+Grenade Launcher Ammo
+---
+# Offset: 9824
+Supplied with:
+Fireworks Gun
+---
+# Offset: 9854
+Supplied with:
+Survivor Training Gear
+Kagutsuchi
+Gatling Gun Ammo
+---
+# Offset: 9923
+Supplied with:
+Love Shine Vulcan
+Gatling Gun Ammo
+---
+# Offset: 9975
+Supplied with:
+Liberator
+Rifle Ammo
+---

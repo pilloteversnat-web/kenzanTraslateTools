@@ -1,0 +1,37 @@
+﻿# Offset: 2947
+Sorry, but I guess I shoot to kill, even when I try not to.
+---
+# Offset: 3007
+...
+---
+# Offset: 3011
+Come on, don't be like that. I'll be more careful next time.
+---
+# Offset: 3078
+So who is he?
+---
+# Offset: 3092
+You got me. But his gear's pretty pricy for his level of
+skill.
+---
+# Offset: 3157
+Yeah, this isn't half-bad. I'd have to customize it before
+I'd use it, though.
+---
+# Offset: 3237
+...
+---
+# Offset: 3241
+I'll go work on modding this rifle back at Gary's place.
+---
+# Offset: 3298
+Tell me when you head back into the quarantine. They'll
+likely send another sniper after you.
+---
+# Offset: 3393
+Okay.
+---
+# Offset: 3399
+I can smell a sniper a mile away. Won't be long till I'm
+even with you.
+---

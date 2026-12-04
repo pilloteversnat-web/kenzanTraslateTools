@@ -1,0 +1,106 @@
+﻿# Offset: 4469
+(It's welded shut. No getting through this.)
+---
+# Offset: 4514
+(It's welded shut. No getting through this.)
+---
+# Offset: 4559
+(Welded tight. Won't budge.)
+---
+# Offset: 4588
+(Welded tight. Won't budge.)
+---
+# Offset: 4617
+(There's a manhole, but I'd better not take anyone else down
+with me.)
+---
+# Offset: 4690
+I bet this leads to where the zombies are.
+---
+# Offset: 4733
+(I guess I'll stay for now.)
+---
+# Offset: 4763
+Should I call someone?
+---
+# Offset: 4787
+Who should I call?
+---
+# Offset: 4806
+Who should I call?
+---
+# Offset: 4825
+(Okay, here goes.)
+---
+# Offset: 4844
+(Okay, here goes.)
+---
+# Offset: 4870
+Stay here.
+---
+# Offset: 4881
+Go in.
+---
+# Offset: 4888
+Go in alone.
+---
+# Offset: 4901
+Partner up with someone.
+---
+# Offset: 4926
+Forget it.
+---
+# Offset: 4937
+Kazuto Arase
+---
+# Offset: 4950
+Guy Kendo
+---
+# Offset: 4960
+Makoto Date
+---
+# Offset: 4972
+Junya
+---
+# Offset: 4978
+Kurotaka
+---
+# Offset: 4987
+Marina
+---
+# Offset: 4994
+Bob Utsunomiya
+---
+# Offset: 5009
+A hostess
+---
+# Offset: 5019
+Go in alone after all.
+---
+# Offset: 5042
+Yuna
+---
+# Offset: 5047
+Saaya Kawai
+---
+# Offset: 5059
+Hina Sakuragi
+---
+# Offset: 5073
+Miyabi Tateishi
+---
+# Offset: 5089
+Erika Mizushima
+---
+# Offset: 5105
+Ai Sakura
+---
+# Offset: 5115
+Yuria Hayashida
+---
+# Offset: 5131
+Back.
+---
+# Offset: 5137
+Go in alone after all.
+---

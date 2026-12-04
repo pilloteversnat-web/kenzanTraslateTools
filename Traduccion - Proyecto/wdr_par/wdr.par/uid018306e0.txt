@@ -1,0 +1,35 @@
+﻿# Offset: 792
+How to Play Cricket
+---
+# Offset: 812
+In Cricket, only the numbers 15 to 20 and the
+bull's-eye are used.
+---
+# Offset: 880
+Hitting numbers in the single ring counts as one hit,
+the double ring as two hits, and the triple ring as
+three hits.
+---
+# Offset: 1000
+Three hits on a number closes it.
+---
+# Offset: 1034
+The points from subsequent hits on a number you closed
+are added to your score.
+---
+# Offset: 1115
+However, if your opponent closes that number as well, you
+will no longer get points for hitting it.
+---
+# Offset: 1216
+The player with the highest score at the end of
+the designated number of rounds wins.
+---
+# Offset: 1303
+You can also win if you close all the numbers before the
+end of the assigned number of rounds and your score is
+higher than your opponent's.
+---
+# Offset: 1446
+Best of luck!
+---

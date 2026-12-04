@@ -1,0 +1,6 @@
+﻿# Offset: 368
+Congratulations! You've won a <Color:8>Battery<Color:Default>.
+---
+# Offset: 431
+You got a <Color:8>Battery<Color:Default>.
+---

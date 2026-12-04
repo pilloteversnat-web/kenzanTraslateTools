@@ -1,0 +1,9 @@
+﻿# Offset: 644
+You saw your brother in Theater Square?
+---
+# Offset: 684
+Yes, that's right!
+---
+# Offset: 703
+Okay, let's go.
+---

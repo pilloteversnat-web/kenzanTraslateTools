@@ -1,0 +1,148 @@
+﻿# Offset: 11228
+Phew, we made it!
+---
+# Offset: 11247
+I'm excited. I love sushi! Hmm, what should I eat?<Color:7>⑮<Color:Default>
+---
+# Offset: 11324
+Let's head on in.
+---
+# Offset: 11343
+I'm excited. I love sushi! Hmm, what should I eat?<Color:7>⑮<Color:Default>
+---
+# Offset: 11420
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 11465
+What? Really?
+---
+# Offset: 11479
+Sorry...
+---
+# Offset: 11488
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 11575
+(Gotta remember to bring enough dough.)
+---
+# Offset: 11620
+Mmm, that sushi hit the spot! I may have eaten too much!<Color:7>⑮<Color:Default>
+---
+# Offset: 11703
+Glad ya liked it.
+---
+# Offset: 11721
+Thank you for the wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 11781
+This was a lot of fun, Mr. Goda. I should be getting back,
+but I'll see you soon!
+---
+# Offset: 11865
+Thank you for the meal. It was fairly average, I thought.
+---
+# Offset: 11923
+Yeah?
+---
+# Offset: 11929
+Still, it was fun! I should head back for now.
+---
+# Offset: 11977
+...
+---
+# Offset: 11981
+Somethin' wrong?
+---
+# Offset: 11998
+No, I just... That was a bit hard to get down.
+---
+# Offset: 12045
+Sorry to hear that.
+---
+# Offset: 12065
+I think I'll head on back for tonight.
+---
+# Offset: 12104
+(Feel bad feedin' her food she didn't like...)
+---
+# Offset: 12152
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 12214
+Phew, we made it!
+---
+# Offset: 12233
+I'm excited. I love sushi! Hmm, what should I eat?<Color:7>⑮<Color:Default>
+---
+# Offset: 12310
+Let's head on in.
+---
+# Offset: 12329
+I'm excited. I love sushi! Hmm, what should I eat?<Color:7>⑮<Color:Default>
+---
+# Offset: 12406
+Hold on. I just remembered I ain't got cash.
+---
+# Offset: 12451
+What? Really?
+---
+# Offset: 12465
+Sorry...
+---
+# Offset: 12474
+I see... And after we braved the streets to get here. Well,
+I suppose I'll head back.
+---
+# Offset: 12561
+(Gotta remember to bring enough dough.)
+---
+# Offset: 12606
+Mmm, that sushi hit the spot! I may have eaten too much!<Color:7>⑮<Color:Default>
+---
+# Offset: 12689
+Glad ya liked it.
+---
+# Offset: 12707
+Thank you for the wonderful meal!<Color:7>⑮<Color:Default>
+---
+# Offset: 12767
+This was a lot of fun, Mr. Goda. Shall we head back to the
+club?
+---
+# Offset: 12833
+Sure.
+---
+# Offset: 12840
+Thank you for the meal. It was fairly average, I thought.
+---
+# Offset: 12898
+Yeah?
+---
+# Offset: 12904
+Still, it was fun! Shall we head back to the club?
+---
+# Offset: 12955
+Sure.
+---
+# Offset: 12962
+...
+---
+# Offset: 12966
+Somethin' wrong?
+---
+# Offset: 12983
+No, I just... That was a bit hard to get down.
+---
+# Offset: 13030
+Sorry to hear that.
+---
+# Offset: 13050
+Let's just head to the club, hm?
+---
+# Offset: 13083
+(Feel bad feedin' her food she didn't like...)
+---
+# Offset: 13131
+Serious error! No conversation selection flag has been set!
+---

@@ -1,0 +1,31 @@
+﻿# Offset: 1293
+(Should I give her a present?)
+---
+# Offset: 1325
+(Maybe I'll give her this.)
+---
+# Offset: 1353
+(I guess not.)
+---
+# Offset: 1368
+(This might be a good time to leave. I've got money,
+though. Should I stay a while longer?)
+---
+# Offset: 1461
+(I'll stay a little longer.)
+---
+# Offset: 1490
+(It's time to go.)
+---
+# Offset: 1509
+Give her a present.
+---
+# Offset: 1529
+Don't give her a present.
+---
+# Offset: 1555
+Stay
+---
+# Offset: 1560
+Leave
+---

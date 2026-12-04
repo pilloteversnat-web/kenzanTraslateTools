@@ -1,0 +1,26 @@
+﻿# Offset: 1268
+You saved our lives! We thank you.
+---
+# Offset: 1303
+You don't need to thank me. I just happened to be there.
+---
+# Offset: 1360
+Looks like you need to learn to accept thanks gracefully.
+You're our hero and I want to thank you properly.
+---
+# Offset: 1469
+...
+---
+# Offset: 1473
+My name is Sakuma. Whenever you have time, could you stop
+by Le Marche?
+---
+# Offset: 1546
+All right, sure. If I ever find the time.
+---
+# Offset: 1588
+Good. I look forward to it!
+---
+# Offset: 1621
+You got 7ｽ000 experience points.
+---

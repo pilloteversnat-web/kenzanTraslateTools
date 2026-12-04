@@ -1,0 +1,30 @@
+﻿# Offset: 712
+You can bet on a number to show on one of the two dice.
+
+If you guess right, you can earn more chips than by simply
+guessing odd or even.
+---
+# Offset: 853
+When you guess both rolls, you bet on what numbers will
+show on each of the dice.
+
+If you guess right, you get all of the money in the current
+pot.
+---
+# Offset: 1005
+But you must bet 20ｾ of the betting limit in order to place
+your bet.
+---
+# Offset: 1076
+To play the house, you first guess odd/even or the number
+that will show. Guess right and your winnings become your
+bet against the house.
+	
+When playing against the house, you guess odd or even.
+Guess right, and you win double the points you bet. Up to
+five rolls are possible.
+---
+# Offset: 1361
+Cho-han is a game where you guess whether the sum of two
+dice will be odd or even.
+---

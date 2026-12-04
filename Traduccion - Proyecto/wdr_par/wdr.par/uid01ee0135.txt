@@ -1,0 +1,171 @@
+﻿# Offset: 7192
+(I guess I'll hear Haruka out.)
+---
+# Offset: 7227
+(The Easy Game is \300 a go. And you can play for free
+with a coupon, huh?)
+---
+# Offset: 7304
+(The Easy Game is \300 a go. Maybe I'll give it a try.)
+---
+# Offset: 7360
+(The Easy Game is \300 a go. And you can play for free
+with a coupon, huh?)
+---
+# Offset: 7437
+(All right, here goes.)
+---
+# Offset: 7462
+(All right, here goes.)
+---
+# Offset: 7486
+You used a ｼ<Color:8>Batting Coupon<Color:Default>.ｼ
+---
+# Offset: 7541
+(Nah, not today.)
+---
+# Offset: 7560
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 7725
+There are 3 targets for the Easy Game.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 7902
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 2 at once
+and earn double points with that ball. This is the key to
+getting a high score.
+---
+# Offset: 8080
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+
+Aim carefully to earn big points.
+---
+# Offset: 8233
+(The Easy Game is \300 a go, but I ain't got that much
+on me.)
+---
+# Offset: 8301
+(The Easy Game is \300 a try. Seems you can play for
+free with a coupon.)
+---
+# Offset: 8376
+(The Easy Game is \300 a try. Might be fun.)
+---
+# Offset: 8421
+(The Easy Game is \300 a try. Seems you can play for
+free with a coupon.)
+---
+# Offset: 8496
+(All right, let's do this.)
+---
+# Offset: 8525
+(All right, let's do this.)
+---
+# Offset: 8553
+You used a ｼ<Color:8>Batting Coupon<Color:Default>.ｼ
+---
+# Offset: 8608
+(Maybe later.)
+---
+# Offset: 8624
+Press the <Sign:D> button at the right time to hit the balls
+thrown by the pitching machine.
+
+If the ball hits a target, you get the number of points
+indicated.
+---
+# Offset: 8789
+There are 3 targets for the Easy Game.
+
+You get the same number of points for each target, but
+targets you hit won't activate again until all of them have
+been knocked out.
+---
+# Offset: 8966
+Aim at targets using the <Sign:12>.
+
+You can aim at the line between targets to hit 2 at once
+and earn double points with that ball. This is the key to
+getting a high score.
+---
+# Offset: 9144
+A bonus target appears if you hit all targets. It is worth
+a lot of points, but you only get one chance to hit it.
+
+Aim carefully to earn big points.
+---
+# Offset: 9297
+(The Easy Game is \300 a try, but I don't have enough
+cash on me.)
+---
+# Offset: 9366
+Pay \300.
+---
+# Offset: 9376
+Use a coupon.
+---
+# Offset: 9390
+Read the rules.
+---
+# Offset: 9406
+Never mind.
+---
+# Offset: 9418
+Play.
+---
+# Offset: 9424
+Read the rules.
+---
+# Offset: 9440
+Never mind.
+---
+# Offset: 9452
+Use a coupon.
+---
+# Offset: 9466
+Read the rules.
+---
+# Offset: 9482
+Never mind.
+---
+# Offset: 9494
+Pay \300.
+---
+# Offset: 9504
+Use a coupon.
+---
+# Offset: 9518
+Read the rules.
+---
+# Offset: 9534
+Never mind.
+---
+# Offset: 9546
+Play.
+---
+# Offset: 9552
+Read the rules.
+---
+# Offset: 9568
+Never mind.
+---
+# Offset: 9580
+Use a coupon.
+---
+# Offset: 9594
+Read the rules.
+---
+# Offset: 9610
+Never mind.
+---

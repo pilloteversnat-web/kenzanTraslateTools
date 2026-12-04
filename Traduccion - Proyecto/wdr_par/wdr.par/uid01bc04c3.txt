@@ -1,0 +1,25 @@
+﻿# Offset: 1042
+Mr. Akiyama! Zombies! There really are zombies in here!
+---
+# Offset: 1098
+I told you so.
+---
+# Offset: 1113
+I nearly had a heart attack. Do you have a piece for me
+to use?
+---
+# Offset: 1178
+A piece? I think you'd better leave the shooting to me.
+---
+# Offset: 1234
+Hmph. So this is where my son ended up.
+---
+# Offset: 1274
+Where are we going to meet him?
+---
+# Offset: 1306
+On Tenkaichi Street.
+---
+# Offset: 1327
+All right. Let's move!
+---

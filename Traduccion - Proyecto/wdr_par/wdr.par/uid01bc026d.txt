@@ -1,0 +1,65 @@
+﻿# Offset: 2988
+Are ya all right? That was a crazy thing to do.
+---
+# Offset: 3036
+I'm sorry. I-I just couldn't watch anymore.
+---
+# Offset: 3080
+Here. It's the gem you brought.
+---
+# Offset: 3112
+Thanks.
+---
+# Offset: 3120
+Hey, you!
+---
+# Offset: 3131
+Don't hurt me!
+---
+# Offset: 3146
+Why did you nab Kaori?
+---
+# Offset: 3170
+The boss just happened to see her and thought we could use
+her as a pawn to squeeze some money.
+---
+# Offset: 3267
+Yeah? And what organization do you belong to?
+---
+# Offset: 3313
+The Ryurei Clan.
+---
+# Offset: 3330
+The Ryurei Clan?!
+---
+# Offset: 3348
+Ack!
+---
+# Offset: 3353
+(Hmph. The Ryurei Clan and my old organization had a
+friendly relationship.)
+---
+# Offset: 3431
+I wanna talk to this boss of yours, and you're gonna take me
+to him.
+---
+# Offset: 3501
+Y-Yes, sir! I'll be waiting for you on Nakamichi Street!
+---
+# Offset: 3559
+Ryuji, what should I do?
+---
+# Offset: 3584
+(Where I'm goin' is no place for a civilian. We'll have to
+split up.)
+---
+# Offset: 3655
+I have somethin' to take care of. I'll come find ya when
+I'm done.
+---
+# Offset: 3723
+All right. I'll be waiting for you at Cafｲ Alps.
+---
+# Offset: 3772
+I'll see ya, then.
+---

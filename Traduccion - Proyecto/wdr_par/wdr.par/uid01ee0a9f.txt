@@ -1,0 +1,160 @@
+﻿# Offset: 9017
+That was fun! We should do this again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9105
+That was awesome! Take me out again, 'kay?
+---
+# Offset: 9148
+That was fun! We should do this again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9236
+That was fun! We should do this again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9324
+That was fun! We should do this again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9412
+That was fun! We should do this again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9500
+That was fun! We should do this again sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9595
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> Let's go have fun!
+---
+# Offset: 9667
+Thanks for coming.
+---
+# Offset: 9686
+Mr. %s, I couldn't resist an invitation from you.<Color:7>⑮<Color:Default>
+---
+# Offset: 9762
+Sorry to keep ya waiting.<Color:7>⑮<Color:Default> You could have called me
+earlier.
+---
+# Offset: 9849
+Will the club be okay without you?
+---
+# Offset: 9884
+Ha ha. They won't miss me for a while.<Color:7>⑮<Color:Default>
+---
+# Offset: 9949
+I needed a break, anyway.<Color:7>⑮<Color:Default>
+---
+# Offset: 10001
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 10054
+Thanks for comin'.
+---
+# Offset: 10073
+Thanks for inviting me.<Color:7>⑮<Color:Default>
+---
+# Offset: 10123
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> I wasn't expecting to hear
+from you, Mr. Goda.
+---
+# Offset: 10224
+Thanks for comin'.
+---
+# Offset: 10243
+Ha ha. Don't worry. I'm up for some fun anytime!
+---
+# Offset: 10292
+And I always have a good time with you, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 10368
+Tee hee. That was kind of out of the blue, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 10447
+Thanks for comin'.
+---
+# Offset: 10466
+Let's have some fun, then!<Color:7>⑮<Color:Default>
+---
+# Offset: 10519
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> I wasn't expecting to hear
+from you! Mr. %s.
+---
+# Offset: 10618
+Was it a bad time?
+---
+# Offset: 10637
+Tee hee.<Color:7>⑮<Color:Default> No, I just finished up at work.
+---
+# Offset: 10704
+Let's do this, then.
+---
+# Offset: 10726
+Let's party, then!<Color:7>⑮<Color:Default>
+---
+# Offset: 10771
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 10824
+Thanks for coming.
+---
+# Offset: 10843
+What can I say? Mr. %s, I can't say no to you.<Color:7>⑮<Color:Default>
+---
+# Offset: 10916
+Let's have some fun!
+---
+# Offset: 10937
+(Which game shall we play?)
+---
+# Offset: 10965
+Okay, Count-Up it is. Let's go.
+---
+# Offset: 10997
+Okay, 301 it is. Let's go.
+---
+# Offset: 11024
+Okay, 501 it is. Let's go.
+---
+# Offset: 11051
+Okay, 701 it is. Let's go.
+---
+# Offset: 11078
+Okay, 901 it is. Let's go.
+---
+# Offset: 11105
+Okay, Standard Cricket it is. Let's go.
+---
+# Offset: 11145
+Okay, Random Cricket it is. Let's go.
+---
+# Offset: 11183
+Okay, Hidden Cricket it is. Let's go.
+---
+# Offset: 11222
+(Whoa, the booze has gone to my head. Darts could be tricky
+right now.)
+---
+# Offset: 11295
+Have fun.
+---
+# Offset: 11306
+Count-Up
+---
+# Offset: 11315
+301 (Zero One)
+---
+# Offset: 11330
+501 (Zero One)
+---
+# Offset: 11345
+701 (Zero One)
+---
+# Offset: 11360
+901 (Zero One)
+---
+# Offset: 11375
+Standard Cricket
+---
+# Offset: 11392
+Random Cricket
+---
+# Offset: 11407
+Hidden Cricket
+---

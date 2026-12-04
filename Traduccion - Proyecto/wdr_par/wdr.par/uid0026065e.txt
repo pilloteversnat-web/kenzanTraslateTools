@@ -1,0 +1,64 @@
+﻿# Offset: 3900
+Mr. Kiryu! Are you all right?!
+---
+# Offset: 3931
+Yeah.
+---
+# Offset: 3937
+I'm so glad everyone's back safe and sound! What a huge
+relief!
+---
+# Offset: 4002
+Are all your members accounted for?
+---
+# Offset: 4038
+No, there's still two missing.
+---
+# Offset: 4069
+Okay, let me know if you hear anything.
+---
+# Offset: 4109
+Thank you, Mr. Kiryu. Here, take this. I'm sorry I can't do
+more to help.
+---
+# Offset: 4185
+You got some ｼ<Color:8>Super Coolant<Color:Default>.ｼ
+---
+# Offset: 4240
+Don't worry about it. And thanks.
+---
+# Offset: 4281
+You got 11ｽ000 experience points.
+---
+# Offset: 4316
+Mr. Kiryu! Are you all right?!
+---
+# Offset: 4347
+I'm fine, but not everyone made it.
+---
+# Offset: 4383
+I'm sure no one would've survived if you hadn't gone
+in there to save them.
+---
+# Offset: 4460
+Are all your members accounted for?
+---
+# Offset: 4496
+No, there are still two missing.
+---
+# Offset: 4529
+Okay, let me know if you hear anything.
+---
+# Offset: 4569
+Thank you, Mr. Kiryu. Here, take this. I'm sorry I can't do
+more to help.
+---
+# Offset: 4645
+You got some ｼ<Color:8>Super Coolant<Color:Default>.ｼ
+---
+# Offset: 4700
+Don't worry about it. And thanks.
+---
+# Offset: 4741
+You got 11ｽ000 experience points.
+---

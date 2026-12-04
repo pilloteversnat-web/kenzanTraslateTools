@@ -1,0 +1,12 @@
+﻿# Offset: 332
+Welcome to the poker table.
+---
+# Offset: 360
+Let's begin.
+---
+# Offset: 373
+Please come play again soon.
+---
+# Offset: 402
+It seems you're short on chips. Please come play again soon.
+---

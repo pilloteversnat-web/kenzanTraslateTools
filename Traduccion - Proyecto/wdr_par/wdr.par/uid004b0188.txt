@@ -1,0 +1,24 @@
+﻿# Offset: 1025
+There's trouble, boss! Word is our office was attacked by
+zombies, and all the officers got taken out. Even the
+patriarch!
+---
+# Offset: 1150
+What?! You sure someone's not talking shit?
+---
+# Offset: 1194
+Pretty sure! Just heard about it on the phone from a
+reliable source.
+---
+# Offset: 1265
+If it's true, they got bigger problems than our dues. Maybe
+we can make a break for it, then! Could be our lucky day!
+---
+# Offset: 1384
+What?! Are you saying it's good that the patriarch kicked
+it?
+---
+# Offset: 1447
+Shut your face! It's dog eat dog in this here world! Come
+on, please be dead, old man!
+---

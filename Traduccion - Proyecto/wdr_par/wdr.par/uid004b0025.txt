@@ -1,0 +1,147 @@
+﻿# Offset: 8774
+Oh, you came, sir.
+---
+# Offset: 8793
+Well? How's it look?
+---
+# Offset: 8814
+Zombies showed up while they were waiting for the buyers to
+arrive.
+---
+# Offset: 8883
+So the deal ain't dead yet, then.
+---
+# Offset: 8917
+That's correct. We lost a few men, but the goods are safe.
+---
+# Offset: 8976
+What're you boys dealin' in, anyway?
+---
+# Offset: 9013
+It's, er... Probably best you didn't know, sir.
+---
+# Offset: 9061
+Yeah, figures.
+---
+# Offset: 9076
+There's just one problem.
+---
+# Offset: 9102
+Oh?
+---
+# Offset: 9106
+The boss was... They bit him, sir.
+---
+# Offset: 9141
+Someya? Shit, that blows.
+---
+# Offset: 9167
+So, how's the guy holdin' up? He gonna make it till the
+deal's closed?
+---
+# Offset: 9239
+Well... He's already turned.
+---
+# Offset: 9269
+It kills me to see the boss like that!
+---
+# Offset: 9308
+So, what are ya doin' with him?
+---
+# Offset: 9340
+The deal decides the Someya Family's fate.
+---
+# Offset: 9383
+No one would knowingly do business with a corpse.
+---
+# Offset: 9433
+We have to keep this under wraps.
+---
+# Offset: 9467
+He was never the life of the party, but ya really think they
+won't notice this?
+---
+# Offset: 9548
+He just needs to sit there while the deal goes down. He
+doesn't need to say anything.
+---
+# Offset: 9635
+All right. How ya plan on pullin' this off?
+---
+# Offset: 9681
+Well, for starters, he's looking pretty green. We'll need
+makeup.
+---
+# Offset: 9748
+What about the moanin' and groanin'?
+---
+# Offset: 9785
+I suppose we'll have to gag him.
+---
+# Offset: 9818
+Think I've got a ball gag on me...
+---
+# Offset: 9853
+Wait, the hell kinda bondage freak carries a ball gag on
+him?
+---
+# Offset: 9916
+Er, this kind? I suppose?
+---
+# Offset: 9944
+Better restrain him, too.
+---
+# Offset: 9970
+Ooh, good point, sir. I have handcuffs.
+---
+# Offset: 10010
+Handcuffs, too?! You're worryin' me here, son.
+---
+# Offset: 10057
+Heh heh heh... Hmm, better find him some clean clothes.
+---
+# Offset: 10116
+Not bad, not bad.
+---
+# Offset: 10134
+You think, sir? He's still a little off...
+---
+# Offset: 10177
+Don't be a picky bitch! He's close enough.
+---
+# Offset: 10220
+Oh, the eyes!
+---
+# Offset: 10234
+Haw?
+---
+# Offset: 10239
+They're glowing red, sir. Zombie red.
+---
+# Offset: 10277
+Well look at that.
+---
+# Offset: 10296
+He needs sunglasses. There should be a pair here somewhere...
+---
+# Offset: 10360
+Gah?!
+---
+# Offset: 10366
+B-Boss?!
+---
+# Offset: 10376
+Ngh... Nraaaaagh!
+---
+# Offset: 10394
+He split!
+---
+# Offset: 10404
+We've got to catch him! If the buyer sees him, it's over!
+---
+# Offset: 10462
+Please, sir! Help me!
+---
+# Offset: 10485
+Get back here!
+---

@@ -1,0 +1,90 @@
+﻿# Offset: 2968
+Looks like I could slip inside through the gap.
+---
+# Offset: 3016
+Better not.
+---
+# Offset: 3029
+Should I call someone?
+---
+# Offset: 3053
+Who should I call?
+---
+# Offset: 3072
+Who should I call?
+---
+# Offset: 3091
+All right. Time to kick some butt.
+---
+# Offset: 3126
+All right. Time to kick some butt.
+---
+# Offset: 3162
+Stay here.
+---
+# Offset: 3173
+Go in.
+---
+# Offset: 3180
+Go in alone.
+---
+# Offset: 3193
+Partner up with someone.
+---
+# Offset: 3218
+Forget it.
+---
+# Offset: 3229
+Kazuto Arase
+---
+# Offset: 3242
+Guy Kendo
+---
+# Offset: 3252
+Makoto Date
+---
+# Offset: 3264
+Junya
+---
+# Offset: 3270
+Kurotaka
+---
+# Offset: 3279
+Marina
+---
+# Offset: 3286
+Bob Utsunomiya
+---
+# Offset: 3301
+A hostess
+---
+# Offset: 3311
+Go in alone after all.
+---
+# Offset: 3334
+Yuna
+---
+# Offset: 3339
+Saaya Kawai
+---
+# Offset: 3351
+Hina Sakuragi
+---
+# Offset: 3365
+Miyabi Tateishi
+---
+# Offset: 3381
+Erika Mizushima
+---
+# Offset: 3397
+Ai Sakura
+---
+# Offset: 3407
+Yuria Hayashida
+---
+# Offset: 3423
+Back.
+---
+# Offset: 3429
+Go in alone after all.
+---

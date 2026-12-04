@@ -1,0 +1,64 @@
+﻿# Offset: 2674
+My friend! You're back! We have some real cuties just dying
+to meet you!
+---
+# Offset: 2749
+Why, hello, my friend! Could I interest you in our little
+hostess club? If you have the time, that is!
+---
+# Offset: 2853
+You mean you're actually open for business?
+---
+# Offset: 2897
+Heh heh... You act surprised.
+---
+# Offset: 2927
+There's zombies all over the place. You should get out of
+here while you still can.
+---
+# Offset: 3012
+Please, you underestimate the hostess club business here in
+Kamurocho.
+---
+# Offset: 3084
+Hm?
+---
+# Offset: 3088
+You think we're going to close up shop just because of a
+little zombie scare?
+---
+# Offset: 3167
+We're not one of those fly-by-night operations. You have
+to go all out, balls to walls to make it in this town!
+---
+# Offset: 3280
+You have a point there. My bad.
+---
+# Offset: 3312
+No need for apologies! Just step right in. We have some
+real cuties just dying to meet you.
+---
+# Offset: 3405
+Sorry, but I think I'll pass.
+---
+# Offset: 3435
+Oh, too bad. Please come again sometime!
+---
+# Offset: 3476
+I guess I could take a break.
+---
+# Offset: 3506
+Thank you, sir! Right this way!
+---
+# Offset: 3539
+I guess I could take a break.
+---
+# Offset: 3569
+Sorry, but I think I'll pass.
+---
+# Offset: 3599
+I guess I could take a break.
+---
+# Offset: 3629
+Sorry, but I think I'll pass.
+---

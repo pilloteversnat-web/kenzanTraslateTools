@@ -1,0 +1,9 @@
+﻿# Offset: 1561
+You got a ｼ<Color:8>Toughness ZZ<Color:Default>.ｼ
+---
+# Offset: 1613
+...
+---
+# Offset: 1623
+!?
+---

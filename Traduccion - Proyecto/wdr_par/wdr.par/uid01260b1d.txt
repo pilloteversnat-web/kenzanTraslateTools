@@ -1,0 +1,16 @@
+﻿# Offset: 957
+Akaishi! You okay?
+---
+# Offset: 976
+...
+---
+# Offset: 980
+(He's unconscious. I'd better get him out of here.)
+---
+# Offset: 1033
+Shit.
+---
+# Offset: 1039
+(Can't leave with Akaishi like this. Looks like I need to
+make a stand right here.)
+---

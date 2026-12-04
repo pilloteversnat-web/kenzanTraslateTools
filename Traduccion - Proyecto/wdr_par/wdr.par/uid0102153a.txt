@@ -1,0 +1,111 @@
+﻿# Offset: 6760
+Kendo!
+---
+# Offset: 6767
+Kazumi!
+---
+# Offset: 6775
+Thank god you're okay!
+---
+# Offset: 6798
+Damn straight I am! I couldn't leave you and the baby behind.
+---
+# Offset: 6860
+Kazumi... So you're with Kendo now?!
+---
+# Offset: 6897
+Hmm? You didn't know?
+---
+# Offset: 6919
+How the hell would I?! Oh, I see how it is now.
+---
+# Offset: 6967
+I'll be needing a payoff, then!
+---
+# Offset: 6999
+What makes you think you're getting anything?
+---
+# Offset: 7045
+Kazumi's having my kid. You think she can just ditch me and
+that's that? Not likely!
+---
+# Offset: 7131
+Kendo is that kid's father. You already gave up your rights
+to that title.
+---
+# Offset: 7207
+Say what? Just who the hell are you?!
+---
+# Offset: 7245
+Me? Why don't you tell him, Nomoto?
+---
+# Offset: 7282
+Huh?
+---
+# Offset: 7287
+This is Mr. Akiyama, Mitani. He and I are in the same line
+of work.
+---
+# Offset: 7356
+M-Mr. Nomoto...
+---
+# Offset: 7372
+Good news, Mitani. We found someone who's happy that you're
+still alive.
+---
+# Offset: 7446
+It seems Mitani here ran because he thought I was going to
+kill him, Mr. Akiyama.
+---
+# Offset: 7529
+Yeah, so I hear.
+---
+# Offset: 7546
+Idiot. I wouldn't get what I'm owed with him dead now, would I?
+---
+# Offset: 7610
+That's not my style. No, I'll bleed him for every last yen.
+He won't get off that easy.
+---
+# Offset: 7699
+W-Wait, I...
+---
+# Offset: 7712
+Heh. Not so tough now, huh?
+---
+# Offset: 7740
+Mr. Akiyama.
+---
+# Offset: 7753
+Looks like I owe you again.
+---
+# Offset: 7781
+Don't worry. I'll find a way for you to pay me back.
+---
+# Offset: 7834
+I don't want you flipping out on me again, you know.
+---
+# Offset: 7887
+Suits me. I've got your back, anytime.
+---
+# Offset: 7926
+Mr. Akiyama, I really can't thank you enough!
+---
+# Offset: 7972
+No need for thanks. Just look after that kid of yours, okay?
+---
+# Offset: 8033
+I will! Here, I want you to have this.
+---
+# Offset: 8073
+You got an ｼ<Color:8>Eye of the Dragon<Color:Default>.ｼ
+---
+# Offset: 8130
+Thanks. I'll put it to good use.
+---
+# Offset: 8163
+Well, be seeing you, then. Keep an eye on Kendo for me.
+---
+# Offset: 8219
+I'll be ready and waiting, Mr. Akiyama!
+---

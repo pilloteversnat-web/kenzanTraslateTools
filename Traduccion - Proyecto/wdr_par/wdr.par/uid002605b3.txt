@@ -1,0 +1,190 @@
+﻿# Offset: 7145
+Alicia! Where are you?
+---
+# Offset: 7168
+(That must be Hanaoka.)
+---
+# Offset: 7192
+Kyosuke Hanaoka (30)
+
+Loan amount:
+  \1,000,000
+
+Reason for loan:
+  Repayment of debt. Hanaoka is a cat lover who lived with 15 of the
+  little critters. He turned to yakuza money when he couldn't support
+  them all despite his own cutbacks.
+---
+# Offset: 7442
+Loan condition:
+  Get rid of 14 of the cats. How is up to him.
+
+Notes:
+  He found people to take in 14 of the cats, fulfilling the loan
+  condition.
+---
+# Offset: 7596
+(Collect from Hanaoka?)
+---
+# Offset: 7620
+(No, I'll leave it for now.)
+---
+# Offset: 7649
+(Time to get paid.)
+---
+# Offset: 7669
+Hey, Hanaoka.
+---
+# Offset: 7683
+Oh, Mr. Akiyama!
+---
+# Offset: 7700
+Sorry to barge in, but you can guess what I'm here for,
+can't you?
+---
+# Offset: 7768
+The money, yeah? That's why I'm in such a panic!
+---
+# Offset: 7817
+What's wrong? You couldn't put the cash together?
+---
+# Offset: 7867
+That's not it! I have the money in my safe. But I can't
+give it to you now!
+---
+# Offset: 7944
+My cat, Alicia, has the key to the safe on her collar!
+---
+# Offset: 7999
+But she's gone missing! What am I going to do, Mr. Akiyama?!
+---
+# Offset: 8060
+Don't ask me. Why don't you look for her?
+---
+# Offset: 8102
+I have looked! But they've put all these walls up all over
+the place, and I keep hitting dead ends.
+---
+# Offset: 8203
+The barricades. It is pretty hard to get around Kamurocho
+for most people right now.
+---
+# Offset: 8289
+I guess I'll have to help you find her, then.
+---
+# Offset: 8335
+You'd do that?
+---
+# Offset: 8350
+Yeah. I just want to get my money back now.
+---
+# Offset: 8394
+Thank you! I'll call you as soon as I hear something!
+---
+# Offset: 8448
+Okay. Let's track down Alicia soon.
+---
+# Offset: 8484
+Will do!
+---
+# Offset: 8497
+Alicia! Where are you?
+---
+# Offset: 8520
+(That must be Hanaoka.)
+---
+# Offset: 8544
+Kyosuke Hanaoka (30)
+
+Loan amount:
+  \1,000,000
+
+Reason for loan:
+  Repayment of debt. Hanaoka is a cat lover who lived with 15 of the
+  little critters. He turned to yakuza money when he couldn't support
+  them all despite his own cutbacks.
+---
+# Offset: 8794
+Loan condition:
+  Get rid of 14 of the cats. How is up to him.
+
+Notes:
+  He found people to take in 14 of the cats, fulfilling the loan
+  condition.
+---
+# Offset: 8948
+(Collect from Hanaoka?)
+---
+# Offset: 8972
+(No, I'll leave it for now.)
+---
+# Offset: 9001
+(Time to get paid.)
+---
+# Offset: 9021
+Hey, Hanaoka.
+---
+# Offset: 9035
+Oh, Mr. Akiyama!
+---
+# Offset: 9052
+Sorry to barge in, but you can guess what I'm here for,
+can't you?
+---
+# Offset: 9120
+The money, yeah? That's why I'm in such a panic!
+---
+# Offset: 9169
+What's wrong? You couldn't put the cash together?
+---
+# Offset: 9219
+That's not it! I have the money in my safe. But I can't
+give it to you now!
+---
+# Offset: 9296
+My cat, Alicia, has the key to the safe on her collar.
+---
+# Offset: 9351
+But she's gone missing! What am I going to do, Mr. Akiyama?!
+---
+# Offset: 9412
+Don't ask me. Why don't you look for her?
+---
+# Offset: 9454
+I have looked! But they've put all these walls up all over
+the place, and I keep hitting dead ends.
+---
+# Offset: 9555
+The barricades. It is pretty hard to get around Kamurocho
+for most people right now.
+---
+# Offset: 9641
+I guess I'll have to help you find her, then.
+---
+# Offset: 9687
+You'd do that?
+---
+# Offset: 9702
+Yeah. I just want to get my money back now.
+---
+# Offset: 9746
+Thank you! I'll call you as soon as I hear something!
+---
+# Offset: 9800
+Okay. Let's track down Alicia soon.
+---
+# Offset: 9836
+Will do!
+---
+# Offset: 9849
+Leave it for now.
+---
+# Offset: 9867
+Collect.
+---
+# Offset: 9876
+Leave it for now.
+---
+# Offset: 9894
+Collect.
+---

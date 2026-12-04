@@ -1,0 +1,4090 @@
+﻿# Offset: 150848
+Do you come to hostess clubs oftenｽ Mr. Kiryu?
+---
+# Offset: 150895
+Wellｽ it depends on the seasonｽ but when I'm in Kamurocho
+I usually visit quite a bit. Have you gotten used to your
+work here yet?
+---
+# Offset: 151028
+Not at all! I'm still nervous all the time.
+---
+# Offset: 151072
+Nervous? You don't look nervous at all.
+---
+# Offset: 151112
+Wellｽ I don't have much experience talking to men. That's
+actually why I took this jobｽ so I could get used to it.
+---
+# Offset: 151228
+Oh yeah? So how is it working? Have you built up your
+confidence at all?
+---
+# Offset: 151302
+Not even a little bit. I wonder what I'm doing wrong?
+---
+# Offset: 151356
+Why don't you use that as your selling point? That's
+pretty unique in the hostessing worldｽ somebody who's
+nervous and unused to men.
+---
+# Offset: 151492
+Do you think that would work? I meanｽ are there any guys
+who go for that kind of thing?
+---
+# Offset: 151581
+I think your fresh innocence would be appealing to a lot
+of guysｽ especially the more jaded customers.
+---
+# Offset: 151685
+Wowｽ I never thought about it like that before!
+---
+# Offset: 151733
+So maybe I shouldn't try to get used to this work after
+allｽ is that it? Hmm...
+---
+# Offset: 151814
+Heh.
+---
+# Offset: 151819
+At least men are easier to handle than zombiesｽ right? Try
+thinking about it that way.
+---
+# Offset: 151907
+Ha ha ha! That's for sure! If I had to deal with zombiesｽ
+I'd be paralyzed with fear!
+---
+# Offset: 151994
+Soｽ in comparisonｽ just dealing with a plain old human
+being should be a piece of cakeｽ right?
+---
+# Offset: 152090
+You knowｽ you're right! What am I so scared ofｽ I wonder?
+---
+# Offset: 152148
+All you need is a little more experience and you'll be
+fine. Don't give it another thought.
+---
+# Offset: 152241
+Thank youｽ Mr. Kiryu! Your advice is really making me
+feel better.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 152349
+That's good.
+---
+# Offset: 152362
+Try talking to young men. Wouldn't that be less stressful
+than trying to talk to a middle-aged guy like me?
+---
+# Offset: 152471
+If it was somebody closer to your own ageｽ I bet you
+wouldn't have any problem holding a conversation.
+---
+# Offset: 152575
+That would be so much worse! I'd have no idea how to deal
+with an aggressive college-aged boy!
+---
+# Offset: 152671
+I'd much rather talk to an older man. That wayｽ I'm not so
+acutely aware of the male-female dynamic all the timeｽ
+and can talk naturally.
+---
+# Offset: 152811
+I guess that makes sense. But it makes me kind of sad to
+know that young women aren't even aware that I'm a man.
+---
+# Offset: 152925
+Ohｽ I'm so sorry! That's not what I meant!
+---
+# Offset: 152968
+See? I'm a total idiot when it comes to talking to men.
+---
+# Offset: 153024
+...
+---
+# Offset: 153028
+I think there must be some other reason why customers
+don't request meｽ besides the nervousness thing. I wonder
+what it is?
+---
+# Offset: 153154
+Isn't a lot of it just chance? I meanｽ the reason I
+requested you was mainly because you happened to
+sit with me that first day.
+---
+# Offset: 153285
+But a lot of times I get one request and then that
+customer never requests me again.
+---
+# Offset: 153371
+It's always been that way with me! I get invited out on a
+first dateｽ but the second date never comes.
+---
+# Offset: 153475
+Hmm. I see.
+---
+# Offset: 153487
+I think I'm definitely lacking in sex appeal.
+---
+# Offset: 153533
+But sex appeal isn't the only factor that goes into it.
+There are all kinds of others.
+---
+# Offset: 153621
+What? You mean I might have all kinds of other problemsｽ
+too?
+---
+# Offset: 153684
+Not necessarily problems. But it's all in the way a hostess
+entertains the customer. Like always being armed with fun
+topicsｽ for example.
+---
+# Offset: 153825
+If a hostess's only strength is her appearanceｽ I don't
+think she'll get many requests.
+---
+# Offset: 153914
+So you're saying I'm no fun to talk to? That I'm not
+prepared with interesting topics?
+---
+# Offset: 154002
+I didn't say that. But what I'm saying is that most
+hostesses are pretty. What sets one apart from the others
+is her conversational skills.
+---
+# Offset: 154144
+All rightｽ I can understand that. But there are just so
+many things to learnｽ I feel defeated before I even begin.
+---
+# Offset: 154260
+...
+---
+# Offset: 154264
+Why don't you try some more revealing clothes? It's a
+simple way to increase your sex appeal.
+---
+# Offset: 154359
+What?! I'd never look good in clothes like that. I don't
+have the figure for it.
+---
+# Offset: 154441
+Don't give up before you've even tried. What will that
+gain you?
+---
+# Offset: 154507
+If you don't have confidence in your bodyｽ you can do
+something about itｽ like exercise. It's the kind of  problem
+you can solve with effort.
+---
+# Offset: 154651
+I see. That's a good way of looking at it.
+---
+# Offset: 154694
+I don't think it'll be easyｽ but I'll make the effort.
+Hopefully someday I'll be able to wear more revealing
+clothing.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 154855
+I know you can do it.
+---
+# Offset: 154877
+I don't know what you're making such a fuss about. You have
+plenty of sex appeal.
+---
+# Offset: 154960
+I do? What about me do you think is sexyｽ exactly?
+---
+# Offset: 155011
+I can't put it into exact wordsｽ but what men think is
+attractive and what women think is attractive are
+different.
+---
+# Offset: 155129
+For exampleｽ women want to be super slimｽ but lots of guys
+like a girl to be curvy.
+---
+# Offset: 155214
+So even though you might not think so yourselfｽ you have
+plenty of sex appeal from a man's point of view.
+---
+# Offset: 155321
+I do? No one's ever said anything like that to me before.
+I-I don't know what to say.
+---
+# Offset: 155408
+You don't have a thing to worry about.
+---
+# Offset: 155447
+You knowｽ Miyabiｽ you don't seem to be as nervous as you
+used to be.
+---
+# Offset: 155517
+It's just that this is something totally new for meｽ
+talking to someone like you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 155640
+Someone like me? What do you mean?
+---
+# Offset: 155675
+Wellｽ you knowｽ someone with that ｼbad boyｼ aura.
+---
+# Offset: 155725
+Heh.
+---
+# Offset: 155730
+Ever since I was a little kidｽ I've loved manga about bad
+boys and street punks. I've always been attracted to that
+kind of world.
+---
+# Offset: 155863
+Really? I didn't expect thatｽ coming from you.
+---
+# Offset: 155910
+These manga characters are so loyal. They'd die for their
+friends. And they're big and toughｽ tooｽ not like the men
+you usually see today.
+---
+# Offset: 156051
+If I had that kind of roughｽ toughｽ loyal manｽ I'd feel so
+safe and protected!
+---
+# Offset: 156131
+Wellｽ I don't have time for a woman in my life. Sorryｽ but
+if you're looking for that kind of manｽ you'll have to look
+elsewhere.
+---
+# Offset: 156263
+Ha ha! That's exactly what I'm talking about! Someone who
+says that kind of hard-nosed thing!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 156398
+What?
+---
+# Offset: 156404
+Someone whoｽ behind his coldｽ hard exteriorｽ is actually
+really concerned about meｽ and would jump to protect me if
+I got in trouble.
+---
+# Offset: 156540
+I bet you're the type who's just too tough to express
+those kind of feelings.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 156659
+You're barking up the wrong tree...
+---
+# Offset: 156695
+Strength isn't all a man has to offer. There are plenty of
+other ways to make a woman happy.
+---
+# Offset: 156789
+That's trueｽ under ordinary circumstancesｽ but when we're
+under attack by zombies like thisｽ a girl wants a strong
+man by her side.
+---
+# Offset: 156923
+Educationｽ income... those things are importantｽ tooｽ but
+they won't keep a girl safe.
+---
+# Offset: 157011
+You've got a point there. I guess people look for
+different things under special circumstances.
+---
+# Offset: 157108
+Exactly. Especially under circumstances like these!
+---
+# Offset: 157160
+Wellｽ you don't have to worryｽ as long as I'm here. I'll
+protect you.
+---
+# Offset: 157231
+Thank you! I feel so safe with someone like you around.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 157327
+Will you stay by my side always?
+---
+# Offset: 157360
+Huh? I'm afraid I can't. I have a lot of other
+responsibilities.
+---
+# Offset: 157426
+Awｽ what a letdown. What do I do if I really get in trouble
+someday and you're not around?
+---
+# Offset: 157518
+...
+---
+# Offset: 157522
+I know I go to an all-women collegeｽ but I thought there'd
+be more chances to meet guys than this.
+---
+# Offset: 157622
+Plenty of girls who go to women's colleges have
+boyfriendsｽ though.
+---
+# Offset: 157691
+I know. I thought I'd have a chance to meet someone
+through club activitiesｽ or at school festivals or
+something.
+---
+# Offset: 157807
+But in the four years I've been going to collegeｽ it hasn't
+happened once.
+---
+# Offset: 157883
+Heh. Wellｽ I guess these things happen.
+---
+# Offset: 157923
+I see lots of girls with boyfriends at my school. I wonder
+how they meet?
+---
+# Offset: 157998
+Why don't you ask them? Have them give you their tipsｽ and
+then you can try the same things.
+---
+# Offset: 158092
+What? I couldn't do that!
+---
+# Offset: 158118
+Why not?
+---
+# Offset: 158127
+Because cute girls with boyfriends wouldn't give me the
+time of day! They'd probably wonder why this boring chick
+was talking to them.
+---
+# Offset: 158264
+Whoaｽ you're being pretty paranoid. Just talk to them
+casually.
+---
+# Offset: 158329
+No way! Never! If I could do something like thatｽ I
+wouldn't be in this situation in the first place!
+---
+# Offset: 158432
+It looks like talking to men isn't the only thing you have
+trouble with.
+---
+# Offset: 158506
+You'll have plenty of chances once you graduate. Then you
+can meet adult men of all agesｽ not just boys your own age.
+---
+# Offset: 158625
+I can't wait that long! Here I am a college student with
+all this freedomｽ and I'm alone. How sad is that?!
+---
+# Offset: 158734
+Then why don't you try to meet somebody at work? Lots of
+couples find each other that way.
+---
+# Offset: 158826
+Work? But that's here at the club. Staff members aren't
+allowed to date each other.
+---
+# Offset: 158911
+Ohｽ yeah. Right.
+---
+# Offset: 158928
+I don't know what I'm going to do! And while I'm holed up
+hereｽ the last of my student days are slipping awayｽ
+too...
+---
+# Offset: 159048
+Hmm.
+---
+# Offset: 159053
+Try approaching guys yourself. Don't wait for guys to
+approach you. That's just wasted opportunity.
+---
+# Offset: 159154
+I don't know what to say to themｽ though. I don't have any
+experience talking to guys!
+---
+# Offset: 159242
+Ohｽ that's right. In that caseｽ concentrate on getting used
+to your hostessing job. You'll get plenty of practice that
+way.
+---
+# Offset: 159368
+Good idea! And I think I'll do better with a specific goal
+in mind.<Color:255,200,200,255>⑮<Color:Default> All rightｽ Mr. Kiryuｽ I'm going to practice on
+you!
+---
+# Offset: 159530
+Just go easy on meｽ okay?
+---
+# Offset: 159556
+Don't college students have a lot of parties and mixers?
+Can't you meet guys that way?
+---
+# Offset: 159644
+I've been going to a women's college for four years and
+haven't been to a single mixer.
+---
+# Offset: 159733
+Wow. I thought women's college students get invited to
+those things all the time.
+---
+# Offset: 159816
+I thought soｽ too. This is a total shock.
+---
+# Offset: 159858
+Butｽ looking backｽ I can see this is my own fault.
+---
+# Offset: 159909
+What do you mean?
+---
+# Offset: 159927
+Wellｽ there were lots of girls I wanted to be friends with
+back in freshman yearｽ but I was shy and didn't know what
+to say to them.
+---
+# Offset: 160062
+And the girls I did end up making friends with are all
+pretty much like me! None of us are the type to seek out
+mixers or parties.
+---
+# Offset: 160195
+Instead of being so dependent on othersｽ I should've set
+up my own mixers. If I'd done thatｽ my life would be
+different now.
+---
+# Offset: 160322
+Mixers aren't such a big deal. It's just a chance to meet
+somebodyｽ that's all. It's what you do with that chance
+that's important.
+---
+# Offset: 160456
+Some people go to mixer after mixer but never find anybodyｽ
+right? It all depends on the person.
+---
+# Offset: 160554
+You're right. I guess I shouldn't obsess over mixers so
+much. Besidesｽ there are plenty of couples who didn't meet
+at a mixerｽ right?
+---
+# Offset: 160690
+Right. And plenty of people who've never even been to a
+mixer. You've got nothing to worry about.
+---
+# Offset: 160789
+Then I'll look for some other way to meet someone! Thank
+you. I feel so much better now.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 160919
+Heh.
+---
+# Offset: 160924
+You still have time. Once you get out of the quarantine
+zoneｽ you can still set up your own mixers.
+---
+# Offset: 161025
+Even if I wanted toｽ I don't have girlfriends who'd
+participate. And where would I find the guys?
+---
+# Offset: 161124
+What sense is there in giving up before you've even tried?
+Go at it with some enthusiasmｽ and others will respond
+accordingly.
+---
+# Offset: 161253
+Andｽ if you wantｽ I could try to find a few guys to
+introduce you to.
+---
+# Offset: 161324
+Really? You'd do that? I bet they'd all be big and brawny!
+---
+# Offset: 161383
+Erｽ I said I'd tryｽ but don't expect too much.
+---
+# Offset: 161430
+A few mixers won't change anybody's life. What you have
+to change is yourselfｽ or it won't matter how many mixers
+you go to.
+---
+# Offset: 161557
+Ouchｽ that hurts. It's easier on my ego to believe I don't
+have a boyfriend because I've never been to any mixers.
+---
+# Offset: 161673
+Then maybe you'd better never go. Then you have a built-in
+excuse.
+---
+# Offset: 161741
+That's no fun! I want to go to at least one mixer during
+my college years!
+---
+# Offset: 161817
+Then why don't you set up one yourself?
+---
+# Offset: 161857
+If I could do something like thatｽ I wouldn't be in this
+situation in the first place! I want to be invited!
+---
+# Offset: 161967
+Ohｽ boy. This is going nowhere.
+---
+# Offset: 161999
+*sigh* I think I gained some weight recently.
+---
+# Offset: 162045
+Wellｽ under the circumstancesｽ it's understandable. It
+must be hard to exercise.
+---
+# Offset: 162127
+Noｽ I meanｽ even before the quarantine. I kept eating too
+many sweet foods.
+---
+# Offset: 162204
+You have a sweet toothｽ huh?
+---
+# Offset: 162233
+I used to work in a convenience store. When business was
+slow at nightｽ I used to buy the store's sweets and eat
+them.
+---
+# Offset: 162354
+Ever since thenｽ I've been hooked! Every night after workｽ
+I went from one convenience store to the next to see what
+was new.
+---
+# Offset: 162482
+But at least you can't do that now. You can't eat them now
+even if you wanted to.
+---
+# Offset: 162565
+That's true. It's really been adding to my stress.
+---
+# Offset: 162616
+Consider it a diet. This might be a good chance to cut
+back on sweetsｽ don't you think?
+---
+# Offset: 162705
+But that's no fun. If I can't even have my sweetsｽ what do
+I have to live for?
+---
+# Offset: 162785
+That's a little overdramaticｽ don't you think? You can have
+your sweets as soon as you get out of quarantine. All you
+have to do is be patient.
+---
+# Offset: 162931
+Ohｽ you're a coldｽ cold manｽ Mr. Kiryu! I thought you'd
+volunteer to bring me some.
+---
+# Offset: 163016
+I like convenience store sweets pretty wellｽ myself. They
+market a lot of them for menｽ nowｽ too.
+---
+# Offset: 163115
+Ohｽ I know! Really big portion sizesｽ or ones that aren't
+so sweet!
+---
+# Offset: 163184
+They keep coming up with one new product after another.
+It's really hard to try them all!
+---
+# Offset: 163275
+But they're supposed to be for men. You don't have to eat
+themｽ you know.
+---
+# Offset: 163350
+Why should men have all the fun? If it's sweetｽ I want to
+try itｽ too!
+---
+# Offset: 163422
+There's your biggest problemｽ right there.
+---
+# Offset: 163465
+Why don't you try getting some exercise? If you make a
+habit of itｽ it won't matter if you eat sweets every now
+and then.
+---
+# Offset: 163589
+But with the streets filled with zombiesｽ it's not like I
+can go out jogging or anything.
+---
+# Offset: 163680
+If you've gained weightｽ you might look especially yummy
+to the zombies right now.
+---
+# Offset: 163764
+Eek! Noｽ thank you! I'd rather give up sweets than be
+attacked by zombies!
+---
+# Offset: 163840
+I guess I could try indoor weight training. Be sure to tell
+me if you think I'm looking chubbyｽ okay?
+---
+# Offset: 163943
+Heh.
+---
+# Offset: 163948
+You seem a little tired todayｽ Mr. Kiryu. Is it your work?
+---
+# Offset: 164007
+Noｽ I'm fine. But it looks like you're starting to get the
+hang of this hostessing thing.
+---
+# Offset: 164098
+Wow! You really think so?! Thank you!
+---
+# Offset: 164136
+Since becoming a hostessｽ I've had a chance to talk to all
+kinds of people I never would've met before. I think it's
+helped me grow a little.
+---
+# Offset: 164280
+And before becoming a hostessｽ I never would've stayed up
+late like this every nightｽ drinking and going out.
+---
+# Offset: 164391
+Huh? Don't college girls get together for drinks and stay
+out late partying?
+---
+# Offset: 164469
+Wellｽ I had some girlfriends over to my place for drinks.
+Other than thatｽ I just went out to see some fireworks a
+couple of times.
+---
+# Offset: 164603
+Heh.
+---
+# Offset: 164608
+Don't laugh at me! All of my girlfriends are the serious
+type. I never had the chance to go out partying at night.
+---
+# Offset: 164724
+You should try as many different things as you can. In this
+jobｽ having a stockpile of things to talk about is your
+best weapon.
+---
+# Offset: 164855
+I think soｽ too! That's why I've decided to try a whole
+bunch of new things.
+---
+# Offset: 164933
+Yeah? Like what?
+---
+# Offset: 164950
+Wellｽ like having drinks at the counter of a barｽ or going
+out to play pool. I might even try getting a massage!
+---
+# Offset: 165064
+That sounds good.
+---
+# Offset: 165082
+But I'd better work hard and save up my money if I want to
+try all those new things!
+---
+# Offset: 165168
+I guess you're way ahead of your friends nowｽ though. Not
+only are you going out at nightｽ you even work at a club.
+That's a lot of experience.
+---
+# Offset: 165314
+I guess so! I think I've grown up quite a bit.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 165401
+Butｽ you knowｽ I haven't told my friends about my job.
+They're all so seriousｽ I don't know what they'd think.
+---
+# Offset: 165513
+Wellｽ maybe you'll make some new friends. It's up to you
+what you do with this experience.
+---
+# Offset: 165605
+You're right! And maybe I will tell my old friends about
+my work. After allｽ it's a really fun job!
+---
+# Offset: 165706
+Heh.
+---
+# Offset: 165711
+Nothing wrong with going out to see fireworks. It sounds
+like something a student would do.
+---
+# Offset: 165804
+Yesｽ but more like a high school student! I want to try
+something more adultｽ like going out to a dance club or
+something!
+---
+# Offset: 165929
+Then why don't you? It's not like you're a minor. I don't
+see the problem.
+---
+# Offset: 166005
+But I don't have anyone to go with!
+---
+# Offset: 166041
+You can go by yourself. That might increase your chances
+of having somebody approach you.
+---
+# Offset: 166132
+You meanｽ getting picked up by some stranger? Noｽ thank
+you!
+---
+# Offset: 166194
+There's no winning with youｽ is there?
+---
+# Offset: 166233
+Are you living at home while you go to school?
+---
+# Offset: 166280
+Noｽ it's way too far away. I live by myself here.
+---
+# Offset: 166330
+Where are you from?
+---
+# Offset: 166350
+Kurashikiｽ in Okayama Prefecture. I came to Tokyo just to
+go to college.
+---
+# Offset: 166424
+Oh yeah? But you don't have a regional accentｽ do you? And
+you look like a city girl.
+---
+# Offset: 166511
+Ohｽ don't you worry! I can speak some mean Okayama dialect
+when I want to!
+---
+# Offset: 166587
+How do you like living in Tokyo?
+---
+# Offset: 166620
+The pace of life is so slow and laid-back in Okayama. It's
+really tough getting used to this hustle and bustle.
+---
+# Offset: 166733
+It must've been nice growing up in the country. I bet it's
+completely different from city life.
+---
+# Offset: 166830
+Ohｽ it is. For exampleｽ we don't even lock our doors.
+---
+# Offset: 166884
+What? That's just asking for troubleｽ isn't it?
+---
+# Offset: 166932
+But everyone knows everyone else in my town. Anyone
+suspicious would really stand out. Besidesｽ no one really
+has much worth stealing.
+---
+# Offset: 167069
+In the cityｽ most people don't even know their own
+neighbors. I live in Okinawaｽ and the neighborhood is
+really close-knit. It's nice.
+---
+# Offset: 167206
+Then you'd fit right in in Okayama! It's a really relaxedｽ
+peaceful place.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 167322
+It sounds nice. I'd like to visit someday when I have a
+chance.
+---
+# Offset: 167387
+Don't worry. You'll adjust to it in no time.
+---
+# Offset: 167432
+But I've lived here for almost four years now! I just
+can't seem to get rid of the country girl in me.
+---
+# Offset: 167536
+But these daysｽ almost everybody in Tokyo is from
+somewhere else. There's nothing to get uptight about.
+---
+# Offset: 167641
+But I want to be a modernｽ urbanｽ adult woman! Not some
+hick from the sticks.
+---
+# Offset: 167720
+Wellｽ from the outsideｽ you certainly look like a modernｽ
+urban woman.
+---
+# Offset: 167792
+You meanｽ on the outsideｽ I'm sort of patched up and
+smoothed overｽ but on the insideｽ I'm still just a country
+hick? That's even worse.
+---
+# Offset: 167931
+...
+---
+# Offset: 167935
+I like it when a girl has a regional accent. Those little
+differences in intonation sound cute.
+---
+# Offset: 168032
+What? No way! My accent is just plain weird. Sometimes it
+just slips outｽ and I'm totally mortified.
+---
+# Offset: 168134
+It's not weird. There's a warmth to it that the Tokyo
+dialect just doesn't have.
+---
+# Offset: 168216
+Wellｽ that's very nice of you to say.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 168294
+Butｽ you knowｽ not many young people know true Okayama
+dialect anymore. Only the older folks can really speak it.
+---
+# Offset: 168409
+That's kind of sadｽ somehow.
+---
+# Offset: 168438
+*sigh* I just remembered something depressing.
+---
+# Offset: 168485
+What's that?
+---
+# Offset: 168498
+On my last day offｽ none of my friends were freeｽ so I
+spent the whole day at home by myself.
+---
+# Offset: 168593
+I slept until noonｽ and thenｽ while I ate breakfastｽ I
+fired up the computer and checked the news.
+---
+# Offset: 168693
+I started browsing around and watching a few music videos.
+---
+# Offset: 168752
+Without really thinking about itｽ I kept clicking on all
+different kinds of videos and watching them. Next thing
+I knewｽ it was night!
+---
+# Offset: 168889
+Night? How long were you watching videos?
+---
+# Offset: 168931
+Probably about eight hours. And to top it offｽ I was
+talking to myself the whole time. Is that any way for a
+normal girl to spend her day off?!
+---
+# Offset: 169077
+That's pretty pathetic. No wonder you don't have a
+boyfriend.
+---
+# Offset: 169140
+I knowｽ right? If I knew the zombies were comingｽ I
+wouldn't have wasted my last day off holed up in my
+apartment!
+---
+# Offset: 169257
+Now I CAN'T go outｽ what with all these zombies running
+around.
+---
+# Offset: 169322
+Everybody needs a day off like that every once in a while
+though. You're just going to wear yourself out if you go
+out every single day.
+---
+# Offset: 169461
+Wellｽ it might be fine ｼonce in a while.ｼ But I actually
+do that quite a bit. I start looking at a video siteｽ and
+the hours fly by.
+---
+# Offset: 169596
+Oh.
+---
+# Offset: 169600
+Nothing wrong with that. Isn't it about the same thing as
+watching TV or reading a book?
+---
+# Offset: 169690
+I guess so. But doesn't it seem unhealthyｽ sitting in front
+of a computer screen all day?
+---
+# Offset: 169781
+I guess that's true. And I suppose playing video games
+isn't much better.
+---
+# Offset: 169856
+If I could claim I was sewing or knitting or something all
+dayｽ that might sound impressiveｽ but watching internet
+videos? Ugh.
+---
+# Offset: 169986
+Hmm. Maybe it would be better to go out on your days off.
+---
+# Offset: 170044
+But it's no fun going out by yourself. At least the things
+you can do at homeｽ you can do by yourself.
+---
+# Offset: 170148
+...
+---
+# Offset: 170152
+Why didn't you go out somewhere by yourself? You could go
+shoppingｽ or go watch a movie.
+---
+# Offset: 170242
+By myself?! But wouldn't I look like a patheticｽ lonely
+woman?
+---
+# Offset: 170306
+No. Besidesｽ people in Tokyo rarely notice others. Nobody
+would pay any attention.
+---
+# Offset: 170390
+Really? Hmm. Maybe I'm just being too self-conscious.
+---
+# Offset: 170444
+When you're lucky enough to have a day offｽ you shouldn't
+waste it shut up at home. Get out and try as many new
+things as you can.
+---
+# Offset: 170577
+All right. I'll give it a try. Maybe next time I'll go on
+a sweets-eating tour!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 170698
+People often tell me I don't look very athletic. What do
+you think?
+---
+# Offset: 170767
+Hmm. You don't look particularly athleticｽ no. Are you?
+---
+# Offset: 170823
+I'm super athleticｽ actually!
+---
+# Offset: 170853
+When I was littleｽ I used to swimｽ and I did track and
+fieldｽ too. After thatｽ I did gymnastics.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 170991
+Wow. That's pretty impressive.
+---
+# Offset: 171022
+Are you surprised? Heyｽ I know! Why don't we do some
+sports together sometime?
+---
+# Offset: 171102
+I think I'm getting too old for that kind of thing. Maybe
+my body needs a rest.
+---
+# Offset: 171183
+Ohｽ don't give me that! You're super fit. You're still in
+your prime!
+---
+# Offset: 171254
+Wellｽ I'd like to think soｽ but I'm not a young man
+anymore. I'm thinking I should find some interests more
+suited to my age.
+---
+# Offset: 171382
+As we ageｽ our athletic ability might decreaseｽ but we can
+also try new thingsｽ things we might not have been able to
+do when we were younger.
+---
+# Offset: 171527
+That's a great way to look at itｽ to look forward to the
+opportunities each age can bring.
+---
+# Offset: 171619
+And there are some things you can only do when you're
+young. If you're good at athleticsｽ enjoy them as much as
+you can.
+---
+# Offset: 171742
+Thank you. I will!
+---
+# Offset: 171761
+How about if I teach you some martial arts? It's a great
+thing to know. Good for self-defenseｽ too.
+---
+# Offset: 171862
+You'd teach me? Oohｽ I'd love that! Strong women are so
+coolｽ don't you think?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 171982
+And one of the best things about martial arts is you don't
+need to rely on a weapon or equipment. You already have
+everything you need.
+---
+# Offset: 172120
+Ohｽ it'd be so cool to give a zombie a nice roundhouse
+kick!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 172222
+But I'm warning youｽ I'm a tough teacher. Think you can
+handle it?
+---
+# Offset: 172290
+Yesｽ sir! I'm ready to start anytime!
+---
+# Offset: 172328
+A competition? It's onｽ then! I'm warning you now. I'm not
+about to lose.
+---
+# Offset: 172403
+What? No! I didn't mean a competition. I just meant doing
+some jogging together or something.
+---
+# Offset: 172498
+But if we make it into a competitionｽ it'll make us work
+that much harder and improve. It's always better to have
+a goal.
+---
+# Offset: 172622
+I understand what you're sayingｽ but I don't really like
+competing with people. I just want to have fun.
+---
+# Offset: 172728
+Then what did you do swimming and track and field for?
+---
+# Offset: 172783
+Ohｽ Mr. Kiryu! I'm having the BEST time tonight! Wooooo!
+I'm so happy!
+---
+# Offset: 172855
+Whoa. Are you drunk? I've never seen you like this.
+---
+# Offset: 172907
+Maybe just a little bit. It was a customer's birthdayｽ so
+we opened a bottle of champagne. It would've been rude not
+to have someｽ tooｽ right?
+---
+# Offset: 173052
+You're quite the hostess nowｽ getting customers to buy
+expensive champagne. You've come a long way.
+---
+# Offset: 173153
+I know! Haven't Iｽ though?! I'm a regular pro!
+---
+# Offset: 173200
+That you are.
+---
+# Offset: 173214
+Moreｽ more! I want MORE compliments and praise! Ha ha ha!
+---
+# Offset: 173272
+I think you've had a little too much to drink. Maybe you
+should quit while you're ahead.
+---
+# Offset: 173362
+Aaaaawｽ don't be a party pooper! Can't a girl have any
+fun?!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 173464
+If you can still get that out of control from drinkingｽ
+you've got a lot to learn as a hostess.
+---
+# Offset: 173561
+It's your job to make sure the customer has a good time
+having a few drinksｽ right? Not the other way around.
+---
+# Offset: 173672
+Oops. I guess I let myself get a little carried away. This
+is no way to behave as a hostessｽ is it?
+---
+# Offset: 173773
+Wellｽ you're still learning the ropes. You're bound to have
+some setbacks along the way.
+---
+# Offset: 173863
+I'm sorry.
+---
+# Offset: 173874
+Keep going! Don't rest on your laurels now. If you want to
+be number oneｽ you have to make every day this successful.
+---
+# Offset: 173993
+Number one?! I've never even thought about being number
+one!
+---
+# Offset: 174055
+Wellｽ maybe it's time you did. Consider what you can do to
+make the customer order something expensiveｽ to make him
+keep coming back.
+---
+# Offset: 174191
+Hmm. But it just happened to be the customer's birthday
+today. I don't know what I could do...
+---
+# Offset: 174287
+If you have the ambition and the desireｽ you'll find a way
+to improve. I think you can do it.
+---
+# Offset: 174382
+You're starting to make me think I can! Thank you for the
+encouragement.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 174496
+Maybe I'll order champagne todayｽ too. If you have an extra
+big jump in sales todayｽ that ought to make an impression
+on your boss.
+---
+# Offset: 174630
+Really?! You'd do that for me?!
+---
+# Offset: 174662
+Just this once.
+---
+# Offset: 174678
+Ohｽ thank youｽ Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 174745
+But don't drink too much of itｽ all right? You're already
+pretty plastered as it is.
+---
+# Offset: 174831
+Hee hee. All right. But I'm having so much funｽ I do feel
+like I want to drink a little more.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 174966
+Wellｽ you deserve to celebrate. It's a big night for you.
+---
+# Offset: 175024
+Yippee! You're the best! Okayｽ I'm going to orderｽ thenｽ
+all right? Excuse me!
+---
+# Offset: 175105
+Ohｽ hold on a second. Come to think of itｽ I don't have
+that much money on me.
+---
+# Offset: 175185
+What? Ohｽ okay... But it's the thought that countsｽ right?
+Thanks anyway.
+---
+# Offset: 175260
+I'm sorryｽ Miyabi.
+---
+# Offset: 175279
+I've finally gotten used to talking to menｽ and this job
+is actually starting to get fun now. It's too bad I have
+to quit in about six months.
+---
+# Offset: 175424
+You do? Why's that?
+---
+# Offset: 175444
+I'll be graduating from college in the spring. After thatｽ
+I have a job lined up at an employment agency.
+---
+# Offset: 175551
+Once I'm in the working worldｽ I'll be meeting all kinds
+of people. This hostessing job has really helped me get
+used to talking to people.
+---
+# Offset: 175693
+But sometimes I wonder if I should just keep this jobｽ
+instead.
+---
+# Offset: 175758
+Really? Don't you want your corporate job?
+---
+# Offset: 175801
+I can really see how much this work has helped me grow.
+And I bet there are a lot of boring and hard aspects of
+working a corporate job.
+---
+# Offset: 175940
+You should take your corporate job. The economy being what
+it isｽ you're lucky to have found it. You can always come
+back to hostessing anytime.
+---
+# Offset: 176087
+I guess that's trueｽ but I've been thinking I should follow
+my heart and do what I really want to do.
+---
+# Offset: 176190
+Even if it's challengingｽ it could be a rare opportunity
+for you. You can always quit laterｽ but now's the only time
+you can get hired.
+---
+# Offset: 176328
+You knowｽ you're right! I think I should give it a try and
+see what I can learn. Just like with hostessingｽ I'll
+never know if I don't try!
+---
+# Offset: 176470
+They've already given you the green lightｽ so no sense in
+wasting this chance. Go ahead and give it a try.
+---
+# Offset: 176578
+All right. I will! Thank you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 176648
+You should follow your heart. It's your lifeｽ so you should
+do what you want and leave no regrets.
+---
+# Offset: 176748
+Trueｽ but the thing isｽ I really can't decide which would
+be the best thing for me.
+---
+# Offset: 176833
+I know my parents would be relieved if I take the corporate
+jobｽ but I don't want to quit the clubｽ either.
+---
+# Offset: 176942
+Then why don't you do both? Lots of women work in a company
+by day and a club at night.
+---
+# Offset: 177031
+Sayｽ that's a good idea! I didn't think of that. I think
+I'll do just that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 177148
+But once I start my company jobｽ I might not feel like
+working a whole extra shift at night. I'll have to see.
+---
+# Offset: 177260
+You'd probably make more money being a hostess. And if you
+keep at itｽ I bet you'll start to get more and more
+requests.
+---
+# Offset: 177383
+Really? It's true that my starting salary with the agency
+isn't all that high.
+---
+# Offset: 177463
+And a hostess gets treated to meals and is given presents
+by the customersｽ too.
+---
+# Offset: 177545
+But like I said beforeｽ I took this job so that I could get
+used to meeting and talking to people. I'm not really
+interested in the money.
+---
+# Offset: 177686
+Do I really seem that materialistic to you? I'm a little
+shocked that you would think that about me.
+---
+# Offset: 177788
+...
+---
+# Offset: 177792
+If I work at an employment agencyｽ I'll need to be able to
+meet people and tell what their skills and strengths are.
+---
+# Offset: 177910
+Yeahｽ that sounds like it'd go with the territory.
+---
+# Offset: 177961
+But I'm not really a very good judge of people. In factｽ I
+tend to get conned a lot.
+---
+# Offset: 178047
+Conned? Like how?
+---
+# Offset: 178065
+Wellｽ one timeｽ this customer was assigned to meｽ and I
+thought it went really well. He promised he would request
+me the next time.
+---
+# Offset: 178199
+But the next time he cameｽ he requested a different
+hostess!
+---
+# Offset: 178261
+Hmm. I don't know if I'd call that getting ｼconnedｽｼ but I
+guess he did lie to you.
+---
+# Offset: 178346
+What do you think I should doｽ Mr. Kiryu?
+---
+# Offset: 178388
+Why not tell a few lies of your own? When it comes to
+dealings between men and womenｽ a few lies here and there
+are to be expected.
+---
+# Offset: 178522
+Lies? Like what?
+---
+# Offset: 178539
+Wellｽ you know how you're always totally honest and say
+how you never get any requests?
+---
+# Offset: 178628
+Yes. You meanｽ I shouldn't do that?
+---
+# Offset: 178664
+While I suppose there are some customers who might like
+that kind of girlｽ it's really like admitting you're
+completely unpopular.
+---
+# Offset: 178797
+Ohｽ okay. I think I get it! All right. Next time I'll say
+something likeｽ ｼWhew! I get so many requestsｽ I don't
+know what I'm going to do!ｼ
+---
+# Offset: 178940
+Wellｽ you don't want to go TOO big.
+---
+# Offset: 178976
+If you keep believingｽ it'll pay off in the end. As long as
+you continue to be trustingｽ people will come through for
+you. It's like karma.
+---
+# Offset: 179118
+As for the ones who lieｽ people will eventually stop having
+anything to do with them.
+---
+# Offset: 179205
+Karmaｽ huh? Soｽ you mean some other customer will request
+me instead to make up for it?
+---
+# Offset: 179294
+Wellｽ I don't know about that. But something good will come
+your wayｽ whether it's at the club or outside of it.
+---
+# Offset: 179408
+But that's no good! I need requests!
+---
+# Offset: 179445
+In that caseｽ all you can do is try to be a better hostess.
+---
+# Offset: 179505
+Don't be so trusting. If you don't expect anythingｽ you
+won't be disappointed.
+---
+# Offset: 179585
+But that's kind of sadｽ isn't it? If I think something good
+is going to happenｽ I want to be able to be happy about it.
+---
+# Offset: 179706
+But if you show your feelings so openlyｽ men can use that
+to manipulate you. You have to stand backｽ be a little
+more guarded.
+---
+# Offset: 179835
+But if I'm so distantｽ won't I get even fewer requests?
+---
+# Offset: 179891
+If you present yourself as unattainableｽ a man might work
+to try to win you over. It's a technique worth
+consideringｽ anyway.
+---
+# Offset: 180019
+Hmm. Thank you. I never would've thought of that. But I
+trust youｽ thoughｽ by the way.
+---
+# Offset: 180107
+Good. You can count on me.
+---
+# Offset: 180134
+So you've never dated a man seriously?
+---
+# Offset: 180173
+That's right.
+---
+# Offset: 180187
+What kind of man do you like? Looksｽ personality...
+---
+# Offset: 180239
+I don't really know. I've never really thought about it
+before.
+---
+# Offset: 180304
+What kind of man do you think would be right for me?
+---
+# Offset: 180357
+A guy that likes to be coddled. Maybe somebody younger than
+you?
+---
+# Offset: 180423
+Really? Why do you think that?
+---
+# Offset: 180454
+You seem gentle and sweetｽ so I think you'd respond well if
+a guy came to you for affection.
+---
+# Offset: 180548
+Is that how I seem? I think I'm more the type to seek
+affection than to give it.
+---
+# Offset: 180630
+Oh yeah? In that caseｽ I guess that wouldn't work.
+---
+# Offset: 180681
+A richｽ middle-aged man. A mature manｽ with experience. If
+he's got a lot of moneyｽ he could give you almost anything
+you asked for.
+---
+# Offset: 180816
+What?! Do I really seem that materialistic?!
+---
+# Offset: 180861
+It's not that you seem materialistic. I just thought having
+money would be better than not having itｽ that's all.
+---
+# Offset: 180976
+I've never even been in love beforeｽ so money is hardly the
+first thing on my mind.
+---
+# Offset: 181061
+And I want someone young. I don't want someone decades
+older than me for my very first boyfriend.
+---
+# Offset: 181160
+...
+---
+# Offset: 181164
+Somebody aggressive. Maybe a little older.
+---
+# Offset: 181207
+Really? Why someone like that?
+---
+# Offset: 181238
+You can be indecisive sometimesｽ so if you have a strongｽ
+aggressive manｽ he could help to lead you in a good
+direction.
+---
+# Offset: 181361
+Ohｽ that kind of man sounds perfect for me! Mr. Kiryuｽ you
+really understand me wellｽ don't you? Thank you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 181510
+Heh. Sure.
+---
+# Offset: 181521
+Listen to thisｽ Mr. Kiryu! My college friend lent her
+boyfriend \100ｽ000ｽ and she hasn't been able to get a hold
+of him since.
+---
+# Offset: 181650
+I bet he planned it all out. Any guy who'd borrow money
+from his girlfriend is a loser.
+---
+# Offset: 181739
+But my friend was really in love with him. I understand why
+she agreed to lend him the money.
+---
+# Offset: 181834
+So if your boyfriend asked you to lend him moneyｽ you'd
+loan it to him?
+---
+# Offset: 181907
+I think I probably would. I've never been in loveｽ but I
+think I'd do whatever someone I loved asked me to do.
+---
+# Offset: 182019
+The guy should be giving you things and money. The days of
+a woman being blindly subservient to a man's wishes are
+over.
+---
+# Offset: 182142
+Come to think of itｽ I know quite a few men whoｽ if I say
+I want a certain thingｽ end up buying it for me! Hmm, I
+think I might have a gift.
+---
+# Offset: 182285
+You mightｽ at that. Most guys these days are the more
+gentleｽ nonaggressive typeｽ so you might as well take the
+lead.
+---
+# Offset: 182405
+I see. That's good advice!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 182472
+Mr. Kiryuｽ I sure would like to have some champagne!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 182565
+Heyｽ wait a minute there.
+---
+# Offset: 182591
+If that's what would make you happyｽ there's nothing wrong
+with that. Who cares what others might say?
+---
+# Offset: 182695
+When I told my friend to just forget about a creep like
+thatｽ she told me not to talk about him that way.
+---
+# Offset: 182802
+If you loved a manｽ would you be okay with him borrowing
+your money and splitting?
+---
+# Offset: 182886
+Wellｽ if I loved himｽ of course I'd want to be with him.
+---
+# Offset: 182943
+I'd be much more upset about him not coming back than the
+money.
+---
+# Offset: 183009
+Yeah. I bet you're right.
+---
+# Offset: 183035
+Now that you know that about yourselfｽ you'd better watch
+yourself. You don't want a guy just using you and stealing
+your money.
+---
+# Offset: 183166
+I doubt I'd ever go out with a guy like that in the first
+place. And a man could honestly be having money trouble
+and intend to pay me back.
+---
+# Offset: 183309
+But that could just be an act. Don't let yourself be too
+trusting.
+---
+# Offset: 183377
+You could have him give you something as collateral to
+ensure he wouldn't skip out.
+---
+# Offset: 183462
+What kind of girlfriend would I be if I did that? Besidesｽ
+it's just not like me to be that suspicious.
+---
+# Offset: 183567
+Wellｽ just be careful not to ever loan out large amounts of
+money.
+---
+# Offset: 183635
+Oh! Something funny happened at school the other day.
+---
+# Offset: 183689
+I was a USB flash drive.
+---
+# Offset: 183714
+Huh?
+---
+# Offset: 183719
+You knowｽ those data storage devices you plug into your
+computer?
+---
+# Offset: 183786
+Okayｽ but how could you be that?
+---
+# Offset: 183819
+Wellｽ in my ｼDigital Media and Youｼ classｽ we made costumes
+that had to do with digital media and then had a fashion
+show.
+---
+# Offset: 183944
+Everyone said I should be a USB flash driveｽ so that's the
+costume I made.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 184060
+A USB flash drive? Yeahｽ I can see that. That's a good
+costume for you.
+---
+# Offset: 184133
+Not youｽ too? What about me makes you think of a USB flash
+drive?
+---
+# Offset: 184200
+The way you jump right in and give your all. And even
+though you say you can'tｽ you actually get along with just
+about everybody.
+---
+# Offset: 184332
+Ohｽ come onｽ don't give me that!<Color:255,200,200,255>⑮<Color:Default> I'm hopeless! Whenever
+I first meet someoneｽ I'm so nervous I completely freeze up.
+---
+# Offset: 184490
+But you have a good memoryｽ and you're quick to learn.
+You're doing just fine.
+---
+# Offset: 184570
+Wellｽ thank you. Maybe I like my USB flash drive costume
+after all.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 184679
+I still don't get it. ｼMediaｼ?
+---
+# Offset: 184710
+Digital media. You knowｽ like cell phonesｽ CDsｽ and
+televisions. Electronic media that stores or transmits
+digital data.
+---
+# Offset: 184833
+Okay...
+---
+# Offset: 184841
+Are you sure you get it? You don't have to pretend just to
+be niceｽ you know.
+---
+# Offset: 184920
+Huh? Erｽ soｽ costumesｽ right? You had a class at school
+where everybody put on a costume and had a show.
+---
+# Offset: 185026
+Exactly! You got it. It was so much fun!
+---
+# Offset: 185067
+I didn't know you could make costumes. You're pretty
+talented.
+---
+# Offset: 185131
+Do you have a picture of it on your phone? I'd like to see
+what you looked like.
+---
+# Offset: 185213
+I doｽ but... it's too embarrassing to show you.
+---
+# Offset: 185261
+Heyｽ you're the one who brought it up.
+---
+# Offset: 185300
+Wellｽ I don't mind showing it to girlsｽ but I've never
+shown it to a guy before.
+---
+# Offset: 185382
+Then I'll be the first one. I promise I won't laugh or
+anything.
+---
+# Offset: 185448
+I said no! Please don't keep asking me!
+---
+# Offset: 185488
+Whoaｽ I'm sorry.
+---
+# Offset: 185505
+I got really flustered the other day.
+---
+# Offset: 185543
+Heh. That happens a lotｽ doesn't it?
+---
+# Offset: 185580
+Hee hee. Yes. I guess it does.
+---
+# Offset: 185611
+This woman on the street was in a big hurryｽ and she asked
+me for directions.
+---
+# Offset: 185690
+I knew the place she was talking aboutｽ so I started to
+explain.
+---
+# Offset: 185756
+But then I got ｼleftｼ and ｼrightｼ mixed up. And she was in
+such a rushｽ it made me all the more flustered.
+---
+# Offset: 185864
+So did you manage to give her directions?
+---
+# Offset: 185906
+Yesｽ I told her to go straight and turn rightｽ but I said
+the ｼrightｼ part in English.
+---
+# Offset: 185994
+In English?
+---
+# Offset: 186006
+Whenever I can't tell my left from my rightｽ I just convert
+it to Englishｽ and then I get it. I've been doing that
+forever.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 186172
+Uhｽ that's pretty weird. Why English?
+---
+# Offset: 186210
+I'm not really sure. I mix up ｼleftｼ and ｼrightｼ in
+Japaneseｽ but I do just fine in English.
+---
+# Offset: 186304
+Who mixes up ｼleftｼ and ｼrightｼ? I meanｽ even a first
+grader knows that much.
+---
+# Offset: 186383
+Ouch! You don't have to be so mean about it! Doesn't
+everyone mix up ｼleftｼ and ｼrightｼ when they get flustered?
+---
+# Offset: 186497
+Uhｽ no. Noｽ they don't.
+---
+# Offset: 186521
+Okayｽ I'm just an idiotｽ then. *sigh* I wonder if I'll ever
+be a calmｽ collected adult who doesn't let herself get
+flustered?
+---
+# Offset: 186649
+Heyｽ that's a neat trick. And I bet just about everybody
+understands that much English.
+---
+# Offset: 186738
+Except for maybe little kids. But if I don't say it in
+Englishｽ I really get confusedｽ or I end up just saying
+ｼthis wayｼ or ｼthat way.ｼ
+---
+# Offset: 186877
+Little kids who know baseball would understand. The boys
+I take care of definitely know those words in English.
+---
+# Offset: 186990
+Hee hee. Then if any little boys who know baseball get
+lostｽ I can definitely direct them!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 187122
+I guess so.
+---
+# Offset: 187134
+Maybe you were American in a former life. Why else would
+English come so naturally to you?
+---
+# Offset: 187226
+Ha ha! But just those two words. I have no idea why the
+Japanese ｼleftｼ and ｼrightｼ are so difficult for me.
+---
+# Offset: 187336
+But if I was American in a former lifeｽ I should've done
+better in my English classes.
+---
+# Offset: 187424
+You're not good at English?
+---
+# Offset: 187452
+I'm terrible! I learned it in classｽ sureｽ but I couldn't
+hold a conversation to save my life.
+---
+# Offset: 187548
+But when you're flusteredｽ ｼleftｼ and ｼrightｼ slip out
+naturally. Hehｽ you are one weird chickｽ you know that?
+---
+# Offset: 187660
+Mr. Kiryuｽ what do you think my best feature is?
+---
+# Offset: 187709
+Heh. Whatｽ did somebody pay you a compliment?
+---
+# Offset: 187755
+Wow! How did you know?!
+---
+# Offset: 187779
+I could tell by the question.
+---
+# Offset: 187809
+Wellｽ you're right. Someone told me I have nice teeth.
+---
+# Offset: 187864
+Oh yeah?
+---
+# Offset: 187873
+I went to the dentistｽ and he told me the alignment and
+color of my teeth are beautiful.
+---
+# Offset: 187963
+You do have a great smile. I can see your straightｽ white
+teeth every time you laugh or smile. It's very nice.
+---
+# Offset: 188075
+I knowｽ right?! Ever since the dentist said thatｽ I've been
+practicing in front of the mirror to find the best way to
+show them off.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 188250
+Heh. That's very industrious of you.
+---
+# Offset: 188287
+I never knew I had nice teeth. That got me thinking about
+what my customers see.
+---
+# Offset: 188369
+In this jobｽ it's important to look goodｽ so I decided to
+maximize my strong points.
+---
+# Offset: 188455
+Good idea. With an attitude like thatｽ you'll be number one
+in no time.
+---
+# Offset: 188528
+Number one? Ohｽ now that's going way too far!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 188614
+What did you go to the dentist for? Did you have a
+toothache?
+---
+# Offset: 188677
+Yesｽ and the dentist found a cavity. Too many sweetsｽ I
+guess.
+---
+# Offset: 188741
+What a shameｽ with your beautiful smile. You have to take
+care of your teethｽ you know.
+---
+# Offset: 188830
+I know. But even worse than the toothache was the fact that
+I couldn't eat sweets while I had it!
+---
+# Offset: 188929
+But you're going to cut back from now onｽ right?
+---
+# Offset: 188978
+Umｽ I'll try.
+---
+# Offset: 188992
+I bet the dentist hates you.
+---
+# Offset: 189021
+What?! Why?!
+---
+# Offset: 189034
+Because you have such beautiful teeth. There's nothing for
+him to fix.
+---
+# Offset: 189106
+Hee hee. Maybeｽ huh? But I still think he must appreciate
+good teeth when he sees them.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 189235
+You'd better cut down on sweets from now on. You don't want
+to waste such a nice smile.
+---
+# Offset: 189324
+Hmm. I don't know about that...
+---
+# Offset: 189356
+You said you haven't made that many friends since you came
+to Tokyoｽ but has it always been that way for you?
+---
+# Offset: 189467
+Hmm. When I lived in Okayamaｽ I would go outside and play
+with my friendsｽ but I spent a lot of time playing by
+myselfｽ too.
+---
+# Offset: 189594
+By yourself?
+---
+# Offset: 189607
+Painting picturesｽ writing poemsｽ things like that.
+---
+# Offset: 189659
+The creativeｽ artistic typeｽ huh? I guess that sounds like
+you.
+---
+# Offset: 189724
+I still write poems sometimes. Why don't you try writing a
+poemｽ Mr. Kiryu?
+---
+# Offset: 189801
+What do you write poems for? Do you plan on being a poet
+someday?
+---
+# Offset: 189868
+Noｽ not really. But it's pretty much the same thing as
+writing a blog or something like thatｽ don't you think?
+I just like to write poems.
+---
+# Offset: 190009
+When I reread them laterｽ I can tell what I was thinking
+about back then. It's fun.
+---
+# Offset: 190094
+Okayｽ I get it. It does sound nice to have a record of
+your life like that.
+---
+# Offset: 190171
+I'm glad you came around to my way of thinkingｽ Mr. Kiryu.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 190270
+Maybe I'll try it sometime.
+---
+# Offset: 190298
+Nahｽ I'll pass. It's just not me.
+---
+# Offset: 190332
+That's not true! Poems can be anything you want them to be.
+There's no set form. You can write a poem that's uniquely
+ｼyou.ｼ
+---
+# Offset: 190459
+Besidesｽ you have a lot of rich life experience. I bet any
+poem you wrote would be really deep.
+---
+# Offset: 190556
+I'm not the type to go on and on about myself. I prefer
+action over words. If somebody else wants to tell my
+storyｽ they can go right ahead.
+---
+# Offset: 190699
+Oohｽ that sounded so cool! See? You would make a good
+poet! You really ought to try it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 190828
+Hmm. You think so?
+---
+# Offset: 190847
+Hmm. That sounds like it could be fun. How do you do it?
+---
+# Offset: 190904
+There's no set form. A poem can be anything you want it to
+be. You just write down the phrases that come into your
+mind.
+---
+# Offset: 191027
+No set formｽ huh? That sounds easy enough.
+---
+# Offset: 191070
+Anyone can do it. It's not as mysterious and difficult as
+people think.
+---
+# Offset: 191143
+Huh. I thought there had to be rulesｽ like when you write
+a tanka or a haiku or something like that.
+---
+# Offset: 191245
+Are you disappointed? Wellｽ even I can write poemsｽ so it
+can't be all that hardｽ right?
+---
+# Offset: 191335
+I guess maybe I'll give it a try.
+---
+# Offset: 191369
+Do you visit gravesites often?
+---
+# Offset: 191400
+You meanｽ like the graves of friends who have passed on? Of
+course.
+---
+# Offset: 191469
+I go all the time.
+---
+# Offset: 191488
+You do? Like for Buddhist memorial services or something?
+---
+# Offset: 191546
+Uhｽ noｽ not for that...
+---
+# Offset: 191570
+For whatｽ then?
+---
+# Offset: 191586
+I just love the shapes of gravestones! All that gorgeous
+sculpting and engraving! Aren't they just beautiful?!
+---
+# Offset: 191698
+I like to visit any gravesiteｽ not just the ones of my
+ancestors.
+---
+# Offset: 191765
+Aren't you scared? I thought girls were usually afraid of
+graveyards.
+---
+# Offset: 191836
+It's not like I go at midnight or anything! I go in broad
+daylight. It's not scary at all.
+---
+# Offset: 191928
+To meｽ it's like going to an art museum or looking at
+sculptures.
+---
+# Offset: 191995
+Hmm. Sculpturesｽ huh? I never thought about it like that
+before.
+---
+# Offset: 192061
+When I dieｽ I want a beautiful gravestoneｽ something lots
+of people would come to visit.
+---
+# Offset: 192151
+Heh. You've got some high expectations. You ought to just
+be satisfied if friends or family come.
+---
+# Offset: 192250
+You shouldn't be so disrespectful of the dead. A graveyard
+isn't a place for sightseeingｽ you know.
+---
+# Offset: 192351
+Huh? What about ancient tombsｽ then? Lots of tourists go to
+them for sightseeing.
+---
+# Offset: 192434
+Sureｽ ancient tombsｽ public monuments and places like thatｽ
+not ordinary neighborhood cemeteries.
+---
+# Offset: 192533
+And I'm sure the families don't want you hanging around the
+gravesites of their loved onesｽ oohing and aahing.
+---
+# Offset: 192645
+Oh. All right. Next time I'll just stick to the gravesites
+of my own ancestors.
+---
+# Offset: 192726
+Good. That should be fine.
+---
+# Offset: 192753
+Do you want to come with me next time? I'm planning on
+going while I'm here in Tokyo.
+---
+# Offset: 192840
+Yes! Of course! Please take me along!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 192918
+All right. I bet a livelyｽ energetic girl like you would
+cheer my friends up.
+---
+# Offset: 192997
+You think so? Geeｽ I never really think about what the
+spirits of the dead might be thinking.
+---
+# Offset: 193092
+I hope I never did anything to offend them.
+---
+# Offset: 193136
+Then just be sure to behave properly next time. Just a
+regular gravesite visit.
+---
+# Offset: 193217
+All right. I promise.
+---
+# Offset: 193239
+By the wayｽ there's someone else besides you that has been
+requesting me a lot lately.
+---
+# Offset: 193327
+You mean that man we saw in front of the club before our
+date? Heh. Good for you.
+---
+# Offset: 193410
+Are you really happy for me? Are you sure you're not
+jealous?
+---
+# Offset: 193473
+Maybe a little.
+---
+# Offset: 193489
+Ohｽ you're not being serious! Anywayｽ his name is
+Mr. Senba.<Color:255,200,200,255>⑮<Color:Default> He's really builtｽ don't you think?
+---
+# Offset: 193627
+Yeah. Does he play some kind of sport?
+---
+# Offset: 193666
+He's a competitive martial artist. He's brawnyｽ he's badｽ
+and he's wild!
+---
+# Offset: 193740
+Just your typeｽ right?
+---
+# Offset: 193763
+Right. I wonder which one of you would win if you fought
+each other?
+---
+# Offset: 193833
+I doubt I'd lose. It takes more than just youth and muscle
+to win a fight.
+---
+# Offset: 193909
+Oohｽ you're so cool!<Color:255,200,200,255>⑮<Color:Default> You have technique on your sideｽ don't
+you?
+---
+# Offset: 194015
+Competitive martial artists are toughｽ but only in the
+ring. Once the rules go out the windowｽ it's my game.
+---
+# Offset: 194125
+Hee hee! But in mangaｽ characters who say that kind of
+thing usually end up losing in the endｽ you know.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 194271
+Things in real life don't always go like they do in manga.
+Anywayｽ this is no time for that kind of silly fight. There
+are zombies to deal with.
+---
+# Offset: 194418
+You're right. And that seriousness of yours is very coolｽ
+too!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 194522
+I've grown out of that kind of childish rivalry. There's no
+point in showing off one's strength for no good reason.
+---
+# Offset: 194639
+Doesn't that just mean you're not sure if you could win?
+You're getting up there in yearsｽ aren't you?
+---
+# Offset: 194743
+Don't be ridiculous. I'm an adultｽ and I know when and when
+not to use my strength. I won't engage in pointless
+contests.
+---
+# Offset: 194867
+Awｽ that's no fun! Men fight over the beautiful princess in
+manga all the time.
+---
+# Offset: 194948
+Beautiful princess? You're confusing comic books with
+reality.
+---
+# Offset: 195012
+Strength isn't the only measure of a man. What's the point
+in fighting over something like that?
+---
+# Offset: 195110
+What? The point isｽ the stronger man wins! And the
+stronger the man isｽ the better he can keep me safe from
+the zombies.
+---
+# Offset: 195233
+You have a point. But strength alone isn't all that's
+needed to defeat the zombies. It takes wits and skillｽ
+tooｽ to survive against them.
+---
+# Offset: 195374
+Ohｽ that's true! Just likeｽ no matter how good your gun
+might beｽ if you run out of bulletsｽ you're done for.
+---
+# Offset: 195485
+Exactly. Strength is a key factorｽ of courseｽ but it's not
+a guarantee.
+---
+# Offset: 195558
+That really makes sense! You don't rely on strength aloneｽ
+do you? I really admire that about you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 195698
+Heh.
+---
+# Offset: 195703
+Ohｽ there was something I wanted to ask you.
+---
+# Offset: 195748
+Yeah? What's that?
+---
+# Offset: 195767
+What do you think about a hostess dating a customer
+seriously? Do you think she'd get in trouble?
+---
+# Offset: 195866
+Nah. I bet lots of clubs have rules against the staff
+dating other staff membersｽ but customers? I'm sure that's
+allowed.
+---
+# Offset: 195990
+Hmm. I wonder if I should start dating a customer if he
+requests me a lot?
+---
+# Offset: 196066
+It's not a good idea. You should keep the relationship
+professional.
+---
+# Offset: 196136
+Really? Why?
+---
+# Offset: 196149
+Because if you date a customer on your private timeｽ he's
+not going to want to pay money to come to the club
+anymoreｽ right?
+---
+# Offset: 196276
+Oh! That's a good point.
+---
+# Offset: 196301
+And you'd be losing a great customer. And once he has youｽ
+he might get too comfortable and not want to spend so much
+money on dates.
+---
+# Offset: 196437
+Hmm. I see. That's quite a pickle! I want a boyfriendｽ but
+I want requestsｽ too!
+---
+# Offset: 196519
+Then I guess you'll have to decide which one you want more.
+---
+# Offset: 196579
+It's up to you. Whether you date a customer or find a
+boyfriend on the outsideｽ it should be completely your
+choice.
+---
+# Offset: 196698
+I've never had a man pay so much attention to me. Now
+that he's been requesting me so muchｽ I don't know if I'm
+supposed to date him or what.
+---
+# Offset: 196842
+If you like himｽ go ahead. But if you don't like him and
+just date him because you feel like you shouldｽ that
+wouldn't be good for either of you.
+---
+# Offset: 196990
+Okayｽ that makes sense. Thank you for all the great
+adviceｽ Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 197102
+What's with all the questionsｽ anyway? Is there a customer
+you're thinking about dating?
+---
+# Offset: 197192
+Hee hee! That's a secret!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 197258
+Sure. Why not? If he's requesting youｽ it must mean he
+likes you. And if he's dropping by a lotｽ he must be
+pretty serious.
+---
+# Offset: 197384
+But isn't that all just one-sided? I might not necessarily
+like him all that much.
+---
+# Offset: 197468
+But you're single right nowｽ right? And you've been saying
+that you want a boyfriend. Why not give it a try?
+---
+# Offset: 197578
+Hmm. I guess I could do that... But I think I'd rather date
+someone that I really like.
+---
+# Offset: 197667
+Wait a minute. Is that what you've been thinking? That if
+you request me enoughｽ I'll definitely date you?
+---
+# Offset: 197775
+Did you really think I was so easy? Really! I have to say
+I'm shocked.
+---
+# Offset: 197847
+...
+---
+# Offset: 197851
+What's wrong? Are you thinking about this martial artist
+friend of yours?
+---
+# Offset: 197926
+Wellｽ he asked me to go out on a date with him outside the
+club. He promised to keep me safe.
+---
+# Offset: 198021
+I see.
+---
+# Offset: 198028
+ｼI see?ｼ That's all you have to say?
+---
+# Offset: 198065
+I guess this means you've really grown as a hostess. You're
+getting more and more attractive to your customers.
+---
+# Offset: 198178
+Heyｽ maybe you're right! But you knowｽ this is practically
+my first date ever. Would you mind if I went?
+---
+# Offset: 198284
+Want me to go with you? If you feel uneasy about being
+alone with him right offｽ we could go out as a group.
+---
+# Offset: 198394
+Whatｽ like a double date? You'd have to bring someoneｽ
+then.
+---
+# Offset: 198456
+Oh. I hadn't thought of that.
+---
+# Offset: 198486
+If you came along by yourselfｽ you'd be like a weird
+chaperone. You'd spoil the whole thing!
+---
+# Offset: 198580
+Sorry I mentioned it.
+---
+# Offset: 198602
+Are you sure you can trust this guy? He wouldn't do
+anything to hurt youｽ would he?
+---
+# Offset: 198687
+Hmm. He's kind of a bad boyｽ but he has a gentlemanly side
+to himｽ too. I think it'll be fine.
+---
+# Offset: 198783
+He might act like a gentleman here at the club. The
+question isｽ how is he going to act when it's just the two
+of you alone?
+---
+# Offset: 198910
+You're right. I guess I'd better be carefulｽ then. I'll be
+sure not to send any mixed messages or signals he could
+misinterpret.
+---
+# Offset: 199041
+Thank you for your advice! I'm such a beginner when it
+comes to these things.
+---
+# Offset: 199120
+Anytime.
+---
+# Offset: 199129
+Go have fun. It's just a dateｽ right? No big deal.
+---
+# Offset: 199180
+Really? But if I say yes to a dateｽ doesn't that mean we're
+practically seeing each other officially?
+---
+# Offset: 199283
+Don't take it so seriously. Just think of it as an
+extension of going out before or after your shift. I meanｽ
+you do that with me.
+---
+# Offset: 199416
+Ohｽ that's a great way to think of it! I wasn't sure what
+to doｽ and I didn't want to hurt his feelings. But I can
+just go and have funｽ right?
+---
+# Offset: 199562
+That's right. A funｽ casual date.
+---
+# Offset: 199596
+*sigh*
+---
+# Offset: 199603
+What's the matter? You seem bothered by something.
+---
+# Offset: 199654
+Ohｽ I was just thinking about how men cheat.
+---
+# Offset: 199699
+Whoa. What's thisｽ now?
+---
+# Offset: 199723
+Not youｽ of course. I have this friend who just broke up
+with her boyfriend. They'd been going out for yearsｽ but
+then he cheated on her.
+---
+# Offset: 199863
+Oh.
+---
+# Offset: 199867
+I couldn't stand it if my man cheatedｽ eitherｽ but I guess
+I'd have to forgive him if it just happened once or twice.
+---
+# Offset: 199986
+Huh? You'd let your man cheat?
+---
+# Offset: 200017
+I meanｽ that's how guys areｽ right? But if he cheated a
+third timeｽ it's three strikes and he's out!
+---
+# Offset: 200119
+I wouldn't need any strikes. I wouldn't cheat.
+---
+# Offset: 200166
+But don't all guys say that? I meanｽ no guy proclaims from
+the very beginningｽ ｼI'm going to cheat!ｼ Right?
+---
+# Offset: 200275
+Wellｽ I'm no ladies' man. I'd be lucky enough to have one
+woman who likes me.
+---
+# Offset: 200354
+Ohｽ please! With your good looksｽ I'm sure that girls are
+all over you wherever you go!
+---
+# Offset: 200443
+But you knowｽ I have the feeling that even if girls came
+on to youｽ you'd have the integrity to turn them awayｽ
+should you need to.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 200617
+Of course.
+---
+# Offset: 200628
+Some think being a playboy is a sign of success. Anywayｽ
+if he apologizesｽ why not forgive him?
+---
+# Offset: 200725
+Not if he has that kind of ｼso what?ｼ attitude right from
+the start! If it was a real mistakeｽ and he was truly
+sorryｽ I'd forgive him twice.
+---
+# Offset: 200869
+But why twice? Why not three times?
+---
+# Offset: 200905
+Because there's got to be a limit to a person's patience.
+He can't keep doing the same thing over and over and
+calling it a ｼmistake.ｼ
+---
+# Offset: 201042
+And here I thought you were the type of man who wouldn't
+cheat...
+---
+# Offset: 201109
+...
+---
+# Offset: 201113
+You're very understandingｽ aren't you? Everybody makes
+mistakes. It's nice that you're patient and tolerant
+enough to forgive.
+---
+# Offset: 201242
+I wouldn't just break up with him. If we could talk it
+throughｽ and he promised it would never happen againｽ I
+think we could work it out.
+---
+# Offset: 201383
+I think a couple that can forgive each other like that can
+get through anything. Not just an affairｽ but whatever
+comes their way.
+---
+# Offset: 201516
+You knowｽ I think you're right! I'm glad to hear you say
+that.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201620
+Of courseｽ the best thing to do is not have an affair in
+the first place.
+---
+# Offset: 201695
+Exactly. And of course I'd never cheatｽ either!
+---
+# Offset: 201743
+I'm really into love psychology these days.
+---
+# Offset: 201787
+What's that?
+---
+# Offset: 201800
+Love psychology talks about the little actions and
+behaviors you can use to make a man fall in love with you.
+---
+# Offset: 201911
+Heh. Just the kind of topic girls love.
+---
+# Offset: 201951
+You can also use love psychology to analyze the actions and
+behaviors of men to tell if they love you or not.
+---
+# Offset: 202062
+That sounds like BS to me. What if the person just happens
+to perform a certain action by chance?
+---
+# Offset: 202161
+Naturallyｽ something done just once wouldn't enter into the
+analysisｽ but if the behavior is repeated over timeｽ it
+tells us something.
+---
+# Offset: 202299
+Wellｽ how about the opposite scenario? What if a guy does
+like a girlｽ but he never once does anything the test
+mentions? It's all just bull.
+---
+# Offset: 202443
+But if he really does love herｽ that wouldn't happen. He's
+bound to show it by one of the love psychology behaviors.
+---
+# Offset: 202561
+Human beings are much more complicated than that. Love
+can't be measured with a simple fortune reading. I meanｽ
+just think about it.
+---
+# Offset: 202696
+*sigh* Men are hopeless when it comes to things like this.
+It really does workｽ I tell you!
+---
+# Offset: 202789
+Can you tell anything about me? Try analyzing me with that
+love psychology stuff.
+---
+# Offset: 202872
+Wellｽ when you talk to meｽ you sometimes touch your hair.
+---
+# Offset: 202930
+Really? I wasn't aware of that. And so what is that
+supposed to mean?
+---
+# Offset: 203001
+It means you like me.
+---
+# Offset: 203023
+It could just mean that my scalp is itchy.
+---
+# Offset: 203066
+Hee hee! You don't have to hide your feelingsｽ you know.
+You're probably touching your hair without realizing it
+because you're embarrassed.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 203249
+What a bunch of nonsense...
+---
+# Offset: 203277
+Is that useful? Instead of finding out if a man likes youｽ
+wouldn't it be better to know how to make the man you like
+notice you?
+---
+# Offset: 203409
+It does thatｽ too. Like I saidｽ it gives you tips on how to
+make a man fall in love with you.
+---
+# Offset: 203504
+That's pretty interesting. What are some of the tips?
+---
+# Offset: 203558
+What? I can't tell you. That would give me away!
+---
+# Offset: 203607
+Give you away? What are you talking about?
+---
+# Offset: 203650
+Just never mind! I'm not telling you my secrets!
+---
+# Offset: 203699
+Huh?
+---
+# Offset: 203704
+Do you like animeｽ Mr. Kiryu?
+---
+# Offset: 203734
+I watch it with the kids sometimesｽ but that's about it.
+---
+# Offset: 203791
+I love anime! I watch it all the time when I'm at home.
+---
+# Offset: 203847
+Oh yeah? Wellｽ I hear anime is popular with just about
+everybody nowadaysｽ not just the ｼotakuｼ nerdy type.
+---
+# Offset: 203956
+Hmm. I actually might be the ｼotakuｼ nerdy type myself. And
+I don't just stop at watching anime...
+---
+# Offset: 204056
+No? What else do you do?
+---
+# Offset: 204081
+They were having an anime convention in Osaka last monthｽ
+and I went! And of courseｽ I wore a costumeｽ too! Ohｽ it
+was so exciting!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 204255
+Maybe that's why you don't have many friends. If you find
+some normal hobbiesｽ you'll have more things to talk about
+and make new friends.
+---
+# Offset: 204396
+That's not true. I'm up on just about everything girls like
+to talk about.
+---
+# Offset: 204472
+Then why don't you approach some new people on your own?
+I meanｽ if you're brave enough to go to an anime
+conventionｽ you can do that much.
+---
+# Offset: 204614
+I just can't! I'm too shy with new people. It's completely
+different from going to a conventionｽ you know.
+---
+# Offset: 204722
+How is it different? Don't you talk to new people at
+conventions?
+---
+# Offset: 204789
+But I'm wearing a costume. I can be someone totally newｽ
+instead of my usual self.
+---
+# Offset: 204873
+Hmm. I'm out of ideas.
+---
+# Offset: 204896
+You really are a nerd. I meanｽ cosplay? That's pretty out
+there.
+---
+# Offset: 204962
+Yesｽ I guess so. But lots of girls dress up in costumesｽ
+not just ones who like anime.
+---
+# Offset: 205050
+Really? They do?
+---
+# Offset: 205067
+They dress up as maids or nursesｽ or wear a Chinese dress
+or schoolgirl uniform. You knowｽ for parties and stuff.
+---
+# Offset: 205182
+Ohｽ okay. That's true. I guess those don't have anything to
+do with anime.
+---
+# Offset: 205258
+I think just about every girl likes to dress up in cute
+outfits!
+---
+# Offset: 205324
+Yeah.
+---
+# Offset: 205330
+I just don't get it. What do you get out of going to a
+convention like that? Do you go to make new friends?
+---
+# Offset: 205439
+Wellｽ yesｽ thatｽ and just for the fun of dressing up in
+costumes.
+---
+# Offset: 205506
+Do all people who like anime like to dress up?
+---
+# Offset: 205553
+I think so. It's kind of the same thing as copying the
+fashion of your favorite musicianｽ don't you think?
+---
+# Offset: 205661
+Some people want to try out being like their favorite
+characters. Others just want to support their favorite
+anime.
+---
+# Offset: 205779
+So it's like wearing the same hairstyle as your favorite
+actorｽ or getting the same tattooｽ huh?
+---
+# Offset: 205877
+Exactly! Just like that.
+---
+# Offset: 205902
+Okayｽ I think I'm starting to get it.
+---
+# Offset: 205940
+Let's see. I remember you said you don't have a boyfriendｽ
+and that it's hard for you to approach men. But don't
+they ever approach you?
+---
+# Offset: 206079
+Never! No one has ever even sent me anything through IrDA.
+---
+# Offset: 206138
+IrDA? What's that?
+---
+# Offset: 206157
+You knowｽ data communication using infrared on your cell
+phone. You can use it to exchange numbers or email
+addresses.
+---
+# Offset: 206278
+Oh. That.
+---
+# Offset: 206288
+Anywayｽ I've never once made that kind of exchange with a
+man.
+---
+# Offset: 206352
+Are you sure you know how to do it?
+---
+# Offset: 206388
+Of course I do! No guys ever ask me for my numberｽ that's
+all.
+---
+# Offset: 206452
+I'm so jealous when I see a guy and a girl trading numbers
+like that! That little bit of connection between them is so
+cool!
+---
+# Offset: 206579
+You're impressed by some weird things.
+---
+# Offset: 206618
+It's gotten to the point where I'm thinking about walking
+around town someday with my phone set to ｼsend!ｼ
+---
+# Offset: 206726
+At least that way I might have a chance of connecting with
+someone randomly!
+---
+# Offset: 206804
+Do you want to try it with me? That should take care of it.
+---
+# Offset: 206864
+But I already have your number!
+---
+# Offset: 206896
+That's all right. There's other data we can exchangeｽ
+right?
+---
+# Offset: 206958
+Ohｽ you're right! Like addresses and birthdays! You don't
+mind sharing that information with me?
+---
+# Offset: 207056
+Of course not.
+---
+# Offset: 207071
+Really?! Ohｽ wow! I'm so happy! Let's do it right nowｽ
+then!
+---
+# Offset: 207133
+Okayｽ sure.
+---
+# Offset: 207145
+Don't do that. It's too dangerous. All your personal data
+would fall into the hands of some random stranger.
+---
+# Offset: 207255
+But at least that way someone might get curious and call
+me.
+---
+# Offset: 207317
+But what if that person is somebody dangerous? He might
+start stalking youｽ or abuse your number.
+---
+# Offset: 207416
+Hmm. When you put it that wayｽ maybe giving my number to
+anyone is a bad idea.
+---
+# Offset: 207496
+You have to know and trust the person you're giving your
+number toｽ not just try to collect as many numbers as you
+can. Be careful.
+---
+# Offset: 207630
+All right. I will. I'll wait until I actually know someone.
+---
+# Offset: 207690
+What good will that do? Then you'll miss out on that
+ｼlittle bit of connectionｼ thing you were so interested in.
+---
+# Offset: 207804
+I'll save that for some other time. I just want to do an
+exchange!
+---
+# Offset: 207872
+But that's not really an ｼexchange.ｼ It's just you forcing
+your number on somebody. You might even be jamming up
+somebody else's exchange.
+---
+# Offset: 208013
+I guess you're right. It's basically just harassing
+peopleｽ isn't it?
+---
+# Offset: 208084
+Just ask somebody you know to do an exchange with you.
+---
+# Offset: 208139
+It's too embarrassing. I want a man to ask me.
+---
+# Offset: 208186
+I think you better just give the whole thing up.
+---
+# Offset: 208235
+I see you haven't been drinking. Not much of a drinkerｽ
+are you?
+---
+# Offset: 208301
+Ohｽ I guess I can drink all right. I don't feel sick or
+anythingｽ either. It's just that I get really sleepy.
+---
+# Offset: 208412
+That's not so bad. At least you don't behave badly when
+you drink.
+---
+# Offset: 208480
+Wellｽ one of the new hostesses got really drunk the other
+day.
+---
+# Offset: 208544
+She laughed and laughed at everything everyone said. She
+seemed so happy! I wish I could get like that.
+---
+# Offset: 208649
+Why don't you give it a tryｽ then? Let your hair down for
+once.
+---
+# Offset: 208714
+What?! But I'm telling youｽ I fall asleep right away!
+It'll never happen.
+---
+# Offset: 208789
+If you start to fall asleepｽ I'll wake you up. That should
+workｽ right?
+---
+# Offset: 208862
+Noｽ I'd better not. I fell asleep next to a customer one
+timeｽ and my boss was furious with me.
+---
+# Offset: 208959
+Even if I'm saying it's okay? I'm the customerｽ after all.
+---
+# Offset: 209018
+Noｽ I'd really better not. I'm sorry.
+---
+# Offset: 209056
+Noｽ that's all right. Sorry to put you on the spot like
+that.
+---
+# Offset: 209119
+If you're not a big drinkerｽ don't try to force yourself.
+It's not like you can train yourself to get stronger.
+---
+# Offset: 209232
+But if everyone is drinking and having a good time and I'm
+just normalｽ I feel like I'm being a wet blanket or
+something.
+---
+# Offset: 209356
+But if you force yourself to drink too much and pass out
+or somethingｽ that's even worseｽ right?
+---
+# Offset: 209454
+If you just say honestly that you can't drinkｽ that's
+better for everybody in the end.
+---
+# Offset: 209542
+I guess this means you won't be trying to get me drunk.
+I appreciate that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 209658
+But it takes a real adult to refuse gracefullyｽ even if
+somebody is trying to get them to drink.
+---
+# Offset: 209756
+Ohｽ I get it. I'll be more mindful of that from now on!
+---
+# Offset: 209812
+Getting that drunk isn't a good thing. People get bold
+and make stupid mistakes.
+---
+# Offset: 209894
+In my caseｽ I just get so nervous talking to peopleｽ so
+I thought it would make it easier.
+---
+# Offset: 209986
+All you need is a little buzz for that. If you get so
+drunk you get sickｽ or you can't even walkｽ that's just
+being a nuisance.
+---
+# Offset: 210116
+And then when you sober upｽ you'll remember how you acted
+and be embarrassed about it.
+---
+# Offset: 210204
+I've never had any of those experiences. I still think
+I'd like to be able to drink so much I forget everything.
+At least just once!
+---
+# Offset: 210339
+Nahｽ you don't want to do that either. If you can't drinkｽ
+you just shouldn't drink. Know your own limits.
+---
+# Offset: 210447
+Okay... I'm still disappointedｽ though.
+---
+# Offset: 210487
+You knowｽ my biggest shock since coming to Tokyo is that
+no one here ever apologizes!
+---
+# Offset: 210574
+They don't?
+---
+# Offset: 210586
+If someone bumps your shoulder on the streetｽ or steps on
+your foot on the trainｽ they don't say they're sorry!
+---
+# Offset: 210699
+Hmm. You might be right. Probably because those kinds of
+things happen so often. You can't spend half your day
+apologizingｽ I guess.
+---
+# Offset: 210834
+The other dayｽ someone came running at me at full force
+and slammed right into me! He just kept running and didn't
+even say he was sorry.
+---
+# Offset: 210974
+That's pretty bad.
+---
+# Offset: 210993
+I knowｽ right?! I thought about letting him know how mad I
+wasｽ but I didn't know how to do it.
+---
+# Offset: 211090
+Huh?
+---
+# Offset: 211095
+Wellｽ I've never gotten mad or blown up at anyone in my
+life. I don't know what to say to let someone know I'm
+angry.
+---
+# Offset: 211215
+I'm sure you've never been in a fistfight or anythingｽ but
+you must've lashed out at least once in your life.
+---
+# Offset: 211326
+Nope. I've never even gotten in an argument with anyone.
+---
+# Offset: 211383
+Really? I find that hard to believe.
+---
+# Offset: 211420
+I hate confrontation. I back down first and just let it go.
+---
+# Offset: 211480
+I can understand how you feelｽ but if you don't speak your
+mindｽ you're going to lose out. You should speak up when
+you have to.
+---
+# Offset: 211611
+You're right. I was really mad about what happened the
+other day. Next timeｽ I'm really going to give him a piece
+of my mind!
+---
+# Offset: 211739
+Hmm. But what should I say?
+---
+# Offset: 211767
+You'd better just let it go. That kind of thing happens in
+Tokyo all the time. You can't get furious every single
+time.
+---
+# Offset: 211889
+I guess you're right. But why is everyone in such a hurry?
+If they walked slowerｽ they wouldn't bump into each other
+as much.
+---
+# Offset: 212017
+Time is moneyｽ as they say. That's just the way it is in
+the city. People run for the trainｽ even though the next
+one is right behind it.
+---
+# Offset: 212157
+Wellｽ I guess I prefer Okayamaｽ where things are more
+relaxed. People here are coldｽ too.
+---
+# Offset: 212248
+People get used to it eventuallyｽ even if they're not
+from here originally.
+---
+# Offset: 212325
+It'll be nice to get used to it and not get upset anymoreｽ
+but there's something kind of sad about thatｽ too...
+---
+# Offset: 212438
+Just make sure you raise your voice. If you use your
+regular voiceｽ not much will come of it.
+---
+# Offset: 212533
+I have to raise my voice?
+---
+# Offset: 212559
+A delicate girl like you getting mad isn't going to scare
+the guy. But if you yellｽ other people will start to gather
+around.
+---
+# Offset: 212687
+And with all those people surrounding himｽ the guy is more
+likely to apologize meekly.
+---
+# Offset: 212775
+Okayｽ I get it! By myselfｽ I think I'd freeze with fear if
+the guy got defensive and started yelling back.
+---
+# Offset: 212883
+I'd probably get flustered and not be able to speak.
+---
+# Offset: 212936
+That's why you need to shout at the top of your lungs.
+Doesn't matter what you say. That should shock the guy
+into submission.
+---
+# Offset: 213065
+Hee hee! I think I'd better train my voice so I'll be
+ready next time!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 213177
+I really like video games. Do you ever play them?
+---
+# Offset: 213227
+Every once in a whileｽ at an arcade. We don't have any
+game consoles at home.
+---
+# Offset: 213306
+Really? Let's go play together sometime!
+---
+# Offset: 213347
+I'm not very good. I bet you'd beat me every time.
+---
+# Offset: 213398
+I'm not very goodｽ either. I just like to watch other
+people. I'd love to see you play!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 213527
+That wouldn't be much fun for youｽ though.
+---
+# Offset: 213570
+Noｽ it would be a lot of fun! I always watch lots of
+gameplay videos online.
+---
+# Offset: 213648
+You need to find some friends. If you had somebody to
+play againstｽ you wouldn't have to do that kind of thing.
+---
+# Offset: 213761
+Hmph! What a rude thing to say! You make it sound like I
+don't have any friends at all!
+---
+# Offset: 213850
+Besidesｽ even when my friends and I hang outｽ that's the
+kind of thing we do togetherｽ watch gameplay videos.
+---
+# Offset: 213961
+If your friends are thereｽ wouldn't it be better to just
+play an actual game together?
+---
+# Offset: 214049
+Not necessarily! It's really exciting to watch a good
+gamer play! It's no different from watching sports
+highlightsｽ right?
+---
+# Offset: 214175
+Okayｽ I get it. I guess that's one way to enjoy video
+games.
+---
+# Offset: 214237
+I like to just watchｽ too. I'm impressed when I see
+somebody else play skillfullyｽ but I don't have the desire
+to get that goodｽ myself.
+---
+# Offset: 214376
+Exactly! But if I was really goodｽ I'd probably put my own
+gameplay videos onlineｽ too.
+---
+# Offset: 214465
+You should do that even if you aren't very good. It's
+exciting to watch somebody just barely hanging on by a
+thread.
+---
+# Offset: 214584
+Ohｽ I think soｽ too! It's like a whole different kind of
+fun than watching someone good!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 214714
+But you know what? When I playｽ I end up talking to myself
+the whole time. ｼWatch out!ｼ and ｼOuch!ｼ and stuff like
+that.
+---
+# Offset: 214837
+Hehｽ I bet you're even more fun to watch than your
+gameplay.
+---
+# Offset: 214899
+Don't you ever play? I bet it's fun to watch othersｽ but
+I bet it's lots more fun to play yourself.
+---
+# Offset: 215000
+I could never play action games. I get confused just
+watching the videos sometimes!
+---
+# Offset: 215085
+What genre do you usually watch?
+---
+# Offset: 215118
+Usually RPGs. Something slow-moving. Otherwiseｽ I can't
+keep up.
+---
+# Offset: 215184
+Maybe games just aren't your thing.
+---
+# Offset: 215220
+But I really like them! If you don't play all that muchｽ
+eitherｽ let's watch some gameplay videos together
+sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 215379
+Mr. Kiryuｽ I'm afraid I have some sad news.
+---
+# Offset: 215423
+What is it?
+---
+# Offset: 215435
+I'm moving to the Kansai region.
+---
+# Offset: 215468
+Kansai? What for?
+---
+# Offset: 215486
+I told you I was going to work for an employment agencyｽ
+right? Wellｽ that's where they want to send me.
+---
+# Offset: 215592
+I see...
+---
+# Offset: 215601
+Just when we were getting close! I don't want to go!
+---
+# Offset: 215654
+Are you going to work as a hostess thereｽ too?
+---
+# Offset: 215701
+Hmm. I haven't really been thinking about it. I guess I'll
+be pretty busy until I get used to my new jobｽ so probably
+not.
+---
+# Offset: 215826
+Heh. It's hard to imagine you working seriously behind a
+desk.
+---
+# Offset: 215890
+What a rude thing to say! I'm sure I'll be quite serious
+and successfulｽ and I'll come back to Tokyo to prove it to
+you!
+---
+# Offset: 216013
+You'll be so impressedｽ you won't want to let me go.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 216106
+Hehｽ I can't wait.
+---
+# Offset: 216125
+I guess this is the last we'll get to see each other.
+You'll be quitting this clubｽ so I better come as much as
+I can while you're still here.
+---
+# Offset: 216270
+How can you say such a heartless thing?!
+---
+# Offset: 216311
+If you're going to the Kansai regionｽ it'll be too far
+away to visitｽ even if you do find a job in a club there.
+---
+# Offset: 216425
+I don't like this! Maybe I'll give up the agency job and
+just keep my job here.
+---
+# Offset: 216506
+And maybe someone stronger than you will come along and
+sweep me off my feet. So there!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 216635
+Heh. No problem. I can take the competition.
+---
+# Offset: 216680
+We could have a long-distance relationship. No need to
+break up just because you're moving.
+---
+# Offset: 216773
+What? But I'll miss you!
+---
+# Offset: 216798
+The longer we don't see each otherｽ the sweeter it'll be
+when we finally do. It's better than getting tired of each
+otherｽ right?
+---
+# Offset: 216930
+A little space is good for a relationship.
+---
+# Offset: 216973
+But this won't be just ｼa littleｼ space. I'll probably
+call you every night. I can't have you forget me!
+---
+# Offset: 217079
+That would be terrible.
+---
+# Offset: 217103
+I knowｽ right? We should live together instead. Then I
+won't have to call. That should be just the perfect amount
+of ｼspace.ｼ
+---
+# Offset: 217231
+That's an interesting interpretation.
+---
+# Offset: 217269
+Normal Dialog 31.
+---
+# Offset: 217288
+Oh! You're here!<Color:7>⑮<Color:Default>
+---
+# Offset: 217333
+Welcome!
+---
+# Offset: 217342
+Ohｽ I'm so glad you came!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 217408
+Did you come to see me?
+---
+# Offset: 217432
+Mr. %s, thank you for taking me out. I had so much fun!
+---
+# Offset: 217488
+Mr. %s. Geeｽ you never showed up for our date after my
+shift...
+---
+# Offset: 217553
+Mr. %s, it's really too bad about last time. We should go out
+again sometime.
+---
+# Offset: 217632
+Mr. %s. Geeｽ I was really looking forward to our date before my
+shift...
+---
+# Offset: 217706
+Mr. %s, I'm really sorry about last time. We should go out again
+sometime.
+---
+# Offset: 217782
+Let me introduce myself properly. I'm Miyabi. It's really
+nice to meet you!
+---
+# Offset: 217859
+Please enjoy yourself.
+---
+# Offset: 217882
+Please relax and have a good time.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 217957
+I hope you have a good time while you're here.
+---
+# Offset: 218004
+I hope we can go out again sometime.
+---
+# Offset: 218041
+Let's go out again when you have time.
+---
+# Offset: 218080
+Sometime when you're freeｽ let's go out again.
+---
+# Offset: 218127
+Thank you for taking me out today before my shift.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 218218
+Will you take me out again sometime?
+---
+# Offset: 218255
+Will you take me out again sometime?
+---
+# Offset: 218292
+Mr. %s! Oohｽ you look so sharp today!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 218370
+Mr. %s! Wellｽ well. You look very nice today.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 218456
+Mr. %s, you always wear the same thingｽ don't you?
+---
+# Offset: 218507
+Mr. %s, is that the kind of thing you like to wear?
+You should try dressing up a little bit.
+---
+# Offset: 218601
+Mr. %s, you should put a little more care into your
+appearance. It's a waste of your good looks if you don't
+dress nicely.
+---
+# Offset: 218726
+Mr. %s! Oohｽ you look so sharp today!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 218804
+Really?! For me?! I can't believe it!
+---
+# Offset: 218842
+I've always wanted something like this!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 218922
+I'll treasure it always.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 218987
+Is that for me?
+---
+# Offset: 219003
+Thank youｽ Mr. Kiryu!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 219065
+You're giving that to me?
+---
+# Offset: 219091
+Thanks.
+---
+# Offset: 219099
+Huh?
+---
+# Offset: 219104
+What do you want me to do with that?
+---
+# Offset: 219141
+What's that?
+---
+# Offset: 219154
+Are you trying to get me flustered?
+---
+# Offset: 219190
+You're giving me this again?
+---
+# Offset: 219219
+Don't you remember the last one?
+---
+# Offset: 219252
+Really?! For me?! I can't believe it!
+---
+# Offset: 219290
+I've always wanted something like this!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 219370
+I'll treasure it always.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 219435
+What would you like to order?
+---
+# Offset: 219466
+I'll have this.
+---
+# Offset: 219482
+You don't want anything to drink? We have lots of really
+good beverages.
+---
+# Offset: 219556
+Your glass is empty. Would you like another drink?
+---
+# Offset: 219608
+I'll have this.
+---
+# Offset: 219624
+All right.
+---
+# Offset: 219635
+A-Are you sure?! It costs \300ｽ000ｽ you know! If you're
+really seriousｽ I'll order it!
+---
+# Offset: 219723
+Yeahｽ go ahead.
+---
+# Offset: 219739
+Wow. The things grownups do. Whew.
+---
+# Offset: 219774
+Mr. %s, that's what you like to drink?
+---
+# Offset: 219813
+I didn't see that one coming.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 219883
+All right.
+---
+# Offset: 219894
+Mr. %s, that's what you like to drink?
+---
+# Offset: 219933
+I wouldn't have expected that from you.
+---
+# Offset: 219973
+That's what you like to drink?
+---
+# Offset: 220004
+Wow. Okay.
+---
+# Offset: 220015
+Would you like to order something to eat?
+---
+# Offset: 220058
+I'll have this.
+---
+# Offset: 220074
+You're not hungry?
+---
+# Offset: 220093
+Would you like to order something to eat?
+---
+# Offset: 220136
+I'll have this.
+---
+# Offset: 220152
+Ohｽ I get it. You're fullｽ right?
+---
+# Offset: 220186
+Mmm! I love thatｽ too!
+---
+# Offset: 220209
+I hope you're going to share!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 220279
+Mr. %s, you eat things like thatｽ too?
+---
+# Offset: 220318
+I really love thatｽ myself.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 220386
+All right.
+---
+# Offset: 220397
+I never thought you'd like something like that.
+---
+# Offset: 220445
+I never really cared for that.
+---
+# Offset: 220476
+But if that's what you wantｽ I guess it doesn't matter.
+---
+# Offset: 220532
+All right. I'll order for usｽ then.
+---
+# Offset: 220568
+Excuse me!
+---
+# Offset: 220579
+Yes?
+---
+# Offset: 220584
+Here's our order.
+---
+# Offset: 220602
+Right away.
+---
+# Offset: 220615
+Cheers!
+---
+# Offset: 220623
+Cheers.
+---
+# Offset: 220631
+Please enjoy yourself.
+---
+# Offset: 220654
+Cheers!
+---
+# Offset: 220662
+Cheers.
+---
+# Offset: 220670
+Please enjoy yourself.
+---
+# Offset: 220693
+Let me make your drink.
+---
+# Offset: 220717
+Okay.
+---
+# Offset: 220723
+Here you go!
+---
+# Offset: 220737
+I'm Miyabi. It's very nice to meet you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 220817
+Same here.
+---
+# Offset: 220828
+<Color:8>
+<Color:Default>
+---
+# Offset: 220855
+You got her business card.
+---
+# Offset: 220884
+(Maybe I'll request this girl next time.)
+---
+# Offset: 220927
+I hope you come back again.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 220995
+I will.
+---
+# Offset: 221003
+<Color:8>
+<Color:Default>
+---
+# Offset: 221030
+You got her fancy business card.
+---
+# Offset: 221066
+Here you go!
+---
+# Offset: 221079
+...
+---
+# Offset: 221083
+Do you mind if I smokeｽ too?
+---
+# Offset: 221112
+Go ahead.
+---
+# Offset: 221122
+Drink upｽ now!
+---
+# Offset: 221137
+All right.
+---
+# Offset: 221148
+I think I'll have a drinkｽ too!
+---
+# Offset: 221180
+Sure. Go ahead.
+---
+# Offset: 221196
+I guess I'll get going.
+---
+# Offset: 221220
+You're leaving already? All right. I understand.
+---
+# Offset: 221269
+It looks like it's that time.
+---
+# Offset: 221299
+Yeahｽ I guess so.
+---
+# Offset: 221317
+Ending_after_first time.
+---
+# Offset: 221342
+Ending_after_arrived late.
+---
+# Offset: 221369
+Ending_after_failed.
+---
+# Offset: 221390
+Ending_dohan_first time.
+---
+# Offset: 221415
+Ending_dohan_arrived late.
+---
+# Offset: 221442
+Ending_dohan_failed.
+---
+# Offset: 221463
+Ending_minimission.
+---
+# Offset: 221483
+Ending_after clear.
+She is not there after clear.
+---
+# Offset: 221534
+Thank you for coming.<Color:7>⑮<Color:Default>
+---
+# Offset: 221583
+Mr. Kiryu!
+---
+# Offset: 221594
+I hope you come back soon!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 221661
+I will.
+---
+# Offset: 221669
+All right. I'll be seeing youｽ then.
+---
+# Offset: 221707
+Mr. Kiryu!
+---
+# Offset: 221718
+Thank you for today!<Color:7>⑮<Color:Default>
+---
+# Offset: 221765
+Sure.
+---
+# Offset: 221771
+All right. I'll be seeing youｽ then.
+---
+# Offset: 221809
+Mr. Kiryu!
+---
+# Offset: 221820
+I had so much fun!<Color:7>⑮<Color:Default>
+---
+# Offset: 221865
+Meｽ too.
+---
+# Offset: 221874
+All right. I'll see you next timeｽ then!
+---
+# Offset: 221916
+Mr. Kiryu!
+---
+# Offset: 221927
+I really like you!<Color:7>⑮<Color:Default>
+---
+# Offset: 221972
+Thanks.
+---
+# Offset: 221980
+All right. I'll see you next timeｽ then!
+---
+# Offset: 222021
+Mr. %s!
+---
+# Offset: 222029
+I hope you come back soon!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 222096
+I will.
+---
+# Offset: 222104
+All right. I'll be seeing youｽ then.
+---
+# Offset: 222141
+Mr. %s!
+---
+# Offset: 222149
+Thank you for today!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 222210
+Sure.
+---
+# Offset: 222216
+All right. I'll be seeing youｽ then.
+---
+# Offset: 222253
+Mr. %s!
+---
+# Offset: 222261
+Thank you for coming!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 222323
+Sure.
+---
+# Offset: 222329
+All right. I'll be seeing youｽ then.
+---
+# Offset: 222366
+Be careful out there.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 222428
+After dateｽ before shift.
+---
+# Offset: 222454
+Have you heard any interesting tidbits latelyｽ Mr. Kiryu?
+---
+# Offset: 222512
+I've been so busy studyingｽ and with the town in the state
+it's inｽ I haven't been able to catch up on any of the
+latest.
+---
+# Offset: 222636
+Interesting tidbits? Hmm.
+---
+# Offset: 222662
+No. I haven't heard anything interesting lately.
+---
+# Offset: 222711
+No? Wellｽ if you ever doｽ let me knowｽ okay?
+---
+# Offset: 222764
+Mr. Kiryuｽ do you think I seem childlike?
+---
+# Offset: 222806
+Hm? Wellｽ maybe you do look a little young for your age.
+---
+# Offset: 222863
+*sigh* I thought so. I still look like a kid. I want to
+look more like a sophisticated adult.
+---
+# Offset: 222958
+Heh. But you do seem a little more mature now than when
+I first met you.
+---
+# Offset: 223032
+I do?! What about me seems more mature?
+---
+# Offset: 223072
+Hmm. Let's see.
+---
+# Offset: 223088
+Mr. Kiryuｽ do you remember when we first met?
+---
+# Offset: 223134
+When we first met? Yeahｽ I think I do.
+---
+# Offset: 223173
+What part of me did you look at first?
+---
+# Offset: 223212
+Huh? What makes you ask that?
+---
+# Offset: 223242
+Wellｽ it's kind of like love psychology. You can tell what
+a person wants out of a relationship by what he looks at
+first.
+---
+# Offset: 223367
+Ohｽ okay. I get it. Hmm. What did I look at first?
+---
+# Offset: 223420
+Mr. Kiryuｽ look! It's the present you gave me!<Color:7>⑮<Color:Default>
+---
+# Offset: 223493
+Doesn't it look good on me? I really love it!<Color:7>⑮<Color:Default>
+---
+# Offset: 223565
+I'm a little thirsty. Is it okay if I order some <Color:7>orange juice<Color:Default>?
+---
+# Offset: 223653
+Great! Thank you! I'll order right now.
+---
+# Offset: 223693
+Excuse me!
+---
+# Offset: 223704
+Sorry. I'm short on cash.
+---
+# Offset: 223730
+What?! Really? I have to sayｽ I'm a little disappointed.
+---
+# Offset: 223787
+No?! Wow. You don't look like the stingy type... Mr. %s.
+---
+# Offset: 223844
+Not Used.
+---
+# Offset: 223854
+Thank you for your emailｽ Mr. Kiryu! You're going to see
+a whole newｽ powered-up Miyabi today!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 223990
+Yeah? What area have you powered upｽ specifically?
+---
+# Offset: 224041
+You'll just have to wait and see!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 224115
+Heh. I have something to look forward toｽ then.
+---
+# Offset: 224163
+You said in your email that you couldn't sleep. Do you
+have insomnia?
+---
+# Offset: 224234
+I wouldn't say it's insomniaｽ but I have a lot on my mind
+lately. It's hard to get to sleep.
+---
+# Offset: 224328
+In that caseｽ you might as well stay up and have fun! That
+wayｽ you won't be frustratedｽ and your body will
+eventually get tired on its own.
+---
+# Offset: 224471
+That's a good point. I'll have to try that next time I
+can't get to sleep.
+---
+# Offset: 224547
+I really recommend it.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 224610
+I just had a good time chatting with that girl I mentioned
+in my emailｽ the one who started at the club the same time
+I did.
+---
+# Offset: 224737
+It's nice to have somebody you can have a friendly rivalry
+with.
+---
+# Offset: 224803
+I bet you're a motivation for herｽ tooｽ to make her try
+harder.
+---
+# Offset: 224868
+Really? What a cool thought! My next goal is to outdo her
+in the rankings!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 224984
+Remember how I said I had a cavity? But after a whileｽ it
+stopped hurting. I guess it wasn't a cavity after all.
+---
+# Offset: 225098
+It might've been a wisdom tooth. But I hear stress can
+give you tooth problemsｽ too. I bet it's because of what's
+going on.
+---
+# Offset: 225224
+So if my tooth doesn't hurt nowｽ that must mean I'm not
+stressed out anymore. And I think that's because of you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 225378
+Heh. But you'd still better see a dentist once you get out
+of here.
+---
+# Offset: 225447
+Ohｽ that's right! Remember that anime I mentioned in my
+email? Wellｽ it turns out they show it onlineｽ too!
+---
+# Offset: 225556
+They let me use the club's computer and I got to watch it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 225655
+Apparently you can watch shows on your cell phoneｽ too.
+Things have sure gotten convenientｽ even if you don't
+have a TV.
+---
+# Offset: 225778
+Hee hee. You're pretty technologically savvyｽ aren't youｽ
+Mr. Kiryu? Anywayｽ I was so happy I could watch my show!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 225934
+Hehｽ good for you.
+---
+# Offset: 225953
+Why don't you use that as your selling point?
+---
+# Offset: 225999
+At least men are easier to handle than zombies.
+---
+# Offset: 226047
+Try talking to young men.
+---
+# Offset: 226073
+But sex appeal isn't the only factor.
+---
+# Offset: 226111
+Why don't you try some more revealing clothes?
+---
+# Offset: 226158
+You have plenty of sex appeal.
+---
+# Offset: 226189
+Wellｽ I don't have time for a woman in my life.
+---
+# Offset: 226237
+Strength isn't all a man has to offer.
+---
+# Offset: 226276
+I'll protect you.
+---
+# Offset: 226294
+Why don't you ask them?
+---
+# Offset: 226318
+You'll have plenty of chances once you graduate.
+---
+# Offset: 226367
+Try approaching guys yourself.
+---
+# Offset: 226398
+Mixers aren't such a big deal.
+---
+# Offset: 226429
+You still have time.
+---
+# Offset: 226450
+A few mixers won't change anybody's life.
+---
+# Offset: 226492
+But at least you can't do that now.
+---
+# Offset: 226528
+I like convenience store sweetsｽ myself.
+---
+# Offset: 226569
+Why don't you try getting some exercise?
+---
+# Offset: 226610
+Try as many different things as you can.
+---
+# Offset: 226651
+I guess you're way ahead of your friends now.
+---
+# Offset: 226697
+Nothing wrong with going out to see fireworks.
+---
+# Offset: 226744
+It must've been nice growing up in the country.
+---
+# Offset: 226792
+You'll adjust to it in no time.
+---
+# Offset: 226824
+I like it when a girl has a regional accent.
+---
+# Offset: 226869
+That's pretty pathetic.
+---
+# Offset: 226893
+Nothing wrong with that.
+---
+# Offset: 226918
+Why didn't you go out somewhere by yourself?
+---
+# Offset: 226963
+I think I'm getting too old for that.
+---
+# Offset: 227001
+How about if I teach you some martial arts?
+---
+# Offset: 227045
+A competition? It's onｽ then!
+---
+# Offset: 227075
+I think you've had a little too much to drink.
+---
+# Offset: 227122
+Keep going! Don't rest on your laurels now.
+---
+# Offset: 227166
+Maybe I'll order champagne todayｽ too.
+---
+# Offset: 227205
+You should take your corporate job.
+---
+# Offset: 227241
+You should follow your heart.
+---
+# Offset: 227271
+You'd probably make more money being a hostess.
+---
+# Offset: 227319
+Why not tell a few lies of your own?
+---
+# Offset: 227356
+If you keep believingｽ it'll pay off in the end.
+---
+# Offset: 227405
+Don't be so trusting.
+---
+# Offset: 227427
+A guy that likes to be coddled.
+---
+# Offset: 227459
+A richｽ middle-aged man.
+---
+# Offset: 227484
+Somebody aggressive.
+---
+# Offset: 227505
+The guy should be giving you things and money.
+---
+# Offset: 227552
+If that's what would make you happy...
+---
+# Offset: 227591
+You'd better watch yourself.
+---
+# Offset: 227620
+A USB flash drive? Yeahｽ I can see that.
+---
+# Offset: 227661
+I still don't get it.
+---
+# Offset: 227683
+Do you have a picture of it on your phone?
+---
+# Offset: 227726
+Uhｽ that's pretty weird.
+---
+# Offset: 227751
+Heyｽ that's a neat trick.
+---
+# Offset: 227777
+Maybe you were American in a former life.
+---
+# Offset: 227819
+You do have a great smile.
+---
+# Offset: 227846
+What did you go to the dentist for?
+---
+# Offset: 227882
+I bet the dentist hates you.
+---
+# Offset: 227911
+What do you write poems for?
+---
+# Offset: 227940
+Nahｽ I'll pass.
+---
+# Offset: 227956
+Hmm. That sounds like it could be fun.
+---
+# Offset: 227995
+Aren't you scared?
+---
+# Offset: 228014
+You shouldn't be so disrespectful of the dead.
+---
+# Offset: 228061
+Do you want to come with me next time?
+---
+# Offset: 228100
+I doubt I'd lose.
+---
+# Offset: 228118
+I've grown out of that kind of childish rivalry.
+---
+# Offset: 228167
+Strength isn't the only measure of a man.
+---
+# Offset: 228209
+It's not a good idea.
+---
+# Offset: 228231
+It's up to you.
+---
+# Offset: 228247
+Sure. Why not?
+---
+# Offset: 228262
+Want me to go with you?
+---
+# Offset: 228286
+Are you sure you can trust this guy?
+---
+# Offset: 228323
+Go have fun.
+---
+# Offset: 228336
+I wouldn't need any strikes.
+---
+# Offset: 228365
+Some think being a playboy is a sign of success.
+---
+# Offset: 228414
+You're very understandingｽ aren't you?
+---
+# Offset: 228453
+That sounds like BS to me.
+---
+# Offset: 228480
+Can you tell anything about me?
+---
+# Offset: 228512
+Is that useful?
+---
+# Offset: 228528
+Maybe that's why you don't have many friends.
+---
+# Offset: 228574
+You really are a nerd.
+---
+# Offset: 228597
+I just don't get it.
+---
+# Offset: 228618
+Do you want to try it with me?
+---
+# Offset: 228649
+Don't do that. It's too dangerous.
+---
+# Offset: 228684
+What good will that do?
+---
+# Offset: 228708
+Why don't you give it a tryｽ then?
+---
+# Offset: 228743
+Don't try to force yourself.
+---
+# Offset: 228772
+Getting that drunk isn't a good thing.
+---
+# Offset: 228811
+You must've lashed out at least once.
+---
+# Offset: 228849
+You'd better just let it go.
+---
+# Offset: 228878
+Just make sure you raise your voice.
+---
+# Offset: 228915
+You need to find some friends.
+---
+# Offset: 228946
+I like to just watchｽ too.
+---
+# Offset: 228973
+Don't you ever play?
+---
+# Offset: 228994
+Are you going to work as a hostess thereｽ too?
+---
+# Offset: 229041
+This is the last we'll get to see each other.
+---
+# Offset: 229087
+We could have a long-distance relationship.
+---
+# Offset: 229131
+I haven't heard anything.
+---
+# Offset: 229157
+777 Town
+---
+# Offset: 229166
+Itoｽ the fish of legend
+---
+# Offset: 229190
+Chunky Chinese chili oil
+---
+# Offset: 229215
+Wrapping-band weight loss
+---
+# Offset: 229241
+Creamy desserts at convenience stores
+---
+# Offset: 229279
+Cozy loungewear
+---
+# Offset: 229295
+Sure.
+---
+# Offset: 229301
+No.
+---

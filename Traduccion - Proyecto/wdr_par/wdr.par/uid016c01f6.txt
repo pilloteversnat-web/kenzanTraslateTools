@@ -1,0 +1,252 @@
+﻿# Offset: 9508
+Have ya ever heard of 777 Town?
+---
+# Offset: 9540
+No. What is it?
+---
+# Offset: 9556
+Apparentlyｽ it's a website that lets ya play pachinko or
+slots on your PC or cell phone whenever ya wantｽ 24/7.
+---
+# Offset: 9669
+And ya can play over 150 pachinko and slot machines from
+over thirty different makers.
+---
+# Offset: 9757
+Really? I love the casinos overseas. I wish they had
+one-armed bandits in Japan.
+---
+# Offset: 9839
+Then you should go to 777 Town. You can play as much as
+ya want.
+---
+# Offset: 9905
+That sounds like fun! I'll do that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 9981
+Ever hear of itoｽ the fish of legend? It's this really
+huge fish.
+---
+# Offset: 10048
+I have heard of it! I love fishing.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 10124
+I hear it's been spotted near the wharf here recently.
+Golden opportunity to catch one.
+---
+# Offset: 10213
+Really?! But isn't it from Hokkaido? And I thought it was
+a freshwater fish!
+---
+# Offset: 10291
+I dunno 'bout that. All I know is they say you can
+catch 'em.
+---
+# Offset: 10354
+Wow. But now that I've heard about itｽ I really want to
+go fishing!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 10463
+Ya know that chunky Chinese chili oil? That stuff goes
+with everythin'!
+---
+# Offset: 10536
+Wellｽ it can't be very good for you. I'm sure it's high
+in calories.
+---
+# Offset: 10606
+All ya gotta do is exercise and burn it off. If ya worry
+about calories all the timeｽ ya won't be able to eat
+nothin' good.
+---
+# Offset: 10732
+That's right. I watch what I eat at every single meal.
+---
+# Offset: 10787
+Wow.
+---
+# Offset: 10792
+I hear somethin' called wrapping-band weight loss is the
+big thing right now.
+---
+# Offset: 10871
+Ohｽ I've done that before! It's actually pretty fun.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 10964
+Huh. And does it work?
+---
+# Offset: 10987
+Wellｽ I'm already pretty fitｽ so I couldn't really tell.
+---
+# Offset: 11044
+Then what did ya do it for?
+---
+# Offset: 11072
+As a health nutｽ I had to try it at least onceｽ right?
+---
+# Offset: 11127
+Hmph. Ya got too much time on your hands.
+---
+# Offset: 11169
+Have ya ever eaten creamy desserts? They're pretty good.
+---
+# Offset: 11226
+Oohｽ I love those! I have a sweet toothｽ so of course I've
+already checked them out.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 11352
+ｼCreamyｼ makes 'em sound like they'd be all sloppy and
+hard to eat.
+---
+# Offset: 11421
+But it's that creaminess that makes them yummy! They're
+all soft and thick and heavenlyｽ with wonderfulｽ
+unique flavors.
+---
+# Offset: 11544
+I guess I won't know what they're really like unless I
+try 'emｽ right?
+---
+# Offset: 11616
+Exactly! Don't be satisfied with just hearing about them.
+Try them!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 11725
+I hear softｽ cozy loungewear is popular these days. I
+wonder how they're really all that different from regular
+loungewearｽ though?
+---
+# Offset: 11859
+I wonder. I usually go around the house nakedｽ so I don't
+really need loungewear.
+---
+# Offset: 11942
+Ohｽ that's right. Ya said ya were a bit of an
+exhibitionist. I bet this loungewear would be way too
+hot for ya.
+---
+# Offset: 12056
+Hee hee! I'd probably get out the scissors and make them
+more revealing.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12175
+So did ya try that 777 Town I mentioned?
+---
+# Offset: 12216
+I did! It was so much funｽ I kept playing until my cell
+phone battery ran out.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12336
+I'm glad I told ya about itｽ then. The way things are in
+Kamurocho nowｽ there ain't much to do that's funｽ so this
+is perfect.
+---
+# Offset: 12465
+I agree! Thank you for letting me know about it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12554
+I wonder if that legendary ito fish would be a good
+sushi topping?
+---
+# Offset: 12622
+Hmmｽ I wonder. They don't usually use such rare types of
+fish for sushi.
+---
+# Offset: 12696
+Guess that's true. If I ever caught a rare type of octopusｽ
+I doubt I'd use it for takoyaki.
+---
+# Offset: 12790
+I sure would like to try that itoｽ though. If you ever
+catch oneｽ let me knowｽ okay? You bet.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 12926
+That chunky Chinese chili oil sure is good. I wanna thank
+the person who thought of it.
+---
+# Offset: 13015
+Don't cry to me if you gain weight.
+---
+# Offset: 13051
+A man needs a little meat on his bones. Nothin' appealin'
+about a bonyｽ undernourished guyｽ right?
+---
+# Offset: 13151
+But I like sweet foodsｽ so even if I wasn't watching what
+I ateｽ I still probably wouldn't try it.
+---
+# Offset: 13251
+Ohｽ okay.
+---
+# Offset: 13261
+I wonder if that wrapping-band weight loss thing
+really works?
+---
+# Offset: 13325
+What's with you latelyｽ Mr. Goda? All you ever talk about
+is losing weight. Are you worried about your midsection?
+---
+# Offset: 13441
+Nah. It's just that I have this gun-armｽ right? I want the
+rest of my body to be normal and healthy.
+---
+# Offset: 13543
+Then let's set a target weight for you. How many kilos do
+you want to lose?
+---
+# Offset: 13620
+Ohｽ about ten kilosｷ Heyｽ wait a minute! I told ya I don't
+care about losin' weight!
+---
+# Offset: 13706
+Ha ha ha! I knew it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 13767
+Those creamy desserts we were talkin' about sure are
+popular. They're always sold out at the convenience stores.
+---
+# Offset: 13881
+I bet they only make a small amount on purposeｽ so that
+people will talk about them.
+---
+# Offset: 13967
+Oh yeah? That's pretty clever. Maybe we could use that for
+our takoyakiｽ too.
+---
+# Offset: 14046
+I have an idea! Why don't you make creamy takoyaki? I bet
+they'd be lining up around the block!
+---
+# Offset: 14143
+Are ya kiddin' me?! That'd just mean they were undercooked!
+---
+# Offset: 14203
+Ha ha ha!
+---
+# Offset: 14213
+That cozy loungewear... I bet it'd help ya relaxｽ what with
+all the crazy things goin' on.
+---
+# Offset: 14305
+I bet you're right. I can't go home right nowｽ so if I
+could be comfortable while I'm here at the clubｽ I bet I'd
+feel a little better.
+---
+# Offset: 14443
+Yeahｽ instead of wearin' a dress all the timeｽ you could
+greet the customers wearin' somethin' more comfy.
+---
+# Offset: 14551
+Ha ha ha! What a great idea!<Color:255,200,200,255>⑮<Color:Default> It would be like a
+pajama party!
+---
+# Offset: 14654
+I knowｽ right? Do that next time I come in.
+---
+# Offset: 14698
+All right. I'll talk to the manager about it. And you have
+to wear something casualｽ too!
+---
+# Offset: 14789
+Me? Ohｽ okay.
+---

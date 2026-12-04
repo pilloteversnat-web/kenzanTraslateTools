@@ -1,0 +1,18 @@
+﻿# Offset: 1248
+Well, may as well get started, then. Next stop, the sewers.
+---
+# Offset: 1308
+Right.
+---
+# Offset: 1315
+Oh, here. Let me give you this. Heh, we'll need it.
+---
+# Offset: 1367
+You got a ｼ<Color:8>Toughness Emperor<Color:Default>.ｼ
+---
+# Offset: 1423
+You got a ｼ<Color:8>Staminan XX<Color:Default>.ｼ
+---
+# Offset: 1473
+All right. Meet me by the manhole when you're ready.
+---

@@ -1,0 +1,81 @@
+﻿# Offset: 6245
+You were great, Uncle Kaz!
+---
+# Offset: 6272
+Wow, Uncle Kaz! You should join a team!
+---
+# Offset: 6313
+(Haruka looks happy.)
+---
+# Offset: 6338
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6387
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 6441
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 6511
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 6586
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6635
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 6686
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6735
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 6794
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6843
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 6891
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 6940
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 6992
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7041
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 7096
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 7145
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 7198
+Thanks for being so nice to meｽ Uncle Kaz!
+---
+# Offset: 7241
+This is a super-special present just for youｽ Uncle Kaz!
+---
+# Offset: 7298
+You got a <Color:8>Sunshine Scarf<Color:Default>.
+---
+# Offset: 7352
+Never mind! You can try your luck again!
+---
+# Offset: 7393
+I want to see you give it a go sometime.
+---
+# Offset: 7434
+Well, you almost had it!
+---
+# Offset: 7461
+Try getting over 4,000 points in the extra hard game, Uncle
+Kaz!
+---

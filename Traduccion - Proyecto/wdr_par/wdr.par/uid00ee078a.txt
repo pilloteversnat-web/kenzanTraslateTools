@@ -1,0 +1,66 @@
+﻿# Offset: 2748
+Worried about the sniper? If you're going into the
+quarantine zone, take me.
+---
+# Offset: 2826
+No, not right now.
+---
+# Offset: 2845
+Ha! What a chicken-shit.
+---
+# Offset: 2870
+Okay. I want to find out who fired the shots.
+---
+# Offset: 2916
+That's what I like to hear. Leave the sniper to me.
+---
+# Offset: 2969
+Hey, Kiryu. You going into quarantine?
+---
+# Offset: 3008
+No.
+---
+# Offset: 3012
+Ha, you're no fun.
+---
+# Offset: 3031
+Yeah, let's go.
+---
+# Offset: 3047
+Let's do it, then, Kiryu!
+---
+# Offset: 3075
+Hey, Kiryu. Let's go kill some more zombies behind the
+wall.
+---
+# Offset: 3137
+I don't need any more training. Let's go shoot some
+zombies.
+---
+# Offset: 3199
+Just a bit more training and I think I'll be ready. Help me
+out with it.
+---
+# Offset: 3274
+I'm Arase. Don't mess with me, or you'll get hurt.
+---
+# Offset: 3325
+I don't need any more training. Let's go shoot some
+zombies.
+---
+# Offset: 3387
+Just a bit more training and I think I'll be ready. Help me
+out with it, would you?
+---
+# Offset: 3472
+Stay here.
+---
+# Offset: 3483
+Go in.
+---
+# Offset: 3490
+Stay here.
+---
+# Offset: 3501
+Go in.
+---

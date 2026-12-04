@@ -1,0 +1,4 @@
+﻿# Offset: 136
+Shot Controls
+Tilt back <Sign:13> to draw back the cue stick.
+---

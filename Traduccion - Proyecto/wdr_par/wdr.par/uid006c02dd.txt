@@ -1,0 +1,147 @@
+﻿# Offset: 13273
+I love the atmosphere at Watami. It's so relaxin'!<Color:7>⑮<Color:Default>
+---
+# Offset: 13350
+Heh, yeah?
+---
+# Offset: 13361
+Yeah! Let's go in.
+---
+# Offset: 13381
+I love the atmosphere at Watami. It's so relaxin'!<Color:7>⑮<Color:Default>
+---
+# Offset: 13458
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13527
+Wait, you're broke?
+---
+# Offset: 13547
+Sorry...
+---
+# Offset: 13556
+Guess that's that then... I'm goin' home.
+---
+# Offset: 13598
+(Should've made sure I had enough.)
+---
+# Offset: 13642
+Wow, am I full!<Color:7>⑮<Color:Default> That was great!
+---
+# Offset: 13700
+Glad to hear it.
+---
+# Offset: 13717
+Thanks for treatin', Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 13777
+Really hit the spot!<Color:7>⑮<Color:Default> I'll see ya soon!
+---
+# Offset: 13843
+Hmm, I feel like I coulda eaten a bit more still...
+---
+# Offset: 13895
+Yeah? Sorry about that.
+---
+# Offset: 13919
+Naw, thanks for the meal! Come by the club again soon,
+yeah?
+---
+# Offset: 13982
+...
+---
+# Offset: 13986
+Something wrong?
+---
+# Offset: 14003
+Just recoverin' from dinner. I never order that, and now
+I remember why...
+---
+# Offset: 14079
+Sorry about that.
+---
+# Offset: 14097
+I'm headin' home. See you at the club, yeah?
+---
+# Offset: 14142
+(Shame I got her something she didn't like...)
+---
+# Offset: 14190
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 14256
+I love the atmosphere at Watami. It's so relaxin'!<Color:7>⑮<Color:Default>
+---
+# Offset: 14333
+Heh, yeah?
+---
+# Offset: 14344
+Yeah! Let's go in.
+---
+# Offset: 14364
+I love the atmosphere at Watami. It's so relaxin'!<Color:7>⑮<Color:Default>
+---
+# Offset: 14441
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 14510
+Wait, you're broke?
+---
+# Offset: 14530
+Sorry...
+---
+# Offset: 14539
+Guess that's that then... I'm goin' home.
+---
+# Offset: 14581
+(Should've made sure I had enough.)
+---
+# Offset: 14625
+Wow, am I full!<Color:7>⑮<Color:Default> That was great!
+---
+# Offset: 14683
+Glad to hear it.
+---
+# Offset: 14700
+Thanks for treatin', Mr. Akiyama!<Color:7>⑮<Color:Default> Ready to head to the
+club?
+---
+# Offset: 14788
+Sure, let's go.
+---
+# Offset: 14805
+Hmm, I feel like I coulda eaten a bit more still...
+---
+# Offset: 14857
+Yeah? Sorry about that.
+---
+# Offset: 14881
+Naw, thanks for the meal! Ready to head to the club?
+---
+# Offset: 14934
+Sure, let's go.
+---
+# Offset: 14951
+...
+---
+# Offset: 14955
+Something wrong?
+---
+# Offset: 14972
+Just recoverin' from dinner. I never order that, and now
+I remember why...
+---
+# Offset: 15048
+Sorry about that.
+---
+# Offset: 15066
+Let's just head to the club, yeah?
+---
+# Offset: 15101
+(Shame I got her something she didn't like...)
+---
+# Offset: 15149
+Serious error! No conversation selection flag has been set!
+---

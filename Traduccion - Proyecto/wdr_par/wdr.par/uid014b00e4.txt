@@ -1,0 +1,25 @@
+﻿# Offset: 1649
+(The building across the street from the tank... The
+Oriental Building. This must be the place.)
+---
+# Offset: 1747
+(I'm not getting in there...)
+---
+# Offset: 1777
+(Hm? I might be able to get in that way.)
+---
+# Offset: 1819
+(Do I head in?)
+---
+# Offset: 1835
+(Not right now.)
+---
+# Offset: 1853
+(Here goes...)
+---
+# Offset: 1871
+Not now.
+---
+# Offset: 1880
+Yeah.
+---

@@ -1,0 +1,112 @@
+﻿# Offset: 5136
+Go to Children's Park?
+---
+# Offset: 5167
+(A manhole. I reckon I could get through there, but why
+would I wanna do that?)
+---
+# Offset: 5248
+(There's a manhole, but I'd better not take anyone else down
+with me.)
+---
+# Offset: 5326
+(I could get in through here, I think. But the quarantine
+zone is full of zombies. What should I do?)
+---
+# Offset: 5429
+(I guess I'll stay for now.)
+---
+# Offset: 5459
+Should I call someone?
+---
+# Offset: 5483
+Who should I call?
+---
+# Offset: 5502
+(Who should I call?)
+---
+# Offset: 5523
+(Okay, here goes.)
+---
+# Offset: 5542
+(Okay, here goes.)
+---
+# Offset: 5562
+(There's a manhole entrance, but the cover's too heavy
+for me.)
+---
+# Offset: 5627
+Yes
+---
+# Offset: 5631
+No
+---
+# Offset: 5634
+Stay here.
+---
+# Offset: 5645
+Go in.
+---
+# Offset: 5652
+Go in alone.
+---
+# Offset: 5665
+Partner up with someone.
+---
+# Offset: 5690
+Forget it.
+---
+# Offset: 5701
+Kazuto Arase
+---
+# Offset: 5714
+Guy Kendo
+---
+# Offset: 5724
+Makoto Date
+---
+# Offset: 5736
+Junya
+---
+# Offset: 5742
+Kurotaka
+---
+# Offset: 5751
+Marina
+---
+# Offset: 5758
+Bob Utsunomiya
+---
+# Offset: 5773
+A hostess
+---
+# Offset: 5783
+Go in alone after all.
+---
+# Offset: 5806
+Yuna
+---
+# Offset: 5811
+Saaya Kawai
+---
+# Offset: 5823
+Hina Sakuragi
+---
+# Offset: 5837
+Miyabi Tateishi
+---
+# Offset: 5853
+Erika Mizushima
+---
+# Offset: 5869
+Ai Sakura
+---
+# Offset: 5879
+Yuria Hayashida
+---
+# Offset: 5895
+Back.
+---
+# Offset: 5901
+Go in alone after all.
+---

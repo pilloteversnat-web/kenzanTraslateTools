@@ -1,0 +1,33 @@
+﻿# Offset: 2808
+(Could that be... Eri?)
+---
+# Offset: 2832
+Boss.
+---
+# Offset: 2838
+Eri? Are you Eri?
+---
+# Offset: 2859
+My bad. Wrong person!
+---
+# Offset: 2881
+Boss! It's calling more zombies!
+---
+# Offset: 2916
+Looks like it.
+---
+# Offset: 2932
+Marina?!
+---
+# Offset: 2941
+Eri?! I'm so glad you're alive!
+---
+# Offset: 2973
+Yeah, right. What are you doing here?
+---
+# Offset: 3011
+Sorry, can the fight wait until later?
+---
+# Offset: 3050
+I know, I know!
+---

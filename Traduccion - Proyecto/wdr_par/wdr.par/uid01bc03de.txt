@@ -1,0 +1,66 @@
+﻿# Offset: 5827
+Yeah.
+---
+# Offset: 5833
+Kiryu, it's Arase! Listen up! I want you to do a quick drop
+and roll on my go!
+---
+# Offset: 5913
+What?
+---
+# Offset: 5919
+No time to explain! Just do it!
+---
+# Offset: 5951
+...
+---
+# Offset: 5955
+Ready... NOW!
+---
+# Offset: 5971
+It's not over yet! Ready... NOW!
+---
+# Offset: 6006
+One more coming! NOW!
+---
+# Offset: 6040
+Nice! Now I know where he's shooting from. It's that
+building over there!
+---
+# Offset: 6118
+That's right, in there! Come on, before he gets away!
+---
+# Offset: 6174
+Gah!
+---
+# Offset: 6179
+Kiryu! You okay?!
+---
+# Offset: 6206
+At least now we know where he is! It's that building over
+there!
+---
+# Offset: 6278
+That's right, in there! Come on, before he gets away!
+---
+# Offset: 6333
+Roll backward.
+---
+# Offset: 6348
+Roll forward.
+---
+# Offset: 6362
+Roll left.
+---
+# Offset: 6373
+Roll right.
+---
+# Offset: 6385
+Roll left.
+---
+# Offset: 6396
+Roll forward.
+---
+# Offset: 6410
+Roll right.
+---

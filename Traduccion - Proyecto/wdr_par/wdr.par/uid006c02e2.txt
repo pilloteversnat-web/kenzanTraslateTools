@@ -1,0 +1,163 @@
+﻿# Offset: 12160
+Phew, finally!
+---
+# Offset: 12176
+You up for some table tennis after we've had a nice soak?
+---
+# Offset: 12234
+Sure.
+---
+# Offset: 12240
+Nice! Let's head on in.
+---
+# Offset: 12265
+You up for some table tennis after we've had a nice soak?
+---
+# Offset: 12323
+Sure.
+---
+# Offset: 12329
+Nice! Let's head on in.
+---
+# Offset: 12353
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12409
+Mm? Wait, seriously?!
+---
+# Offset: 12431
+Sorry.
+---
+# Offset: 12438
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12500
+(I better be sure I've got enough next time.)
+---
+# Offset: 12551
+Here I was thinkin' you'd be all distracted and worked up,
+but you totally got me!<Color:7>⑮<Color:Default>
+---
+# Offset: 12661
+Heh.
+---
+# Offset: 12666
+Still, that was super fun! We'll have to play again
+sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 12755
+Any time you want.
+---
+# Offset: 12774
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 12869
+Looks like we're an even match!
+---
+# Offset: 12901
+Looks like it.
+---
+# Offset: 12916
+Even without a clear winner, this was super fun! I should
+be heading back, but I'll see you at the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13054
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 13097
+Heh, I surrender.
+---
+# Offset: 13115
+Awesome! I should be heading back, but I'll see you at
+the club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13213
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13275
+Phew, finally!
+---
+# Offset: 13291
+You up for some table tennis after we've had a nice soak?
+---
+# Offset: 13349
+Sure.
+---
+# Offset: 13355
+Nice! Let's head on in.
+---
+# Offset: 13380
+You up for some table tennis after we've had a nice soak?
+---
+# Offset: 13438
+Sure.
+---
+# Offset: 13444
+Nice! Let's head on in.
+---
+# Offset: 13468
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13524
+Mm? Wait, seriously?!
+---
+# Offset: 13546
+Sorry.
+---
+# Offset: 13553
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 13615
+(I better be sure I've got enough next time.)
+---
+# Offset: 13666
+Here I was thinkin' you'd be all distracted and worked up,
+but you totally got me!<Color:7>⑮<Color:Default>
+---
+# Offset: 13776
+Heh.
+---
+# Offset: 13781
+Still, that was super fun! We'll have to play again
+sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 13870
+Any time you want.
+---
+# Offset: 13889
+Awesome! Ready to hit the club?
+---
+# Offset: 13921
+Sure, let's go.
+---
+# Offset: 13938
+Looks like we're an even match!
+---
+# Offset: 13970
+Looks like it.
+---
+# Offset: 13985
+Even without a clear winner, this was super fun! Ready to
+hit the club?
+---
+# Offset: 14058
+Sure, let's go.
+---
+# Offset: 14075
+Ah ha ha, I win!<Color:7>⑮<Color:Default>
+---
+# Offset: 14118
+Heh, I surrender.
+---
+# Offset: 14136
+That was super fun! Ready to hit the club?
+---
+# Offset: 14179
+Sure, let's go.
+---
+# Offset: 14196
+Serious error! No conversation selection flag has been set!
+---

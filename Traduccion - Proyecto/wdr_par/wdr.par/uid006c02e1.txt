@@ -1,0 +1,135 @@
+﻿# Offset: 12297
+Awright, Mr. Akiyama. Ready to do this?
+---
+# Offset: 12337
+Absolutely.
+---
+# Offset: 12349
+Then let's go!
+---
+# Offset: 12365
+Awright, Mr. Akiyama. Ready to do this?
+---
+# Offset: 12405
+Let's go!
+---
+# Offset: 12415
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 12484
+Wait, you're broke?
+---
+# Offset: 12504
+Sorry...
+---
+# Offset: 12513
+Aw, I was all excited to try somethin' new... Be headin'
+home instead, then.
+---
+# Offset: 12591
+(Should've made sure I had enough.)
+---
+# Offset: 12635
+You're a real pro, Mr. Akiyama! Somethin' sexy about guys
+who can golf.<Color:7>⑮<Color:Default>
+---
+# Offset: 12734
+Heh, yeah?
+---
+# Offset: 12745
+And I had fun, too! We'll hafta do this again!<Color:7>⑮<Color:Default>
+---
+# Offset: 12819
+You're pretty handy with a club, Mr. Akiyama!
+---
+# Offset: 12865
+You were great, too.
+---
+# Offset: 12886
+I had fun! I'll see ya at the club soon, yeah?
+---
+# Offset: 12934
+That was kinda dull. Why'd we come if you're so bad at it?
+---
+# Offset: 12993
+Sorry...
+---
+# Offset: 13002
+Well, I'll see ya at the club soon.<Color:7>⑮<Color:Default>
+---
+# Offset: 13065
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13131
+Awright, Mr. Akiyama. Ready to do this?
+---
+# Offset: 13171
+Absolutely.
+---
+# Offset: 13183
+Then let's go!
+---
+# Offset: 13199
+Awright, Mr. Akiyama. Ready to do this?
+---
+# Offset: 13239
+Let's go!
+---
+# Offset: 13249
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13318
+Wait, you're broke?
+---
+# Offset: 13338
+Sorry...
+---
+# Offset: 13347
+Aw, I was all excited to try somethin' new... Be headin'
+home instead, then.
+---
+# Offset: 13425
+(Should've made sure I had enough.)
+---
+# Offset: 13469
+You're a real pro, Mr. Akiyama! Somethin' sexy about guys
+who can golf.<Color:7>⑮<Color:Default>
+---
+# Offset: 13568
+Heh, yeah?
+---
+# Offset: 13579
+And I had fun, too! Ready to hit the club now?<Color:7>⑮<Color:Default>
+---
+# Offset: 13652
+Sure, let's go.
+---
+# Offset: 13669
+You're pretty handy with a club, Mr. Akiyama!
+---
+# Offset: 13715
+You were great, too.
+---
+# Offset: 13736
+I had fun! You ready to head to the club?<Color:7>⑮<Color:Default>
+---
+# Offset: 13804
+Sure, let's go.
+---
+# Offset: 13821
+That was kinda dull. Why'd we come if you're so bad at it?
+---
+# Offset: 13880
+Sorry...
+---
+# Offset: 13889
+Let's head to the club, yeah?<Color:7>⑮<Color:Default>
+---
+# Offset: 13945
+Sure, let's go.
+---
+# Offset: 13962
+Serious error! No conversation selection flag has been set!
+---

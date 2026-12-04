@@ -1,0 +1,36 @@
+﻿# Offset: 2284
+No, don't! You're not supposed to shoot them!
+---
+# Offset: 2334
+Masaru? From that environmental group?
+---
+# Offset: 2373
+Mr. Kiryu! It seems you haven't learned a thing about our
+movement!
+---
+# Offset: 2442
+They may be zombies, but they have rights, too! Are you out
+of your mind, slaughtering them like this?!
+---
+# Offset: 2547
+Hard to believe you've survived this long.
+---
+# Offset: 2590
+No, it's not! After all, we're fighting for equal rights
+for zombies!
+---
+# Offset: 2661
+They wouldn't attack their only supporters!
+---
+# Offset: 2705
+All right, then, prove it.
+---
+# Offset: 2733
+Aaah!
+---
+# Offset: 2740
+Yikes! M-Maybe I was a little hasty. Mr. Kiryu, help!
+---
+# Offset: 2794
+It's hard to hate a guy you can read like an open book.
+---

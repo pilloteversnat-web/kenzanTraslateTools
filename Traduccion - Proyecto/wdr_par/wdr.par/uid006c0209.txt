@@ -1,0 +1,149 @@
+﻿# Offset: 13253
+So, what're ya buyin' me?
+---
+# Offset: 13279
+Hmm, I guess you'll have to wait and see.
+---
+# Offset: 13321
+Aw, don't tease me now!<Color:7>⑮<Color:Default>
+---
+# Offset: 13372
+So, what're ya buyin' me?
+---
+# Offset: 13398
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 13467
+Wait, you're broke?
+---
+# Offset: 13487
+Sorry...
+---
+# Offset: 13496
+Whatever. I'm just gonna head home.
+---
+# Offset: 13532
+(Should've made sure I had enough.)
+---
+# Offset: 13576
+Ooh, ya got nice taste, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 13639
+You like it, then?
+---
+# Offset: 13658
+I love it! Thanks so much!<Color:7>⑮<Color:Default>
+---
+# Offset: 13711
+This was fun!<Color:7>⑮<Color:Default> I'll see ya again soon, yeah?
+---
+# Offset: 13782
+Thanks for this! I'll think of you.<Color:7>⑮<Color:Default>
+---
+# Offset: 13844
+Sounds good.
+---
+# Offset: 13857
+I'll see ya again soon, yeah?
+---
+# Offset: 13888
+...
+---
+# Offset: 13892
+Something wrong?
+---
+# Offset: 13909
+Is this the sorta thing ya like, Mr. Akiyama? It's kinda
+not my style...
+---
+# Offset: 13983
+O-Oh yeah?
+---
+# Offset: 13994
+Nice of you to buy it anyway, but... I'll see ya at the
+club, yeah?
+---
+# Offset: 14063
+(Shame I gave her something she didn't like...)
+---
+# Offset: 14112
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 14178
+So, what're ya buyin' me?
+---
+# Offset: 14204
+Hmm, I guess you'll have to wait and see.
+---
+# Offset: 14246
+Aw, don't tease me now!<Color:7>⑮<Color:Default>
+---
+# Offset: 14297
+So, what're ya buyin' me?
+---
+# Offset: 14323
+Just a second. I just remembered I'm a bit short on cash
+right now.
+---
+# Offset: 14392
+Wait, you're broke?
+---
+# Offset: 14412
+Sorry...
+---
+# Offset: 14421
+Whatever. I'm just gonna head home.
+---
+# Offset: 14457
+(Should've made sure I had enough.)
+---
+# Offset: 14501
+Ooh, ya got nice taste, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 14564
+You like it, then?
+---
+# Offset: 14583
+I love it! Thanks so much!<Color:7>⑮<Color:Default>
+---
+# Offset: 14636
+This was fun!<Color:7>⑮<Color:Default> Ready to hit the club?
+---
+# Offset: 14699
+Sure, let's go.
+---
+# Offset: 14716
+Thanks for this! I'll think of you.<Color:7>⑮<Color:Default>
+---
+# Offset: 14778
+Sounds good.
+---
+# Offset: 14791
+Ready to hit the club?
+---
+# Offset: 14814
+Sure, let's go.
+---
+# Offset: 14831
+...
+---
+# Offset: 14835
+Something wrong?
+---
+# Offset: 14852
+Is this the sorta thing ya like? I don't think I can
+really pull it off...
+---
+# Offset: 14928
+O-Oh yeah?
+---
+# Offset: 14939
+Let's just head to the club, yeah?
+---
+# Offset: 14974
+(Shame I gave her something she didn't like...)
+---
+# Offset: 15023
+Serious error! No conversation selection flag has been set!
+---

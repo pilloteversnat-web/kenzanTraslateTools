@@ -1,0 +1,489 @@
+﻿# Offset: 32688
+You can play pool for \800 a game.
+---
+# Offset: 32724
+Uncle Kaz! I wanna see you finish a game of nine-ball
+without fouling!
+---
+# Offset: 32796
+(Nine-ball without fouling, huh? Shall I give it a try?)
+---
+# Offset: 32854
+It seems you're running low on funds. Perhaps another day.
+---
+# Offset: 32913
+Aww, I wanted to see you play pool...
+---
+# Offset: 32951
+Of course. Playing by yourself, then. Have fun.
+---
+# Offset: 32999
+Good luck, Uncle Kaz!
+---
+# Offset: 33022
+I see. Stop by anytime.
+---
+# Offset: 33046
+Aww, I wanted to see you play pool...
+---
+# Offset: 33084
+Uncle Kaz! I wanna see you win four-ball on Expert!
+---
+# Offset: 33136
+(Win four-ball on Expert, huh? Shall I give it a try?)
+---
+# Offset: 33192
+It seems you're running low on funds. Perhaps another day.
+---
+# Offset: 33251
+Aww, I wanted to see you play pool...
+---
+# Offset: 33289
+Of course. Four-ball on Expert it is. One of our staff
+will play you. Have fun.
+---
+# Offset: 33370
+Good luck, Uncle Kaz!
+---
+# Offset: 33393
+I see. Stop by anytime.
+---
+# Offset: 33417
+Aww, I wanted to see you play pool...
+---
+# Offset: 33456
+That was loads of fun! Take me out again, 'kay?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33544
+That was loads of fun! We should do this again for sure!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33641
+That was awesome! Take me out again sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33727
+I had lots of fun! Take me out again sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33814
+That was so much fun! You should take me out again
+sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 33916
+That was awesome! Take me out again sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 34002
+I had lots of fun! Take me out again sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 34089
+That was fun! Call me again sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 34167
+That was fun! Call me again sometime!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 34245
+That was fun! Call me again!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 34318
+Hello there. Would you like to play some pool?
+---
+# Offset: 34365
+Yeah, I would.
+---
+# Offset: 34381
+(Here we go again...)
+---
+# Offset: 34403
+That bag... Whose is it?
+---
+# Offset: 34428
+I have no idea, I'm afraid. It just kind of appeared out of
+nowhere.
+---
+# Offset: 34504
+Argh!
+---
+# Offset: 34510
+I thought it might be you.
+---
+# Offset: 34537
+Ooh! Ooh!
+---
+# Offset: 34547
+So now you want to play pool?
+---
+# Offset: 34577
+Ooah!
+---
+# Offset: 34583
+Okay, you got it. We'll take one of these tables.
+---
+# Offset: 34633
+A-Are you going to be okay, sir?
+---
+# Offset: 34666
+I think so. I'll take care of it if things get out of hand.
+---
+# Offset: 34726
+All right, let's do this!
+---
+# Offset: 34752
+Beat Esper Ito at nine-ball.
+---
+# Offset: 34782
+Hello there. Would you like to play some pool?
+---
+# Offset: 34829
+Yeah, I would.
+---
+# Offset: 34845
+That bag... Did it just move?
+---
+# Offset: 34875
+Yes, I think it might have...
+---
+# Offset: 34906
+It's moving all right.
+---
+# Offset: 34929
+What's with that bag?
+---
+# Offset: 34951
+I have no idea, I'm afraid. It just kind of appeared out of
+nowhere.
+---
+# Offset: 35027
+Argh!
+---
+# Offset: 35033
+!!!
+---
+# Offset: 35037
+Ooh, ahh, ooh.
+---
+# Offset: 35052
+(Huh? This one isn't looking for a fight.)
+---
+# Offset: 35095
+Hey... Aren't you going to attack me? What do you want?
+---
+# Offset: 35151
+Ooh! Ooh!
+---
+# Offset: 35161
+You want to play pool?
+---
+# Offset: 35184
+Oahh!
+---
+# Offset: 35190
+Heh. Now I've seen everything. We'll take one of these
+tables.
+---
+# Offset: 35254
+A-Are you going to be okay, sir?
+---
+# Offset: 35287
+I think so. I'll take care of it if things get out of hand.
+---
+# Offset: 35347
+All right, let's do this!
+---
+# Offset: 35373
+Beat Esper Ito at nine-ball.
+---
+# Offset: 35406
+You can play pool for \800 a game.
+---
+# Offset: 35442
+I see you have a coupon. It will let you play one game for
+free. Do you want to use it?
+---
+# Offset: 35531
+I see. One game will be \800, then.
+---
+# Offset: 35568
+(I don't have enough cash.)
+---
+# Offset: 35599
+(Maybe it's because I've had a few drinks, but I feel on
+top of my game.)
+---
+# Offset: 35674
+(Maybe it's because I've had a few drinks, but I feel on
+top of my game.)
+---
+# Offset: 35749
+All right, then. Ask one of our staff if you want to know
+the rules.
+---
+# Offset: 35820
+All right, then. Ask one of our staff if you want to know
+the rules.
+---
+# Offset: 35890
+You used a ｼ<Color:8>Pool Coupon<Color:Default>.ｼ
+---
+# Offset: 35942
+I see. Stop by anytime.
+---
+# Offset: 35968
+Who will you call?
+---
+# Offset: 35988
+(Might as well play with Yuna.)
+---
+# Offset: 36024
+Let's have some fun!
+---
+# Offset: 36045
+Heh heh...
+---
+# Offset: 36056
+(I guess I'll invite Yuna.)
+---
+# Offset: 36090
+Sorry to keep you waiting.<Color:7>⑮<Color:Default> Let's go have fun!
+---
+# Offset: 36162
+Thanks for coming.
+---
+# Offset: 36181
+I couldn't turn you down, Mr. Akiyama!<Color:7>⑮<Color:Default>
+---
+# Offset: 36246
+Have fun.
+---
+# Offset: 36258
+(Might as well play with Saaya.)
+---
+# Offset: 36295
+Let's have some fun!
+---
+# Offset: 36316
+Okay.
+---
+# Offset: 36322
+(Think I'll invite Saaya.)
+---
+# Offset: 36355
+Sorry to keep you waiting. That was out of the blue,
+Mr. Majima!<Color:7>⑮<Color:Default>
+---
+# Offset: 36447
+Not like you had anything else to do, right?
+---
+# Offset: 36492
+Ha ha. How did you know? I was just thinking about you,
+you know.<Color:7>⑮<Color:Default>
+---
+# Offset: 36585
+Have fun.
+---
+# Offset: 36597
+(Might as well play with Hina.)
+---
+# Offset: 36633
+Let's have some fun!
+---
+# Offset: 36654
+Okay.
+---
+# Offset: 36660
+(I guess I'll invite Hina.)
+---
+# Offset: 36694
+Sorry to keep you waiting.<Color:7>⑮<Color:Default>
+---
+# Offset: 36747
+Thanks for coming.
+---
+# Offset: 36766
+No problem. I was surprised to hear from you, Mr. Goda.<Color:7>⑮<Color:Default>
+---
+# Offset: 36848
+Have fun.
+---
+# Offset: 36860
+(Might as well play with Miyabi.)
+---
+# Offset: 36898
+Thanks for waiting! I wasn't expecting to hear from you, so
+I had to rush.
+---
+# Offset: 36974
+Yeah?
+---
+# Offset: 36980
+(I think I'll invite Miyabi.)
+---
+# Offset: 37016
+Thanks for waiting! I wasn't expecting to hear from you, so
+I had to rush.
+---
+# Offset: 37092
+Thanks for coming.
+---
+# Offset: 37111
+My pleasure! Call me anytime, as long as I'm not in class.
+---
+# Offset: 37170
+Have fun.
+---
+# Offset: 37181
+(I think I'll call Erika.)
+---
+# Offset: 37214
+Ha ha ha. I was in the area for work, so I was hoping to run
+into ya, Mr. %s.<Color:7>⑮<Color:Default>
+---
+# Offset: 37319
+Thanks for coming.
+---
+# Offset: 37338
+Heh heh. Let's have us some fun, then.<Color:7>⑮<Color:Default>
+---
+# Offset: 37403
+Follow me, sir.
+---
+# Offset: 37420
+(I think I'll invite Ai.)
+---
+# Offset: 37452
+Sorry to keep you waiting, Mr. %s.<Color:7>⑮<Color:Default> I wasn't
+expecting to hear from you!
+---
+# Offset: 37551
+Was it a bad time?
+---
+# Offset: 37570
+Ha ha, no.<Color:7>⑮<Color:Default> I just finished up an after-work date, so I'm
+free.
+---
+# Offset: 37660
+Let's go, then.
+---
+# Offset: 37676
+Follow me, sir.
+---
+# Offset: 37693
+(I think I'll invite Yuria.)
+---
+# Offset: 37728
+Sorry to keep you waiting!<Color:7>⑮<Color:Default>
+---
+# Offset: 37781
+Thanks for coming.
+---
+# Offset: 37800
+Ha ha.<Color:7>⑮<Color:Default> I can't say no to you. Mr. %s.
+---
+# Offset: 37864
+Let's get this party started!
+---
+# Offset: 37894
+Follow me, sir.
+---
+# Offset: 37911
+(I think I'll invite Hiyori.)
+---
+# Offset: 37947
+Sorry to keep you waiting!<Color:7>⑮<Color:Default>
+---
+# Offset: 38000
+Thanks for coming.
+---
+# Offset: 38019
+Ha ha.<Color:7>⑮<Color:Default> I can't say no to you. Mr. %s.
+---
+# Offset: 38083
+Let's get this party started!
+---
+# Offset: 38113
+Follow me, sir.
+---
+# Offset: 38130
+(I think I'll invite Kyoko.)
+---
+# Offset: 38165
+Sorry to keep you waiting!<Color:7>⑮<Color:Default>
+---
+# Offset: 38218
+Thanks for coming.
+---
+# Offset: 38237
+Ha ha.<Color:7>⑮<Color:Default> I can't say no to you. Mr. %s.
+---
+# Offset: 38301
+Let's get this party started!
+---
+# Offset: 38331
+Follow me, sir.
+---
+# Offset: 38348
+(I think I'll invite Nanami.)
+---
+# Offset: 38384
+Sorry to keep you waiting!<Color:7>⑮<Color:Default>
+---
+# Offset: 38437
+Thanks for coming.
+---
+# Offset: 38456
+Ha ha.<Color:7>⑮<Color:Default> I can't say no to you. Mr. %s.
+---
+# Offset: 38520
+Let's get this party started!
+---
+# Offset: 38550
+Follow me, sir.
+---
+# Offset: 38567
+I'm sorry, sir. Pool isn't available right now.
+---
+# Offset: 38615
+Give it a try.
+---
+# Offset: 38630
+Forget it.
+---
+# Offset: 38641
+Give it a try.
+---
+# Offset: 38656
+Forget it.
+---
+# Offset: 38667
+Play.
+---
+# Offset: 38673
+Call a girl.
+---
+# Offset: 38686
+Forget it.
+---
+# Offset: 38697
+Yes
+---
+# Offset: 38701
+No
+---
+# Offset: 38704
+Play.
+---
+# Offset: 38710
+Forget it.
+---
+# Offset: 38721
+Yuna
+---
+# Offset: 38726
+Saaya Kawai
+---
+# Offset: 38738
+Hina Sakuragi
+---
+# Offset: 38752
+Miyabi Tateishi
+---
+# Offset: 38768
+Forget it.
+---

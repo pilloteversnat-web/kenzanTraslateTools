@@ -1,0 +1,56 @@
+﻿# Offset: 3003
+Ah, this'll be the other part of that diary. Wonder how
+things turned out.
+---
+# Offset: 3083
+"Nojima didn't want to lose face, so he took the place by
+force and massacred everyone."
+---
+# Offset: 3173
+Blinded by ambition, huh? Let's see what happened after
+that...
+---
+# Offset: 3238
+"Nojima destroyed a shrine in the tunnels after the fight."
+---
+# Offset: 3298
+"Its guardian died swearing that those who violated their
+sacred treasure would never be forgiven."
+---
+# Offset: 3399
+Pretty brutal stuff... Looks like there's more.
+---
+# Offset: 3447
+"Nojima went missing trying to get out of the tunnels. Just
+as I gave him up for dead, I found an old bronze mirror."
+---
+# Offset: 3566
+"As soon as I picked it up I heard a voice that chilled my
+blood. The mirror must have been from the shrine."
+---
+# Offset: 3677
+"Come to think of it, Nojima took a valuable-looking sword
+from the shrine as well..."
+---
+# Offset: 3765
+The diary ends there. Guess whoever wrote it never made it
+out of here, either.
+---
+# Offset: 3846
+That means the mirror must be around here somewhere.
+---
+# Offset: 3900
+This is it. Better tell Kine what I found out.
+---
+# Offset: 3947
+... Give it back... Where... sacred treasure...
+---
+# Offset: 3995
+The guardian's voice? I can't believe I'm hearin' this.
+---
+# Offset: 4051
+But I picked it up, so no point puttin' it down again.
+---
+# Offset: 4106
+Better head back to Kine fast.
+---

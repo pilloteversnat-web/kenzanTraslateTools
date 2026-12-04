@@ -1,0 +1,25 @@
+﻿# Offset: 716
+In chase sequences you must catch a fleeing enemy.
+
+You can catch enemies when their chase gauge on
+the lower right of the screen is depleted.
+---
+# Offset: 862
+Tackle the enemy with <KeyConf:1><Sign:0><KeyConf:0> to deplete their chase gauge.
+
+Your own chase gauge also depletes as you run,
+as well as when you are attacked by zombies. If it
+runs out, it's game over.
+---
+# Offset: 1074
+Catch the fleeing enemy while fighting off lurking
+zombies by shooting them with <KeyConf:1><Sign:2><KeyConf:0> or blowing up
+oil drums with <KeyConf:1><Sign:1><KeyConf:0>.
+
+You can view the chase sequences controls
+with <Sign:21>.
+---
+# Offset: 1311
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---

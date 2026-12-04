@@ -1,0 +1,72 @@
+﻿# Offset: 6296
+Who do you want to call?
+---
+# Offset: 6321
+(I think I'll call Yuna.)
+---
+# Offset: 6351
+(I think I'll call Erika.)
+---
+# Offset: 6382
+...
+---
+# Offset: 6387
+(I'll play Saaya.)
+---
+# Offset: 6408
+(I might call Saaya.)
+---
+# Offset: 6434
+Who do you want to call?
+---
+# Offset: 6460
+(Maybe I'll play Hina.)
+---
+# Offset: 6486
+(Maybe I'll call Hina.)
+---
+# Offset: 6515
+(Maybe I'll play Ai.)
+---
+# Offset: 6539
+(Maybe I'll call Ai.)
+---
+# Offset: 6565
+...
+---
+# Offset: 6569
+Who do you want to call?
+---
+# Offset: 6595
+(I'll play Miyabi.)
+---
+# Offset: 6617
+(Maybe I'll call Miyabi.)
+---
+# Offset: 6648
+(I'll play Yuria.)
+---
+# Offset: 6669
+(Maybe I'll call Yuria.)
+---
+# Offset: 6698
+...
+---
+# Offset: 6702
+Yuna
+---
+# Offset: 6707
+Erika Mizushima
+---
+# Offset: 6723
+Hina Sakuragi
+---
+# Offset: 6737
+Ai Sakura
+---
+# Offset: 6747
+Yuria Hayashida
+---
+# Offset: 6763
+Miyabi Tateishi
+---

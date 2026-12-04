@@ -1,0 +1,36 @@
+﻿# Offset: 1164
+You know when you can't bring yourself to throw things
+away, and you end up running out of room?
+---
+# Offset: 1262
+I always worry that I'm going to be out of space when
+I find something really important.
+---
+# Offset: 1352
+I'll let you in on a little secret I heard.
+---
+# Offset: 1396
+Some items take up the same amount of space even when
+you have more than one of them!
+---
+# Offset: 1483
+You can learn to carry more items and weapons by improving your
+abilities.
+---
+# Offset: 1559
+Each item that zombies drop during the game takes up a space in your
+inventory. However, if you already have an item and you pick up
+another of the same kind, it will still only take up a single slot.
+---
+# Offset: 1762
+This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
+by displaying the Pause menu with <Sign:21>.
+---
+# Offset: 1916
+You need to use your limited space efficiently to survive.
+I wish I could be the kind of guy who makes full use of
+the space at his disposal.
+---
+# Offset: 2062
+You got 500 experience points.
+---

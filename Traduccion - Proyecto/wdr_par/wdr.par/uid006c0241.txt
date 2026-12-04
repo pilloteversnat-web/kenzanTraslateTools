@@ -1,0 +1,157 @@
+﻿# Offset: 12376
+Phew! We finally made it!
+---
+# Offset: 12403
+Ooh, sushi shops make me feel right at home! I want to live
+here.<Color:7>⑮<Color:Default>
+---
+# Offset: 12496
+Let's go in!<Color:7>⑮<Color:Default>
+---
+# Offset: 12536
+Ooh, sushi shops make me feel right at home! I want to live
+here.<Color:7>⑮<Color:Default>
+---
+# Offset: 12629
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12696
+Huh? You're kidding, right?
+---
+# Offset: 12724
+Nope. Sorry.
+---
+# Offset: 12737
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 12834
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 12883
+Oh, that was so good! I ate way too much!<Color:7>⑮<Color:Default>
+---
+# Offset: 12951
+Glad ya liked it.
+---
+# Offset: 12969
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 13027
+I had such a good time! Let's go out to eat again sometime.<Color:7>⑮<Color:Default>
+---
+# Offset: 13113
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13203
+That kappamaki was pretty good. I ate quite a bit, too!
+---
+# Offset: 13259
+Good.
+---
+# Offset: 13265
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13355
+...
+---
+# Offset: 13359
+What'sa matter?
+---
+# Offset: 13375
+I didn't care too much for some of the food.
+---
+# Offset: 13420
+Sorry 'bout that.
+---
+# Offset: 13438
+Well, I guess I'll be heading home now.
+---
+# Offset: 13478
+(Poor thing. I made her eat somethin' she doesn't like.)
+---
+# Offset: 13536
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13585
+Phew! We finally made it!
+---
+# Offset: 13612
+Ooh, sushi shops make me feel right at home! I want to live
+here.<Color:7>⑮<Color:Default>
+---
+# Offset: 13705
+Let's go in!
+---
+# Offset: 13719
+Ooh, sushi shops make me feel right at home! I want to live
+here.<Color:7>⑮<Color:Default>
+---
+# Offset: 13812
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13879
+Huh? You're kidding, right?
+---
+# Offset: 13907
+Nope. Sorry.
+---
+# Offset: 13920
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 14017
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 14066
+Oh, that was so good! I ate way too much!<Color:7>⑮<Color:Default>
+---
+# Offset: 14134
+Glad ya liked it.
+---
+# Offset: 14152
+Thank you for a wonderful meal.<Color:7>⑮<Color:Default>
+---
+# Offset: 14210
+I had such a good time! Well, shall we head to Jewel now?<Color:7>⑮<Color:Default>
+---
+# Offset: 14294
+Okay, yeah.
+---
+# Offset: 14307
+That kappamaki was pretty good. I ate quite a bit, too!
+---
+# Offset: 14363
+Good.
+---
+# Offset: 14369
+Well, shall we head to Jewel now?
+---
+# Offset: 14403
+Okay, yeah.
+---
+# Offset: 14416
+...
+---
+# Offset: 14420
+What'sa matter?
+---
+# Offset: 14436
+I didn't care too much for some of the food.
+---
+# Offset: 14481
+Sorry 'bout that.
+---
+# Offset: 14499
+Anyway, shall we head to Jewel now?
+---
+# Offset: 14535
+(Poor thing. I made her eat somethin' she doesn't like.)
+---
+# Offset: 14593
+Critical error! Dialog selection flag not set.
+---

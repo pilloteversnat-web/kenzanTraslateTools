@@ -1,0 +1,21 @@
+﻿# Offset: 976
+Select how many controllers you will use.
+---
+# Offset: 1020
+Two controllers are required to play this game mode.
+---
+# Offset: 1073
+Do you want to view the tutorial?
+---
+# Offset: 1109
+1
+---
+# Offset: 1111
+2
+---
+# Offset: 1113
+Yes
+---
+# Offset: 1117
+No
+---

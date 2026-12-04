@@ -1,0 +1,103 @@
+﻿# Offset: 4840
+It's me. It looks like you made it there okay.
+---
+# Offset: 4887
+Yeah, no problem. So where were these supplies of yours
+stashed?
+---
+# Offset: 4953
+Supplies?
+---
+# Offset: 4963
+Yeah, you said that keepsake pendant was with your
+supplies.
+---
+# Offset: 5025
+Oh, right. I just made that up. Think of it as a test you
+just passed with flying colors.
+---
+# Offset: 5116
+Hold on a second...
+---
+# Offset: 5139
+Don't act so surprised.
+---
+# Offset: 5163
+What are you doing here?
+---
+# Offset: 5188
+I was worried, so I followed you. Got a problem with that?
+---
+# Offset: 5247
+I think it's you who has the problem.
+---
+# Offset: 5285
+Yeah?
+---
+# Offset: 5291
+Yeah.
+---
+# Offset: 5297
+...
+---
+# Offset: 5301
+It was a first for me.
+---
+# Offset: 5324
+...
+---
+# Offset: 5328
+Do you remember getting angry with me when I first met you?
+---
+# Offset: 5388
+That was the first time anyone's put me in my place like
+that, Kiryu.
+---
+# Offset: 5459
+Nobody ever cared enough, I guess.
+---
+# Offset: 5494
+I'm really glad you did that.
+---
+# Offset: 5524
+...
+---
+# Offset: 5528
+Even now, you still put up with all my requests.
+---
+# Offset: 5577
+...
+---
+# Offset: 5581
+...
+---
+# Offset: 5585
+Once this is all behind us, shall we go out for another
+drink?
+---
+# Offset: 5649
+Sure, just say the word.
+---
+# Offset: 5674
+Great. I hope you'll keep working with me until this is all
+over.
+---
+# Offset: 5741
+Of course.
+---
+# Offset: 5752
+Thanks. You're a kind soul, you know that?
+---
+# Offset: 5795
+Oh, I don't know.
+---
+# Offset: 5813
+Well, you can think what you like.
+---
+# Offset: 5848
+So, I guess we can get out of here now. No need to hang
+around and wait to get jumped. Let's head back.
+---
+# Offset: 5953
+Yeah, sounds good.
+---

@@ -1,0 +1,13 @@
+﻿# Offset: 678
+Hey, think about what we discussed before.
+---
+# Offset: 721
+You can keep the gun, as long as you get me out of here.
+Don't worry about the others. Deal?
+---
+# Offset: 815
+I get where you're coming from. Nobody wants to die.
+---
+# Offset: 868
+Oh, man...
+---

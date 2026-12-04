@@ -1,0 +1,98 @@
+﻿# Offset: 8554
+You were incredible, Uncle Kaz!
+---
+# Offset: 8586
+You were amazing, Uncle Kaz! You put the pros to shame!
+---
+# Offset: 8644
+(Haruka looks happy.)
+---
+# Offset: 8668
+(Haruka looks happy.)
+---
+# Offset: 8692
+(Haruka looks happy.)
+---
+# Offset: 8716
+Thanks for being so nice to meｽ Uncle Kaz!
+---
+# Offset: 8759
+This is a super-special present just for youｽ Uncle Kaz!
+---
+# Offset: 8816
+You got a <Color:8>Sunshine Scarf<Color:Default>.
+---
+# Offset: 8873
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 8922
+You got <Color:8>Haruka's Necklace<Color:Default>.
+---
+# Offset: 8976
+Thanksｽ Uncle Kaz! Take me with you when you play cho-han
+next time!
+---
+# Offset: 9046
+Haruka will now predict the outcome in cho-han for you once
+in a while.
+---
+# Offset: 9121
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 9170
+You got <Color:8>Haruka's Lunch<Color:Default>.
+---
+# Offset: 9221
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 9270
+You got <Color:8>Haruka's First-Aid Kit<Color:Default>.
+---
+# Offset: 9329
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 9378
+You got a <Color:8>Red Jewel<Color:Default>.
+---
+# Offset: 9426
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 9475
+You got <Color:8>Haruka's Amulet<Color:Default>.
+---
+# Offset: 9527
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 9576
+You got <Color:8>Haruka's Chocolate<Color:Default>.
+---
+# Offset: 9631
+Thanksｽ Uncle Kaz! I'll give you this in return!
+---
+# Offset: 9680
+You got <Color:8>Haruka's Candy<Color:Default>.
+---
+# Offset: 9733
+Tee hee, I won! Wanna play again?
+---
+# Offset: 9771
+Let's play again sometime!
+---
+# Offset: 9799
+Tee hee, I won!
+---
+# Offset: 9816
+Tee hee, I won!
+---
+# Offset: 9833
+Tee hee, I won!
+---
+# Offset: 9851
+Let's go bowling, Uncle Kaz! I'm gonna beat you!
+---
+# Offset: 9901
+Uncle Kaz! Let's bowl together!
+---
+# Offset: 9934
+Uncle Kaz! Let's bowl together!
+---

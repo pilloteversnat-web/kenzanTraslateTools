@@ -1,0 +1,121 @@
+﻿# Offset: 5621
+Hey, Kiryu. Don't go bringing in just any old stray off
+the street.
+---
+# Offset: 5690
+Sorry. You might want to hear this guy out, though.
+---
+# Offset: 5742
+I know this guy. He's that reporter who's been sniffing
+around.
+---
+# Offset: 5807
+Huh? How did you know that?
+---
+# Offset: 5835
+Don't look surprised. Nothing happens in this town without
+me knowing about it.
+---
+# Offset: 5916
+I guess what they say about you is true! So you know about
+the tunnels under Kamurocho?
+---
+# Offset: 6005
+Of course I do. But you don't want to be going down there.
+Best to leave them well alone.
+---
+# Offset: 6096
+What's the story?
+---
+# Offset: 6114
+Did he tell you, Kiryu? He's talking about the tunnels
+sealed up after trouble during the war.
+---
+# Offset: 6210
+Word was they'd been left untouched ever since, but now I
+hear something's going on down there.
+---
+# Offset: 6307
+What did you say?!
+---
+# Offset: 6326
+Unfortunately I haven't found out who's behind it.
+Kamurocho's got other problems right now.
+---
+# Offset: 6420
+Umm...
+---
+# Offset: 6427
+Spit it out.
+---
+# Offset: 6440
+I've got to find out what's happening down there, and to
+do that, I need your help.
+---
+# Offset: 6525
+...
+---
+# Offset: 6529
+Will you help me? Knowing you I'm sure you'd hear about it
+eventually anyway.
+---
+# Offset: 6608
+But, I need you to find out for me now!
+---
+# Offset: 6648
+Hmph. I've got other business to attend to.
+---
+# Offset: 6692
+...
+---
+# Offset: 6696
+If you're a real reporter, there must be other things you
+can try as well. Step to it!
+---
+# Offset: 6784
+Okay!
+---
+# Offset: 6790
+So we're settled, then.
+---
+# Offset: 6815
+Don't you look so smug, Kiryu! I want you to do something
+for me as well.
+---
+# Offset: 6890
+There's another entrance this guy doesn't know about yet.
+I want you to go there.
+---
+# Offset: 6973
+I'd appreciate it, Mr. Kiryu!
+---
+# Offset: 7003
+... Okay, sure.
+---
+# Offset: 7019
+Take this. You'll need it.
+---
+# Offset: 7047
+You got a ｼ<Color:8>High-Efficiency LED Light<Color:Default>.ｼ
+---
+# Offset: 7112
+You got a ｼ<Color:8>High-Efficiency LED Light<Color:Default>.ｼ
+---
+# Offset: 7178
+It's on <Color:255,200,200,255>Taihei Boulevard East<Color:Default>. Near the south entrance to
+the Champion District.
+---
+# Offset: 7299
+Hold on, Kiryu.
+---
+# Offset: 7315
+What is it?
+---
+# Offset: 7327
+It hasn't been long since the zombies showed up. But the
+tunnels are thick with them, right?
+---
+# Offset: 7421
+Watch your back, Kiryu. I've got a bad feeling about this
+one.
+---

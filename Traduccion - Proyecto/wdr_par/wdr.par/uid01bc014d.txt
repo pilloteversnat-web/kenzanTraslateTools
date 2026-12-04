@@ -1,0 +1,141 @@
+﻿# Offset: 9909
+Huh? Mr. Kurotaka?
+---
+# Offset: 9928
+Kyoichi! I knew you were here!
+---
+# Offset: 9960
+Havin' a deadbeat dad worked out in yer favor this time, kid.
+---
+# Offset: 10023
+Um, who are you?
+---
+# Offset: 10040
+I'm yer dad's, uh... Shit.
+---
+# Offset: 10067
+Were you his friend?
+---
+# Offset: 10088
+Somethin' like that. Totally opposite, but yeah, close enough.
+---
+# Offset: 10151
+Hey, Majima!
+---
+# Offset: 10164
+What?
+---
+# Offset: 10171
+Go hide, kid.
+---
+# Offset: 10185
+O-Okay!
+---
+# Offset: 10195
+Hey. You think this is...
+---
+# Offset: 10221
+Asakura?
+---
+# Offset: 10231
+Well, sorry I called ya a deadbeat.
+---
+# Offset: 10267
+He's different than before.
+---
+# Offset: 10295
+Plus he's hurt. Be careful.
+---
+# Offset: 10323
+Heh heh. Don't worry, Asakura. We got yer kid covered.
+---
+# Offset: 10378
+You can rest easy!
+---
+# Offset: 10402
+You were a tough bastard to the last.
+---
+# Offset: 10440
+Time to punch out.
+---
+# Offset: 10459
+...
+---
+# Offset: 10465
+No, stop it!
+---
+# Offset: 10478
+Huh?!
+---
+# Offset: 10484
+Kyoichi?!
+---
+# Offset: 10495
+That's enough! Let him go!
+---
+# Offset: 10522
+Wait, do you... Do you know who that is?
+---
+# Offset: 10563
+No, but I can't watch you hurt him anymore!
+---
+# Offset: 10607
+What?
+---
+# Offset: 10613
+Watching you beat him up is... it just hurts!
+---
+# Offset: 10664
+I don't know why, but it hurts!
+---
+# Offset: 10698
+Rgh, move, kid! It ain't dead yet!
+---
+# Offset: 10733
+Kyoichi!
+---
+# Offset: 10742
+Gr... graah...
+---
+# Offset: 10758
+Night, buddy.
+---
+# Offset: 10772
+D-Did he die?
+---
+# Offset: 10786
+...
+---
+# Offset: 10795
+Hey, kid. Kyoichi, right?
+---
+# Offset: 10821
+Yeah...
+---
+# Offset: 10829
+Ya came to help yer old man, right?
+---
+# Offset: 10866
+Well, right after he took that video, he died.
+---
+# Offset: 10913
+What?
+---
+# Offset: 10919
+Real peaceful. No pain. Like he was sleepin'.
+---
+# Offset: 10965
+...
+---
+# Offset: 10969
+Really?
+---
+# Offset: 10977
+Promise. I was there, too.
+---
+# Offset: 11004
+Sorry, but there ain't anything more we can do for him now.
+---
+# Offset: 11064
+...
+---

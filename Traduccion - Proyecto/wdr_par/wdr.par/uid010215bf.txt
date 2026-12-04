@@ -1,0 +1,101 @@
+﻿# Offset: 5421
+Excuse me.
+---
+# Offset: 5432
+Huh? Oh, yer that host.
+---
+# Offset: 5456
+Yeah. I'm Junya.
+---
+# Offset: 5473
+Weren't ya gonna go save your friend?
+---
+# Offset: 5511
+I was, but the place is full of zombies.
+---
+# Offset: 5552
+Yeah?
+---
+# Offset: 5558
+With nothing more than a gun to protect me, I figured I'd
+be dead before I could find him.
+---
+# Offset: 5650
+Ya might be right about that.
+---
+# Offset: 5680
+I've got no right to ask you this, but do you think you could
+get me some more equipment?
+---
+# Offset: 5771
+Huh? Me?!
+---
+# Offset: 5781
+I wrote down what I need.
+---
+# Offset: 5808
+You got ｼ<Color:8>Note from Junya<Color:Default>.ｼ
+---
+# Offset: 5860
+Do you think you could get your hands on this stuff for me?
+---
+# Offset: 5920
+Ya got some kind of balls, kid. Why the hell should I do this
+for you?!
+---
+# Offset: 5993
+My friend's life is on the line! If only I had the equipment,
+I could save him!
+---
+# Offset: 6074
+How's that MY problem?!
+---
+# Offset: 6098
+Good afternoon, Goda-san!
+---
+# Offset: 6126
+Huh? Oh, it's you. Gary, yeah?
+---
+# Offset: 6157
+I will take that boy under my wing. I will make a man
+out of him at my boot camp!
+---
+# Offset: 6240
+Me?
+---
+# Offset: 6244
+He has promise. As long as he has the will to fight, I will
+prepare him for the battlefield.
+---
+# Offset: 6338
+He will make a fine soldier!
+---
+# Offset: 6367
+Soldier? This kid? I think ya might be overestimatin' him
+a little bit.
+---
+# Offset: 6440
+Trust me. I have an eye for these things.
+---
+# Offset: 6482
+Once you have the equipment he asked for, you should
+come get him.
+---
+# Offset: 6550
+Have you got that, octopus man?
+---
+# Offset: 6582
+Why the hell should I bust my ass over this?
+---
+# Offset: 6627
+We will be waiting for you.
+---
+# Offset: 6659
+(Light Breastplate, Staminan XX, Protective Amulet...)
+---
+# Offset: 6714
+Eh, I'll see what I can scrounge up.
+---
+# Offset: 6753
+You got 6ｽ000 experience points.
+---

@@ -1,0 +1,48 @@
+﻿# Offset: 1048
+How to Play Eight-Ball
+---
+# Offset: 1071
+Eight-Ball uses balls number 1 through 15.
+---
+# Offset: 1114
+Balls are divided into two groups: balls 1 through 7
+are "low balls," while 9 to 15 are "high balls."
+---
+# Offset: 1217
+The first ball that is pocketed after the break
+shot determines the group you will be targeting.
+---
+# Offset: 1315
+To win, you must sink the 8 ball after all the
+balls in your group.
+---
+# Offset: 1384
+As long as the balls are in your group,
+they can be sunk in any order.
+---
+# Offset: 1456
+When you're ready to pocket the 8 ball, you must
+specify the pocket you are aiming for.
+---
+# Offset: 1545
+Sinking the 8 ball into a pocket other than the
+one you specified results in an automatic loss.
+---
+# Offset: 1642
+Pocketing the 8 ball before all of the balls in
+your group have been sunk also counts as a loss.
+---
+# Offset: 1740
+Fouls
+---
+# Offset: 1746
+A foul results if the cue ball falls into a
+pocket or does not strike an object ball.
+---
+# Offset: 1833
+The opposing player may then take a shot by
+placing the cue ball anywhere on the table.
+---
+# Offset: 1922
+Now, let's give it a try.
+---

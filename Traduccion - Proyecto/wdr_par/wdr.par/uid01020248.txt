@@ -1,0 +1,19 @@
+﻿# Offset: 842
+(Guess I can't get out right now.)
+---
+# Offset: 877
+(Looks like I can't get out right now.)
+---
+# Offset: 917
+(Guess there's no gettin' out now.)
+---
+# Offset: 953
+(Guess there's no way out now.)
+---
+# Offset: 986
+(There's a manhole exit up ahead. Not worth the trouble
+getting it open, though.)
+---
+# Offset: 1069
+(The manhole up ahead is sealed tight.)
+---

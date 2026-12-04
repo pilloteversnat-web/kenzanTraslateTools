@@ -1,0 +1,23 @@
+﻿# Offset: 1332
+The zombies were a bit of a surprise, but I guess that
+story was just an urban legend.
+---
+# Offset: 1425
+Huh? What's this?
+---
+# Offset: 1443
+Miyata Engineering... Foreman Koji Miyata... some kind of
+work order, huh?
+---
+# Offset: 1519
+This place does look a little too pimped out to be just a
+regular tunnel.
+---
+# Offset: 1594
+What were they doing here? The writing's too faded to
+read.
+---
+# Offset: 1655
+Looks like I can go further down, but I guess I should
+tell Kine about this work order first.
+---

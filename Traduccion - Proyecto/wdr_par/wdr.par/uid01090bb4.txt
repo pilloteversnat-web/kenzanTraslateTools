@@ -1,0 +1,97 @@
+﻿# Offset: 3733
+You lost? Exit at south end.
+---
+# Offset: 3762
+Nh?
+---
+# Offset: 3766
+...
+---
+# Offset: 3770
+Hey. You speak Japanese, kid?
+---
+# Offset: 3800
+I speak. Masa teach me.
+---
+# Offset: 3824
+Good. Look, it's dangerous up there. C'mon down and
+we'll talk.
+---
+# Offset: 3889
+I staying here. Everybody say it dangerous down there.
+---
+# Offset: 3944
+Everybody who? Where are they now?
+---
+# Offset: 3979
+They hiding. From the monsters.
+---
+# Offset: 4011
+They say S-D-F coming to save us.
+---
+# Offset: 4045
+Don't trust anybody but S-D-F, they say.
+---
+# Offset: 4086
+So I waiting here.
+---
+# Offset: 4105
+I hear ya.
+---
+# Offset: 4116
+Sure ya won't come with me? I'm headin' out to where
+it's safe.
+---
+# Offset: 4181
+Whaddya say?
+---
+# Offset: 4194
+No, I staying here. Don't trust Japanese you don't know.
+---
+# Offset: 4251
+Awright.
+---
+# Offset: 4260
+You don't seem like bad man. You looking for way out, right?
+---
+# Offset: 4321
+Can you at least tell me which way's out, kid?
+---
+# Offset: 4368
+You from outside. Probably get lost. I try to
+explain, though.
+---
+# Offset: 4432
+Well, hang in there, kid.
+---
+# Offset: 4458
+Thank you. You hang in too mister.
+---
+# Offset: 4493
+Exit to south still open, I think. The place where they
+cook the food.
+---
+# Offset: 4565
+Down south, yeah? Awright, thanks.
+---
+# Offset: 4600
+No problem. Good luck, mister.
+---
+# Offset: 4631
+You too, kid.
+---
+# Offset: 4645
+(If there's still folks in here, they may be in trouble.)
+---
+# Offset: 4703
+(Might still get to 'em in time if I hurry.)
+---
+# Offset: 4748
+Sure ya won't come with me?
+---
+# Offset: 4776
+Which way is out?
+---
+# Offset: 4794
+Hang in there, kid.
+---

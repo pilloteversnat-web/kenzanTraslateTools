@@ -1,0 +1,6 @@
+﻿# Offset: 700
+Hmm, the tank's shot.
+---
+# Offset: 722
+Let's get this thing loaded up.
+---

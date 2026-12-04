@@ -1,0 +1,166 @@
+﻿# Offset: 13749
+Ooh, I just love this sushi!<Color:7>⑮<Color:Default>  I come here all the time!
+Oh, I just want to order everything!
+---
+# Offset: 13869
+Oh, yeah? Maybe ya oughta do that when you come here on yer
+own dime. Now, let's go in before I change my mind.
+---
+# Offset: 13982
+Yes! Let's do!
+---
+# Offset: 13998
+Ooh, I just love this sushi!<Color:7>⑮<Color:Default>  I come here all the time!
+Oh, I just want to order everything!
+---
+# Offset: 14118
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 14157
+What? Are you serious?
+---
+# Offset: 14180
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 14264
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 14327
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 14396
+Whew! I'm stuffed!<Color:7>⑮<Color:Default>
+---
+# Offset: 14441
+You were really goin' at it!
+---
+# Offset: 14470
+But it was so good! I couldn't help myself.<Color:7>⑮<Color:Default> And you're
+fun to talk to, too.
+---
+# Offset: 14573
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 14664
+Thank you for the meal! But I feel like it lacked a
+certain something...
+---
+# Offset: 14738
+Oh, yeah? Ya coulda fooled me, the way you were packin' it
+in.
+---
+# Offset: 14802
+I had so much fun today!<Color:7>⑮<Color:Default> Well, I'll be seeing you at the
+club!
+---
+# Offset: 14893
+...
+---
+# Offset: 14897
+What's the matter with you?
+---
+# Offset: 14925
+There was a dish I don't much care for...
+---
+# Offset: 14967
+Hey, that's too bad.
+---
+# Offset: 14988
+But don't worry about it! Anyway, I guess I'll be going
+now.
+---
+# Offset: 15050
+(Aw, I made her eat somethin' she doesn't like.)
+---
+# Offset: 15100
+Critical error! Dialog selection flag not set.
+---
+# Offset: 15153
+Ooh, I just love this sushi!<Color:7>⑮<Color:Default>  I come here all the time!
+Oh, I just want to order everything!
+---
+# Offset: 15273
+Oh, yeah? Maybe ya oughta do that when you come here on yer
+own dime. Now, let's go in before I change my mind.
+---
+# Offset: 15386
+Yes! Let's do!
+---
+# Offset: 15402
+Ooh, I just love this sushi!<Color:7>⑮<Color:Default>  I come here all the time!
+Oh, I just want to order everything!
+---
+# Offset: 15522
+Huh? Damn. I ain't got no money on me.
+---
+# Offset: 15561
+What? Are you serious?
+---
+# Offset: 15584
+Yeah. Money burns a hole right through my pocket. Guess
+I forgot I used it all up.
+---
+# Offset: 15668
+Well, isn't that just like you? All right. I'm leaving,
+then.
+---
+# Offset: 15731
+(Son of a bitch. Guess I better bring more money next time.)
+---
+# Offset: 15800
+Whew! I'm stuffed!<Color:7>⑮<Color:Default>
+---
+# Offset: 15845
+You were really goin' at it!
+---
+# Offset: 15874
+But it was so good! I couldn't help myself.<Color:7>⑮<Color:Default> And you're
+fun to talk to, too.
+---
+# Offset: 15977
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 16067
+Yeah, okay.
+---
+# Offset: 16080
+Thank you for the meal! But I feel like it lacked a
+certain something...
+---
+# Offset: 16154
+Oh, yeah? Ya coulda fooled me, the way you were packin' it
+in.
+---
+# Offset: 16218
+I had so much fun today! Well, I'll be seeing you at the
+club!<Color:7>⑮<Color:Default>
+---
+# Offset: 16308
+Yeah, okay.
+---
+# Offset: 16321
+...
+---
+# Offset: 16325
+What's the matter with you?
+---
+# Offset: 16353
+There was a dish I don't much care for...
+---
+# Offset: 16395
+Hey, that's too bad.
+---
+# Offset: 16416
+But don't worry about it! Anyway, shall we head to the club
+now?
+---
+# Offset: 16482
+(Aw, I made her eat somethin' she doesn't like.)
+---
+# Offset: 16532
+Critical error! Dialog selection flag not set.
+---

@@ -1,0 +1,16 @@
+﻿# Offset: 661
+Pops, your takoyaki pan is here, but where are you?
+---
+# Offset: 713
+You better be all right.
+---
+# Offset: 738
+(Gotta see what happened to Pops.)
+---
+# Offset: 773
+(Those punks said they found the takoyaki pan on
+Tenkaichi Street.)
+---
+# Offset: 842
+(I better go check it out.)
+---

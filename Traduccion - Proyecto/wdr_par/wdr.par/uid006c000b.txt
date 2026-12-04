@@ -1,0 +1,3857 @@
+﻿# Offset: 142236
+I'm so glad you came in againｽ Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 142317
+I don't scare ya? You're a weird one.
+---
+# Offset: 142355
+Don't be silly! It's my job to welcome in every guest that
+walks through our door.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 142479
+Yeah? Don't see that happenin' so often these days.
+---
+# Offset: 142531
+It may help that I also work at a maid cafｲ.
+---
+# Offset: 142576
+Ohｽ right. I been hearin' about those. We got some of
+those in Kansai too.
+---
+# Offset: 142652
+It's a maid's calling to serve her master faithfully.
+---
+# Offset: 142706
+If there's any way I can be of serviceｽ don't hesitate to
+mention itｽ sir!
+---
+# Offset: 142782
+How 'bout a date after this? That count?
+---
+# Offset: 142823
+Of courseｽ sir!
+---
+# Offset: 142839
+Seriously?!
+---
+# Offset: 142851
+Certainlyｽ though it will have to wait until I've completed
+my other dutiesｽ naturally.
+---
+# Offset: 142940
+How long ya figure?
+---
+# Offset: 142960
+Six months or so should be sufficient. Hee hee!
+---
+# Offset: 143008
+Hah! I shoulda known.
+---
+# Offset: 143030
+I ain't your master. Don't wanna beｽ neither.
+---
+# Offset: 143076
+Ha haｽ I see you're as old fashioned as you look. I
+apologize if I went too far with my teasing.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 143214
+What kinda guy walks into a bar lookin' for that kinda
+thing?
+---
+# Offset: 143277
+Quite a fewｽ actually. Ordinary office workers looking for
+a little attention. There are even all-maid hostess clubsｽ
+in fact.
+---
+# Offset: 143406
+Yeah? Wellｽ that ain't my scene.
+---
+# Offset: 143439
+If you're certainｽ sir. But there's really no need to be
+shy!
+---
+# Offset: 143502
+Yeahｽ find me a new girl.
+---
+# Offset: 143528
+What?! You asked for me by name!
+---
+# Offset: 143561
+Didn't know about all this master and servant crap. Go
+sell it to somebody else.
+---
+# Offset: 143643
+Likewiseｽ I had hoped you would be a bit more easygoing.
+---
+# Offset: 143700
+Lookｽ just act normalｽ yeah? Why get into all the freaky
+fantasy stuff?
+---
+# Offset: 143773
+Because I want to stand outｽ naturally! I make for a fairly
+vanilla hostessｽ so I decided to specialize a bit.
+---
+# Offset: 143885
+Oh yeah? Huhｽ I guess there's more strategy involved than
+you'd think.
+---
+# Offset: 143957
+Tell meｽ Mr. Goda. Is that cosplay?
+---
+# Offset: 143993
+Haw? These're my clothes. I always dress like this.
+---
+# Offset: 144045
+Indeed? You must attract quite a few eyes when you walk
+around the city.
+---
+# Offset: 144119
+Most folk try to avoid eye contactｽ actually.
+---
+# Offset: 144165
+Ah ha ha! I suppose they wouldｽ yes.
+---
+# Offset: 144202
+I often give mini-concerts out around the city. Glorified
+buskingｽ really. I love the attention.
+---
+# Offset: 144300
+Got your fingers in a lot of piesｽ huh? Hostessｽ maidｽ now
+singer?
+---
+# Offset: 144368
+I also model as well! I suppose you might say I'm
+multitalented.
+---
+# Offset: 144434
+Or untalented.
+---
+# Offset: 144449
+Excuse me?! How do you figure that?
+---
+# Offset: 144485
+Starts to seem like ya couldn't be great at any one thingｽ
+so ya just kept tackin' 'em on. If ya really had talentｽ
+ya wouldn't waste the time.
+---
+# Offset: 144631
+That's how you see itｽ is it? I have to sayｽ I'm a little
+shocked... Maybe I should think about prioritizing just
+one.
+---
+# Offset: 144752
+Maybe I'll go see one. Never really been the concert-goin'
+type. Could be fun.
+---
+# Offset: 144832
+Oh noｽ I'd be too embarrassed!
+---
+# Offset: 144863
+Thought ya said you loved the attention? Or are ya tryin'
+to say you're ashamed of me?
+---
+# Offset: 144951
+Oh no! It's just different when someone you know is
+watching.
+---
+# Offset: 145014
+Although you would probably scare off everyone elseｽ now
+that you mention it.
+---
+# Offset: 145093
+Ha! Probably would. I'll keep my distanceｽ then.
+---
+# Offset: 145142
+Even from a distance is off limits!
+---
+# Offset: 145178
+You sure anybody's watchin'? There ain't much difference
+between a guy singin' on a corner and some crazy
+panhandler. I just ignore 'em.
+---
+# Offset: 145317
+I've got a bit of a following.<Color:255,200,200,255>⑮<Color:Default> Customers from the maid
+cafｲ come as well. Plus I don't just sing on a corner. I do
+concert halls and put out CDs.
+---
+# Offset: 145505
+No kiddin'? That's the big leaguesｽ then.
+---
+# Offset: 145547
+I don't especially consider it my careerｽ though. It's
+something fun to do on the side.
+---
+# Offset: 145636
+Wow. I'll hafta give ya a listen sometimeｽ then.
+---
+# Offset: 145685
+Let's go to karaokeｽ then! I'd like to hear you sing as
+well.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 145788
+Why both a hostess bar and a maid cafｲ?
+---
+# Offset: 145828
+For the moneyｽ I suppose. Working two jobs means I pull
+in twice as much.
+---
+# Offset: 145903
+You savin' up for somethin'? Seems like one job would give
+ya enough for rent and some fun.
+---
+# Offset: 145996
+I'm hoping to go abroad and become an international
+celebrity!
+---
+# Offset: 146060
+I see spreading an awareness of Japan's moe culture as a
+personal mission.
+---
+# Offset: 146136
+You think bigｽ don't ya? I can see how that'd take some
+serious cash.
+---
+# Offset: 146207
+Yesｽ which is why this is doubly unfortunate now.
+---
+# Offset: 146257
+What is?
+---
+# Offset: 146266
+The area around the club has been quarantined offｽ and
+I can't get to the maid cafｲ.
+---
+# Offset: 146352
+I'm gonna fix that. Lemme clean up those zombies and
+you'll be outta here in no time.
+---
+# Offset: 146439
+You mean that?! That's fantastic! You're the savior of
+Kamurochoｽ Mr. Goda!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 146556
+Hahｽ don't get me wrong. I still got plans for this town
+is all. I ain't about to hand it all over to walkin' piles
+of meat.
+---
+# Offset: 146683
+Ha haｽ you're adorable when you get defensive!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 146770
+Th-The hell does that mean? I ain't cute! You're creepin'
+me out here!
+---
+# Offset: 146842
+There it is again. Tee hee!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 146910
+Think of it as a vacation. Gotta be rough keepin' two jobs
+goin' at the same time.
+---
+# Offset: 146994
+I wish I could write it off so cleanlyｽ but I really do
+need the money. I'd like to get back to my maid work as
+soon as possible.
+---
+# Offset: 147126
+Yeah? Wellｽ ya don't got much choice nowｽ so learn to sit
+tight.
+---
+# Offset: 147192
+Yesｽ I know. I'm trying not to let it bother me too much...
+---
+# Offset: 147252
+Stillｽ why did all of this have to happen?
+---
+# Offset: 147295
+...
+---
+# Offset: 147299
+Why go abroad? Ya already got fans hereｽ yeah?
+---
+# Offset: 147346
+Yesｽ but as long as it remains just a Japanese phenomenonｽ
+it's easily dismissed as bizarre or perverse.
+---
+# Offset: 147452
+I think it really has the potential to resonate with people
+from all around the world. I want to share the culture and
+validate it.
+---
+# Offset: 147586
+Linin' up the rest of the world before ya tackle Japan
+head-onｽ huh? Ain't a bad plan.
+---
+# Offset: 147674
+There's plenty of room to join in if you're interested.
+---
+# Offset: 147730
+I'll pass. But heyｽ good luck.
+---
+# Offset: 147761
+Don't knock it 'til you've tried itｽ sir. But I appreciate
+your support regardless.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 147886
+So where ya from?
+---
+# Offset: 147904
+I was born in Fukuoka. I moved here after high school.
+---
+# Offset: 147959
+Came here for college?
+---
+# Offset: 147982
+Noｽ to make my idol debutｽ actually.
+---
+# Offset: 148019
+An idol?! You're just full of weird surprises.
+---
+# Offset: 148066
+I've always been a huge fan of cute girls.
+---
+# Offset: 148109
+I got enthralled watching these idols on the television
+and decided I wanted to become one.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 148242
+Pretty ballsy. Be one thing if ya'd already got scoutedｽ
+but to move on a wing and a prayer's pretty crazy.
+---
+# Offset: 148351
+I was so certain that that was what I wanted to do and
+that Tokyo was the best place to do it. It seemed a
+natural choice.
+---
+# Offset: 148476
+Spose it was. Say what ya willｽ Tokyo's the center of
+Japan. If you're aimin' for the topｽ ya gotta take on
+Tokyo.
+---
+# Offset: 148593
+There are just so many people here. Even just a concert on
+the side of the road puts you in front of hundreds of
+eyes. It's wonderful!
+---
+# Offset: 148730
+Just don't go gettin' too cocky. Once ya got Tokyo in yer
+pocketｽ next comes the world.
+---
+# Offset: 148819
+I can hardly wait!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 148878
+Couldn't ya do that in Fukuoka? Seems there's idols all
+over the place these days.
+---
+# Offset: 148962
+Wellｽ yesｽ of a sort. But I wanted to be on national
+television. For that kind of scaleｽ you really must come
+to Tokyo.
+---
+# Offset: 149084
+Even traveling around to auditions is difficult when you're
+living out in the country.
+---
+# Offset: 149172
+Probably costs a fair bitｽ too.
+---
+# Offset: 149204
+Though I will say the internet has decentralized things to
+some extent. It's possible to do a lot more remotely these
+days.
+---
+# Offset: 149330
+Makes sense.
+---
+# Offset: 149343
+Waitｽ you're into girls?
+---
+# Offset: 149368
+Excuｷ No! Pleaseｽ don't misunderstand. I'm not saying I'm
+attracted to them romantically. I'm just a fan!
+---
+# Offset: 149475
+Yeahｽ but ain't it normal for girls to be fans of boy
+idols?
+---
+# Offset: 149537
+Not necessarily. Female idols have fans across both
+genders. They're a sort of role models to young girls.
+---
+# Offset: 149645
+Yeah? If you say so.
+---
+# Offset: 149666
+I oughtn't have bothered speaking to you about it. You're
+obviously not interested.
+---
+# Offset: 149751
+For a country girlｽ ya don't got much of an accent. Yer
+diction's damn near perfect.
+---
+# Offset: 149837
+Wellｽ I've lived here for several years nowｽ and attended a
+voice acting schoolｽ besides. I'm fairly confident in my
+speech.
+---
+# Offset: 149964
+Yeah? You're a good actorｽ then. Sounds real natural.
+Comfortable-likeｽ I mean.
+---
+# Offset: 150045
+I haven't done any real acting. Just attended a few
+classesｽ really.
+---
+# Offset: 150115
+And I think you sound at least as comfortable as I.
+---
+# Offset: 150167
+Have you spent much time in hostess clubs?
+---
+# Offset: 150210
+Yeahｽ I'm a veteran. I'm always out drinkin' someplace.
+---
+# Offset: 150266
+I'd figured as much! You feel so solid. Almost imposingｽ
+but warm still.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 150380
+And what are the new guys like?
+---
+# Offset: 150412
+Hmmｽ it can be difficult to keep a conversation goingｽ or
+they'll avoid eye contact. Others go the other way and get
+too clingy.
+---
+# Offset: 150543
+Everything's a balanceｽ I guess.
+---
+# Offset: 150576
+Absolutely. The more experienced clients can relax and be
+themselvesｽ which makes it easier for me to do the same.
+---
+# Offset: 150692
+'Zat so? Wellｽ relax then. Let's have fun.
+---
+# Offset: 150735
+I'm drownin' my nerves in booze. Ya'd never catch me doin'
+this sober.
+---
+# Offset: 150807
+Waitｽ really?! I'm surprised.
+---
+# Offset: 150837
+Ehｽ I lived in a man's world for so longｽ it feels weird
+bein' the only guy surrounded by ladies.
+---
+# Offset: 150936
+You don't say. Next time you should bring friendsｽ then!
+I'd love to see you at ease.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 151063
+Thanksｽ but I'm kind of a lone wolf these days.
+---
+# Offset: 151111
+You're my first. I ain't some kinda playboy.
+---
+# Offset: 151156
+Ohｽ really? Just how many girls have you said that toｽ I
+wonder? You seem quite experienced to me.
+---
+# Offset: 151256
+I'm serious here. Ya think I'm lyin'?
+---
+# Offset: 151294
+I don't mind if you spend time with girls at other clubsｽ
+you know. We aren't loversｽ you and I.
+---
+# Offset: 151392
+This place is no different than a maid cafｲｽ really. Go
+meet all the cute girls you care to!
+---
+# Offset: 151486
+Y-Yeah? Huh...
+---
+# Offset: 151501
+You're hardly drinkin' a thing. Feelin' okay?
+---
+# Offset: 151547
+Ohｽ yes. Thank you. It's not that. I'm just a bit of a
+lightweight.
+---
+# Offset: 151616
+Yeah? Wellｽ don't force yerself.
+---
+# Offset: 151649
+I'm sorry. Whenever I drinkｽ my face gets bright red.
+---
+# Offset: 151703
+So? What's wrong with a red face? I thought ya meant it
+made ya sick.
+---
+# Offset: 151774
+A red face is bad enough! I couldn't imagine you seeing me
+like that. I'd be mortified!
+---
+# Offset: 151863
+Ya worry too much. Most folks get red in the face when
+they're drinkin'. Guys don't care 'bout that sorta thing
+anyway.
+---
+# Offset: 151985
+Yesｽ but girls do care about being seen that way.
+---
+# Offset: 152035
+Lightin' this lowｽ who can even tell? I say go ahead and
+enjoy yerself.
+---
+# Offset: 152108
+Hmmｽ if you say soｽ I'll have a bit more.
+---
+# Offset: 152150
+Good. Bottoms up!
+---
+# Offset: 152168
+I'd pay to see that. Bet you're cuter'n ever drunk.
+---
+# Offset: 152220
+I beg to differ! My face would probably go slack and droop
+like some kind of boiled octopus.
+---
+# Offset: 152314
+And what's wrong with octopus? I like octopus!
+---
+# Offset: 152361
+Wellｽ you obviously have no idea how to speak to a lady!
+---
+# Offset: 152418
+I'm not touching another dropｽ thank you.
+---
+# Offset: 152460
+...
+---
+# Offset: 152464
+Like I sayｽ don't force yerself. I ain't about to push ya
+past what you're comfortable doin'.
+---
+# Offset: 152559
+And I appreciate that. I wish all customers were so
+understandingｽ really.
+---
+# Offset: 152635
+Times like thoseｽ you should just chug water and tell 'em
+it's straight vodka. They'll never know.
+---
+# Offset: 152735
+Ah ha ha! I'll have to remember that one. Maybe I'll work
+out a little arrangement with the waiters here.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 152882
+It's lovely to see you concerned for my enjoyment as well
+as your own. I respect that in a man!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 153019
+Hehｽ it ain't no thang.
+---
+# Offset: 153043
+I don't know about youｽ but I'm a big fan of seitan.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 153136
+Huh? Like the little white cube things in miso soupｽ ya
+mean?
+---
+# Offset: 153199
+That's right! Ever since I was a girlｽ I've been in love
+with that texture.
+---
+# Offset: 153276
+Yeah? Huh. Never really stopped to taste it. Guess there's
+people into all kinds of stuff.
+---
+# Offset: 153368
+You should think on it the next time you have the occasion
+to eat some! I'm sure you'll agree.
+---
+# Offset: 153464
+But it don't taste like anythin'. It just sucks up the
+taste of whatever ya cook it with. Why bother?
+---
+# Offset: 153567
+It isn't the flavor so much as the texture!
+---
+# Offset: 153611
+Plus the fact that it marries well with other flavors
+means you can use it in everything.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 153742
+Ehｽ I guess I see what you're sayin'ｽ but guys like me
+need real food. Gimme somethin' solid with plenty of kick
+and I'm happy.
+---
+# Offset: 153872
+I see... I thought we might have something in common. My
+mistake.
+---
+# Offset: 153939
+Then make me some miso soup. I'll give it a try.
+---
+# Offset: 153988
+Me?!
+---
+# Offset: 153993
+Why not? You're the one who brought it up. Plusｽ I got no
+clue where to go to find the stuff. It'd be faster to just
+get some from you.
+---
+# Offset: 154131
+How pragmatic. And here I was thinking you meant you
+wanted me to be the one to make your soup each evening.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 154281
+Haw? A guy'd get tired of the same soup every night.
+---
+# Offset: 154334
+Of course. I jumped to conclusions. Pay it no mind.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 154426
+What the hell...?
+---
+# Offset: 154444
+The hell is itｽ anyway? Hard to get too into somethin'
+when ya don't even know what it is.
+---
+# Offset: 154536
+Hmmｽ now that you mention itｽ I'm really not sure.
+---
+# Offset: 154587
+But I'm sure it's quite healthy! Nutritiousｽ but slimming
+at the same time.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 154704
+Ya think? Maybe I'll get some the next chance I get.
+---
+# Offset: 154757
+Please do! Mmmｽ I could sure go for some right now!
+---
+# Offset: 154809
+You're more laid back than I'da guessed from the hawkish
+look in yer eyes.
+---
+# Offset: 154885
+I hear that oftenｽ yes. People tell me I'm very mellow.
+---
+# Offset: 154941
+Can't even imagine ya angry. What're ya like when you flip
+yer lid?
+---
+# Offset: 155010
+Hmmｽ I can't honestly say. I've never really gotten angry
+before. Certainly not to the point of fighting.
+---
+# Offset: 155117
+Ya serious? Most folks at least got in a couple of fights
+in their lifetimes.
+---
+# Offset: 155196
+Most menｽ perhaps. I would never raise my hand at someone.
+Say a few harsh wordsｽ maybeｽ but never violence.
+---
+# Offset: 155306
+Even thenｽ I rarely have occasion to lose my cool. Is that
+strangeｽ do you think?
+---
+# Offset: 155389
+You're fine. Why invent trouble?
+---
+# Offset: 155422
+You think so? There are times when I wonder if I should
+perhaps be a bit more forceful...
+---
+# Offset: 155513
+Heyｽ I got a short fuse. Way I see itｽ patience is a kind
+of talent.
+---
+# Offset: 155583
+'Course there's some times ya gotta stand upｽ and it's
+important to get mad then. Past thatｽ mellow's the way
+to be.
+---
+# Offset: 155702
+You really think so? I feel betterｽ then. Thank you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 155795
+Hehｽ good.
+---
+# Offset: 155806
+Sure ya ain't buildin' up stress? If ya don't let off
+steam here and thereｽ you'll wind up goin' postal.
+---
+# Offset: 155912
+But it really isn't as though I'm holding anything in. I
+simply have no cause to be angry.
+---
+# Offset: 156004
+Sure you're not just bein' a doormat? Even if it ain't that
+big a dealｽ try stickin' up for yerself more. The results
+might surprise ya.
+---
+# Offset: 156143
+If nothin' really makes ya angryｽ that's proof ya don't
+really care about anythin'.
+---
+# Offset: 156228
+Hmmｽ what you say does make senseｽ and it's all things
+I've considered myself before.
+---
+# Offset: 156315
+All rightｽ then. The next time something comes upｽ I'll
+put my foot down more firmly! Hee hee!
+---
+# Offset: 156411
+Take a swing at me. You'll feel better.
+---
+# Offset: 156451
+What?! I couldn't possibly!
+---
+# Offset: 156479
+Awｽ I don't mind. I'm builtｽ and I'm used to itｽ besides.
+---
+# Offset: 156537
+That isn't the problem! If I struck a guest with no
+provocationｽ I'd be fired!
+---
+# Offset: 156617
+Honestlyｽ try to consider my position here!
+---
+# Offset: 156661
+...Guess that answers what you're like angry.
+---
+# Offset: 156707
+What are your thoughts on devoted women?
+---
+# Offset: 156748
+Devoted how?
+---
+# Offset: 156761
+Well... The sort who is always there a half-step behind
+her manｽ supporting him from the shadows.
+---
+# Offset: 156860
+Sounds good to me.
+---
+# Offset: 156879
+Really?! I consider myself very devoted. I cook three
+meals a dayｽ every day for the men I date.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 157017
+I clean houseｽ I do laundry. I'll even rub their feet when
+they come home tired from work!
+---
+# Offset: 157109
+Sounds like the perfect woman. Guy wouldn't have to worry
+'bout a thing with somebody like that around.
+---
+# Offset: 157214
+Right? I really enjoy helping the ones I love. I suppose
+I'm a natural maid!
+---
+# Offset: 157292
+Stillｽ live with that kinda support for too long and a
+guy'd forget how to take care of himself. Can't get
+complacent.
+---
+# Offset: 157413
+Ohｽ really? I suppose you can cook for yourselfｽ then?
+---
+# Offset: 157468
+I make a hell of a takoyaki.
+---
+# Offset: 157497
+I see... Then perhaps you really don't need someone like
+me.
+---
+# Offset: 157559
+Ain't that goin' overboard? Ya ain't their mother. Coddle
+a guy too much and you'll wind up shamin' him.
+---
+# Offset: 157665
+That's certainly not my intention... But I suppose it may
+just come across as overbearing.
+---
+# Offset: 157757
+I won't knock gettin' three home-cooked meals a dayｽ but
+I'd start feelin' bad I wasn't carryin' my weight.
+---
+# Offset: 157866
+But it's the man putting that food on the table by going
+off to work each dayｽ isn't it?
+---
+# Offset: 157956
+Still. Havin' someone waitin' on ya hand and foot all the
+time gets old. A person needs some time to themselvesｽ ya
+know?
+---
+# Offset: 158080
+I see... I never paused to consider that. I'll have to be
+more careful.
+---
+# Offset: 158153
+You're okay with all that? For a gal who says she likes
+the spotlightｽ that's a lot of hidin' in the background.
+---
+# Offset: 158267
+Ohｽ I only do it because I enjoy it! I could never be with
+a man who took me for granted.
+---
+# Offset: 158358
+Sounds like splittin' hairs to me.
+---
+# Offset: 158393
+It's a matter of respecting my freedom. He can enjoy all
+that I give him willinglyｽ but if he started making
+demandsｽ that's another matter.
+---
+# Offset: 158536
+Fair enough. Nobody likes bein' bossed around.
+---
+# Offset: 158583
+Yesｽ precisely! Considerate men like you make devoting
+oneself a pleasure.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 158699
+What sorta guy do ya like?
+---
+# Offset: 158726
+Hmmｽ I would have to say a tsundere.
+---
+# Offset: 158763
+Tsundere? Whazzat?
+---
+# Offset: 158782
+The hot-and-cold type! Someone who's usually prickly and
+proudｽ but when it's just the two of usｽ he's a big teddy
+bear.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 158945
+I think I know the type.
+---
+# Offset: 158970
+Something about that duality is delightful.
+---
+# Offset: 159014
+I won't stand for a guy who hits his womanｽ tsundere or
+not. Pickin' on the weak's for scum.
+---
+# Offset: 159108
+Ohｽ I don't mean to suggest he's violent. I abhor abusive
+men as well!
+---
+# Offset: 159180
+I just mean he puts on a tough face with others and only
+shows his vulnerable side to me.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 159311
+I ain't showin' that kinda weakness to anybodyｽ least of
+all my woman.
+---
+# Offset: 159383
+Hee heeｽ but at least we've established that you'd never
+hit herｽ either.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 159498
+You some kinda masochist? Sounds like itｽ askin' for a big
+macho guy.
+---
+# Offset: 159569
+What?! Wellｽ I suppose I might be a bit...<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 159652
+More'n a bit considerin' you're talkin' about how much ya
+love servin' yer man.
+---
+# Offset: 159733
+The payoff is in seeing a macho man expose himself. Knowing
+that I'm the only one who sees his vulnerable side.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 159886
+Now you're startin' to sound like a sadist...
+---
+# Offset: 159932
+I ain't like that. What kinda guy acts all pathetic around
+a woman?
+---
+# Offset: 160001
+It's not pathetic at all! Besidesｽ women prefer a fallible
+man.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 160106
+If a man is too strongｽ we begin to wonder whether he
+needs us at all.
+---
+# Offset: 160178
+Wellｽ I ain't livin' my life to please women. I like bein'
+strong.
+---
+# Offset: 160246
+I see... I don't suppose someone like you would need a
+woman like me. What a pity.
+---
+# Offset: 160330
+Might I ask your advice on somethingｽ Mr. Goda?
+---
+# Offset: 160378
+Sounds serious. What's the matter?
+---
+# Offset: 160413
+I've told you of my job at the maid cafｲｽ yes?
+---
+# Offset: 160460
+Yeah. Ya said ya couldn't get there on account of the
+quarantine.
+---
+# Offset: 160527
+That's right. It's been some time since I've been able to
+go in.
+---
+# Offset: 160593
+Wellｽ I was looking at the forum on the cafｲ's websiteｽ
+and someone had written about me.
+---
+# Offset: 160684
+What'd they say?
+---
+# Offset: 160701
+ｼAi got greedyｽ quit being a maidｽ and ran off to be a
+hostess instead.ｼ
+---
+# Offset: 160775
+Haw? But ya ain't quit. Ya just can't get there.
+---
+# Offset: 160824
+Yesｽ but I hadn't spoken of my hostess work to my
+customers thereｽ and none of them know the real reason
+I haven't been in.
+---
+# Offset: 160950
+I'm afraid some customers have an aversion to women who
+work nights. Even just as hostesses.
+---
+# Offset: 161044
+Let 'em talk. And stop lookin' at trashy web forumsｽ
+besides.
+---
+# Offset: 161107
+But this might hurt the cafｲ's business...
+---
+# Offset: 161150
+Confrontin' them's only gonna make it worse. They'll shut
+up if ya just ignore 'em.
+---
+# Offset: 161235
+Be easiest if you could go and explain yerselfｽ but that
+ain't possible just now. Soｽ ya tough it out.
+---
+# Offset: 161339
+...I suppose you're right. Writing a retort would only
+pour fuel on the fire.
+---
+# Offset: 161418
+I'll try to ignore them. Thank you for your advice!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 161510
+Any time.
+---
+# Offset: 161520
+Know who it was? Who knows you're a hostess?
+---
+# Offset: 161565
+I didn't mention it to any customersｽ but I did to a few
+of the other maids.
+---
+# Offset: 161643
+Whatｽ yer coworker's trash talkin' ya? That makes things
+tougher.
+---
+# Offset: 161710
+Unless... I suppose it could be a stalker. Someone who'd
+followed me to work at night.
+---
+# Offset: 161798
+You got stalkers? Shitｽ bein' a maid sounds rough.
+---
+# Offset: 161849
+I hate to suspect anyone at all. Maybe it would be easier
+if I really did just quit...
+---
+# Offset: 161937
+Heyｽ now. Cheer up.
+---
+# Offset: 161957
+What's wrong with wantin' money? Ya weren't workin' as a
+maid fer charityｽ either.
+---
+# Offset: 162041
+Ohｽ you're terrible. I did the work because I enjoyed it.
+---
+# Offset: 162099
+Heyｽ it takes all kinds. You got yer thing. But I got no
+respect for anybody can't come out and say somethin' to
+my face.
+---
+# Offset: 162223
+You're easy to trust because I know you'd never go behind
+my back. I'll try not to pay any mind to the comments.
+---
+# Offset: 162337
+Atta girl.
+---
+# Offset: 162348
+Soｽ got any close friends back at that cafｲ?
+---
+# Offset: 162393
+Ohｽ yes! We used to sing karaoke or go out for sweets.
+---
+# Offset: 162448
+Ya like karaokeｽ huh?
+---
+# Offset: 162470
+Absolutely!<Color:255,200,200,255>⑮<Color:Default> If I make plans to do karaoke with friendsｽ
+I'll go the day before and pick out songs.
+---
+# Offset: 162610
+That way I have everything planned out and rehearsed
+before it comes time to sing in front of everyone.
+---
+# Offset: 162715
+Ain't that a little much? How's a person sing if they're
+wound up that tight?
+---
+# Offset: 162794
+What? The way I see itｽ I'm performing for my friends.
+Why wouldn't I want to give them the best show I'm able
+to?
+---
+# Offset: 162911
+Can't ya practice singin' by singin' with everybody else?
+---
+# Offset: 162969
+I suppose you think that karaoke is all just fun and
+gamesｽ don't you?
+---
+# Offset: 163041
+I think of it as a very intimate concert. If I'm not
+preparedｽ I risk disappointing my audience!
+---
+# Offset: 163139
+I give up...
+---
+# Offset: 163152
+Sure ya need to rehearse? It's karaokeｽ not a concert.
+---
+# Offset: 163207
+Honestlyｽ it's more to plan out which songs my friends
+will knowｽ what would be most fun to singｽ that sort of
+thing.
+---
+# Offset: 163327
+I always kick myself for not thinking of that perfect
+song if I don't plan ahead of time. Or if I hope to sing
+a song that isn't there.
+---
+# Offset: 163465
+Sounds awful serious for karaoke.
+---
+# Offset: 163499
+Perhaps you'll better understand if you join me next time.
+You may get hooked!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 163619
+I'll pass.
+---
+# Offset: 163630
+I do thatｽ tooｽ sometimes. Go in alone.
+---
+# Offset: 163670
+Ohｽ yes? To practice your favorite songs?
+---
+# Offset: 163712
+Thatｽ and I gotta bone up on whatever pop songs the girls
+are listenin' to these days.
+---
+# Offset: 163800
+I don't follow any of thatｽ but I gotta be able to keep
+upｽ ya know?
+---
+# Offset: 163870
+Funny how much strategy goes into karaokeｽ hmm? We make a
+good pairｽ you and I.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 163991
+Heh.
+---
+# Offset: 163996
+Sayｽ Mr. Goda...
+---
+# Offset: 164013
+Nh?
+---
+# Offset: 164017
+No. I'm sorryｽ forget I said anything.
+---
+# Offset: 164056
+Ya can't just stop there. It'll drive me crazy.
+---
+# Offset: 164104
+I had a favor to ask.
+---
+# Offset: 164126
+Yeahｽ what?
+---
+# Offset: 164138
+Can you... Mr. Godaｽ would you escort me out of the
+quarantine?
+---
+# Offset: 164203
+Ya realize it's dangerousｽ yeah? You saw before.
+---
+# Offset: 164252
+I understand. But I really must go to the maid cafｲ I
+worked at.
+---
+# Offset: 164318
+This about those rumors again? Or do ya just miss yer
+friends?
+---
+# Offset: 164382
+Bothｽ I suppose... It's gotten to the point where I can't
+think of anything else. It's to the point where I can't
+focus on work here.
+---
+# Offset: 164518
+Can ya fire a gun?
+---
+# Offset: 164537
+Pardon?
+---
+# Offset: 164545
+If you step outside of hereｽ ya gotta be ready to deal
+with zombies.
+---
+# Offset: 164615
+I can only do so much to keep ya safe.
+---
+# Offset: 164654
+I suppose you're right. It would be selfish to think I
+could foist everything on you.
+---
+# Offset: 164741
+It ain't that I don't want to protect ya. But the way
+things are out there nowｽ ya never know what could happen.
+---
+# Offset: 164855
+You're right. I'm sorryｽ I was being naｸve.
+---
+# Offset: 164899
+Thank you for opening my eyes. I might have run off alone
+otherwise... Thank you.
+---
+# Offset: 164982
+Sit tight just a bit longer. I'm on it.
+---
+# Offset: 165022
+What about yer customers here? Ain't it yer job to put the
+folks trapped in here at ease?
+---
+# Offset: 165113
+I don't... You're right. I'm sorry.
+---
+# Offset: 165149
+I don't blame ya for thinkin' of yourself first. It's only
+natural. But I had to ask before bustin' ya outta here.
+---
+# Offset: 165265
+Soｽ what'll it be? You sure ya want to leave all yer
+customers behind? And the other girlsｽ too?
+---
+# Offset: 165363
+I'll need some time to think on that. But you're right.
+I was thinking only of myself.
+---
+# Offset: 165451
+I want to do right by my customers at the cafｲｽ but what
+meaning is there in abandoning my customers here to do it?
+---
+# Offset: 165568
+It don't gotta mean anythingｽ long as it's what you're
+sure ya want. Life ain't logic. Sometimes doin' what ya
+got to hurts other folks.
+---
+# Offset: 165707
+Stillｽ I need some time to think about what it is I really
+want. Can we speak on this again then?
+---
+# Offset: 165806
+'Course.
+---
+# Offset: 165815
+Thank you! I'm truly glad to have met youｽ Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 165908
+Pull yer shit togetherｽ woman! You're only off worryin'
+about other stuff 'cause you're not focusin' on your work
+here.
+---
+# Offset: 166030
+I'm sittin' here in front of ya. Just worry about me.
+---
+# Offset: 166084
+Iｽ yesｽ I'm sorry. I didn't mean...
+---
+# Offset: 166120
+I'm just so worried about things at the cafｲ...
+---
+# Offset: 166168
+Wellｽ stop. Everybody outside the quarantine's doin' just
+fine. Save yer worryin' for the folks trapped in here.
+---
+# Offset: 166282
+You're rightｽ of course... It's silly to worry about some
+rumors and how my friends are faring when people are
+dying in here.
+---
+# Offset: 166410
+The situation here is so graveｽ and I'm still thinking
+about karaoke and the like. I'm such a terrible person...
+---
+# Offset: 166524
+Don't beat yerself up. Things'll be back to normal soon
+enough. Just hang on 'til then.
+---
+# Offset: 166613
+Can I ask you a serious question?
+---
+# Offset: 166647
+Uh-oh. What's that?
+---
+# Offset: 166667
+Do you believe in extraterrestrialsｽ Mr. Goda?
+---
+# Offset: 166714
+...Haw?
+---
+# Offset: 166722
+I'm absolutely certain they exist! And no one believes meｽ
+but I've seen a UFO in person!
+---
+# Offset: 166813
+What cartoon were ya watchin'?
+---
+# Offset: 166844
+I'm serious! I really saw one!
+---
+# Offset: 166875
+Ya saw somethin'ｽ sureｽ but it ain't a Martian. Probably
+just an airplane or somethin'.
+---
+# Offset: 166964
+Oohｽ but now that you mention itｽ one of my favorite
+animes does have a UFO scene!
+---
+# Offset: 167048
+A super cute little alien girl comes out. She's so moe! We
+should watch it together sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 167183
+Get real. What the hell would I wanna watch that for?
+---
+# Offset: 167237
+Because it's wonderful! And I'm sure it will convince you
+that extraterrestrials existｽ too!
+---
+# Offset: 167331
+That's amazin'. Catch any photos of it?
+---
+# Offset: 167371
+Noｽ it was all so suddenｽ I didn't have time...
+---
+# Offset: 167419
+Hard to say if ya really saw a UFO thenｽ ain't it?
+---
+# Offset: 167470
+Waitｽ are you suggesting I'm making the whole thing up?!
+I'm telling the truth! I saw it!
+---
+# Offset: 167561
+Stillｽ it's tough to buy without any proof. Coulda been
+your eyes playin' tricks.
+---
+# Offset: 167644
+Fine. I understand. You don't believe meｽ either. *sigh*
+---
+# Offset: 167701
+...
+---
+# Offset: 167705
+Sureｽ why wouldn't there be aliens? What's the fuss?
+---
+# Offset: 167758
+What's theｷ Really?! No one else believes me!
+---
+# Offset: 167804
+Wellｽ c'mon. The streets are covered in zombies. Why not
+aliensｽ too?
+---
+# Offset: 167875
+Sayｽ you're right! But thenｽ what sort of Space Yakuza
+would you be if you took a narrow-minded view on aliens?
+---
+# Offset: 167988
+How long're ya gonna keep bringin' that up?
+---
+# Offset: 168032
+Hee hee! Next time I see a UFOｽ I'll snap a photo and send
+it your way.
+---
+# Offset: 168105
+I went out back into the alley to see what was going on
+outside todayｽ and a dog barked at me. I was so startled
+that I fell into a puddle...
+---
+# Offset: 168249
+Serious? Wouldn't a' figured you for the clumsy type.
+---
+# Offset: 168303
+I was scared half to death! I thought it was a zombie
+coming after me!
+---
+# Offset: 168375
+Coulda been. Be glad it was just a mutt.
+---
+# Offset: 168416
+Stillｽ I can't picture ya stumblin' over yerself like that.
+---
+# Offset: 168476
+Wellｽ you've only ever seen me sitting. Hereｽ it's the
+waiters who need poise. Come see me at the maid cafｲ
+before making any assumptions.
+---
+# Offset: 168617
+Clumsy could be cute. 'Specially as a maid.
+---
+# Offset: 168661
+I'm not clumsy! I'll have you know I'm quite skillful in my
+work!
+---
+# Offset: 168728
+Heyｽ I'm just sayin' guys like girls who are a little ditzy
+more'n the super perfect types.
+---
+# Offset: 168821
+A clumsy maid might seem cute in theoryｽ but she'd be a
+royal nuisance in practice. A maid is only as good as her
+service to her master!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 169000
+Y-Yeahｽ maybe so. Guess you got yer professional pride.
+---
+# Offset: 169056
+You got it easy hereｽ huh? Reallyｽ it's the waiters doin'
+all the service.
+---
+# Offset: 169132
+Now just a moment! I'm not slacking in my dutiesｽ that's
+simply the way the work is divided up in a cabaret.
+---
+# Offset: 169242
+Hereｽ we hostesses are responsible for all of the client
+relations. A maid wouldn't be able to offer such
+uninterrupted conversation.
+---
+# Offset: 169378
+Whatｽ ya don't talk to yer customers at the maid cafｲ?
+---
+# Offset: 169433
+We doｽ to be certainｽ but banter is just one of the many
+services we provide.
+---
+# Offset: 169512
+At its coreｽ a maid's work is as a server. We work as
+waitresses primarily.
+---
+# Offset: 169589
+Still sounds like harder work than bein' a hostess.
+---
+# Offset: 169641
+You still think of that as your real job? Sounds like
+you're a lot livelier at the cafｲ.
+---
+# Offset: 169731
+Hmmｽ I wonder. I do enjoy my work here as well.
+---
+# Offset: 169779
+But I do feel as though I'm offering more to my customers
+at the cafｲｽ that's true.
+---
+# Offset: 169864
+Small wonderｽ I guess. Hereｽ seems like guys spend more
+time worryin' about pleasin' the women than the other way
+around.
+---
+# Offset: 169988
+Perhapsｽ but knowing that I'm helping to relieve a
+customer's stress after a long day's work feels good. Both
+jobs have their merits!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 170164
+And both of 'em are about servin' folks. Perfect fit for
+youｽ huh?
+---
+# Offset: 170232
+That's right! You really must come by and see me at the
+maid cafｲ sometime.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 170349
+You said ya cookｽ yeah? What's yer best dish?
+---
+# Offset: 170395
+Hmm... I would have to say curry!
+---
+# Offset: 170429
+Curry? Pretty simpleｽ ain't it? Any fool can make that.
+---
+# Offset: 170485
+I hope you're not confusing my specialty curry with
+something that comes out of a box!
+---
+# Offset: 170573
+Ohｽ yeah? What's so special about it?
+---
+# Offset: 170611
+I mix my own curry from ground spices! Then I make the
+roux from scratch as well.
+---
+# Offset: 170694
+Why bother? Sounds like a lot of time. The store-bought
+stuff tastes fine to me.
+---
+# Offset: 170776
+I don't mind the extra work. It takes time to do things
+right!
+---
+# Offset: 170840
+Yeahｽ but if I want curryｽ I want it nowｽ not five hours
+from now.
+---
+# Offset: 170908
+Seems kinda selfish to keep somebody waitin' just 'cause
+you got crazy high standards.
+---
+# Offset: 170996
+I... I can understand your pointｽ but claiming that
+instant curry is better is just out of the question.
+---
+# Offset: 171102
+...
+---
+# Offset: 171106
+I like my curry sweetｽ though. If you're makin' it all
+traditional-likeｽ I probably won't like it.
+---
+# Offset: 171206
+Ah ha ha! Can't handle spicy foodsｽ eh? That's kind of
+cute!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 171308
+It ain't like that! I'm a food manｽ myselfｽ and I'm not
+lettin' spicy food screw up my tongue.
+---
+# Offset: 171404
+You're quite serious about your craftｽ aren't you? I
+should take a page from your book.
+---
+# Offset: 171493
+Hehｽ you make sweet curry and I'll eat as much as you can
+fix.
+---
+# Offset: 171557
+Is it any good? All the fancy ingredients in the world
+won't help if it tastes bad.
+---
+# Offset: 171642
+Of course! There's no sense in worrying about the process
+if the results aren't on track. The flavor is top class!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 171798
+Yeah? Then I'd love to try some. Ya got me all hungry now.
+---
+# Offset: 171857
+All right! Then I'll have to fix some the next chance I
+get. I think you'll be impressed!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 171988
+Nice.
+---
+# Offset: 171994
+Do you like moviesｽ Mr. Goda?
+---
+# Offset: 172024
+As much as the next guyｽ I guess.
+---
+# Offset: 172058
+I bet you're into the animated ones.
+---
+# Offset: 172095
+I'm a horror fanｽ actually.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 172163
+Horror? Blood and guts and monsters and all that?
+---
+# Offset: 172213
+They're so fun! That feeling of tension the whole time
+you're watching is amazing.
+---
+# Offset: 172297
+The slow build that has you holding your breathｽ then the
+big jump-out moment where it bursts out in a scream. It's
+exhaustingｽ but great.
+---
+# Offset: 172438
+Yeahｽ if you're a kid. What's scary about some fantasy
+flick?
+---
+# Offset: 172501
+Horror movies have come a long way! It's amazing how real
+they can seem with today's CG.
+---
+# Offset: 172591
+You'd change your tune if you saw one!
+---
+# Offset: 172630
+Knowin' it's all made up kills it. The zombies out front're
+a lot scarier'n any movie.
+---
+# Offset: 172718
+Are you sure you're not just afraid to watch one?
+---
+# Offset: 172768
+Th-The hell ya talkin' about?! I just ain't interested!
+---
+# Offset: 172824
+Ha haｽ you sound awfully defensive. Now I'm all the more
+eager to drag you out with me next time.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 172963
+Yeahｽ whatever...
+---
+# Offset: 172981
+Sounds bad for yer health. What if yer heart stops or
+somethin'?
+---
+# Offset: 173047
+Ah ha ha! I guess that's part of the suspenseｽ not knowing
+if I'll survive long enough to walk out of the theater.
+---
+# Offset: 173163
+If anythingｽ thoughｽ that feeling of excitement makes me
+feel alive!
+---
+# Offset: 173233
+Yeah? Maybe I'll check one outｽ then. Lemme know next time
+there's a good one on.
+---
+# Offset: 173316
+Oohｽ I know the perfect one! It's a zombie filmｽ but with
+comedy bits mixed in with the horror.
+---
+# Offset: 173413
+I'm good on zombiesｽ thanks...
+---
+# Offset: 173444
+Ya want monstersｽ just go outside. Give ya a lot bigger
+thrill than some flick.
+---
+# Offset: 173525
+That isn't thrillingｽ that's just dangerous!
+---
+# Offset: 173570
+Nh? I thought ya liked feelin' scared.
+---
+# Offset: 173609
+I like the tension you feel when watching a scary movie.
+I would never want to be in one though!
+---
+# Offset: 173707
+You may be fine with the ideaｽ but I'd rather not wind up
+surrounded on all sides by the living dead.
+---
+# Offset: 173810
+Guess not...
+---
+# Offset: 173823
+I have a proposalｽ Mr. Goda.
+---
+# Offset: 173852
+Yeah?
+---
+# Offset: 173858
+We've known each other for a while now. I think it's time
+we came up with nicknames for one another.
+---
+# Offset: 173960
+Haw? Like what?
+---
+# Offset: 173976
+Hmmｽ your first name is Ryujiｽ isn't it? How about...
+---
+# Offset: 174030
+Mewji!
+---
+# Offset: 174037
+You makin' fun of me? I may not be yakuza nowｽ but I got
+a reputation to uphold.
+---
+# Offset: 174119
+Ohｽ don't worry. I'll only use it when it's just the two of
+us!
+---
+# Offset: 174184
+Forget it! Makes me itch just thinkin' about it.
+---
+# Offset: 174233
+Tee hee. No need to be bashful. You can call me Ai-mew!
+---
+# Offset: 174289
+Cut the shit. We got names. They work just fine.
+---
+# Offset: 174338
+I was only kidding. No need to get so angry...
+---
+# Offset: 174385
+...
+---
+# Offset: 174389
+What's yoursｽ then? I ain't gonna be the only one doin'
+thisｽ ya know.
+---
+# Offset: 174461
+Noｽ of course not. Hmmｽ Ai is tough to work with... Ai-Ai?
+---
+# Offset: 174520
+Ya sound like a sailor.
+---
+# Offset: 174544
+Right? Hmmｽ maybe we should just stick with plain old Ai.
+You never call me by nameｽ anyway. Hmm...
+---
+# Offset: 174645
+Maybe... Why don't you call me Ai instead of just ｼyouｼ?
+As a nicknameｽ I mean.
+---
+# Offset: 174726
+Ya want me to call you by your name as a pet name? Are ya
+sure that counts?
+---
+# Offset: 174803
+Hee heeｽ absolutely!<Color:255,200,200,255>⑮<Color:Default> Thanksｽ Mewji!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 174919
+Stick with plain ol' Ryujiｽ thanks.
+---
+# Offset: 174955
+Call me master! What kinda maid makes up silly names for
+her boss?
+---
+# Offset: 175023
+What? But I already call all of my customers at the maid
+cafｲ that.
+---
+# Offset: 175092
+I thought it would be more special to have a different pet
+name for you.
+---
+# Offset: 175166
+Then drop the cutesy crap and just call me Ryuji.
+---
+# Offset: 175216
+Hmmｽ a first-name basis implies a different sort of
+intimacyｽ I think. It has to be a nickname.
+---
+# Offset: 175313
+I don't care. Just don't go callin' me anythin' stupid.
+---
+# Offset: 175369
+Have you been in love recentlyｽ Mr. Goda?
+---
+# Offset: 175411
+Haw? Hell no. I got too much to get done.
+---
+# Offset: 175453
+I see. I was just curious. Sorry to ask such a personal
+question.
+---
+# Offset: 175520
+How 'bout you?
+---
+# Offset: 175535
+Me? Ohｽ it's been at least six months.
+---
+# Offset: 175574
+We singles will just have to take comfort in one another's
+companyｽ hmm?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 175688
+Yeahｽ 'til you run off. I bet you're the type to go off on
+dates without tellin' anybodyｽ then one dayｽ boomｽ ya got
+a boyfriend.
+---
+# Offset: 175820
+That's not true! I would mention a boyfriend if I had one.
+Are you sure you're not the one who's running around?
+---
+# Offset: 175934
+The hell I am.
+---
+# Offset: 175949
+Ha ha! Then you promise to let me know before taking any
+other girls out?
+---
+# Offset: 176024
+Yeahｽ fine...
+---
+# Offset: 176038
+You and I ain't the same. It ain't that I can't get a
+dateｽ I'm just too busy.
+---
+# Offset: 176118
+Oh really? You come here awfully frequently for someone
+too busy to date.
+---
+# Offset: 176193
+That don't... With what's goin' on outsideｽ I'm just
+worried you'll get lonely. I'm takin' time outta my
+schedule to drop by.
+---
+# Offset: 176321
+Mm-hmm. And as soon as you free upｽ you'll have a steady
+girlfriend on your arm?
+---
+# Offset: 176403
+Sure.
+---
+# Offset: 176409
+Then I'm envious! I wish I could find a great guy so
+easily.
+---
+# Offset: 176471
+What happened six months ago? Big breakup?
+---
+# Offset: 176514
+I don't know if it was bigｽ but we separated.
+---
+# Offset: 176560
+Yeah?
+---
+# Offset: 176566
+I'm over itｽ though. On to looking for the next big thing!
+---
+# Offset: 176625
+Gotcha. Then stop talkin' about havin' a pity partyｽ get
+outｽ and go date!
+---
+# Offset: 176701
+Ohｽ but talking with you is fun! It helps me to forget all
+the unpleasant things.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 176824
+Hehｽ yeah?
+---
+# Offset: 176835
+Have you ever cheated on a womanｽ Mr. Goda?
+---
+# Offset: 176879
+Hell no. Why would I cheat?
+---
+# Offset: 176907
+Really?
+---
+# Offset: 176915
+If she ain't the best girl in the worldｽ I ain't interested.
+I'd dump a woman 'fore I'd cheat.
+---
+# Offset: 177011
+Hee hee. That sort of clean break is very you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 177098
+The hell other kind is there for a decent guy?
+---
+# Offset: 177145
+Ohｽ I don't really mind the thought of cheating.
+---
+# Offset: 177194
+Haw? Ya don't care if yer guy cheats on you?
+---
+# Offset: 177239
+Hmmｽ it isn't that I don't care. More that it only makes
+me determined to win him back.
+---
+# Offset: 177328
+Knock that shit off. Cheaters cheat. You'll wind up
+chasin' the guy all yer life.
+---
+# Offset: 177411
+Then I'll keep winning him back!
+---
+# Offset: 177444
+How ya plan on doin' that once you're all old? The other
+girl's always fresh and young.
+---
+# Offset: 177533
+Oof... You do have a point there.
+---
+# Offset: 177567
+Right? If ya can't grow old with somebodyｽ what's the
+point in lovin' 'em?
+---
+# Offset: 177643
+You'll only wind up cryin' in the end.
+---
+# Offset: 177682
+Fair enough! I've learned my lesson.
+---
+# Offset: 177719
+There aren't many women like you. Most girlsｽ it's one
+strike and you're out.
+---
+# Offset: 177798
+I can't tellｽ is that a compliment?
+---
+# Offset: 177834
+Hell no it ain't. Ya spend all yer time and energy dotin'
+on some guy and he cheats on ya? Take him back and you're
+a damn idiot.
+---
+# Offset: 177966
+I see... Maybe I should take a firmer stance.
+---
+# Offset: 178012
+Guy's only gonna cheat on ya 'cause he knows he can get
+away with it. Tell 'im he better be ready to cut off a
+pinky if he wants ya back.
+---
+# Offset: 178152
+Understood! I'll be sure to bring a sharp knife if I ever
+see you request another girl at the club.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 178293
+Haw? Just a minuteｽ now...
+---
+# Offset: 178320
+Awful confidentｽ aren't ya? What if ya can't win him back?
+---
+# Offset: 178379
+The minute you show weaknessｽ he'll leave you for good.
+It's just a matter of making him see you're the finer
+catch!
+---
+# Offset: 178498
+Bullshit. You're better off makin' sure he never forgets
+that in the first place.
+---
+# Offset: 178581
+Wellｽ of course. That's why I devote so much of myself to
+pleasing my man.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 178697
+Yeahｽ and then he up and cheats on you. Some girls'd
+shank a guy for that.
+---
+# Offset: 178773
+That's terrible! The best scenario is for him to come back
+to meｽ so it's simply a matter of making that happen.
+---
+# Offset: 178887
+You are a strange one.
+---
+# Offset: 178910
+Whatever happened with that web forum?
+---
+# Offset: 178949
+It's only gotten worseｽ I'm afraid...
+---
+# Offset: 178987
+They've started making wild accusations with no grounds
+whatsoever.
+---
+# Offset: 179056
+So why don't ya correct 'em?
+---
+# Offset: 179085
+I tried. They accused me of being a fake.
+---
+# Offset: 179127
+I don't know if I'll ever be able to go back to work at
+the maid cafｲ...
+---
+# Offset: 179201
+Wait 'til things cool down. Nobody'll bat an eye when ya
+show up after this nonsense is over.
+---
+# Offset: 179296
+Then you'd have me just sit back and be slandered in the
+meantime?
+---
+# Offset: 179364
+What choice ya got if stickin' up fer yourself is only
+makin' things worse?
+---
+# Offset: 179441
+If ya really want to work as a maid before thenｽ find
+another cafｲ. Maybe pick a new name.
+---
+# Offset: 179533
+That would never work. It's too small a community. Rumors
+would fly.
+---
+# Offset: 179603
+I'd really just like to go back to my old jobｽ with my old
+friends...
+---
+# Offset: 179674
+This ain't the time to worry about that. Worry about
+survivin' for now.
+---
+# Offset: 179747
+You're rightｽ obviously. Stillｽ I can't help that it gnaws
+at me.
+---
+# Offset: 179814
+Dwellin' on the dark stuff ain't gonna help anything.
+Focus on the good stuff.
+---
+# Offset: 179894
+Once this mess's overｽ everything can go back to the way
+it was before. Focus on that.
+---
+# Offset: 179982
+...You're right. I'll try to just remember the happy
+parts of working there. That'll give me something to look
+forward to.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 180147
+Right. Lose hope at a time like thisｽ and it's all over.
+You can worry later.
+---
+# Offset: 180226
+Thank you. You always know just what to say to lift my
+spiritsｽ Mr. Goda.
+---
+# Offset: 180301
+Ya gotta trust in yer friends. Ya been through a lot
+together. They'll welcome ya back.
+---
+# Offset: 180390
+But what about the customers? I can't work as a maid if my
+masters hate me.
+---
+# Offset: 180467
+Yer friends'll help out. If the guys won't believe yaｽ
+they'll believe the other girls.
+---
+# Offset: 180556
+Ya gotta learn to rely on other folks sometimes.
+---
+# Offset: 180605
+All right. This isn't just my problem. I've made trouble
+for the whole cafｲ.
+---
+# Offset: 180683
+I'll speak with all of them once I'm able to and we'll come
+up with a solution together!
+---
+# Offset: 180773
+Do you suppose Kamurocho will ever be the same again?
+---
+# Offset: 180827
+'Course it will. I ain't about to let zombies have it.
+---
+# Offset: 180882
+You really think so?! It can't possibly happen too soon
+for me.
+---
+# Offset: 180947
+What's got ya worryin'?
+---
+# Offset: 180971
+Wellｽ it turns out there's a big cosplay event next month.
+---
+# Offset: 181030
+A whatｽ now?
+---
+# Offset: 181043
+People dress up as anime characters and danceｽ or pose for
+photosｽ all sorts of things! You should come with me!
+---
+# Offset: 181157
+Sureｽ why not? After seein' zombiesｽ nothin's too weird
+for me. Bring it on.
+---
+# Offset: 181235
+Ah ha ha! No reason to make it sound so scary. It's a
+partyｽ not a haunted house.
+---
+# Offset: 181318
+Just 'til I show up and start scarin' everybody offｽ that
+is.
+---
+# Offset: 181381
+Ohｽ hardly. So few people have the build to play the really
+buff characters. You'd be a huge hit!
+---
+# Offset: 181480
+Come to think of itｽ you kind of look like an anime
+character anyway. You don't see many men that built!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 181626
+Can't tell if that's a compliment or not.
+---
+# Offset: 181668
+Hee hee! But yesｽ I'm sure they'll be all over you there.
+You'll comeｽ won't you?
+---
+# Offset: 181751
+Ughｽ I ain't so sure I want toｽ now...
+---
+# Offset: 181790
+I don't got a costume.
+---
+# Offset: 181813
+Ohｽ I'll whip something up for you! You'd be surprised how
+dull it is here when there aren't any customers. I'll pass
+the time sewing!
+---
+# Offset: 181950
+Don't bother. I ain't said anything about goin'.
+---
+# Offset: 181999
+What should we do for you? Stick with Space Yakuza?
+---
+# Offset: 182051
+I said knock it off! I ain't wearin' no costume.
+---
+# Offset: 182100
+What? Fineｽ I won't make you come with me. You can just
+put it on for me hereｽ in private!
+---
+# Offset: 182192
+Haw? ...Yeahｽ fine. Whatever.
+---
+# Offset: 182222
+You will? Yay!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 182277
+Got any other date ideas? How's about we go to an
+amusement park instead?
+---
+# Offset: 182352
+As luck would have itｽ the event is being held at one!
+---
+# Offset: 182407
+What? Rghｽ then how 'bout a nice meal?
+---
+# Offset: 182446
+That sounds lovely. We can go right after the event. It
+would be a waste to come straight home after going to the
+trouble of dressing up!
+---
+# Offset: 182586
+... You're really dead set on not goingｽ aren't you?
+---
+# Offset: 182639
+Can ya blame me? Bring somebody who's into that sorta
+thing.
+---
+# Offset: 182701
+You'd get into it if you wentｽ I know it! You shouldn't
+knock things before you try them. I thought you were a
+bigｽ fearless man!
+---
+# Offset: 182833
+Say all ya likeｽ I ain't goin'. A date someplace elseｽ
+sureｽ but no cosplay.
+---
+# Offset: 182911
+*sigh* All right. I'll let it go.
+---
+# Offset: 182945
+Oohｽ big newsｽ Mr. Goda!
+---
+# Offset: 182970
+Yeah?
+---
+# Offset: 182976
+I was tapped to perform at an event through my personal
+site.
+---
+# Offset: 183039
+That's rightｽ you're also in showbiz. Modelin' and singin'ｽ
+right?
+---
+# Offset: 183107
+Mm-hmm. But this isn't just any event. It's in France!
+They want me to perform in France!
+---
+# Offset: 183198
+Whoaｽ that is pretty big. Sounds like a perfect chance to
+make those dreams come true.
+---
+# Offset: 183286
+Doesn't it?!
+---
+# Offset: 183299
+But I don't see how I can leave Kamurocho now. I may have
+to turn them down...
+---
+# Offset: 183379
+You sure it's legit? Ya hear about these scams all the
+time. They make ya pay for plane ticketsｽ then disappear
+on ya.
+---
+# Offset: 183500
+Noｽ I've met the person making the offer before. He
+contacted me through a legitimate agency as well.
+---
+# Offset: 183603
+Yeah? Then you're probably good. Stillｽ look out for
+offers too good to be true.
+---
+# Offset: 183685
+Even I can't go flyin' off to save ya if you're halfway
+across the world.
+---
+# Offset: 183760
+Ah ha ha! It's sweet that you're worried for me.
+---
+# Offset: 183809
+'Course I am. You make like you're all put togetherｽ but
+you're still green on the inside.
+---
+# Offset: 183901
+Hee hee. Wellｽ thank you for your concern.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 183984
+Ya can't give up. Give upｽ and you're never gettin' outta
+here.
+---
+# Offset: 184049
+Or is this all happenin' next week?
+---
+# Offset: 184085
+Ohｽ no. It's still six months off...
+---
+# Offset: 184122
+Pffｽ piece of cakeｽ then. You plannin' on bein' cooped up
+in here for half a year?
+---
+# Offset: 184206
+Wellｽ noｽ but I have no real idea how long the situation
+outside will last.
+---
+# Offset: 184283
+Relax. I'll have you outta here in a couple daysｽ tops.
+Accept the damn offer.
+---
+# Offset: 184363
+When you say thatｽ it's actually convincing. All right!
+I'll tell them to expect me!
+---
+# Offset: 184449
+There'll be other offers. The timing worked out bad this
+time.
+---
+# Offset: 184513
+Perhapsｽ but this is the first time I've ever been offered
+something this big. If I turn this down now...
+---
+# Offset: 184620
+Tell 'em why ya can't go. Tell 'em you'll make it happen
+next timeｽ no matter what. They won't hold it against ya.
+---
+# Offset: 184736
+I hope not... But do you really think they'll buyｽ ｼI'd
+love toｽ but darn these zombiesｼ?
+---
+# Offset: 184827
+... Ya got a point.
+---
+# Offset: 184847
+Right? They'll just think I'm insulting them.
+---
+# Offset: 184893
+Oohｽ what should I do?
+---
+# Offset: 184916
+Did you know I have a certificate in kimono dressing?
+---
+# Offset: 184970
+Seriously? Here I thought you were all maid outfits and
+frills. Kimonosｽ huh?
+---
+# Offset: 185049
+It's my mother's influenceｽ actually. She's a pro as well.
+---
+# Offset: 185108
+She's my biggest supporter. My career as a maidｽ my dreams
+of going abroadｽ she's always behind me.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 185249
+Yeah? Glad to hear ya got someone supportin' ya.
+---
+# Offset: 185298
+I just wish there was more I could do for her in return...
+---
+# Offset: 185357
+Not while there's zombies around. Just gettin' to see each
+other again alive's the best gift you could give her.
+---
+# Offset: 185471
+I suppose you're right. She must be worried... That's
+another reason I need to get out of here as soon as
+possible.
+---
+# Offset: 185589
+Don't get antsyｽ now. You'll drive yerself nuts.
+---
+# Offset: 185638
+But...
+---
+# Offset: 185645
+Times like theseｽ ya gotta keep yer cool. Stay calmｽ and
+you can react when shit goes down.
+---
+# Offset: 185738
+Don't even think of runnin' off on your own.
+---
+# Offset: 185783
+I won't. You're rightｽ of course. Staying alive is the
+first step in everything else.
+---
+# Offset: 185870
+Hurry up and get marriedｽ then. She probably can't wait
+for grandkids.
+---
+# Offset: 185942
+Hmmｽ I suppose she'd be happyｽ but what about me? I'd be
+giving up all of my dreams.
+---
+# Offset: 186028
+Welcome to bein' a grown-up. Dreamin's for kids. Besidesｽ
+regular life ain't all that bad.
+---
+# Offset: 186120
+I don't doubt what you're sayingｽ but I don't think I'm
+ready to give up before trying to make my dreams happen. I
+know I'd regret it.
+---
+# Offset: 186257
+Although there's not much I can do while I'm trapped in
+here... Why did all of this have to happen?
+---
+# Offset: 186358
+...
+---
+# Offset: 186362
+Achieve yer dreams. That's the best thing a parent could
+hope for from their kid.
+---
+# Offset: 186445
+You're right! I feel like she's been supporting me for so
+longｽ it's half her dream nowｽ too.
+---
+# Offset: 186540
+Heyｽ deal me in on that actionｽ too. I'll be happy to see
+ya make it big abroad.
+---
+# Offset: 186622
+Hee heeｽ done! With you in my cornerｽ how can I possibly
+fail?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 186726
+Hehｽ that's the spirit.
+---
+# Offset: 186750
+You're into all sorts of stuffｽ but what's yer biggest
+hobby?
+---
+# Offset: 186813
+My hobby? Hmmｽ I have a fewｽ but I would say cleaning!
+---
+# Offset: 186868
+How the hell does that even work? You go around the
+neighborhood sweepin' and scrubbin'?
+---
+# Offset: 186958
+Ha haｽ no. I just really enjoy getting my room sparkling
+clean. Don't you find it satisfying?
+---
+# Offset: 187053
+No.
+---
+# Offset: 187057
+Oohｽ then let me clean your place! I'm sure it's in dire
+need of it.
+---
+# Offset: 187127
+I keep my place tidy.
+---
+# Offset: 187149
+Ohｽ really? Then you do have the cleaning bug!
+---
+# Offset: 187196
+Nawｽ I just don't got much stuff. If I don't need itｽ I
+don't got it.
+---
+# Offset: 187267
+Ha haｽ I can totally see that!
+---
+# Offset: 187298
+But dust doesn't care what it's falling on. I'm talking
+about a realｽ deep clean.
+---
+# Offset: 187381
+Yeah? Then maybe I'll take ya up on that.
+---
+# Offset: 187423
+Yay! Just leave it to me.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 187489
+Stay outta my business. I keep my place the way I like it.
+---
+# Offset: 187548
+I don't want ya comin' in and movin' stuff.
+---
+# Offset: 187592
+Whatｽ are you afraid I'll find your stash of dirty
+magazines?
+---
+# Offset: 187655
+The hell're ya talkin' about?! And whatｽ is this just yer
+plan to dig through my stuff?
+---
+# Offset: 187744
+Of course not! I can't believe you would doubt my
+intentions.
+---
+# Offset: 187807
+I was only offering to help...
+---
+# Offset: 187838
+...
+---
+# Offset: 187842
+That yer excuse to come home with me? Forget about cleanin'
+and just come over.
+---
+# Offset: 187923
+What? Noｽ that wasn't my intention...
+---
+# Offset: 187961
+Though I will admit I'm curious to see where you live.
+---
+# Offset: 188016
+I'll clean the place upｽ then.
+---
+# Offset: 188047
+Don't you dare! Allow me.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 188113
+Yeah? Well if you want toｽ I won't stop ya... You really
+are a weird oneｽ huh?
+---
+# Offset: 188193
+...
+---
+# Offset: 188197
+Nh? You okay?
+---
+# Offset: 188211
+Ha haｽ I know it's silly to say this nowｽ but you have
+really big muscles! I kind of got lost in them just now.
+---
+# Offset: 188324
+You're just noticin' now? Whatｽ ya been starin' at my
+right arm this whole time?
+---
+# Offset: 188406
+Ah ha haｽ don't tease me!
+---
+# Offset: 188432
+I'm actually pretty into muscles. Even on womenｽ I think a
+well-toned body is more attractive.
+---
+# Offset: 188528
+What sort of training must a person do to come out looking
+like you?
+---
+# Offset: 188598
+I was born this way. Even as a kidｽ I was big.
+---
+# Offset: 188645
+Really? If you told me you were pushing six foot by fifth
+gradeｽ I'd probably believe you.
+---
+# Offset: 188737
+Were you ever approached by sports scouts? I bet any
+baseball team would love you. Or boxing!
+---
+# Offset: 188832
+Let's just say I got offers to join a lot of teams. I
+couldn't a' left my pop'sｽ though.
+---
+# Offset: 188922
+Ohｽ did your father run a gym or something? It's wonderful
+that you and he were part of a team.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 189059
+Sorta. But it had its ups and downs. In the endｽ we had
+different dreams and I took off on my own.
+---
+# Offset: 189159
+Just eat a lot. Don't matter how much ya trainｽ if you're
+not eatin'ｽ ya ain't gonna grow.
+---
+# Offset: 189251
+Is that so? You certainly seem like a man with a healthy
+appetite.
+---
+# Offset: 189319
+I love to cookｽ so I'm sure whoever I end up with will
+turn into a bodybuilder. Or a sumo wrestler! Ha ha.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 189467
+If you wanna pack on some muscleｽ you gotta eatｽ too. Just
+exercisin' will only make ya skinny.
+---
+# Offset: 189564
+I see! Then maybe I'll start planning out a menu to help
+me bulk up a bit.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 189680
+I got these fightin'. Gym muscles're just fer show. These
+muscles work.
+---
+# Offset: 189753
+Just how many fights have you gotten into?
+---
+# Offset: 189796
+It may be because I don't get angry myselfｽ but I just
+can't respect violent people.
+---
+# Offset: 189882
+I had somethin' I had to protect. Sometimes fightin's the
+only way to do that. I got no regrets.
+---
+# Offset: 189980
+I see... I'll grant that there are problems that can't be
+talked outｽ but I still don't like the idea of you getting
+into fights.
+---
+# Offset: 190112
+You're entitled to yer opinion...
+---
+# Offset: 190146
+You knowｽ Mr. Godaｽ I have to admit... I get worried
+sometimes that I'm getting old.
+---
+# Offset: 190232
+Of course ya are. We all are! But why sweat it? I meanｽ
+it's better'n the alternativeｽ right?
+---
+# Offset: 190327
+Once I hit thirtyｽ my maid career is basically over. And
+I won't be able to sing the sorts of moe anime songs I
+like without sounding creepy!
+---
+# Offset: 190471
+Why not? Do what makes ya happy. Who gives a shit if
+you're thirtyｽ or fortyｽ or fifty?
+---
+# Offset: 190560
+It's not that simple! I don't want to seem immature for my
+age.
+---
+# Offset: 190625
+Don't worry about it. When you're ninetyｽ you're gonna be
+surrounded by other ninety-year-olds who grew up lovin'
+the same crap as you.
+---
+# Offset: 190763
+Oh no! Ninety is so old!
+---
+# Offset: 190788
+The thing isｽ kids just keep gettin' younger. Ask a
+teenagerｽ they'll say you're old already!
+---
+# Offset: 190883
+You don't have to say it like that...
+---
+# Offset: 190921
+I'm sayin' ya gotta race against yer own pack. Long as you
+keep yer spirits upｽ you'll stay young at heart.
+---
+# Offset: 191030
+Maybe you're right. I can't help agingｽ but I can help
+getting old and bitter.
+---
+# Offset: 191110
+All right. I'll focus on aging gracefully then!
+---
+# Offset: 191158
+Atta girl!
+---
+# Offset: 191169
+I thought ya liked the attention? Bet there ain't a lot of
+little old maids out there.
+---
+# Offset: 191257
+There is such a thing as negative attentionｽ Mr. Goda! The
+idea is to stick out in a good way.
+---
+# Offset: 191353
+You're the one who said there's tons of maids out there.
+I'm tryin' to help ya make a splash. Maybe try dressin' up
+like a kindergartner?
+---
+# Offset: 191493
+Ohｽ be serious! I'm legitimately worried about this!
+---
+# Offset: 191546
+S-Sorry...
+---
+# Offset: 191557
+If I want to spread moe culture to the westｽ I need to do
+it soon. I've got to get the money together to start taking
+action...
+---
+# Offset: 191687
+...
+---
+# Offset: 191691
+Grown women got their own appeal. Maybe ya can't work as a
+maid foreverｽ but there's stuff an older gal can do that
+younger girls can't.
+---
+# Offset: 191830
+Maybe so... Though I've never seen myself as a worldly
+type of woman.
+---
+# Offset: 191901
+Wellｽ ya might want to think about itｽ 'cause yer rightｽ a
+ninety-year-old maid might not go over so well.
+---
+# Offset: 192009
+Just be yourselfｽ whatever yer ageｽ and keep findin' new
+things you wanna do.
+---
+# Offset: 192088
+Hmmｽ you may be right. It could be fun to try my hand at
+something new in a decade or so. Something I couldn't do
+now.
+---
+# Offset: 192209
+You've made it seem almost exciting! Thank youｽ Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 192307
+Heh.
+---
+# Offset: 192312
+*sigh*
+---
+# Offset: 192319
+Somethin' wrong?
+---
+# Offset: 192336
+Hm? Noｽ it's just that my shoulders have been so tense
+lately.
+---
+# Offset: 192400
+Small wonderｽ when yer job makes ya sit still all day.
+---
+# Offset: 192455
+You should try stretchin'. Gotta stay flexible.
+---
+# Offset: 192503
+Normallyｽ I would go in for a massageｽ but that's not
+exactly possible now.
+---
+# Offset: 192580
+Wanna hit the hot springs? They'll suck the tension right
+outta ya. Good for the skinｽ too.
+---
+# Offset: 192673
+Oohｽ that sounds delightful! And we could enjoy a nice
+meal as well.
+---
+# Offset: 192743
+Yeah. Then we could go a couple roundsｽ work up a nice
+sweat and go for another soak.
+---
+# Offset: 192830
+A couple rounds of... whatｽ exactly?
+---
+# Offset: 192867
+The hell ya think? What do two people do at a hot spring?
+---
+# Offset: 192925
+You've got an animal look in your eyes... Maybe I'll go
+with some girlfriends instead.
+---
+# Offset: 193013
+Whatｽ ya don't like table tennis?
+---
+# Offset: 193047
+Want me to rub 'em for ya? I don't mind.
+---
+# Offset: 193088
+Oohｽ a personal masseur! I'll bet your massages really do
+the trick.
+---
+# Offset: 193158
+You bet. Shouldersｽ backｽ I'll work ya over head to toe if
+ya like.
+---
+# Offset: 193227
+Hmmｽ actually now I'm thinking a massage from you might be
+too effective. I'd end up one giant bruise.
+---
+# Offset: 193331
+Hah! I ain't dumb enough to go all-out on a lady. I'll be
+nice and gentle.
+---
+# Offset: 193407
+Really? Then I'll have to take you up on that!
+---
+# Offset: 193454
+Hehｽ any time.
+---
+# Offset: 193469
+It's 'cause of that huge rack. Ever try ropin' those twins
+in a little?
+---
+# Offset: 193542
+Ah! That's sexual harassmentｽ you know.
+---
+# Offset: 193582
+It's also the truth.
+---
+# Offset: 193603
+Wellｽ yesｽ perhaps. And when you put it so bluntlyｽ it
+doesn't sound especially salacious.
+---
+# Offset: 193695
+I ain't just some horn dog. I'm tryin' to help.
+---
+# Offset: 193743
+Ha haｽ wellｽ thank you. I think I'll stick to some light
+stretchingｽ though.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 193861
+Sayｽ Mr. Goda. Are you... single? At the moment?
+---
+# Offset: 193910
+Hah. Do I look like the married type?
+---
+# Offset: 193948
+Wellｽ no. I'd guess you've either never been marriedｽ or
+that you've been there and back a number of times already.
+---
+# Offset: 194065
+Who the hell bothers to go through that many divorces? I
+ain't been married.
+---
+# Offset: 194143
+Why not?
+---
+# Offset: 194152
+No reason. Just ain't had the time to spend on a woman.
+---
+# Offset: 194208
+So there's never been a woman you've been tempted to marry?
+---
+# Offset: 194268
+Hmmｽ guess not.
+---
+# Offset: 194284
+Really? I would think the girls would be beating a path to
+your door.
+---
+# Offset: 194355
+Cut the flattery. No woman would fall for a guy like me.
+---
+# Offset: 194412
+That's not true! You seem like you'd be great with
+childrenｽ and you wouldn't cheat. That sounds like an
+ideal man!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 194570
+Like hell. I'm all about lookin' out fer me. When other
+folks get to be a burdenｽ I cut 'em loose.
+---
+# Offset: 194670
+Hee hee. Even after knowing you for only a short whileｽ
+I can tell you're not as cold as all that.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 194810
+You're a big teddy bear underneath it all.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 194893
+Whaｷ The hell I am! I just seriously got no interest in
+marryin'.
+---
+# Offset: 194960
+You think you could marry this? Doubt it. Who'd buy a guy
+with these scars?
+---
+# Offset: 195037
+What?! Please don't put me on the spot. It's something I'd
+have to really consider.
+---
+# Offset: 195122
+But I don't think a few scars make a difference. Sureｽ I
+was a bit startled at firstｽ but...
+---
+# Offset: 195216
+Naw. Folks get a bad vibe from the start and that's that.
+That doubt never goes away. That's just how people are.
+---
+# Offset: 195331
+Well that's not how I am. I just think of you as a
+cosplayer!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 195434
+The hell? So whatｽ you think ya could marry me?
+---
+# Offset: 195482
+Hmmｽ ask me again later. Maybe I'll have an answer for
+you then!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 195588
+I like bein' single. Even if I had the timeｽ I wouldn't
+spend it lookin' fer a bride.
+---
+# Offset: 195675
+That's such a waste! Why not give it a try?
+---
+# Offset: 195719
+I'm barely stable as it is. Thinkin' about holdin' down a
+family's outta my league.
+---
+# Offset: 195804
+That's where your wife comes in! You'd just have to kick
+back and enjoy.
+---
+# Offset: 195878
+What kinda guy would make his wife do all the child
+rearin'? No thanksｽ I'm not interested. Either wayｽ it
+just ain't my scene.
+---
+# Offset: 196008
+I see... If you're that adamant about itｽ you're probably
+right that it isn't a good idea...
+---
+# Offset: 196102
+Why's that make you sound all sad?
+---
+# Offset: 196137
+Is there anything you wish you could do? Like a scene from
+a movie or something you wish you could do in real life?
+---
+# Offset: 196254
+Huh... Maybe climbin' Mt. Everest and plantin' a flag at
+the top. Bet that'd feel pretty damn good.
+---
+# Offset: 196355
+Ah ha ha! That's so manly! Very youｽ Mr. Goda.
+---
+# Offset: 196402
+For meｽ it would be going to the shore with the man I pine
+for and running through the surf.
+---
+# Offset: 196496
+Then he'd turnｽ take me in his armsｽ and profess his love
+to me!
+---
+# Offset: 196562
+Been watchin' too many soap operasｽ have ya?
+---
+# Offset: 196607
+What's wrong with a little romance? I think it would be
+magical!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 196713
+Impossibleｽ more like. If a guy did that in real lifeｽ
+it'd be creepy. Only works on TV 'cause it's fantasy.
+---
+# Offset: 196823
+That's not true! If a man did something like thatｽ I'd be
+putty in his hands!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 196942
+And what kinda guy takes a woman he ain't datin' to the
+beach alone? At the point he asks her to goｽ he's tellin'
+her he likes her.
+---
+# Offset: 197076
+Oohｽ why do you have to go and ruin it?
+---
+# Offset: 197116
+I'm sure there isn't an ounce of romance when you tell a
+woman you like her. Do you woo her with beer and potato
+chips?
+---
+# Offset: 197238
+...
+---
+# Offset: 197242
+Just don't hold yer breath. You could wind up waitin'
+forever for a guy to pull a stunt like that.
+---
+# Offset: 197342
+The whole point is that it would come as a big surpriseｽ
+as if from out of nowhere.
+---
+# Offset: 197427
+You women eat that stuff upｽ but to a guyｽ that's just
+embarrassin'. It'd never happen in real life.
+---
+# Offset: 197529
+You really think so? There are plenty of men who watch
+soap operas...
+---
+# Offset: 197600
+Yeahｽ on TV. Don't mean they'd do it for real. Besidesｽ
+it's only appealin' 'cause it never happens. If it didｽ
+it'd just seem normal.
+---
+# Offset: 197737
+You may be right there. I suppose I'll never find someone
+to profess their love to me by the sea...
+---
+# Offset: 197838
+Really stuck on this beach thingｽ ain't ya?
+---
+# Offset: 197882
+I don't got that in me. Who's got the patience to do all
+that setup before sayin' ya like a girl?
+---
+# Offset: 197981
+If I fall for someoneｽ I'll tell her right then and thereｽ
+thank you very much.
+---
+# Offset: 198062
+Hee heeｽ that's very like you.<Color:255,200,200,255>⑮<Color:Default> And I wouldn't mind that
+sort of passionate sceneｽ either! Although...
+---
+# Offset: 198205
+If a guy dropped the L-word on me out of the blueｽ I might
+just get swept away by it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 198332
+Yeah? Maybe I'll drop it on ya right now.
+---
+# Offset: 198374
+What?! Waitｽ what do you mean by that? Oohｽ I've got goose
+bumps!
+---
+# Offset: 198441
+You're lookin' stronger by the day. Real alive.
+---
+# Offset: 198489
+Hee hee! I know it's terrible to sayｽ but experiencing
+this sort of catastrophe might not be an entirely bad
+thing.
+---
+# Offset: 198607
+Thinking that way makes surviving it fun.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 198689
+Hah! You got spunkｽ I'll give ya that. Got the right
+attitudeｽ too. Long as you're laughin'ｽ you'll pull
+through just fine.
+---
+# Offset: 198815
+I've been thinking of all the fun things I want to do once
+things are back to normal as well.
+---
+# Offset: 198910
+For exampleｽ would you consider traveling abroad with me?
+---
+# Offset: 198968
+Me? What would we go and do?
+---
+# Offset: 198997
+Cosplay! You'd be a smash hitｽ I'm sure of it!
+---
+# Offset: 199044
+Meｽ an international starｽ huh? It don't sound like such a
+rough life.
+---
+# Offset: 199116
+Right? Let's take the world by stormｽ the two of us!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 199209
+Standing in the middle of a whirlwind of flash bulbs will
+give you a whole new perspective on lifeｽ I guarantee it.
+---
+# Offset: 199326
+Maybe I could use a fresh perspective. I'll think on it.
+---
+# Offset: 199383
+I'll hold you to that!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 199446
+I'll cheer ya on from Japan. Knock 'em dead in France.
+---
+# Offset: 199501
+Awｽ you won't come with me? Then I suppose we won't be
+seeing each other for a while...
+---
+# Offset: 199590
+I'll be waitin' for ya back here. Go spread yer wings.
+---
+# Offset: 199645
+Just be careful I don't go off and become a superstar way
+out of your league.
+---
+# Offset: 199724
+I ain't worried.
+---
+# Offset: 199741
+Don't be mean! I thought you were supposed to be cheering
+me on!
+---
+# Offset: 199807
+And I will. I want ya to make it big. Just not too big.
+---
+# Offset: 199863
+You're incorrigible. Besidesｽ I would always make time for
+youｽ no matter how famous I got.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 199996
+Bigger hit than youｽ even. Ain't many other guys with an
+arm like this.
+---
+# Offset: 200069
+I'm still surprised it's actually a gun! I always thought
+you were joking...
+---
+# Offset: 200147
+Want another look? Long as it's zombies I'm shootin'ｽ I'll
+take out as many as ya like.
+---
+# Offset: 200236
+Hee heeｽ just be sure you don't accidentally open fire on
+the crowds at a cosplay event.
+---
+# Offset: 200326
+Hah! Could get to be force of habit if this zombie stuff
+keeps up much longer.
+---
+# Offset: 200406
+Ah ha haｽ it sounds like I'm not the only one who's
+enjoying this just a little bit.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 200532
+Camera view 0.
+---
+# Offset: 200547
+Camera view 1.
+---
+# Offset: 200562
+Camera view 2.
+---
+# Offset: 200577
+Return.
+---
+# Offset: 200586
+Ohｽ you came!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 200642
+Welcome!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 200691
+Ohｽ you came!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 200745
+Here to see me?! I'm touched!
+---
+# Offset: 200775
+Thank you for beforeｽ Mr. Goda!
+---
+# Offset: 200807
+I waited for youｽ Mr. Goda...
+---
+# Offset: 200837
+Shame about before. Maybe next timeｽ hm?
+---
+# Offset: 200878
+I was looking forward to our date...
+---
+# Offset: 200915
+Shame about before. Maybe next timeｽ hm?
+---
+# Offset: 200956
+Ai Sakura. It's a pleasureｽ sir.
+---
+# Offset: 200989
+Same here.
+---
+# Offset: 201000
+You made it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201053
+Pleaseｽ kick back and enjoy.
+---
+# Offset: 201082
+Welcome backｽ sir!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201141
+Relax and enjoy.
+---
+# Offset: 201158
+Thank you for everything the other night.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201240
+I'd be glad to join you after hours any night.
+---
+# Offset: 201287
+I'd be glad to join you after hours any night.
+---
+# Offset: 201334
+Thank you for the escort!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201400
+Will you see me to work again sometime?
+---
+# Offset: 201440
+Will you see me to work again sometime?
+---
+# Offset: 201480
+You're looking sharp todayｽ Mr. Goda!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201558
+Dressed up a bit todayｽ aren't you?
+---
+# Offset: 201594
+Always the same look for youｽ isn't it?
+---
+# Offset: 201634
+That's a very... creative ensemble.
+---
+# Offset: 201670
+You've gone above and beyond even cosplay with that
+outfit...
+---
+# Offset: 201733
+Mmｽ you smell sweet today.<Color:255,200,200,255>⑮<Color:Default> I like it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201851
+Mm? Oh! Really?!
+---
+# Offset: 201868
+I've been wanting this!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 201932
+Thank you so much!
+---
+# Offset: 201951
+For me?
+---
+# Offset: 201959
+I'm so flattered!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 202017
+Is that for me?
+---
+# Offset: 202033
+Umｽ thank you...
+---
+# Offset: 202050
+What is that?
+---
+# Offset: 202064
+It's a bit... hmm.
+---
+# Offset: 202083
+What is that?
+---
+# Offset: 202097
+I... I'm fine. Reallyｽ thanks.
+---
+# Offset: 202128
+Mm? You already gave me one of these.
+---
+# Offset: 202166
+Did you forget?
+---
+# Offset: 202182
+Ooh! Really?! For me?
+---
+# Offset: 202204
+This is my favorite scent!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 202271
+Thank you so much!
+---
+# Offset: 202290
+Have you decided?
+---
+# Offset: 202309
+I'll take this.
+---
+# Offset: 202325
+Nothing? Are you sure?
+---
+# Offset: 202348
+Fancy another round?
+---
+# Offset: 202370
+Sure. Gimme this.
+---
+# Offset: 202388
+I see...
+---
+# Offset: 202397
+Ooh! Really?! You're such a high roller!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 202478
+Thank youｽ Mr. Goda.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 202539
+Understood!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 202591
+Okay!
+---
+# Offset: 202597
+That's what you're ordering?
+---
+# Offset: 202626
+Ohｽ noｽ that's fine...
+---
+# Offset: 202649
+Hmm...
+---
+# Offset: 202656
+That's certainly not what I would have expected you to order...
+---
+# Offset: 202720
+Care to order something to eat?
+---
+# Offset: 202753
+Yeahｽ I'll take this.
+---
+# Offset: 202775
+You aren't hungry?
+---
+# Offset: 202794
+What shall we do for food?
+---
+# Offset: 202822
+I'll have this.
+---
+# Offset: 202838
+I see...
+---
+# Offset: 202847
+Oohｽ I love that!
+---
+# Offset: 202865
+You'll have to share.
+---
+# Offset: 202887
+Okay!<Color:255,200,200,255>⑮<Color:Default> Is that a favorite of yours?<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 203002
+All rightｽ got it.
+---
+# Offset: 203021
+That's the sort of thing you like?
+---
+# Offset: 203056
+I can't stand that stuff...
+---
+# Offset: 203084
+I'll place the order.
+---
+# Offset: 203106
+Ohｽ waiter!
+---
+# Offset: 203119
+Yesｽ ma'am?
+---
+# Offset: 203131
+We'll have thisｽ thank you.
+---
+# Offset: 203159
+Excellent.
+---
+# Offset: 203172
+Wellｽ here's to you.
+---
+# Offset: 203193
+Cheers!
+---
+# Offset: 203201
+Relax and enjoy!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 203258
+Wellｽ here's to you.
+---
+# Offset: 203279
+Cheers!
+---
+# Offset: 203287
+Relax and enjoy!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 203344
+I'll get right on it.
+---
+# Offset: 203366
+Thanks.
+---
+# Offset: 203374
+All set! Enjoy!
+---
+# Offset: 203391
+I'm Ai. It's nice to meet you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 203462
+Likewise.
+---
+# Offset: 203472
+<Color:8>
+<Color:Default>
+---
+# Offset: 203499
+You got her business card.
+---
+# Offset: 203528
+(Maybe I'll ask for her next time.)
+---
+# Offset: 203565
+I hope you'll come again soon!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 203636
+I just might.
+---
+# Offset: 203650
+<Color:8>
+<Color:Default>
+---
+# Offset: 203677
+You got her fancy business card.
+---
+# Offset: 203713
+Here you are!
+---
+# Offset: 203727
+...
+---
+# Offset: 203731
+Would it bother you if I smoked?
+---
+# Offset: 203764
+Nah.
+---
+# Offset: 203769
+All rightｽ bottoms up!
+---
+# Offset: 203792
+Heh.
+---
+# Offset: 203797
+My turn!
+---
+# Offset: 203806
+Knock yerself out.
+---
+# Offset: 203825
+I should probably get goin'.
+---
+# Offset: 203854
+So soon?
+---
+# Offset: 203863
+Awｽ is it that time already?
+---
+# Offset: 203892
+Fraid so.
+---
+# Offset: 203902
+Ending_after_first time.
+---
+# Offset: 203927
+Ending_after_arrived late.
+---
+# Offset: 203954
+Ending_after_failed.
+---
+# Offset: 203975
+Ending_dohan_first time.
+---
+# Offset: 204000
+Ending_dohan_arrived late.
+---
+# Offset: 204027
+Ending_dohan_failed.
+---
+# Offset: 204048
+Ending_minimission.
+---
+# Offset: 204068
+Ending_after clear.
+---
+# Offset: 204088
+Do take careｽ sir!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 204148
+Mr. Goda!
+---
+# Offset: 204158
+You'll have to come back soon.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 204229
+I will.
+---
+# Offset: 204237
+All right. Good-bye for nowｽ then.
+---
+# Offset: 204273
+Mr. Goda!
+---
+# Offset: 204283
+Thank you for another wonderful day.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 204360
+Sure.
+---
+# Offset: 204366
+So longｽ then.
+---
+# Offset: 204382
+Mr. Goda!
+---
+# Offset: 204392
+I had so much fun!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 204451
+Good.
+---
+# Offset: 204457
+Until next time.
+---
+# Offset: 204475
+Mr. Goda!
+---
+# Offset: 204485
+Oohｽ I just love you.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 204547
+Heh.
+---
+# Offset: 204552
+See you soon.
+---
+# Offset: 204569
+Watch your stepｽ now.
+---
+# Offset: 204591
+Hee heeｽ welcome!
+---
+# Offset: 204609
+So what's newｽ Mr. Goda? Heard any interesting tidbits
+lately?
+---
+# Offset: 204673
+I could use a bit of pleasant distraction to get my mind
+off of the situation outside.
+---
+# Offset: 204761
+Hmmｽ lessee...
+---
+# Offset: 204776
+Sorryｽ I got nothin'.
+---
+# Offset: 204798
+You tooｽ huh? Wellｽ if you do come across anythingｽ let me
+know.
+---
+# Offset: 204872
+Mr. Godaｽ do I seem... I worry sometimes that I'm too
+boring. What do you think?
+---
+# Offset: 204954
+The hell ya figure that? Get any weirder and they'll be
+comin' for ya with a padded truck.
+---
+# Offset: 205046
+I just wish I were a bit more distinctiveｽ you know? Maybe
+like a maid-idol hybridｽ or something like that.
+---
+# Offset: 205155
+I should figure out my talents or key traits so I can focus
+my career efforts around building off of those.
+---
+# Offset: 205264
+Yer key traitsｽ huh? Hmm...
+---
+# Offset: 205292
+I'm likely to go stir crazy if I just sit around all day.
+I'm thinking of starting to work out.
+---
+# Offset: 205389
+Not a bad idea. Lookin' to build some muscle?
+---
+# Offset: 205435
+I still haven't decided what sort of exercise I should do.
+Any suggestions?
+---
+# Offset: 205512
+Hmm...
+---
+# Offset: 205521
+Wellｽ what do you think? It's the one you gave me!
+---
+# Offset: 205572
+I love it!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 205623
+Hmmｽ I'm a bit parched. Fancy sharing some <Color:7>white champagne<Color:Default>?
+---
+# Offset: 205707
+Yay! Thank you!
+---
+# Offset: 205723
+Ohｽ waiter...
+---
+# Offset: 205737
+Nh? I ain't got the money.
+---
+# Offset: 205764
+What?! Really? Wellｽ I guess that's thatｽ then.
+---
+# Offset: 205812
+I see... Never mindｽ then.
+---
+# Offset: 205839
+I'm starving all of a sudden! Mind if I order us a <Color:7>fruit<Color:Default>
+<Color:7>plate<Color:Default>?
+---
+# Offset: 205953
+Excellent!
+---
+# Offset: 205964
+Ohｽ waiter!
+---
+# Offset: 205976
+Nh? I ain't got the money.
+---
+# Offset: 206003
+What?! Really? Wellｽ I guess that's thatｽ then.
+---
+# Offset: 206052
+I suppose I won'tｽ then. No need to get testy.
+---
+# Offset: 206099
+Are you curious to see me in my maid outfitｽ Mr. Goda?
+---
+# Offset: 206154
+Ehｽ I'm up for anythin'ｽ once. Why not?
+---
+# Offset: 206194
+I'd change right now if I had it with me... No such luckｽ
+unfortunately.
+---
+# Offset: 206268
+Shame. Maybe I'll scrounge one up for ya next time I'm out.
+---
+# Offset: 206328
+Really?! Ohｽ I would love that! Thank you!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 206411
+I was right about the weatherｽ wasn't I?
+---
+# Offset: 206452
+Yeah. No rainｽ just like ya said.
+---
+# Offset: 206486
+My intuition's pretty good! I'd say I'm right on the money
+half the time. Maybe I should become a professional
+weatherwoman!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 206653
+Be more useful if you were wrong all the time than right
+half...
+---
+# Offset: 206719
+Oohｽ I was thinking before that you'd look great in a
+period costume.<Color:255,200,200,255>⑮<Color:Default> Do you ever get dressed up in a kimono
+and whatnot?
+---
+# Offset: 206883
+Don't know about kimonosｽ but I like katanas. Got a dozen
+or so.
+---
+# Offset: 206949
+Really?! Wowｽ I'd love to see them! You'll have to bring
+them in next time.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 207066
+I ain't one to talkｽ but ya do know packin' a sword's been
+illegal for a while nowｽ right?
+---
+# Offset: 207158
+I've been working on my blog during breaks.
+---
+# Offset: 207202
+Yeah? Help pass the time?
+---
+# Offset: 207228
+Absolutely! I gave a detailed account of what's been
+happening. It was fun!
+---
+# Offset: 207305
+Maybe I should write a book!<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 207374
+Ha haｽ nothin' slows you downｽ huh?
+---
+# Offset: 207410
+I didn't really notice until you remarked that I was
+looking betterｽ but I'd really had no appetite until just
+recently.
+---
+# Offset: 207533
+Urge to eat's tied to the drive to keep livin'. Things
+start lookin' badｽ I eat moreｽ not less.
+---
+# Offset: 207630
+Plus ya gotta stay healthyｽ or you'll miss all the fun once
+it's safe to go out again.
+---
+# Offset: 207718
+Hee heeｽ very true! I'll store up as much energy as I can.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 207817
+How 'bout a date after this?
+---
+# Offset: 207846
+I ain't your master.
+---
+# Offset: 207867
+Yeahｽ find me a new girl.
+---
+# Offset: 207893
+Got your fingers in a lot of pies.
+---
+# Offset: 207928
+Maybe I'll go see one.
+---
+# Offset: 207951
+You sure anybody's watchin'?
+---
+# Offset: 207980
+I'm gonna fix that.
+---
+# Offset: 208000
+Think of it as a vacation.
+---
+# Offset: 208027
+Why go abroad?
+---
+# Offset: 208042
+Pretty ballsy.
+---
+# Offset: 208057
+Couldn't ya do that in Fukuoka?
+---
+# Offset: 208089
+Waitｽ you're into girls?
+---
+# Offset: 208114
+I'm a veteran.
+---
+# Offset: 208129
+I'm drownin' my nerves in booze.
+---
+# Offset: 208162
+You're my first.
+---
+# Offset: 208179
+Ya worry too much.
+---
+# Offset: 208198
+I'd pay to see that.
+---
+# Offset: 208219
+Like I sayｽ don't force yerself.
+---
+# Offset: 208252
+But it don't taste like anythin'.
+---
+# Offset: 208286
+Then make me some miso soup.
+---
+# Offset: 208315
+The hell is itｽ anyway?
+---
+# Offset: 208339
+You're fine.
+---
+# Offset: 208352
+Sure ya ain't buildin' up stress?
+---
+# Offset: 208386
+Take a swing at me.
+---
+# Offset: 208406
+Sounds like the perfect woman.
+---
+# Offset: 208437
+Ain't that goin' overboard?
+---
+# Offset: 208465
+You're okay with all that?
+---
+# Offset: 208492
+I won't stand for a guy who hits his woman.
+---
+# Offset: 208536
+You some kinda masochist?
+---
+# Offset: 208562
+I ain't like that.
+---
+# Offset: 208581
+Let 'em talk.
+---
+# Offset: 208595
+Know who it was?
+---
+# Offset: 208612
+What's wrong with wantin' money?
+---
+# Offset: 208645
+Ain't that a little much?
+---
+# Offset: 208671
+Sure ya need to rehearse?
+---
+# Offset: 208697
+I do thatｽ too.
+---
+# Offset: 208713
+Can ya fire a gun?
+---
+# Offset: 208732
+What about yer customers here?
+---
+# Offset: 208763
+Pull yer shit togetherｽ woman!
+---
+# Offset: 208794
+What cartoon were ya watchin'?
+---
+# Offset: 208825
+That's amazin'.
+---
+# Offset: 208841
+Sureｽ why wouldn't there be aliens?
+---
+# Offset: 208877
+Clumsy could be cute.
+---
+# Offset: 208899
+You got it easy hereｽ huh?
+---
+# Offset: 208926
+You still think of that as your real job?
+---
+# Offset: 208968
+Why bother?
+---
+# Offset: 208980
+I like my curry sweet.
+---
+# Offset: 209003
+Is it any good?
+---
+# Offset: 209019
+Yeahｽ if you're a kid.
+---
+# Offset: 209042
+Sounds bad for yer health.
+---
+# Offset: 209069
+Ya want monstersｽ just go outside.
+---
+# Offset: 209104
+You makin' fun of me?
+---
+# Offset: 209126
+What's yoursｽ then?
+---
+# Offset: 209146
+Call me master!
+---
+# Offset: 209162
+Yeahｽ 'til you run off.
+---
+# Offset: 209186
+You and I ain't the same.
+---
+# Offset: 209212
+What happened six months ago?
+---
+# Offset: 209242
+Knock that shit off.
+---
+# Offset: 209263
+There aren't many women like you.
+---
+# Offset: 209297
+Awful confidentｽ aren't ya?
+---
+# Offset: 209325
+Wait 'til things cool down.
+---
+# Offset: 209353
+This ain't the time to worry about that.
+---
+# Offset: 209394
+Ya gotta trust in yer friends.
+---
+# Offset: 209425
+Sureｽ why not?
+---
+# Offset: 209440
+I don't got a costume.
+---
+# Offset: 209463
+Got any other date ideas?
+---
+# Offset: 209489
+You sure it's legit?
+---
+# Offset: 209510
+Ya can't give up.
+---
+# Offset: 209528
+There'll be other offers.
+---
+# Offset: 209554
+Not while there's zombies around.
+---
+# Offset: 209588
+Hurry up and get marriedｽ then.
+---
+# Offset: 209620
+Achieve yer dreams.
+---
+# Offset: 209640
+I keep my place tidy.
+---
+# Offset: 209662
+Stay outta my business.
+---
+# Offset: 209686
+That yer excuse to come home with me?
+---
+# Offset: 209724
+I was born this way.
+---
+# Offset: 209745
+Just eat a lot.
+---
+# Offset: 209761
+I got these fightin'.
+---
+# Offset: 209783
+Don't worry about it.
+---
+# Offset: 209805
+I thought ya liked the attention?
+---
+# Offset: 209839
+Grown women got their own appeal.
+---
+# Offset: 209873
+Wanna hit the hot springs?
+---
+# Offset: 209900
+Want me to rub 'em for ya?
+---
+# Offset: 209927
+It's 'cause of that huge rack.
+---
+# Offset: 209958
+Cut the flattery.
+---
+# Offset: 209976
+You think you could marry this?
+---
+# Offset: 210008
+I like bein' single.
+---
+# Offset: 210029
+Impossibleｽ more like.
+---
+# Offset: 210052
+Just don't hold yer breath.
+---
+# Offset: 210080
+I don't got that in me.
+---
+# Offset: 210104
+An international starｽ huh?
+---
+# Offset: 210132
+I'll cheer ya on from Japan.
+---
+# Offset: 210161
+Bigger hit than youｽ even!
+---
+# Offset: 210188
+Nothingｽ really.
+---
+# Offset: 210205
+777 Town
+---
+# Offset: 210214
+Itoｽ the fish of legend
+---
+# Offset: 210238
+Chunky Chinese chili oil
+---
+# Offset: 210263
+Wrapping-band weight loss
+---
+# Offset: 210289
+Creamy desserts at convenience stores
+---
+# Offset: 210327
+Cozy loungewear
+---
+# Offset: 210343
+Sure.
+---
+# Offset: 210349
+Hell no.
+---
+# Offset: 210358
+Knock yerself out.
+---
+# Offset: 210377
+The hell you will.
+---

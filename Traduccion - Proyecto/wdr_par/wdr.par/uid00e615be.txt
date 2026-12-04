@@ -1,0 +1,48 @@
+﻿# Offset: 2926
+Did you decide to help me now?
+---
+# Offset: 2957
+Oh, I'm not...
+---
+# Offset: 2972
+Oh, so, you're not here to rescue the director?
+---
+# Offset: 3020
+Sorry, I've got other things to do.
+---
+# Offset: 3056
+B-But... Oh well.
+---
+# Offset: 3074
+I guess it was too good to be true.
+---
+# Offset: 3114
+Don't worry, I'll help you.
+---
+# Offset: 3142
+Th-Thank you, so much! Really, I mean it. By the way, I'm
+Kudo!
+---
+# Offset: 3207
+The name's Kiryu. So, you said the director was attacked
+around here?
+---
+# Offset: 3278
+That's right. When I last saw him, he was running into the
+batting center.
+---
+# Offset: 3354
+Well, then let's hope he's still alive.
+---
+# Offset: 3394
+Yes, hope's all we have. Well, let's go have a look!
+---
+# Offset: 3447
+Sure.
+---
+# Offset: 3454
+Sorry, I've got other things to do.
+---
+# Offset: 3490
+Don't worry, I'll help you.
+---

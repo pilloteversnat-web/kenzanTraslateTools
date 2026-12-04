@@ -1,0 +1,157 @@
+﻿# Offset: 11884
+Phew! We finally made it!
+---
+# Offset: 11911
+Going to a hot springs on a date is something new for me!
+---
+# Offset: 11969
+Yeah, me too.
+---
+# Offset: 11983
+Let's go in, shall we?
+---
+# Offset: 12007
+Going to a hot springs on a date is something new for me!
+---
+# Offset: 12065
+Let's go in, shall we?
+---
+# Offset: 12088
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 12155
+Huh? You're kidding, right?
+---
+# Offset: 12183
+Nope. Sorry.
+---
+# Offset: 12196
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 12293
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 12342
+Wow. You're even good at table tennis! But I shouldn't be
+surprised.
+---
+# Offset: 12412
+Yeah, I've played a lot.
+---
+# Offset: 12437
+This was a great idea! I feel so relaxed and warmed to the
+core!<Color:7>⑮<Color:Default>
+---
+# Offset: 12529
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12619
+Soaking in the hot springs felt great, didn't it?
+---
+# Offset: 12669
+Sure did.
+---
+# Offset: 12679
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 12769
+Yes! I did it! I won!<Color:7>⑮<Color:Default>
+---
+# Offset: 12817
+Heh.
+---
+# Offset: 12822
+This was a great idea! I feel so relaxed and warmed to the
+core!<Color:7>⑮<Color:Default>
+---
+# Offset: 12914
+Well, I guess I'll be heading home now. I hope I see you at
+the club again really soon!
+---
+# Offset: 13004
+Critical error! Dialog selection flag not set.
+---
+# Offset: 13053
+Phew! We finally made it!
+---
+# Offset: 13080
+Going to a hot springs on a date is something new for me!
+---
+# Offset: 13138
+Yeah, me too.
+---
+# Offset: 13152
+Let's go in, shall we?
+---
+# Offset: 13176
+Going to a hot springs on a date is something new for me!
+---
+# Offset: 13234
+Let's go in, shall we?
+---
+# Offset: 13257
+Hold it. I just remembered I ain't got all that much dough
+on me.
+---
+# Offset: 13324
+Huh? You're kidding, right?
+---
+# Offset: 13352
+Nope. Sorry.
+---
+# Offset: 13365
+Then what did we come all this way for?! All right. I guess
+I'll just get going, then. See you!
+---
+# Offset: 13462
+(Yeah. Guess I shoulda brought more money.)
+---
+# Offset: 13511
+Wow. You're even good at table tennis! But I shouldn't be
+surprised.
+---
+# Offset: 13581
+Yeah, I've played a lot.
+---
+# Offset: 13606
+This was a great idea!<Color:7>⑮<Color:Default> I feel so relaxed and warmed to
+the core! Well, shall we head to Jewel now?<Color:7>⑮<Color:Default>
+---
+# Offset: 13758
+Okay, yeah.
+---
+# Offset: 13771
+Soaking in the hot springs felt great, didn't it?
+---
+# Offset: 13821
+Sure did.
+---
+# Offset: 13831
+I had such a great time! Well, shall we head to Jewel now?
+---
+# Offset: 13890
+Okay, yeah.
+---
+# Offset: 13903
+Yes! I did it! I won!<Color:7>⑮<Color:Default>
+---
+# Offset: 13951
+Heh.
+---
+# Offset: 13956
+This was a great idea! I feel so relaxed and warmed to the
+core!<Color:7>⑮<Color:Default>
+---
+# Offset: 14048
+Well, shall we head to Jewel now?
+---
+# Offset: 14082
+Okay, yeah.
+---
+# Offset: 14095
+Critical error! Dialog selection flag not set.
+---

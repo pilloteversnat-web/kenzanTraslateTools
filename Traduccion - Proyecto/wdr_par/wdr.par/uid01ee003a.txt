@@ -1,0 +1,24 @@
+﻿# Offset: 1369
+(Looks like a dead end.)
+---
+# Offset: 1394
+(Guess this is a dead end.)
+---
+# Offset: 1422
+(No way through here.)
+---
+# Offset: 1445
+(Can't go any further.)
+---
+# Offset: 1472
+(Looks like a dead end.)
+---
+# Offset: 1497
+(Guess this is a dead end.)
+---
+# Offset: 1525
+(No way through here.)
+---
+# Offset: 1548
+(Can't go any further.)
+---

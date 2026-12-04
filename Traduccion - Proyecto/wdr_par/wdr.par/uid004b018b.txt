@@ -1,0 +1,20 @@
+﻿# Offset: 916
+Got beef with the Tojo Clan, huh? You oughtta join up
+with us, then.
+---
+# Offset: 986
+You're with the Omi, right? So they'd take us in?
+---
+# Offset: 1036
+Dunno what the boss'd say. But we always need soldiers.
+---
+# Offset: 1092
+If ya show some potential, ya might get some turf in
+Kamurocho. Think about it, huh?
+---
+# Offset: 1178
+Yeah?! We got what it takes, and we'll prove it!
+---
+# Offset: 1227
+Forget that old dead guy. I'm with the Omi to the end!
+---

@@ -1,0 +1,12 @@
+﻿# Offset: 474
+What do you wanna do? We can't go see that movie if the way
+to the theater's blocked off.
+---
+# Offset: 565
+Um, let's see how far we can get. We can walk around past
+Millennium Tower.
+---
+# Offset: 642
+I guess we'll have to. Oh well, not like we got anything
+better to do.
+---

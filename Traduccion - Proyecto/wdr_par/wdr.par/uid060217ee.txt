@@ -1,0 +1,52 @@
+﻿# Offset: 2460
+(This teddy bear looks pretty new. Wonder if there were
+kids here.)
+---
+# Offset: 2529
+Find something, Kiryu?
+---
+# Offset: 2552
+A teddy bear. Looks almost new.
+---
+# Offset: 2584
+Hmmm... Looks to me like the zombies attacked the survivors
+who were holed up here.
+---
+# Offset: 2669
+If that's true, then my Majima Family contact is already...
+---
+# Offset: 2729
+Yeah, we may be too late.
+---
+# Offset: 2755
+Listen, Kiryu, do you mind if I take that teddy bear?
+---
+# Offset: 2809
+What do you have in mind?
+---
+# Offset: 2835
+I get the feeling we shouldn't just leave it here. If I
+ever find the kid who lost it, I'd like to be able to give
+it back.
+---
+# Offset: 2961
+I see.
+---
+# Offset: 2972
+Well, there's no use sticking around here. Would you come
+with me to one more location?
+---
+# Offset: 3061
+And where might that be?
+---
+# Offset: 3086
+Purgatory. My Majima Family contact said survivors were
+fleeing down there.
+---
+# Offset: 3163
+All right.
+---
+# Offset: 3174
+Maybe the people holed up here made it down there. One can
+only hope, right?
+---

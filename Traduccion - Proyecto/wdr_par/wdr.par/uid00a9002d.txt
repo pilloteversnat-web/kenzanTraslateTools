@@ -1,0 +1,26 @@
+﻿# Offset: 1180
+All right, let's light this place up!
+---
+# Offset: 1218
+Hmm... What's it gonna be? Oh, who am I kidding?
+I'll stick with "GET to the Top!"<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 1342
+Ah ha ha! You're pretty good at getting me pumped up.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 1436
+Oh yeah?
+---
+# Offset: 1445
+That was kinda hard to sing.
+---
+# Offset: 1474
+Sorry about that.
+---
+# Offset: 1492
+That felt awesome!<Color:255,200,200,255>⑮<Color:Default> You're really good at getting me
+pumped up!
+---
+# Offset: 1596
+Heh heh heh...
+---

@@ -1,0 +1,133 @@
+﻿# Offset: 5381
+(A shooting game called Boxcelios 2 Turbo...)
+---
+# Offset: 5427
+Boxcelios 2 Turbo is a powered-up version of the original
+where you try to destroy as many enemies as possible before
+time runs out.
+
+You move faster and can build up shot power.
+---
+# Offset: 5610
+Fly with <Sign:12> and use <Sign:D> to fire. Destroy
+enemies with your beam to progress.
+
+You can either target the glowing core of enemies or
+destroy the fuselage around it.
+---
+# Offset: 5789
+Time freezes for 2 seconds after enemies appear. Try to
+shoot for the core in this time frame.
+
+If you down an enemy quickly, you can boost the time
+remaining by up to 1 second.
+---
+# Offset: 5972
+Uncle Kaz! See if you can get past level 50 in Boxcelios
+2 Turbo!
+---
+# Offset: 6039
+(Getting past level 50 in Boxcelios 2 Turbo? It's \100 a
+go. Shall I give it a shot?)
+---
+# Offset: 6127
+Sure thing, leave it to me.
+---
+# Offset: 6155
+Give it your best shot, Uncle Kaz!
+---
+# Offset: 6191
+(Haven't got the cash.)
+---
+# Offset: 6215
+(Think I'll pass.)
+---
+# Offset: 6234
+Aww, I wanted to see you pull it off...
+---
+# Offset: 6274
+Uncle Kaz! See if you can get past level 50 in Boxcelios
+2 Turbo!
+---
+# Offset: 6341
+(Getting past level 50 in Boxcelios 2 Turbo? It's \100 a
+go. Shall I give it a shot?)
+---
+# Offset: 6429
+Sure thing, leave it to me.
+---
+# Offset: 6457
+Good luck, Uncle Kaz!
+---
+# Offset: 6480
+(Haven't got the cash.)
+---
+# Offset: 6504
+(Think I'll pass.)
+---
+# Offset: 6523
+That's a shame. I wanted to see you pull it off...
+---
+# Offset: 6575
+(A shooting game called Boxcelios 2 Turbo...)
+---
+# Offset: 6621
+Boxcelios 2 Turbo is a powered-up version of the original
+where you try to destroy as many enemies as possible before
+time runs out.
+
+You move faster and can build up shot power.
+---
+# Offset: 6804
+Fly with <Sign:12> and use <Sign:D> to fire. Destroy
+enemies with your beam to progress.
+
+You can either target the glowing core of enemies or
+destroy the fuselage around it.
+---
+# Offset: 6983
+Time freezes for 2 seconds after enemies appear. Try to
+shoot for the core in this time frame.
+
+If you down an enemy quickly, you can boost the time
+remaining by up to 1 second.
+---
+# Offset: 7165
+(Boxcelios 2 Turbo, huh? It's \100 a go. Worth a shot?)
+---
+# Offset: 7222
+(All right, let's try this out.)
+---
+# Offset: 7256
+(Haven't got the cash.)
+---
+# Offset: 7280
+(Think I'll pass.)
+---
+# Offset: 7299
+Accept the challenge.
+---
+# Offset: 7321
+Read the instructions.
+---
+# Offset: 7344
+Forget it.
+---
+# Offset: 7355
+Accept the challenge.
+---
+# Offset: 7377
+Read the instructions.
+---
+# Offset: 7400
+Forget it.
+---
+# Offset: 7411
+Play.
+---
+# Offset: 7417
+Read the instructions.
+---
+# Offset: 7440
+Forget it.
+---

@@ -1,0 +1,15 @@
+﻿# Offset: 1544
+Should do the trick.
+---
+# Offset: 1565
+The penthouse is just ahead. Let's go.
+---
+# Offset: 1611
+Another fire door. Want to close it?
+---
+# Offset: 1648
+The boys in Majima's office would be safer.
+---
+# Offset: 1692
+Awright. You stand watch again.
+---

@@ -1,0 +1,261 @@
+﻿# Offset: 10341
+Sorry to keep you waiting.
+---
+# Offset: 10369
+This is Saaya.
+---
+# Offset: 10385
+Hello.
+---
+# Offset: 10394
+Sorry to keep you waiting.
+---
+# Offset: 10422
+This is Saaya.
+---
+# Offset: 10438
+Hello.
+---
+# Offset: 10447
+Sorry to keep you waiting.
+---
+# Offset: 10475
+This is Saaya.
+---
+# Offset: 10491
+Hello.
+---
+# Offset: 10499
+Hello!
+---
+# Offset: 10507
+I'm Saaya!
+---
+# Offset: 10518
+Hello!
+---
+# Offset: 10526
+Ohｽ you're back! I'm so glad you came!
+---
+# Offset: 10565
+Hello!
+---
+# Offset: 10573
+Ohｽ Mr. Majima. You didn't request me todayｽ huh?
+---
+# Offset: 10623
+Hello.
+---
+# Offset: 10630
+I'm Saaya.
+---
+# Offset: 10643
+Hello.
+---
+# Offset: 10650
+I'm Saaya.
+---
+# Offset: 10663
+Hello.
+---
+# Offset: 10670
+I'm Saaya.
+---
+# Offset: 10683
+Ohｽ it looks like somebody has requested me.
+---
+# Offset: 10728
+Please relax and enjoy yourself!
+---
+# Offset: 10761
+Wellｽ buh-bye!
+---
+# Offset: 10776
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 10882
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 10988
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11094
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11200
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11306
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11412
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11518
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11624
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11730
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11836
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 11942
+Saaya Kawai doesn't appear when you enter as Kiryu. Contact
+the programmer if this message is displayed.
+---
+# Offset: 12048
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12156
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12264
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12372
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12480
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12588
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12696
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12804
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 12912
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 13020
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 13128
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 13236
+Saaya Kawai doesn't appear when you enter as Akiyama.
+Contact the programmer if this message is displayed.
+---
+# Offset: 13344
+Contact the programmer if this message is displayed.
+---
+# Offset: 13397
+Contact the programmer if this message is displayed.
+---
+# Offset: 13450
+Contact the programmer if this message is displayed.
+---
+# Offset: 13503
+Contact the programmer if this message is displayed.
+---
+# Offset: 13556
+Contact the programmer if this message is displayed.
+---
+# Offset: 13609
+Contact the programmer if this message is displayed.
+---
+# Offset: 13662
+Saaya Kawai doesn't appear as Majima's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 13771
+Saaya Kawai doesn't appear as Majima's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 13880
+Saaya Kawai doesn't appear as Majima's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 13989
+Saaya Kawai doesn't appear as Majima's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 14098
+Saaya Kawai doesn't appear as Majima's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 14207
+Saaya Kawai doesn't appear as Majima's second hostess.
+Contact the programmer if this message is displayed.
+---
+# Offset: 14316
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 14421
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 14526
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 14631
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 14736
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 14841
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 14946
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 15051
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 15156
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 15261
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 15366
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 15471
+Saaya Kawai doesn't appear when you enter as Goda. Contact
+the programmer if this message is displayed.
+---
+# Offset: 15576
+Cheers!
+---

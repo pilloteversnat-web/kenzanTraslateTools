@@ -1,0 +1,102 @@
+﻿# Offset: 3755
+Oh, Mr. Majima! It's just awful!
+---
+# Offset: 3788
+What the hell happened?! Don't tell me another ghost showed
+up?
+---
+# Offset: 3853
+Mon is missing!
+---
+# Offset: 3869
+Mon? Ya mean yer cat? Did he run away?
+---
+# Offset: 3908
+I put him in his cage. I'm sure of it! But when I got back,
+the cage was open and Mon was gone.
+---
+# Offset: 4005
+Sounds to me like somebody came in and opened it.
+---
+# Offset: 4055
+It was Shinji Terai, my ex. He sent me an email to say he
+has Mon.
+---
+# Offset: 4123
+Ya mean that sissy-assed crybaby?! How the hell did he get
+in yer apartment?!
+---
+# Offset: 4202
+He must've made a copy of my key without my permission back
+when we were going out.
+---
+# Offset: 4287
+Hmph. So what does he want now? He didn't break in to steal
+yer cat for nothin', right?
+---
+# Offset: 4376
+He said if I want him back, I have to agree to go out with
+him again.
+---
+# Offset: 4447
+That jackass is more screwed up than I thought. Do you know
+where he is now?
+---
+# Offset: 4525
+I think he's in Millennium Tower. That's where his office
+is.
+---
+# Offset: 4588
+Shit. That's behind the barricade.
+---
+# Offset: 4623
+What should I do? I want Mon back, but I don't want to date
+Shinji again.
+---
+# Offset: 4698
+You just take it easy and leave everythin' to me.
+---
+# Offset: 4748
+Will you be all right?
+---
+# Offset: 4771
+Of course! Who do ya think you're talkin' to?!
+---
+# Offset: 4818
+A-All right. But be careful!
+---
+# Offset: 4847
+Don't ya worry about a thing!
+---
+# Offset: 4877
+Oh! Hold on!
+---
+# Offset: 4890
+What?
+---
+# Offset: 4896
+If you find Shinji, please don't hurt him.
+---
+# Offset: 4939
+Why the hell not? This is the jackass that stole yer cat
+we're talkin' about!
+---
+# Offset: 5018
+I just can't stand the thought of someone I know getting
+hurt, that's all.
+---
+# Offset: 5094
+Okay, fine. If that's the way ya feel, I'll try not to hurt
+'im.
+---
+# Offset: 5160
+Thank you, Mr. Majima!
+---
+# Offset: 5183
+I'll be in touch.
+---
+# Offset: 5205
+(Wonder how bad it is inside Millennium Tower? I think
+I took care of most of the zombies, but I dunno. Anyway,
+better get over there.)
+---

@@ -1,0 +1,35 @@
+﻿# Offset: 1880
+Guess that means I win.
+---
+# Offset: 1904
+Th-This ain't possible...
+---
+# Offset: 1930
+Y-Yeah! You're cheatin'! Admit it!
+---
+# Offset: 1965
+On an automatic table? I was just lucky.
+---
+# Offset: 2006
+But that ain't...
+---
+# Offset: 2024
+Erika's pretty good, herself. I assume you three rigged
+the game?
+---
+# Offset: 2091
+...
+---
+# Offset: 2095
+I won't take your money. In return, none of you are ever
+going to mess with Erika here again. Understood?
+---
+# Offset: 2202
+Tch... Fine!
+---
+# Offset: 2216
+Mr. Akiyama!
+---
+# Offset: 2229
+That should settle things.
+---

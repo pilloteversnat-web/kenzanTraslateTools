@@ -1,0 +1,165 @@
+﻿# Offset: 12512
+Phew, finally!
+---
+# Offset: 12528
+It's nice to kick back and enjoy a relaxed meal at a place
+like this from time to time.
+---
+# Offset: 12617
+Shall we head in?
+---
+# Offset: 12636
+It's nice to kick back and enjoy a relaxed meal at a place
+like this from time to time.
+---
+# Offset: 12725
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 12781
+Mm? Wait, seriously?!
+---
+# Offset: 12803
+Sorry.
+---
+# Offset: 12810
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 12872
+(I better be sure I've got enough next time.)
+---
+# Offset: 12923
+That was super tasty! I love Watami.<Color:7>⑮<Color:Default>
+---
+# Offset: 12986
+I'm glad to hear it.
+---
+# Offset: 13007
+Thanks for treating, Mr. Kiryu!<Color:7>⑮<Color:Default> Think we can do this
+again sometime?
+---
+# Offset: 13103
+Of course.
+---
+# Offset: 13114
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13209
+Thanks for the meal! I'd have liked to try some other
+things, too. Maybe next time.
+---
+# Offset: 13294
+Yeah?
+---
+# Offset: 13300
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13395
+...
+---
+# Offset: 13399
+Are you okay?
+---
+# Offset: 13413
+Yeah, it's all good. You just picked something I'm not
+crazy about...
+---
+# Offset: 13484
+Sorry, I didn't know.
+---
+# Offset: 13506
+Well, I should be heading back, but I'll see you at the
+club soon!<Color:7>⑮<Color:Default>
+---
+# Offset: 13600
+(I guess I got her something she didn't like.)
+---
+# Offset: 13648
+Serious error! No conversation selection flag has been set!
+---
+# Offset: 13710
+Phew, finally!
+---
+# Offset: 13726
+It's nice to kick back and enjoy a relaxed meal at a place
+like this from time to time.
+---
+# Offset: 13815
+Shall we head in?
+---
+# Offset: 13834
+It's nice to kick back and enjoy a relaxed meal at a place
+like this from time to time.
+---
+# Offset: 13923
+Hold on a second. I'm actually short on cash right now.
+---
+# Offset: 13979
+Mm? Wait, seriously?!
+---
+# Offset: 14001
+Sorry.
+---
+# Offset: 14008
+Wow. Kinda wish you'd checked before we came all this
+way...
+---
+# Offset: 14070
+(I better be sure I've got enough next time.)
+---
+# Offset: 14121
+That was super tasty! I love Watami.<Color:7>⑮<Color:Default>
+---
+# Offset: 14184
+I'm glad to hear it.
+---
+# Offset: 14205
+Thanks for treating, Mr. Kiryu!<Color:7>⑮<Color:Default> Think we can do this
+again sometime?
+---
+# Offset: 14301
+Of course.
+---
+# Offset: 14312
+Awesome! Ready to hit the club?
+---
+# Offset: 14344
+Sure, let's go.
+---
+# Offset: 14361
+Thanks for the meal! I'd have liked to try some other
+things, too. Maybe next time.
+---
+# Offset: 14446
+Yeah?
+---
+# Offset: 14452
+Anyway, ready to hit the club?
+---
+# Offset: 14483
+Sure, let's go.
+---
+# Offset: 14500
+...
+---
+# Offset: 14504
+Are you okay?
+---
+# Offset: 14518
+Yeah, it's all good. You just picked something I'm not
+crazy about...
+---
+# Offset: 14589
+Sorry, I didn't know.
+---
+# Offset: 14611
+It's fine. Let's just head to the club.
+---
+# Offset: 14651
+Sure, let's go.
+---
+# Offset: 14668
+Serious error! No conversation selection flag has been set!
+---
