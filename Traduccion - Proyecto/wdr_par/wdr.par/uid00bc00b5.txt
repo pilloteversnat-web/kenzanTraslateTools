@@ -1,0 +1,81 @@
+﻿# Offset: 4216
+Ngh... ¡Jefe! ¿¡Jefe?!
+---
+# Offset: 4236
+Por fin te dignaste a sentar cabeza, ¿eh?
+---
+# Offset: 4267
+¡Jefe, tienes que mantenerte atrás!
+¡Nojiri se convirtió en zombi!
+---
+# Offset: 4316
+Je, je, ¿mantenerme atrás? Sí, claro, como si fuera a pasar.
+---
+# Offset: 4357
+¡Nojiri!
+---
+# Offset: 4365
+¿Este es? Da el pego bastante bien como zombi.
+---
+# Offset: 4409
+...
+---
+# Offset: 4413
+Jefe... ¡Por favor, que sea rápido y sin dolor!
+---
+# Offset: 4462
+¡Ni hablar! ¡Pienso divertirme un rato!
+---
+# Offset: 4499
+Jefe... Gracias.
+---
+# Offset: 4518
+Yo recluté al chico, le enseñé cómo funciona esto.
+Descansará en paz sabiendo que fuiste tú quien lo
+enterró.
+---
+# Offset: 4611
+Solo estaba disfrutando de lo mío.
+---
+# Offset: 4636
+¿Eh?
+---
+# Offset: 4641
+Dije que solo estaba disfrutando de lo mío.
+Matar zombis es lo mío. De nadie más.
+---
+# Offset: 4710
+Aun así... Gracias.
+---
+# Offset: 4732
+Sí, lo que sea.
+---
+# Offset: 4748
+Mmm...
+---
+# Offset: 4755
+¿Mh? ¿Quién demonios eres tú?
+---
+# Offset: 4782
+¿Qu—? ¿¡Nojiri?!
+---
+# Offset: 4797
+Eh... ¿Sí? ¿Pasa algo?
+---
+# Offset: 4825
+N-No. Si tú estás bien, todo está bien... Vaya.
+---
+# Offset: 4866
+¿Este es Nojiri? Entonces, ¿a quién demonios acabo de cargarme?
+---
+# Offset: 4918
+Lo siento, señor. Debe de haber sido un... un doble zombi.
+---
+# Offset: 4960
+No me pongo exquisito. Dicen que todos tenemos un doble en
+alguna parte, ¿no? Solo significa que la próxima vez me
+aseguraré de matar al tipo correcto.
+---
+# Offset: 5079
+¿¡Qué?! ¡E-Espere un segundo, jefe!
+---

@@ -1,0 +1,51 @@
+﻿# Offset: 3451
+¡Consigue aquí tu suero antizombis! ¡Una dosis y jamás te convertirás
+en zombi! ¡Seguro contra mordidas por solo 200 mil! ¡Existencias limitadas!
+---
+# Offset: 3569
+Suero antizombis ni qué nada. ¿Qué clase de idiota cae en una
+estafa tan obvia?
+---
+# Offset: 3642
+Sí... En serio.
+---
+# Offset: 3661
+Vámonos. El Florista nos está esperando.
+---
+# Offset: 3700
+(Agh, me empieza a palpitar el brazo. Maldita mordida de zombi...)
+---
+# Offset: 3759
+¿Qué me dice, señor? ¡Un frasco de esto y estará protegido contra
+mordidas de zombi, rasguños y más!
+---
+# Offset: 3856
+...
+---
+# Offset: 3860
+¿Qué te detiene, Majima?
+---
+# Offset: 3888
+¿Eh? Nada... Nada.
+---
+# Offset: 3913
+Entonces vámonos. El Florista está esperando.
+---
+# Offset: 3954
+¡Consigue aquí tu suero antizombis! ¡Una dosis y jamás te convertirás
+en zombi! ¡Seguro contra mordidas por solo 200 mil! ¡Existencias limitadas!
+---
+# Offset: 4072
+Suero antizombis ni qué nada. ¿Qué clase de idiota cae en una
+estafa tan obvia?
+---
+# Offset: 4145
+Sí... En serio.
+---
+# Offset: 4164
+Es una locura. No quiero insultar su inteligencia, pero
+no crea ni una palabra de esto.
+---
+# Offset: 4252
+(Agh, me empieza a palpitar el brazo. Maldita mordida de zombi...)
+---

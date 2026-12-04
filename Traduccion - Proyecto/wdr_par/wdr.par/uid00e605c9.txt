@@ -1,0 +1,72 @@
+﻿# Offset: 3345
+Por aqui ya estamos listos, Majima.
+¿Conseguiste reclutar a la pareja?
+---
+# Offset: 3414
+No, todos son demasiado cobardes como para ayudar.
+---
+# Offset: 3456
+Supongo que no puedo culparlos.
+---
+# Offset: 3490
+Ugh, esta bien. Entonces yo hare de hombre.
+---
+# Offset: 3526
+Pero no llegaremos muy lejos sin una mujer. Hmm...
+---
+# Offset: 3579
+Tiene que haber alguien.
+---
+# Offset: 3606
+Oye, jefe... Te esta creciendo bastante el pelo.
+---
+# Offset: 3651
+¡¿Que?! Majima, no me digas que hablas en serio.
+---
+# Offset: 3688
+¿Y por que no? Ademas, ¿tenemos otra opcion?
+---
+# Offset: 3735
+¡Aun asi!
+---
+# Offset: 3744
+¿No fuiste tu quien dijo que ayudarias en lo que pudieras?
+Solo tienes que pedirlo, ¿no fue eso lo que dijiste?
+---
+# Offset: 3834
+¡Ugh! Majima...
+---
+# Offset: 3849
+Palabras tuyas, jefe. Ahora no puedes echarte atras.
+---
+# Offset: 3892
+...
+---
+# Offset: 3899
+Pronto anochecera, Majima. ¿Por que no descansas un poco?
+---
+# Offset: 3957
+(No es mala idea, si no tengo nada mas que hacer.)
+---
+# Offset: 4011
+Todavia estoy bien. Quiero ver un poco mas antes.
+---
+# Offset: 4056
+Ya veo. Bueno, si te cansas, solo avisame.
+---
+# Offset: 4105
+Si, supongo que aceptare tu oferta.
+---
+# Offset: 4146
+Entonces ve hacia el fondo.
+---
+# Offset: 4171
+Vine preocupado a ver como estaban los Hills, y
+ahora resulta que...
+---
+# Offset: 4233
+Todavia no.
+---
+# Offset: 4242
+Si, voy a descansar.
+---

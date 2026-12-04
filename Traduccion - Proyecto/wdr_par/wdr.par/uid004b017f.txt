@@ -1,0 +1,26 @@
+﻿# Offset: 881
+¿Qué pasó? ¿Hubo una pelea o algo así?
+---
+# Offset: 928
+Parece que los policías aparecen hasta por la más mínima
+tontería hoy en día.
+---
+# Offset: 993
+Sí. Desde aquel escándalo del año pasado, han estado
+arrestando a más yakuza para limpiar su imagen. También se
+ven más policías que siguen las reglas al pie de la letra.
+---
+# Offset: 1139
+Ahora que lo pienso, un detective que conozco solía pasar
+el rato en un salón de mahjong durante el día, pero su jefe
+irrumpió y lo sacó a rastras.
+---
+# Offset: 1282
+Je, je, supongo que están tratando de deshacerse de las
+manzanas podridas. Los vigilan de cerca para que no puedan
+holgazanear.
+---
+# Offset: 1393
+Gracias a eso, este lugar parece mucho más tranquilo que
+el año pasado.
+---

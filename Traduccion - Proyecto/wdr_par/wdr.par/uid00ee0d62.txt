@@ -1,0 +1,37 @@
+﻿# Offset: 1232
+Dicen que en el Palacio de Naomi de ahí enfrente hay una
+verdadera adivina.
+---
+# Offset: 1298
+Sí, eso escuché. Antes tenía un local en la calle
+Tenkaichi.
+---
+# Offset: 1362
+Supongo que vio venir todo esto, ¿no? Por eso debe haberse
+mudado a la calle Nakamichi. Fue una buena jugada.
+---
+# Offset: 1476
+Pero también escuché rumores raros sobre ese lugar. Como que
+solo lee la fortuna en su tiempo libre y en realidad anda
+metida en un montón de cosas turbias.
+---
+# Offset: 1622
+El Palacio de Naomi ofrece los siguientes servicios:
+
+1. Recogida de paquetes de objetos descargables.
+2. Recompensas por completar elementos del juego.
+3. Modos de juego adicionales.
+
+Es posible que recibas avisos de recompensas por correo electrónico.
+---
+# Offset: 1820
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1974
+Apuesto a que es una de esas agentes de la CIA o la KGB.
+Sí, todo tiene sentido.
+---
+# Offset: 2047
+Obtuviste 500 puntos de experiencia.
+---

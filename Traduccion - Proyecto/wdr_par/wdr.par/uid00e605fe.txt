@@ -1,0 +1,96 @@
+﻿# Offset: 4312
+Por lo que veo, estas cosas aparecieron primero en las
+oficinas del clan Tojo por toda la ciudad.
+---
+# Offset: 4394
+Pero desde entonces, han muerto muchos más que solo yakuzas.
+¿A quién demonios hicieron enojar ustedes?
+---
+# Offset: 4477
+Estás perdiendo el toque, Florista. ¿Todavía sin información?
+---
+# Offset: 4526
+Demasiada.
+---
+# Offset: 4536
+Todo el ruido en la señal hace más difícil separar los hilos
+individuales.
+---
+# Offset: 4610
+Sabes quién es Ryuji Goda de los Omi, ¿verdad?
+---
+# Offset: 4658
+Claro. Lo he estado viendo por la ciudad durante los últimos
+seis meses.
+---
+# Offset: 4724
+¿Tanto tiempo?
+---
+# Offset: 4735
+Parecía estar bastante acabado, sin embargo.
+---
+# Offset: 4774
+Hace cuatro días, un teniente de los Omi llamado Nikaido hizo
+contacto con Goda.
+---
+# Offset: 4855
+¿Nikaido? Conozco ese nombre.
+---
+# Offset: 4882
+Está en nuestros archivos. Lo pondré en el monitor principal.
+---
+# Offset: 4941
+Creemos que esos dos están detrás de esto.
+---
+# Offset: 4977
+Y detrás de ellos...
+---
+# Offset: 4996
+La Alianza Omi de Kansai.
+---
+# Offset: 5019
+¿Qué ganarían con esto, sin embargo?
+---
+# Offset: 5058
+Claro, esto golpea duro al clan Tojo, pero ¿a qué costo?
+---
+# Offset: 5107
+Por eso tengo que hablar con los Omi.
+---
+# Offset: 5148
+¡Jefe! Encontramos a Nikaido. ¡Está en Kamurocho, en el centro
+de bateo!
+---
+# Offset: 5218
+¿Está Goda con él?
+---
+# Offset: 5236
+Aún no hay señal visual de Goda, señor. Seguimos buscando.
+---
+# Offset: 5285
+Entonces nos encargaremos de él más tarde. Voy para el centro
+de bateo.
+---
+# Offset: 5356
+Majima.
+---
+# Offset: 5364
+¿Sí?
+---
+# Offset: 5370
+Nadie hace un movimiento hasta que haya hablado con los Omi.
+Necesito que esperes respecto a Nikaido.
+---
+# Offset: 5454
+¿Disculpa?
+---
+# Offset: 5464
+Florista, ¿puedes organizar una videoconferencia con el
+presidente de la Alianza Omi?
+---
+# Offset: 5538
+...¿Es posible?
+---
+# Offset: 5557
+Me pondré en ello. Esperen un minuto.
+---

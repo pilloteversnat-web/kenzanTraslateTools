@@ -1,0 +1,3 @@
+﻿# Offset: 212
+Este es el punto en el mapa de Tetsu.
+---

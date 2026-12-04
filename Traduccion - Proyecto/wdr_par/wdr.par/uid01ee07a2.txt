@@ -1,0 +1,12 @@
+﻿# Offset: 544
+(Parece ser el ascensor para salir de aquí.)
+---
+# Offset: 585
+(Supongo que podría intentar ser paciente por una vez.)
+---
+# Offset: 630
+Quedarse aquí.
+---
+# Offset: 641
+Irse.
+---

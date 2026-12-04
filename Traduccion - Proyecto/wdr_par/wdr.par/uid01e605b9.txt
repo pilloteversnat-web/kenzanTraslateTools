@@ -1,0 +1,12 @@
+﻿# Offset: 512
+¿Es un niño llorando? ¿Dejamos a un niño atrás ahí dentro?
+---
+# Offset: 570
+Parece que ese llanto tiene bien encendidos a los zombis.
+Bueno, Daigo. ¡Primero acabamos con los que están aquí en
+el segundo piso!
+---
+# Offset: 691
+Bien, eso redujo el número. Llevemos a ese niño a
+un lugar seguro.
+---

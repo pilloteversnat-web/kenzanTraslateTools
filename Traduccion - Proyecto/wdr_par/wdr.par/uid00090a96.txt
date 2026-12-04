@@ -1,0 +1,29 @@
+﻿# Offset: 2248
+¡Corte!
+---
+# Offset: 2254
+¿Lo grabaste, Kudo?
+---
+# Offset: 2278
+¡Lo tengo! ¡Esa fue una entrada magnífica!
+---
+# Offset: 2319
+Te dije que lo haría.
+---
+# Offset: 2340
+¡Me sorprendes! ¡La mejor decisión de reparto que he tomado!
+---
+# Offset: 2389
+Bien, ¡sigamos! ¿Qué sigue?
+---
+# Offset: 2426
+¡Ese es el espíritu! La siguiente es la Escena 89. Es una
+escena en las alcantarillas.
+---
+# Offset: 2487
+(Por fin. Actuar es un trabajo más duro de lo que parece.)
+---
+# Offset: 2531
+(Dijo que grabaríamos en las alcantarillas centrales.
+Bien podría pasarme más tarde si tengo tiempo.)
+---

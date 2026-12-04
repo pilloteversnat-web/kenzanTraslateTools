@@ -1,0 +1,29 @@
+﻿# Offset: 1105
+Oye, quítate de en medio.
+---
+# Offset: 1130
+Oye, ¿crees que puedes dejarme pasar?
+---
+# Offset: 1160
+Oye, muévete.
+---
+# Offset: 1174
+Quítate del camino, ¿quieres?
+---
+# Offset: 1202
+(Habla en chino.)
+---
+# Offset: 1224
+(¿Un extranjero, eh? No me entiende. Dudo que me
+deje pasar.)
+---
+# Offset: 1299
+(Supongo que no habla mi idioma. No me dejará
+pasar.)
+---
+# Offset: 1360
+(No entiende ni papa, ¿eh? Qué maravilla.)
+---
+# Offset: 1408
+(No logro hacerme entender. Supongo que no se va a mover.)
+---

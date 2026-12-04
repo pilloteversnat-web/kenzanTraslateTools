@@ -1,0 +1,142 @@
+﻿# Offset: 6188
+(Creo que la tienda de DVD quedaba por aquí.)
+---
+# Offset: 6228
+¡Oye, espera!
+---
+# Offset: 6242
+¿Eh?
+---
+# Offset: 6247
+¿Hablabas conmigo?
+---
+# Offset: 6271
+Sí, así es. ¿A dónde vas con tanta prisa?
+---
+# Offset: 6328
+Eh... ¿A ti qué te importa?
+---
+# Offset: 6352
+Digamos que me da un poco de curiosidad saber sobre ti, Shun Akiyama,
+dueño de Sky Finance.
+---
+# Offset: 6435
+...
+---
+# Offset: 6439
+Tranquilo, no muerdo. Solo quiero que me eches una
+mano.
+---
+# Offset: 6508
+...
+---
+# Offset: 6512
+Sabes lo que está pasando aquí, ¿verdad?
+---
+# Offset: 6554
+Necesito tu ayuda para evitar que las cosas empeoren más de lo que
+ya están.
+---
+# Offset: 6629
+¿Ayuda?
+---
+# Offset: 6635
+Necesito muestras. Muestras de zombis. Estoy reuniendo información
+sobre ellos, ¿ves?
+---
+# Offset: 6712
+¿Qué vas a hacer con esa información?
+---
+# Offset: 6754
+Tenemos que encontrar la forma de detenerlos, ¿no?
+---
+# Offset: 6797
+Así que eres uno de los buenos, ¿eh?
+---
+# Offset: 6834
+Algo por el estilo.
+---
+# Offset: 6855
+De todos modos, espero que cooperes. Esta es una lista de cosas que
+necesito que hagas.
+---
+# Offset: 6932
+Todavía no he decidido si te voy a ayudar.
+---
+# Offset: 6980
+Haz lo que quieras. No puedo obligarte.
+---
+# Offset: 7016
+Así de simple, ¿eh?
+---
+# Offset: 7037
+Así de simple, ¿eh? Negocios. Pero de todas formas te estaré
+vigilando.
+---
+# Offset: 7107
+¿Y dónde te puedo encontrar?
+---
+# Offset: 7132
+Te lo diré cuando salgas de la zona de cuarentena.
+---
+# Offset: 7187
+...
+---
+# Offset: 7191
+Ahora tendrás que disculparme. Intenta no acabar muerto en
+alguna cuneta por ahí.
+---
+# Offset: 7269
+¡Oye, aguanta!
+---
+# Offset: 7283
+¿Qué pasa?
+---
+# Offset: 7295
+No alcancé a escuchar tu nombre. ¿O también me lo dirás cuando
+salga de aquí?
+---
+# Offset: 7377
+Mala mía.
+---
+# Offset: 7385
+Me llamo Hasegawa. Reiko Hasegawa.
+---
+# Offset: 7423
+¿Eso será todo?
+---
+# Offset: 7441
+Sí. Srta. Hasegawa, entendido. Perdone por hacerla esperar.
+---
+# Offset: 7488
+Para nada. Nos vemos al otro lado del muro, entonces.
+---
+# Offset: 7551
+La lista de Hasegawa contiene los detalles de las acciones
+por las que recibirás recompensas.
+
+Las que se basan en <Color:14>el número total de enemigos derrotados<Color:Default>
+se llaman <Color:14>Directivas<Color:Default>, y las que se basan en <Color:14>encuentros específicos<Color:Default>
+se llaman <Color:14>Operaciones especiales<Color:Default>.
+
+Puedes ver tanto las Directivas como las Operaciones especiales
+en el menú de Pausa en Misiones - Directivas.
+---
+# Offset: 7957
+Las Directivas se completan automáticamente durante el juego
+cuando se cumplen ciertas condiciones.
+
+Puedes seleccionar las misiones de Operación especial hablando
+directamente con Hasegawa.
+
+Ambas te otorgan puntos, que luego puedes canjear con Hasegawa
+por recompensas.
+---
+# Offset: 8207
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de Pausa con <Sign:21>.
+---
+# Offset: 8361
+(¿Recompensas por datos, eh? Bueno, por ahora será mejor que vaya a esa
+tienda de DVD.)
+---

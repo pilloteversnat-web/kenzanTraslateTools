@@ -1,0 +1,103 @@
+﻿# Offset: 4791
+Se suponía que me encontraría con Kendo en la Plaza del
+Teatro. ¿Qué voy a hacer? Seguramente sigue ahí
+esperándome.
+---
+# Offset: 4905
+¿Pasa algo?
+---
+# Offset: 4922
+Oh, es solo que... tengo que ir a algún lugar.
+---
+# Offset: 4963
+¡Pero las Fuerzas de Autodefensa bloquean el paso!
+---
+# Offset: 5011
+¿Qué es tan importante?
+---
+# Offset: 5032
+Mi novio. Se supone que íbamos a tener una especie de
+reencuentro.
+---
+# Offset: 5096
+Verás, ha estado en prisión.
+---
+# Offset: 5126
+¿Novio? ¿Entonces no están casados? Es solo que,
+estás algo...
+---
+# Offset: 5190
+Sí, viene un bebé en camino. De un momento a otro.
+Íbamos a casarnos después de que saliera.
+---
+# Offset: 5284
+¿Y ese novio tuyo está en la zona de cuarentena
+detrás del muro, eh?
+---
+# Offset: 5361
+¡Sí! Y no tengo idea de qué está pasando allá adentro.
+---
+# Offset: 5413
+Me preocupa muchísimo.
+---
+# Offset: 5439
+Qué situación tan difícil.
+---
+# Offset: 5453
+No alcancé a escuchar tu nombre, perdona.
+---
+# Offset: 5484
+Soy Akiyama. Dirijo un pequeño negocio de préstamos por
+estos rumbos.
+---
+# Offset: 5557
+Ya veo... Soy Kazumi.
+---
+# Offset: 5578
+Perdón por desahogarme así. Ni siquiera te conozco.
+---
+# Offset: 5627
+Es que no tengo a nadie más a quien acudir. Todo salió
+de golpe.
+---
+# Offset: 5695
+No te culpo, con cómo están las cosas ahora mismo.
+---
+# Offset: 5742
+Entonces, ¿dónde se suponía que te verías con este tipo?
+---
+# Offset: 5787
+Íbamos a vernos en la Plaza del Teatro anoche. ¡Apuesto a que
+sigue ahí esperándome!
+---
+# Offset: 5879
+¿Anoche? Seguro ya se habrá ido hace mucho.
+---
+# Offset: 5924
+¡Kendo no! ¡No se iría sin mí!
+---
+# Offset: 5965
+¿Se llama Kendo?
+---
+# Offset: 5983
+Sí. Crecimos juntos en el mismo pueblo.
+---
+# Offset: 6027
+A veces puede ser un poco cabezadura, pero es de lo más
+confiable que hay.
+---
+# Offset: 6105
+Por eso lo encerraron. ¡En realidad es inocente!
+---
+# Offset: 6155
+Cargó con la culpa por alguien más...
+---
+# Offset: 6192
+Sí que suena a una movida de cabezadura.
+---
+# Offset: 6232
+Lo único que sé es que seguro sigue ahí esperándome.
+---
+# Offset: 6291
+(¿Plaza del Teatro, eh? Tal vez vaya a echar un vistazo.)
+---

@@ -1,0 +1,9 @@
+﻿# Offset: 740
+¡Oye! ¿Estás bien?
+---
+# Offset: 760
+Ngh... Ayúdame...
+---
+# Offset: 782
+(Hora de tomar prestado esto por un minuto.)
+---

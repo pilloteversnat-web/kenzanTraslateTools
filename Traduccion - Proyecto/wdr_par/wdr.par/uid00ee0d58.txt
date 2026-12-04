@@ -1,0 +1,28 @@
+﻿# Offset: 952
+Soy malísimo para mantener las cosas organizadas.
+Mi bandeja de entrada es un verdadero desastre.
+Nunca encuentro lo que busco ahí.
+---
+# Offset: 1072
+A veces recibirás correos de conocidos o directivas de
+Hasegawa en tu celular.
+
+Se ordenan automáticamente por remitente para que sea fácil
+encontrar el correo que quieres ver.
+---
+# Offset: 1266
+Puedes responder a algunos de los correos que recibas de las
+anfitrionas, así que revisa los mensajes de las chicas que te
+gusten y mándales una respuesta rápida.
+---
+# Offset: 1406
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1560
+Rayos, esto me está sacando de quicio.
+Supongo que tendré que aprender a poner mi vida en orden.
+---
+# Offset: 1640
+Obtuviste 500 puntos de experiencia.
+---

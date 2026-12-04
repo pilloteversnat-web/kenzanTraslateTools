@@ -1,0 +1,6 @@
+﻿# Offset: 292
+Igual todavía puedo tomar un ascensor desde el piso 56.
+---
+# Offset: 348
+Este es el 58, así que son <Color:7>dos pisos más abajo<Color:Default>.
+---

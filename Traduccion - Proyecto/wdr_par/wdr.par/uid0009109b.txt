@@ -1,0 +1,181 @@
+﻿# Offset: 8060
+Buen trabajo. ¿Te divertiste en la zona de cuarentena?
+---
+# Offset: 8104
+Toma, esto corre por mi cuenta.
+---
+# Offset: 8125
+Obtuviste un ｼ<Color:8>Tauriner +<Color:Default>.ｼ
+---
+# Offset: 8174
+Ven a verme cuando tengas tiempo. Nos vemos.
+---
+# Offset: 8220
+¿Eh? ¿Quién es este tipo?
+---
+# Offset: 8241
+Déjame presentártelo. Este es Akaishi, miembro del
+Escudo Carmesí de Kamurocho. Tienen voluntarios que
+vigilan el vecindario.
+---
+# Offset: 8379
+Aceptó ayudarme con mi trabajo.
+---
+# Offset: 8416
+Es un gusto conocerlo. He oído hablar mucho de usted, Sr. Akiyama.
+---
+# Offset: 8480
+Un placer conocerte. ¿Escudo Carmesí, eh? Por lo que
+escucho, ustedes no andan con rodeos.
+---
+# Offset: 8572
+Ustedes fueron los que sacaron a esa gente que estaba
+instalándose en Kamurocho, ¿verdad?
+---
+# Offset: 8665
+Entonces, ¿por qué trabajas para ella?
+---
+# Offset: 8697
+Para devolverle la paz a Kamurocho, por supuesto.
+---
+# Offset: 8739
+Creo que las SDF ya se están encargando de eso.
+---
+# Offset: 8780
+No podemos depender solo de las SDF y la policía. Puede que
+tengan a los zombis encerrados tras un muro, pero no tienen intención de ayudar
+a los que quedaron atrás.
+---
+# Offset: 8923
+Aun así, nos impiden entrar a la zona de cuarentena.
+---
+# Offset: 8978
+Sí, supongo que tienes razón.
+---
+# Offset: 9006
+Pero no nos subestimes. Kamurocho es nuestro territorio.
+---
+# Offset: 9061
+Pueden intentar bloquearnos todo lo que quieran. Conocemos muchas
+formas de entrar y salir.
+---
+# Offset: 9137
+Por eso le pedí ayuda. Yo pongo los fondos y las
+armas, y ellos...
+---
+# Offset: 9215
+¿Consiguen información sobre los zombis?
+---
+# Offset: 9251
+Exacto. Pero no hay muchos que puedan enfrentarse a esas cosas.
+---
+# Offset: 9314
+Y ahí es donde entro yo, ¿eh?
+---
+# Offset: 9347
+Así es. Considéralo un honor.
+---
+# Offset: 9376
+Sí, como si no tuviera ya suficientes problemas...
+---
+# Offset: 9419
+Sr. Akiyama. Podemos asegurar rutas de entrada y salida de la
+zona de cuarentena.
+---
+# Offset: 9489
+Podrá entrar y salir cuando quiera.
+---
+# Offset: 9534
+Sé que tiene sus propios asuntos que atender.
+---
+# Offset: 9585
+Pero cuando tenga tiempo, necesitamos toda la ayuda posible para
+salvar a quienes siguen atrapados dentro de la zona de cuarentena.
+---
+# Offset: 9698
+Bueno, no puedo decir que no a eso.
+---
+# Offset: 9728
+Entonces, ¿ayudará? Gracias.
+---
+# Offset: 9761
+Tendrías que haberlo dicho desde el principio.
+---
+# Offset: 9800
+No me malinterpretes. Solo hago esto para ayudar a Akaishi a salvar
+a la gente de Kamurocho. Tú aquí vas de gratis.
+---
+# Offset: 9920
+A mí me parece bien. Al final todo da igual. Al menos
+deberíamos ver resultados.
+---
+# Offset: 10013
+Sr. Akiyama. Solo hable con uno de nuestros miembros y le
+mostraremos cómo entrar a la zona de cuarentena.
+---
+# Offset: 10117
+A las rutas hacia la zona de cuarentena las llamamos "accesos traseros".
+---
+# Offset: 10175
+Este es el único acceso trasero que hemos encontrado hasta ahora, pero
+seguiremos buscando más. Si encontramos otra ruta...
+---
+# Offset: 10284
+Le enviaré un correo con los detalles.
+---
+# Offset: 10317
+Entendido. Eso es todo lo que necesito saber.
+---
+# Offset: 10352
+Bien. ¿Qué está esperando, entonces?
+---
+# Offset: 10390
+¿Eh?
+---
+# Offset: 10395
+Necesita experiencia de primera mano. Puede entrar a la
+zona de cuarentena por este ascensor.
+---
+# Offset: 10488
+Al otro lado hay un paso hacia la Plaza del Teatro.
+Vaya a familiarizarse con el lugar.
+---
+# Offset: 10577
+¿Qué, ahora?
+---
+# Offset: 10588
+Buena suerte, Sr. Akiyama.
+---
+# Offset: 10612
+Vale, bueno. Ya voy. Qué molesto.
+---
+# Offset: 10641
+Hay dos formas de entrar a la <Color:255,255,0,255>zona de cuarentena<Color:Default>. Una implica
+el <Color:255,255,0,255>escenario principal<Color:Default>, y la otra no hace avanzar la historia, ya
+que <Color:255,255,0,255>entras por rutas especiales<Color:Default> que te permiten moverte por el Kamurocho
+en cuarentena libremente (Batalla Libre).
+---
+# Offset: 10984
+En el modo Batalla Libre, se mostrará <Sign:37> en la esquina superior izquierda del
+minimapa. Te encontrarás con <Color:255,255,0,255>historias secundarias<Color:Default> y eventos de <Color:255,255,0,255>liberación de tiendas<Color:Default>
+que no aparecen en el escenario principal, y también eres libre de recolectar
+<Color:255,255,0,255>piezas<Color:Default> de armas.
+---
+# Offset: 11330
+Puedes consultar la ubicación de estos <Color:255,255,0,255>íconos<Color:Default> especiales en el mapa,
+así como los <Color:255,255,0,255>correos de Hasegawa<Color:Default>.
+---
+# Offset: 11498
+Buen hombre. Si no logras llegar al teatro, de todos modos
+esto no va a funcionar.
+---
+# Offset: 11583
+Toma un pequeño regalo de despedida. No vayas a matarte
+ahí afuera.
+---
+# Offset: 11666
+Obtuviste un ｼ<Color:8>Staminan XX<Color:Default>.ｼ
+---
+# Offset: 11719
+No se preocupe por mí, jefe, estaré bien.
+---

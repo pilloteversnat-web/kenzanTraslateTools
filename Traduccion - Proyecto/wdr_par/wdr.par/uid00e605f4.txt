@@ -1,0 +1,10 @@
+﻿# Offset: 971
+Así que esto es el Purgatorio.
+---
+# Offset: 993
+El Florista los espera en la mansión al final del camino.
+Buen día, caballeros.
+---
+# Offset: 1077
+Gracias, viejo.
+---

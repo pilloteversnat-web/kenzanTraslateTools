@@ -1,0 +1,80 @@
+﻿# Offset: 6008
+Hola.
+---
+# Offset: 6021
+¡Tío Kaz! ¡Quiero un poco de <Color:8>Comida para perro<Color:Default>!
+---
+# Offset: 6078
+(Haruka quiere que le consiga <Color:8>Comida para perro<Color:Default>.)
+---
+# Offset: 6143
+Ay, de verdad necesitaba <Color:8>Comida para perro<Color:Default>...
+---
+# Offset: 6205
+Gracias por pasar.
+---
+# Offset: 6230
+¡Gracias, tío Kaz!
+---
+# Offset: 6249
+(Haruka se ve feliz.)
+---
+# Offset: 6276
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 6325
+Obtuviste <Color:8>Collar de Haruka<Color:Default>.
+---
+# Offset: 6379
+¡Graciasｽ tío Kaz! ¡Llévame contigo cuando juegues cho-han
+la próxima vez!
+---
+# Offset: 6449
+Haruka ahora predecirá el resultado en cho-han por ti de vez
+en cuando.
+---
+# Offset: 6524
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 6573
+Obtuviste <Color:8>Almuerzo de Haruka<Color:Default>.
+---
+# Offset: 6624
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 6673
+Obtuviste <Color:8>Botiquín de Haruka<Color:Default>.
+---
+# Offset: 6732
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 6781
+Obtuviste una <Color:8>Joya roja<Color:Default>.
+---
+# Offset: 6829
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 6878
+Obtuviste <Color:8>Amuleto de Haruka<Color:Default>.
+---
+# Offset: 6930
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 6979
+Obtuviste <Color:8>Chocolate de Haruka<Color:Default>.
+---
+# Offset: 7034
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 7083
+Obtuviste <Color:8>Caramelo de Haruka<Color:Default>.
+---
+# Offset: 7134
+¿Cómo estás?
+---
+# Offset: 7154
+Gracias por pasar. Espero volver a verte por aquí.
+---
+# Offset: 7206
+Gracias por pasar.
+---

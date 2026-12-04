@@ -1,0 +1,30 @@
+﻿# Offset: 1301
+¿Estás bien, Akiko?
+---
+# Offset: 1323
+Sí... Logré salir.
+---
+# Offset: 1353
+¿Qué pasó? ¿Estás herida?
+---
+# Offset: 1382
+¿Eh? No, está bien. Estoy bien. ¡Estoy bien!
+---
+# Offset: 1422
+Tenemos que ir a lo seguro. Por favor, ve hacia allá. Te vamos
+a revisar.
+---
+# Offset: 1498
+¡No me toques! ¡Te digo que estoy bien!
+---
+# Offset: 1536
+¡Oigan, traigan un vehículo aquí de inmediato! ¡Tenemos que poner en
+cuarentena a esta mujer!
+---
+# Offset: 1603
+¡Señor!
+---
+# Offset: 1608
+¡Espera! ¡Dije que no estoy herida! ¡No quiero volver a estar en
+cuarentena!
+---

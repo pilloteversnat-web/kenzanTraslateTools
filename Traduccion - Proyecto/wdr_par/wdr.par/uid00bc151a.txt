@@ -1,0 +1,40 @@
+﻿# Offset: 2252
+¿¡Jefe?!
+---
+# Offset: 2259
+¿Quién demonios dijo que podías entrar aquí?
+Debería darte una buena paliza.
+---
+# Offset: 2325
+Vamos, jefe. Solo vine por Nojiri.
+---
+# Offset: 2368
+¿Acaso no es por eso mismo que viniste tú?
+---
+# Offset: 2405
+Ni en pedo.
+---
+# Offset: 2414
+A-Ah...
+---
+# Offset: 2426
+Sí, su culo es el primero en la fila para que le den una paliza.
+---
+# Offset: 2471
+¡Me alegra oírlo, señor!
+---
+# Offset: 2493
+Entonces me adelanto, reviso por los alrededores de Mach Bowl.
+---
+# Offset: 2540
+¡Oye, dije que esperaras!
+---
+# Offset: 2559
+Maldito idiota, no puede quedarse quieto.
+---
+# Offset: 2596
+Ni de chiste.
+---
+# Offset: 2605
+Sí, su culo es el primero en la fila.
+---

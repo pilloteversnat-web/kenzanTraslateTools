@@ -1,0 +1,24 @@
+﻿# Offset: 1600
+Muy bien. Vamos a grabar desde el otro extremo, pasando la
+manada de zombis.
+---
+# Offset: 1676
+Tú vienes corriendo hacia nosotros, disparando a todo
+lo que se mueva.
+---
+# Offset: 1719
+¡Entendido!
+---
+# Offset: 1731
+Sobra decir que no le dispares a la cámara. Ni a Kudo,
+si es posible.
+---
+# Offset: 1795
+¿Crees que no me lo sé, maldita sea?
+---
+# Offset: 1833
+C-Claro, señor. Perdón... ¡Muy bien, a sus posiciones!
+---
+# Offset: 1880
+Y... ¡acción!
+---

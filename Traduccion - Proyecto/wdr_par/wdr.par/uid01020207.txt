@@ -1,0 +1,99 @@
+﻿# Offset: 9479
+(Mejor no regresar ahora mismo.)
+---
+# Offset: 9513
+(Hasegawa se va a cabrear si no llego
+a <Color:7>Theater Square<Color:Default>.)
+---
+# Offset: 9608
+(Es hora de volver con Hasegawa.)
+---
+# Offset: 9641
+(No, todavía no.)
+---
+# Offset: 9661
+(Vale, movámonos.)
+---
+# Offset: 9683
+(¿Salir de la zona de cuarentena?)
+---
+# Offset: 9712
+(No, todavía no.)
+---
+# Offset: 9732
+(Sí, me largo de aquí.)
+---
+# Offset: 9763
+Quizás hagamos esto de nuevo si me aburro. Nos vemos.
+---
+# Offset: 9815
+¡Llámame cuando quieras! Iré volando.
+---
+# Offset: 9854
+Esto es una mierdaｽ pero tú lo vales. Solo avísame si me
+necesitas de nuevo.
+---
+# Offset: 9930
+¿Puedo irme a casa? ¿No? Oh...
+---
+# Offset: 9958
+Estuvo bien. Si alguna vez quieres otra rondaｽ
+llámame.
+---
+# Offset: 10024
+Buen trabajoｽ señor. Avísame si puedo ayudar en algo.
+---
+# Offset: 10075
+...Nos vemos.
+---
+# Offset: 10088
+Bien hecho. Siempre me alegra ayudarｽ si me aceptas.
+---
+# Offset: 10149
+¡Yay! Eso fue increíble. Nos vemos pronto de nuevoｽ ¿vale?
+¡Llámame!
+---
+# Offset: 10221
+¡Se te da muy bien esto! Me encantaría acompañarte cuando
+quieras. ¡Avísame!
+---
+# Offset: 10308
+¡Ufｽ qué locura! Un poco pasado de roscaｽ claroｽ
+pero me apunto a más si me necesitas.
+---
+# Offset: 10408
+¡Fue superdivertido! Pégate un toque si quieres volver a
+hacerlo.
+---
+# Offset: 10477
+Buen trabajo ahí dentro. ¡Me siento como la heroína de un
+anime o algo así! Solo avísame si me necesitas de nuevo.
+---
+# Offset: 10590
+¡Yayｽ terminamos! Creo que se me está dando mejorｽ
+¿no crees? En finｽ ¡llámame!
+---
+# Offset: 10676
+(Los botones no funcionan.)
+---
+# Offset: 10706
+(¿Eh? Supongo que está fuera de servicio.)
+---
+# Offset: 10740
+(¡Maldita sea, esta mierda está rota!)
+---
+# Offset: 10776
+(Genial. No funciona.)
+---
+# Offset: 10804
+Volver.
+---
+# Offset: 10813
+Quedarse aquí.
+---
+# Offset: 10824
+Salir
+---
+# Offset: 10830
+Quedarse
+---

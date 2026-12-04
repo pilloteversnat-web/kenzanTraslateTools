@@ -1,0 +1,1170 @@
+﻿# Offset: 79896
+¿Qué? ¿Ya te vas? Vuelve a entrenar tus habilidades cuando quieras.
+---
+# Offset: 79952
+Hum. Eso no sirve.
+---
+# Offset: 79977
+Obtuviste 50 puntos de experiencia.
+---
+# Offset: 80009
+¡Nada mal! Con una puntuación así, llegarás lejos.
+---
+# Offset: 80054
+Obtuviste 500 puntos de experiencia.
+---
+# Offset: 80087
+¡Nada mal! Con una puntuación así, llegarás lejos.
+---
+# Offset: 80132
+Obtuviste 400 puntos de experiencia.
+---
+# Offset: 80165
+Hum. Podría ser mejor.
+---
+# Offset: 80190
+Obtuviste 200 puntos de experiencia.
+---
+# Offset: 80223
+Hum. Podría ser mejor.
+---
+# Offset: 80248
+Obtuviste 100 puntos de experiencia.
+---
+# Offset: 80281
+Gracias, ¿supongo?
+---
+# Offset: 80298
+Tienes potencial. Sigue entrenando tus habilidades aquí y dominarás
+las habilidades especiales antes de que te des cuenta.
+---
+# Offset: 80408
+Eso estaría bien.
+---
+# Offset: 80424
+Tampoco te costará ni un centavo. Considérate con suerte. Obtienes
+experiencia gratis sin la parte de morir.
+---
+# Offset: 80530
+Qué amable de tu parte. Te tomo la palabra.
+---
+# Offset: 80576
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 80730
+Nos vemos por ahí, entonces.
+---
+# Offset: 80753
+¡Gracias por venir! Bienvenido al Campo de Entrenamiento de Gary.
+---
+# Offset: 80801
+"¿Gracias por venir?" Realmente no me dejaste opción.
+---
+# Offset: 80858
+¿Eh? ¿Dijiste algo?
+---
+# Offset: 80882
+Nah, olvídalo.
+---
+# Offset: 80904
+¡Muy bien! ¡Escuchen! ¡A partir de hoy, son un nuevo recluta en
+este campamento!
+---
+# Offset: 80975
+¡¿Qué?!
+---
+# Offset: 80982
+Como pueden ver, ¡aquí los entrenamos para usar armas!
+---
+# Offset: 81029
+Pueden disparar a lo grande sin que se los coman los zombis.
+¡Ya pueden empezar a lamerme las botas!
+---
+# Offset: 81124
+Lo aprecio, pero... no sé...
+---
+# Offset: 81164
+Hay dos tipos de entrenamiento.
+---
+# Offset: 81197
+En Combate de Campo, corres hacia la meta y disparas a los blancos
+a medida que aparecen.
+---
+# Offset: 81274
+En el Campo de Tiro, te quedas quieto y disparas a los blancos
+que van saliendo.
+---
+# Offset: 81346
+Ambos son perfectos para perfeccionar tu puntería, ¿no te
+parece? ¿Qué dices, gusano?
+---
+# Offset: 81439
+¿Gusano? ¿Me estás hablando a mí?
+---
+# Offset: 81470
+¿Tienes algún problema? ¿Te gusta más "cucaracha de mierda"?
+---
+# Offset: 81528
+Gusano está bien...
+---
+# Offset: 81546
+¡Ese es el espíritu! Si sacas buena puntuación en el entrenamiento,
+ganarás experiencia.
+---
+# Offset: 81627
+Incluso puedes conseguir habilidades especiales que no encuentras
+en ningún otro lado.
+---
+# Offset: 81701
+Entonces, ¿qué va a ser? Elige lo que quieras, gusano.
+---
+# Offset: 81746
+En Combate de Campo, el jugador debe correr y disparar a los blancos
+colocados allí.
+
+Los blancos se activan según la posición del jugador. No puedes disparar a
+blancos que no estén activados. El entrenamiento termina cuando llegas al
+último muro.
+---
+# Offset: 81970
+Para ganar puntos extra, dispara a los blancos en cuanto aparezcan para hacer
+un tiro rápido, o dispara a la zona de la cabeza para un tiro a la cabeza.
+
+Se puede usar el Rastreo de Cabeza.
+---
+# Offset: 82118
+¡Muévete!
+---
+# Offset: 82130
+En el Campo de Tiro, el jugador permanece quieto mientras dispara a los
+blancos colocados allí.
+
+Los blancos se desactivan tras un breve tiempo, así que intenta darles rápido.
+---
+# Offset: 82295
+Para ganar puntos extra, dispara a los blancos en cuanto aparezcan para hacer
+un tiro rápido, o dispara a la zona de la cabeza para un tiro a la cabeza. No se
+puede usar el Rastreo de Cabeza.
+---
+# Offset: 82444
+¡Muévete!
+---
+# Offset: 82456
+¿Demasiado asustado, cobarde? Vuelve pronto, gusano.
+---
+# Offset: 82500
+Te toca. Dale con todo. Supera a tu compañero para entrenarlo.
+Tus compañeros también obtienen habilidades con el entrenamiento.
+---
+# Offset: 82610
+Ja, ja. Eso fue un desastre. ¡Más te vale entrenar un poco más para
+poder entrenar a tus compañeros!
+---
+# Offset: 82699
+Tu compañero aprendió la habilidad Espíritu Guerrero.
+---
+# Offset: 82748
+Tu compañero aprendió la habilidad Espíritu Titán.
+---
+# Offset: 82801
+Tu compañero aprendió la habilidad Espíritu Guerrero.
+---
+# Offset: 82850
+Tu compañero aprendió la habilidad Espíritu Titán.
+---
+# Offset: 82897
+Tu compañero aprendió la habilidad Vasija de Dragón.
+---
+# Offset: 82949
+Tu compañero aprendió la habilidad Espíritu Guerrero.
+---
+# Offset: 82998
+Tu compañero aprendió la habilidad Espíritu Diosa.
+---
+# Offset: 83053
+Tu compañero aprendió la habilidad Espíritu Guerrero.
+---
+# Offset: 83102
+Tu compañero aprendió la habilidad Espíritu Diosa.
+---
+# Offset: 83151
+Tu compañero aprendió la habilidad Vasija de Dragón.
+---
+# Offset: 83203
+Tu compañero aprendió la habilidad Espíritu Titán.
+---
+# Offset: 83250
+Tu compañero aprendió la habilidad Espíritu Diosa.
+---
+# Offset: 83305
+Tu compañero aprendió la habilidad Espíritu Titán.
+---
+# Offset: 83352
+Tu compañero aprendió la habilidad Espíritu Diosa.
+---
+# Offset: 83401
+Tu compañero aprendió la habilidad Vasija de Dragón.
+---
+# Offset: 83449
+Je, le mostraste a tu compañero cómo se hace. Tanto tú como tu
+compañero ganan experiencia. Nos vemos pronto.
+---
+# Offset: 83559
+Obtuviste 500 puntos de experiencia.
+---
+# Offset: 83595
+Obtuviste 400 puntos de experiencia.
+---
+# Offset: 83631
+Obtuviste 200 puntos de experiencia.
+---
+# Offset: 83667
+Obtuviste 100 puntos de experiencia.
+---
+# Offset: 83703
+Obtuviste 50 puntos de experiencia.
+---
+# Offset: 83737
+Parece que estás mejorando bastante. ¿Quieres hacer mi prueba?
+Si apruebas, desbloquearás el programa completo de Combate de Campo.
+---
+# Offset: 83852
+Sí, lo haré.
+---
+# Offset: 83870
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 83923
+Llega a la meta con rango S. Además, solo puedes disparar a zombis.
+---
+# Offset: 83988
+¡De acuerdo, dale con todo!
+---
+# Offset: 84005
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 84110
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 84143
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 84249
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 84372
+Sí, lo haré.
+---
+# Offset: 84390
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 84443
+Llega a la meta con rango A o superior. Además, solo puedes
+disparar a zombis.
+---
+# Offset: 84519
+¡De acuerdo, dale con todo!
+---
+# Offset: 84536
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 84641
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 84674
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 84780
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 84903
+Sí, lo haré.
+---
+# Offset: 84921
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 84974
+Llega a la meta con rango S.
+---
+# Offset: 85005
+¡De acuerdo, dale con todo!
+---
+# Offset: 85022
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 85127
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 85160
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 85266
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 85389
+Sí, lo haré.
+---
+# Offset: 85407
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 85460
+Derriba los 34 blancos y llega a la meta. Obtén rango A o superior
+para aprobar. Cuida tu munición.
+---
+# Offset: 85556
+¡De acuerdo, dale con todo!
+---
+# Offset: 85573
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 85678
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 85711
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 85817
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 85940
+Sí, lo haré.
+---
+# Offset: 85958
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 86011
+Llega a la meta con rango A o superior.
+---
+# Offset: 86052
+¡De acuerdo, dale con todo!
+---
+# Offset: 86069
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 86174
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 86207
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 86313
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 86436
+Sí, lo haré.
+---
+# Offset: 86454
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 86507
+Llega a la meta con rango A o superior.
+---
+# Offset: 86548
+¡De acuerdo, dale con todo!
+---
+# Offset: 86565
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 86670
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 86703
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 86809
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 86932
+Sí, lo haré.
+---
+# Offset: 86950
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 87003
+Completa la sesión con rango S.
+---
+# Offset: 87040
+¡De acuerdo, dale con todo!
+---
+# Offset: 87057
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 87162
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 87195
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 87301
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 87424
+Sí, lo haré.
+---
+# Offset: 87442
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 87495
+Completa la sesión con rango A o superior. Solo tienes 42 disparos.
+---
+# Offset: 87565
+¡De acuerdo, dale con todo!
+---
+# Offset: 87582
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 87687
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 87720
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 87826
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 87949
+Sí, lo haré.
+---
+# Offset: 87967
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 88020
+Completa la sesión con rango S.
+---
+# Offset: 88057
+¡De acuerdo, dale con todo!
+---
+# Offset: 88074
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 88179
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 88212
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 88318
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 88441
+Sí, lo haré.
+---
+# Offset: 88459
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 88512
+Derriba al menos 40 blancos y completa la sesión con rango A
+o superior. Cuida tu munición.
+---
+# Offset: 88611
+¡De acuerdo, dale con todo!
+---
+# Offset: 88628
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 88733
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 88766
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 88872
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 88995
+Sí, lo haré.
+---
+# Offset: 89013
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 89066
+Golpea solo a zombis y completa la sesión con rango A o superior.
+---
+# Offset: 89135
+¡De acuerdo, dale con todo!
+---
+# Offset: 89152
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 89257
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 89290
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 89396
+Parece que estás mejorando bastante. ¿Qué dices,
+gusano? ¿Quieres hacer mi prueba? Si apruebas, abriré
+un curso nuevo.
+---
+# Offset: 89519
+Sí, lo haré.
+---
+# Offset: 89537
+Así me gusta. Entonces esta es tu misión.
+---
+# Offset: 89590
+Completa la sesión con rango A o superior.
+---
+# Offset: 89637
+¡De acuerdo, dale con todo!
+---
+# Offset: 89654
+¿Quieres el entrenamiento normal? Eso significa que tendrás que
+volver a calificar para la prueba, eso sí. ¿Está bien?
+---
+# Offset: 89759
+¡Cobardica, eh! ¡Ya volverás!
+---
+# Offset: 89792
+De acuerdo... Entendido. Tendrás otra oportunidad de desbloquear el
+curso avanzado si sacas rango S o rango A de nuevo.
+---
+# Offset: 89899
+¡Nada mal! ¡Aprobaste la prueba! Abrí un curso nuevo.
+---
+# Offset: 89970
+¡Ja! Pensé que tenías más agallas que eso. Supongo
+que me equivoqué.
+---
+# Offset: 90038
+Hum, puedes hacerlo mejor. Sigue así, mejorarás.
+---
+# Offset: 90090
+Lo estás haciendo bastante bien por ahí. Seguro aprendiste mucho.
+---
+# Offset: 90151
+Estoy listo para ti cuando sea. Acepta el desafío
+cuando quieras.
+---
+# Offset: 90247
+Obtuviste 500 puntos de experiencia.
+---
+# Offset: 90283
+Obtuviste 400 puntos de experiencia.
+---
+# Offset: 90319
+Obtuviste 200 puntos de experiencia.
+---
+# Offset: 90355
+Obtuviste 100 puntos de experiencia.
+---
+# Offset: 90391
+Obtuviste 50 puntos de experiencia.
+---
+# Offset: 90429
+Aprendiste la habilidad Fuego de Área Amplia.
+---
+# Offset: 90469
+Aprendiste la habilidad Concentración Desafiante a la Muerte.
+---
+# Offset: 90514
+Aprendiste la habilidad Fuego Desesperado.
+---
+# Offset: 90554
+Aprendiste la habilidad Subidón de Adrenalina.
+---
+# Offset: 90595
+Aprendiste la habilidad Concentración Mental.
+---
+# Offset: 90641
+Lo hiciste bien hoy.
+---
+# Offset: 90661
+¡Vuelve por aquí cuando quieras entrenar!
+---
+# Offset: 90706
+Lo hiciste bien. Tal como pensé. Completaste todo el
+Campo de Tiro. No espero menos de un gusano de élite como
+tú.
+---
+# Offset: 90826
+Eres un gusano entre gusanos. Un gusano maestro. ¡Pero no aflojes
+con el entrenamiento!
+---
+# Offset: 90906
+Lo hiciste bien. Tal como pensé. Completaste todo el
+Combate de Campo. No espero menos de un gusano de élite como
+tú.
+---
+# Offset: 91024
+Tienes lo que hace falta para cuidar esta ciudad. ¡Pero no te
+relajes con el entrenamiento!
+---
+# Offset: 91115
+¡Oye, gusano-san! Te voy a contar un par de cosas sobre cómo
+llevarte bien con tus compañeros.
+---
+# Offset: 91200
+Estos compañeros tuyos no son soldados, pero eso es solo
+porque les falta experiencia. Llévalos a pelear
+todo lo que puedas. ¿Entendido?
+---
+# Offset: 91342
+Tus compañeros ganan experiencia peleando.
+
+También pueden aprender habilidades especiales entrenando en el campamento.
+---
+# Offset: 91457
+Cada compañero tiene cierta afinidad con el jugador.
+
+La afinidad aumenta mientras más pelees junto a un compañero.
+---
+# Offset: 91576
+Cuando un compañero con poca afinidad tiene poca salud, deja de
+obedecer órdenes y esto también puede provocar conductas negativas en él.
+
+Puedes preguntarle a Gary en el Campamento para saber más sobre las
+características de cada compañero.
+---
+# Offset: 91798
+También hay subhistorias que se activan cuando estás
+con cierto compañero, así como subhistorias que
+no se pueden activar cuando estás con un compañero.
+---
+# Offset: 91958
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 92112
+Ven aquí cuando tengas algún problema. No seas
+extraño, gusano.
+---
+# Offset: 92182
+Me enteré de que conseguiste compañeros. ¿Qué tal si los
+entrenamos? Solo dime en quién quieres trabajar.
+---
+# Offset: 92293
+Así que tú y este, ¿eh? Elige el nivel de dificultad.
+---
+# Offset: 92348
+Ahí viene el hombre babosa. Elige el nivel de dificultad.
+---
+# Offset: 92402
+Entendido. Entonces dale con todo.
+---
+# Offset: 92429
+Entendido. Entonces dale con todo.
+---
+# Offset: 92456
+Entendido. Entonces dale con todo.
+---
+# Offset: 92483
+Entendido. Entonces dale con todo.
+---
+# Offset: 92510
+Entendido. Entonces dale con todo.
+---
+# Offset: 92537
+Entendido. Entonces dale con todo.
+---
+# Offset: 92564
+Entendido. Entonces dale con todo.
+---
+# Offset: 92591
+Entendido. Entonces dale con todo.
+---
+# Offset: 92618
+Entendido. Entonces dale con todo.
+---
+# Offset: 92645
+Entendido. Entonces dale con todo.
+---
+# Offset: 92672
+Entendido. Entonces dale con todo.
+---
+# Offset: 92699
+Entendido. Entonces dale con todo.
+---
+# Offset: 92726
+En Combate de Campo, el jugador debe correr mientras dispara a los blancos
+colocados allí.
+
+Los blancos se activan según la posición del jugador. No puedes disparar a
+blancos que no estén activados. El entrenamiento termina cuando llegas
+al muro.
+---
+# Offset: 92951
+Para ganar puntos extra, dispara a los blancos en cuanto aparezcan para hacer un
+tiro rápido, o dispara a la zona de la cabeza para un tiro a la cabeza.
+---
+# Offset: 93069
+En el Campo de Tiro, el jugador permanece quieto mientras dispara a los
+blancos colocados allí.
+
+Los blancos se desactivan tras un breve tiempo, así que intenta darles
+rápido.
+---
+# Offset: 93235
+Para ganar puntos extra, dispara a los blancos en cuanto aparezcan para hacer un
+tiro rápido, o dispara a la zona de la cabeza para un tiro a la cabeza.
+---
+# Offset: 93353
+Si sacas un buen resultado en cualquiera de los cursos mientras entrenas solo,
+tendrás la oportunidad de desbloquear un curso nuevo.
+---
+# Offset: 93466
+En Combate de Campo, el jugador debe correr mientras dispara a los blancos
+colocados allí.
+
+Los blancos se activan según la posición del jugador. No puedes disparar a
+blancos que no estén activados. El entrenamiento termina cuando llegas
+al muro.
+---
+# Offset: 93691
+Para ganar puntos extra, dispara a los blancos en cuanto aparezcan para hacer un
+tiro rápido, o dispara a la zona de la cabeza para un tiro a la cabeza.
+
+Se puede usar el Rastreo de Cabeza.
+---
+# Offset: 93839
+En el Campo de Tiro, el jugador permanece quieto mientras dispara a los
+blancos colocados allí.
+
+Los blancos se desactivan tras un breve tiempo, así que intenta darles
+rápido.
+---
+# Offset: 94005
+Para ganar puntos extra, dispara a los blancos en cuanto aparezcan
+para hacer un tiro rápido, o dispara a la zona de la cabeza para un tiro a la cabeza.
+
+No se puede usar el Rastreo de Cabeza.
+---
+# Offset: 94156
+Si sacas un buen resultado en cualquiera de los cursos mientras entrenas solo,
+tendrás la oportunidad de desbloquear un curso nuevo.
+---
+# Offset: 94269
+¿Qué haces aquí si no vas a entrenar?! Ya volverás,
+hombre babosa.
+---
+# Offset: 94340
+¿De quién quieres saber?
+---
+# Offset: 94366
+Arase es un tirador hábil que usa dos armas. Es bueno con
+las armas y sabe mucho de ellas. Siempre usa gafas oscuras.
+---
+# Offset: 94481
+Si pierde demasiada salud cuando tiene poca afinidad,
+entrará en furia, dejará de obedecer órdenes y cargará al frente
+por su cuenta.
+---
+# Offset: 94608
+¡Kendo es buen tipo en el fondo! Carga una escopeta.
+---
+# Offset: 94657
+Si pierde demasiada salud cuando tiene poca afinidad, tiene
+la mala costumbre de disparar su arma a lo loco. ¡Tampoco obedecerá
+órdenes entonces!
+---
+# Offset: 94795
+Puede que se esté haciendo viejo, ¡pero Date es un policía encendido al que le
+encanta disparar su ametralladora!
+---
+# Offset: 94881
+Si pierde demasiada salud cuando tiene poca afinidad,
+se desplomará ahí mismo. ¡Supongo que la edad le pega a veces!
+---
+# Offset: 95006
+Junya usa un rifle de asalto, pero no es ningún peleador, ¡eso
+es seguro! ¡Es lo más cobarde que hay!
+---
+# Offset: 95102
+Si pierde demasiada salud cuando tiene poca afinidad, se
+quedará paralizado y dejará de pelear. Quedarás solo contra
+el enemigo entonces.
+---
+# Offset: 95240
+Kurotaka es un francotirador profesional. ¡Es un tiro seguro!
+---
+# Offset: 95298
+Si pierde demasiada salud cuando tiene poca afinidad,
+perderá la concentración y disparará con menos precisión. ¡Vigila
+su salud!
+---
+# Offset: 95433
+Marina aún no domina la pistola, pero supongo que
+te cubrirá las espaldas, siendo exsalvavidas y todo eso.
+---
+# Offset: 95544
+Si pierde demasiada salud cuando tiene poca afinidad,
+entrará en pánico y dejará de hacerte caso. ¡Más vale que te pongas las pilas
+y cuides a la dama!
+---
+# Offset: 95685
+No sé qué pensar de Bob. Trae una pistola de fuegos artificiales toda exagerada,
+pero no entiendo qué hace aquí.
+---
+# Offset: 95782
+Cuando tiene poca afinidad, recoge sus cosas y se va a casa, ¡incluso a
+mitad de la pelea! Más te vale subir la afinidad si quieres que
+se quede.
+---
+# Offset: 95919
+Combate de Campo 1
+---
+# Offset: 95934
+Campo de Tiro 1
+---
+# Offset: 95951
+Hacer la prueba.
+---
+# Offset: 95966
+Ahora no.
+---
+# Offset: 95975
+Volver al entrenamiento normal.
+---
+# Offset: 96004
+Hacer la prueba.
+---
+# Offset: 96019
+Pensarlo bien.
+---
+# Offset: 96034
+Hacer la prueba.
+---
+# Offset: 96049
+Ahora no.
+---
+# Offset: 96058
+Volver al entrenamiento normal.
+---
+# Offset: 96087
+Hacer la prueba.
+---
+# Offset: 96102
+Pensarlo bien.
+---
+# Offset: 96117
+Hacer la prueba.
+---
+# Offset: 96132
+Ahora no.
+---
+# Offset: 96141
+Volver al entrenamiento normal.
+---
+# Offset: 96170
+Hacer la prueba.
+---
+# Offset: 96185
+Pensarlo bien.
+---
+# Offset: 96200
+Hacer la prueba.
+---
+# Offset: 96215
+Ahora no.
+---
+# Offset: 96224
+Volver al entrenamiento normal.
+---
+# Offset: 96253
+Hacer la prueba.
+---
+# Offset: 96268
+Pensarlo bien.
+---
+# Offset: 96283
+Hacer la prueba.
+---
+# Offset: 96298
+Ahora no.
+---
+# Offset: 96307
+Volver al entrenamiento normal.
+---
+# Offset: 96336
+Hacer la prueba.
+---
+# Offset: 96351
+Pensarlo bien.
+---
+# Offset: 96366
+Hacer la prueba.
+---
+# Offset: 96381
+Ahora no.
+---
+# Offset: 96390
+Volver al entrenamiento normal.
+---
+# Offset: 96419
+Hacer la prueba.
+---
+# Offset: 96434
+Pensarlo bien.
+---
+# Offset: 96449
+Hacer la prueba.
+---
+# Offset: 96464
+Ahora no.
+---
+# Offset: 96473
+Volver al entrenamiento normal.
+---
+# Offset: 96502
+Hacer la prueba.
+---
+# Offset: 96517
+Pensarlo bien.
+---
+# Offset: 96532
+Hacer la prueba.
+---
+# Offset: 96547
+Ahora no.
+---
+# Offset: 96556
+Volver al entrenamiento normal.
+---
+# Offset: 96585
+Hacer la prueba.
+---
+# Offset: 96600
+Pensarlo bien.
+---
+# Offset: 96615
+Hacer la prueba.
+---
+# Offset: 96630
+Ahora no.
+---
+# Offset: 96639
+Volver al entrenamiento normal.
+---
+# Offset: 96668
+Hacer la prueba.
+---
+# Offset: 96683
+Pensarlo bien.
+---
+# Offset: 96698
+Hacer la prueba.
+---
+# Offset: 96713
+Ahora no.
+---
+# Offset: 96722
+Volver al entrenamiento normal.
+---
+# Offset: 96751
+Hacer la prueba.
+---
+# Offset: 96766
+Pensarlo bien.
+---
+# Offset: 96781
+Hacer la prueba.
+---
+# Offset: 96796
+Ahora no.
+---
+# Offset: 96805
+Volver al entrenamiento normal.
+---
+# Offset: 96834
+Hacer la prueba.
+---
+# Offset: 96849
+Pensarlo bien.
+---
+# Offset: 96864
+Hacer la prueba.
+---
+# Offset: 96879
+Ahora no.
+---
+# Offset: 96888
+Volver al entrenamiento normal.
+---
+# Offset: 96917
+Hacer la prueba.
+---
+# Offset: 96932
+Pensarlo bien.
+---
+# Offset: 96947
+Arase
+---
+# Offset: 96953
+Kendo
+---
+# Offset: 96959
+Date
+---
+# Offset: 96964
+Junya
+---
+# Offset: 96970
+Kurotaka
+---
+# Offset: 96979
+Marina
+---
+# Offset: 96986
+Bob
+---
+# Offset: 96990
+Preguntar por un compañero.
+---
+# Offset: 97011
+Entrenar solo.
+---
+# Offset: 97024
+No importa.
+---
+# Offset: 97036
+Combate de Campo 1
+---
+# Offset: 97051
+Combate de Campo 2
+---
+# Offset: 97066
+Combate de Campo 3
+---
+# Offset: 97081
+Combate de Campo 4
+---
+# Offset: 97096
+Combate de Campo 5
+---
+# Offset: 97111
+Combate de Campo 6
+---
+# Offset: 97126
+Campo de Tiro 1
+---
+# Offset: 97143
+Campo de Tiro 2
+---
+# Offset: 97160
+Campo de Tiro 3
+---
+# Offset: 97177
+Campo de Tiro 4
+---
+# Offset: 97194
+Campo de Tiro 5
+---
+# Offset: 97211
+Campo de Tiro 6
+---
+# Offset: 97228
+Preguntar por los distintos modos.
+---
+# Offset: 97259
+No importa.
+---
+# Offset: 97271
+Combate de Campo 1
+---
+# Offset: 97286
+Combate de Campo 2
+---
+# Offset: 97301
+Combate de Campo 3
+---
+# Offset: 97316
+Combate de Campo 4
+---
+# Offset: 97331
+Combate de Campo 5
+---
+# Offset: 97346
+Combate de Campo 6
+---
+# Offset: 97361
+Campo de Tiro 1
+---
+# Offset: 97378
+Campo de Tiro 2
+---
+# Offset: 97395
+Campo de Tiro 3
+---
+# Offset: 97412
+Campo de Tiro 4
+---
+# Offset: 97429
+Campo de Tiro 5
+---
+# Offset: 97446
+Campo de Tiro 6
+---
+# Offset: 97463
+Preguntar por los distintos modos.
+---
+# Offset: 97494
+No importa.
+---
+# Offset: 97506
+Preguntar por Arase.
+---
+# Offset: 97523
+Preguntar por Kendo.
+---
+# Offset: 97540
+Preguntar por Date.
+---
+# Offset: 97556
+Preguntar por Junya.
+---
+# Offset: 97573
+Preguntar por Kurotaka.
+---
+# Offset: 97593
+Preguntar por Marina.
+---
+# Offset: 97611
+Preguntar por el Payaso Bob.
+---
+# Offset: 97626
+No importa.
+---

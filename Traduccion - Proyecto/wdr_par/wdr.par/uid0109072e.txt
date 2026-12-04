@@ -1,0 +1,55 @@
+﻿# Offset: 3146
+Con eso debería bastar.
+---
+# Offset: 3177
+No tengo palabras para agradecérselo, señor.
+---
+# Offset: 3208
+No te preocupes por eso. ¿Por qué sigues aquí, de todos modos?
+---
+# Offset: 3262
+Mi esposa trabaja en Kamurocho. Vine a buscarla, y
+esas... cosas me atacaron.
+---
+# Offset: 3348
+¿Y qué piensas hacer ahora?
+---
+# Offset: 3379
+Mi esposa y mi hijo son todo lo que tengo.
+Tengo que seguir buscando.
+---
+# Offset: 3437
+No te voy a detener. Solo ten cuidado, ¿sí?
+---
+# Offset: 3477
+Lo tendré. Y gracias de nuevo. Ojalá tuviera más
+que ofrecer, pero toma, al menos llévate esto.
+---
+# Offset: 3565
+Has obtenido un ｼ<Color:8>Staminan X<Color:Default>.ｼ
+---
+# Offset: 3615
+Usted también tenga cuidado. Eh, ¡no es que no sepa
+cuidarse solo!
+---
+# Offset: 3677
+Gracias.
+---
+# Offset: 3685
+¡Ah! ¡Z-Zombis!
+---
+# Offset: 3700
+¡¿Qué?!
+---
+# Offset: 3708
+Tch. Corre. Ve a buscar a tu mujer.
+---
+# Offset: 3741
+E-Está bien. ¡Buena suerte, señor!
+---
+# Offset: 3770
+¡Solo vete!
+---
+# Offset: 3781
+Muy bien, segundo asalto.
+---

@@ -1,0 +1,61 @@
+﻿# Offset: 3240
+Supongo que ahora te debo una.
+---
+# Offset: 3265
+No te preocupes.
+---
+# Offset: 3281
+Nos vemos por ahíｽ entonces. Tengo una vida a la que volver.
+---
+# Offset: 3332
+Que la disfrutes.
+---
+# Offset: 3339
+¿Cuál es tu plan?
+---
+# Offset: 3357
+Tengo que encontrar a un doctor.
+---
+# Offset: 3382
+¿Qué? ¿Te mordieron en algún lado?
+---
+# Offset: 3412
+No es para mí. Mi asistente está tirada allá atrás en la oficina.
+---
+# Offset: 3472
+¿Vas a regresar ahí adentro?
+---
+# Offset: 3500
+¿Por quéｽ quieres acompañarme?
+---
+# Offset: 3524
+Ni loca. Te dijeｽ que no soy Kazuma Kiryu.
+---
+# Offset: 3566
+Sí dijiste eso.
+---
+# Offset: 3584
+Pero puedo darte un buen datoｽ de todas formas.
+---
+# Offset: 3620
+¿Oh?
+---
+# Offset: 3624
+Un traficante de armas. Clandestino. Tampoco se limita a venderｽ. Puede
+tunear lo que ya tienes.
+---
+# Offset: 3720
+Menudo negocio.
+---
+# Offset: 3740
+Pasa por ahí si vas a regresar allá adentro.
+---
+# Offset: 3774
+¿Este dato tiene precio?
+---
+# Offset: 3801
+¿Qué clase de tipo le cobra a su compañero?
+---
+# Offset: 3837
+¿Compañerosｽ eh?
+---

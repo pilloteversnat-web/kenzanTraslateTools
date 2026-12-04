@@ -1,0 +1,232 @@
+﻿# Offset: 13597
+¡Uf! Qué montón de zombis.
+---
+# Offset: 13621
+Sí.
+---
+# Offset: 13627
+¿Por qué tuvo que correr hasta acá? ¡Espera, mira!
+---
+# Offset: 13671
+¡Oh, no! ¡Director!
+---
+# Offset: 13689
+¿Qué?
+---
+# Offset: 13695
+Es él... el director. Oh, pero mira toda esa sangre.
+---
+# Offset: 13753
+Lamento que terminara así. Entonces, ¿qué hacemos ahora?
+---
+# Offset: 13796
+No podemos dejar su cuerpo así.
+---
+# Offset: 13831
+Al menos deberíamos moverlo a donde no puedan llegar hasta él.
+---
+# Offset: 13887
+Supongo que tienes razón.
+---
+# Offset: 13911
+¡Por favor, Sr. Kiryu! ¡Tenemos que ir hasta allá!
+---
+# Offset: 13957
+De acuerdo, pero quédate pegado a mí.
+---
+# Offset: 13991
+¡Oye, Kudo! ¡Kudo, por aquí!
+---
+# Offset: 14019
+¿Qué caｷ?
+---
+# Offset: 14031
+¿Q-Quiere decir que sigue vivo, señor?!
+---
+# Offset: 14068
+¡¿Dejarás de mover la lengua, Kudo?!
+---
+# Offset: 14109
+¿Eh?
+---
+# Offset: 14114
+¡Esta es la escena de acción definitiva! ¡Haz rodar la cámara,
+rápido!
+---
+# Offset: 14180
+P-Pero venimos a salvarlo, señor!
+---
+# Offset: 14215
+¡¿Ya te olvidarás de mí?! ¡Ahora, deja de hacerte pato y
+empieza a grabar!
+---
+# Offset: 14290
+¡S-Sí, señor!
+---
+# Offset: 14302
+¿Qué está pasando aquí?
+---
+# Offset: 14324
+Quién sabe.
+---
+# Offset: 14335
+¡Kudo, está lista la cámara?!
+---
+# Offset: 14363
+¡S-Sí, señor! ¡Lista para rodar!
+---
+# Offset: 14390
+¡Excelente!
+---
+# Offset: 14401
+¡Ahora, tú el de ahí! ¡Empieza a reventar a esos zombis como loco!
+---
+# Offset: 14458
+¡Y... Acción!
+---
+# Offset: 14479
+¡Lo logramos! ¡Eso fue increíble, Sr. Kiryu!
+---
+# Offset: 14520
+¿Hum? ¿A dónde se fue el director?
+---
+# Offset: 14549
+¿Eh? Oh... ¿Ahora dónde se metió?
+---
+# Offset: 14585
+¿Estás ciego? ¡Por aquí, necio mortal!
+---
+# Offset: 14627
+¡¿Eh?!
+---
+# Offset: 14633
+¿Qué?
+---
+# Offset: 14639
+¡¿Señor?! ¡¿Q-Qué está haciendo?!
+---
+# Offset: 14669
+¡Silencio! ¡Ya no soy su director, soy el Soberano de los
+Muertos, el Rey de Kamurocho!
+---
+# Offset: 14756
+¿E-El de Kamurocho...?
+---
+# Offset: 14776
+¡Vamos, mis soldados inmortales! ¡Dancéense con sus entrañas!
+---
+# Offset: 14827
+¡S-Sr. Kiryu! ¡Creo que perdió la cabeza!
+---
+# Offset: 14862
+Eso parece.
+---
+# Offset: 14879
+¡Corte! ¡Dije corte! ¡Dejen de disparar, ya!
+---
+# Offset: 14920
+Pero pensé que...
+---
+# Offset: 14938
+¿Señor?
+---
+# Offset: 14944
+¡Jo, jo, vaya acción más increíble hubo ahí! ¿Captaste todo
+eso, Kudo?!
+---
+# Offset: 15016
+S-Sí, pero... no entiendo qué caｷ
+---
+# Offset: 15057
+¡Acción increíble! ¡Eso es lo que pasa! Solo quería
+subirle un nivel más.
+---
+# Offset: 15141
+Así que traje tantos zombis como pude.
+---
+# Offset: 15189
+Los trajo... P-Pero, señor, toda esa sangre. ¿Seguro
+que está bien?
+---
+# Offset: 15261
+¿Esto qué? Es sangre de efectos especiales. La usé para camuflarme
+entre los zombis.
+---
+# Offset: 15348
+Je, maldito idiota.
+---
+# Offset: 15367
+Eh, disculpe que pregunte, pero ¿no es usted Kazuma Kiryu?
+---
+# Offset: 15422
+¿Hum?
+---
+# Offset: 15426
+Ya sabe, el Dragón de Dojima, ¿el yakuza de leyenda?
+---
+# Offset: 15476
+¿Conoce al Sr. Kiryu, señor?
+---
+# Offset: 15501
+¡Lo sabía! ¡No puedo creer mi suerte! ¡Es usted!
+---
+# Offset: 15547
+¡Con todas esas tomas de pelea directo de sus puños, esta
+película será un éxito seguro!
+---
+# Offset: 15633
+No tenía idea de que fuera tan famoso, Sr. Kiryu.
+---
+# Offset: 15678
+Oh, discúlpeme. Soy Okamura, director de esta próxima
+gran producción.
+---
+# Offset: 15754
+¡Sr. Kiryu, no solo me salvó la vida, también salvó mi película!
+---
+# Offset: 15819
+Y por eso quiero agradecérselo. Tome, es lo mejor
+que puedo hacer.
+---
+# Offset: 15887
+Obtuviste algo de ｼ<Color:8>Sangre del Dragón<Color:Default>.ｼ
+---
+# Offset: 15948
+Supongo que me lo gané. ¿Ya terminaron de grabar?
+---
+# Offset: 15993
+¡Así es! ¡Recojamos todo!
+---
+# Offset: 16025
+¡¿En serio?! ¡¿Por fin terminamos, señor?!
+---
+# Offset: 16062
+Gracias a ti, Kudo, tenemos todas las tomas que necesitamos.
+---
+# Offset: 16115
+¡Estoy tan feliz que poｷ!
+---
+# Offset: 16139
+Aun así, tenemos mucho trabajo de edición y sonido por hacer. Ahora
+empieza el verdadero reto.
+---
+# Offset: 16224
+¡Sí, señor!
+---
+# Offset: 16233
+Bien, entonces vámonos. Tenemos una película que terminar,
+¡Kudo!
+---
+# Offset: 16296
+¡Entendido, señor!
+---
+# Offset: 16315
+Gracias de nuevo, Sr. Kiryu. Y esté atento a nuestro
+éxito de taquilla en un cine cerca de usted.
+---
+# Offset: 16407
+De acuerdo, lo haré.
+---
+# Offset: 16427
+Gracias, Sr. Kiryu. ¡Estoy sinceramente agradecido!
+---

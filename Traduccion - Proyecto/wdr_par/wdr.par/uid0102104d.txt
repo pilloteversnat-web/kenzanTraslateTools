@@ -1,0 +1,23 @@
+﻿# Offset: 992
+Has aprendido una nueva habilidad.
+
+Gana puntos de alma adicionales al subir de nivel (los niveles más altos
+otorgan más puntos de alma por nivel) y úsalos para aprender diversas
+habilidades útiles.
+---
+# Offset: 1174
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1330
+Consigue experiencia derrotando enemigos para subir de nivel.
+
+Al hacerlo, ampliarás la barra de salud y ganarás <Color:255,255,0,255>puntos de alma<Color:Default>,
+los cuales puedes usar para aprender nuevas habilidades.
+---
+# Offset: 1532
+Aprende nuevas habilidades en la pantalla de <Color:255,255,0,255>Habilidades<Color:Default> del menú de pausa.
+
+Intenta darle uso al punto de alma que acabas de ganar aprendiendo una nueva
+habilidad que te ayude en combate.
+---

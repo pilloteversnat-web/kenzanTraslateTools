@@ -1,0 +1,7 @@
+﻿# Offset: 320
+Vamos rumbo a Calle Suppon. Intenta no acabar
+muerto allá afuera.
+---
+# Offset: 381
+Gracias por el consejo.
+---

@@ -1,0 +1,13 @@
+﻿# Offset: 528
+Los vehículos y las armas que encuentres por la ciudad pueden
+usarse con <Sign:D> para abrirte paso entre multitudes de zombis.
+
+Algunos vehículos todavía pueden moverse, y otros solo sirven
+por su armamento.
+
+Los controles de cada tipo se muestran al acceder a ellos.
+---
+# Offset: 767
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---

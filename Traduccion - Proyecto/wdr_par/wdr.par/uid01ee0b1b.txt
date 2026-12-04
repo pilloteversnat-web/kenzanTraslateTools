@@ -1,0 +1,15 @@
+﻿# Offset: 636
+(Eso quitó tiempo valioso. Mejor regreso a la alcantarilla.)
+---
+# Offset: 696
+(Sí, ¡mejor me apuro!)
+---
+# Offset: 729
+(Me iré a pie.)
+---
+# Offset: 750
+Regresar a la alcantarilla.
+---
+# Offset: 774
+Seguir caminando.
+---

@@ -1,0 +1,10 @@
+﻿# Offset: 629
+(No puedo salir ahora mismo.)
+---
+# Offset: 658
+(Hay una salida por una alcantarilla más adelante.
+Aunque no vale la pena la molestia de abrirla.)
+---
+# Offset: 741
+(La alcantarilla de más adelante está bien sellada.)
+---

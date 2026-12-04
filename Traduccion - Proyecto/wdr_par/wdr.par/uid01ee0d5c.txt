@@ -1,0 +1,68 @@
+﻿# Offset: 1788
+Hay dos formas de entrar en la zona de cuarentena en
+Yakuza: Dead Souls.
+---
+# Offset: 1863
+La primera quedará clara a medida que sigas la historia y
+avances hacia cada destino objetivo.
+
+La alcantarilla de la que saliste con Nagahama es adonde debes ir para
+continuar la historia.
+---
+# Offset: 2049
+Los lugares que debes visitar para avanzar en la historia aparecen como puntos
+rojos parpadeantes en el mapa.
+---
+# Offset: 2146
+La segunda forma de entrar en cuarentena es a través de las puertas traseras
+de las que Hasegawa te informa en sus correos.
+
+Cuando entras por una puerta trasera, puedes acudir en ayuda de la gente
+atrapada en cuarentena y liberar tiendas aisladas.
+---
+# Offset: 2380
+Las ubicaciones de las puertas traseras se indican con los íconos de puerta en el mapa.
+---
+# Offset: 2444
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de Pausa con <Sign:21>.
+---
+# Offset: 2598
+El mapa circular que se muestra en la parte inferior izquierda de la pantalla de juego se
+llama minimapa.
+
+Muestra tus alrededores, así como los destinos objetivo, etc.
+Los lugares que aún no has visitado aparecen de color azul. Los detalles de estas
+zonas inexploradas son desconocidos, y puede haber callejones sin salida o
+atajos ocultos allí.
+---
+# Offset: 2909
+La opción Mapa en el menú de Pausa que se abre con <Sign:21> muestra
+una vista general de Kamurocho.
+
+También brinda información sobre la ubicación de tiendas y otras
+zonas importantes que te serán útiles mientras te desplazas.
+---
+# Offset: 3138
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de Pausa con <Sign:21>.
+---
+# Offset: 3292
+Algunas tiendas han quedado en cuarentena y aisladas de la
+civilización, y necesitan tu ayuda.
+
+Entra en la zona de cuarentena por una puerta trasera y derrota a
+todos los zombis en las inmediaciones de una tienda para liberarla. Podrás
+usar estas tiendas una vez que hayan sido liberadas.
+---
+# Offset: 3569
+Hasegawa te enviará correos informándote sobre las
+tiendas que necesitan tu ayuda.
+
+Haz tu mejor esfuerzo por acudir en auxilio de los establecimientos que
+han quedado aislados en la zona de cuarentena.
+---
+# Offset: 3750
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de Pausa con <Sign:21>.
+---

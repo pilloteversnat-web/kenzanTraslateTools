@@ -1,0 +1,40 @@
+﻿# Offset: 1536
+Perfecto. Ahora vámonos.
+---
+# Offset: 1560
+Perfecto.
+---
+# Offset: 1569
+Estoy herido, jefe.
+¿Qué tal si me pasas un botiquín de primeros auxilios?
+---
+# Offset: 1623
+Tu compañero no podrá pelear si su vida llega a cero.
+---
+# Offset: 1688
+<KeyConf:1>
+Presiona <Sign:0> mientras mantienes presionado <Sign:7> y tu compañero usará
+un botiquín de primeros auxilios para recuperarse.
+<KeyConf:0>
+Hay un límite en la cantidad de botiquines que lleva, así que vigila
+sus suministros.
+---
+# Offset: 1892
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 2047
+Seguiré tu ejemplo, jefe. Tú da la orden y ahí estaré.
+Pruébalo.
+---
+# Offset: 2124
+
+<KeyConf:1>En varios momentos de la historia, te acompañará
+un <Color:255,255,0,255>compañero<Color:Default>.
+
+Puedes darle órdenes con los botones direccionales mientras
+mantienes presionado <Sign:7>. Adapta tu estrategia a la
+situación del momento para obtener la máxima eficacia.
+
+<KeyConf:0>
+---

@@ -1,0 +1,4 @@
+﻿# Offset: 244
+Durante el modo de Batalla Libre, aparecerán zombis en
+muchos lugares distintos.
+---

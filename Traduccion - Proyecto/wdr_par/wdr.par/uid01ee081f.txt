@@ -1,0 +1,94 @@
+﻿# Offset: 4572
+(Hay mucho material de lectura aquí. Tal vez debería
+revisar algo.)
+---
+# Offset: 4651
+(Lo dejaré.)
+---
+# Offset: 4669
+(Es un periódico deportivo popular con un diseño único. Tiene
+artículos interesantes sobre lucha libre, carreras de caballos y la
+industria sexual.)
+---
+# Offset: 4803
+(Una revista publicada por Sony Magazines sobre los últimos
+productos digitales. Cubre equipos audiovisuales y aparatos
+electrónicos con comentarios únicos.)
+---
+# Offset: 4947
+(Una guía de TV quincenal publicada por Tokyo News Service. Tiene
+muchos lectores fieles gracias a sus reportajes especiales y
+contenido único.)
+---
+# Offset: 5080
+(Una revista semanal de Fuso Publishing dirigida a hombres de
+negocios. Tiene fama por sus reportajes ambiciosos y artículos
+enfocados en los jóvenes.)
+---
+# Offset: 5218
+(Una revista semanal masculina de Nihon Journal Publishing.
+Contiene mucha información sobre actividades de ocio y artículos de
+conciencia social.)
+---
+# Offset: 5359
+(Una revista de videojuegos multiformato publicada por Enterbrain. Es
+muy conocida por sus reseñas, columnas y colaboraciones de
+lectores.)
+---
+# Offset: 5487
+(Una revista dedicada al manga de mahjong publicada por Takeshobo.
+Los mangas que incluye son muy conocidos y retratan partidas llenas
+de tensión.)
+---
+# Offset: 5631
+(Una revista de entretenimiento publicada por Pia. Fundada hace casi
+40 años, se ha convertido en una biblia para los aficionados al
+entretenimiento.)
+---
+# Offset: 5761
+(Una revista semanal de cómics para hombres jóvenes de Kodansha.
+Incluye varios cómics exitosos, además de sesiones fotográficas de
+modelos espectaculares.)
+---
+# Offset: 5899
+(Una revista mensual publicada por Tokyo News Service. Los lectores
+hombres disfrutan especialmente las páginas sobre las mujeres hermosas
+de la televisión.)
+---
+# Offset: 6037
+(Una revista mensual sobre moda urbana. También incluye mucha
+información sobre música y cultura skate.)
+---
+# Offset: 6145
+Tokyo Sports
+---
+# Offset: 6158
+Pia
+---
+# Offset: 6162
+B.L.T.
+---
+# Offset: 6169
+TV Bros.
+---
+# Offset: 6178
+Weekly Famitsu
+---
+# Offset: 6193
+Weekly SPA!
+---
+# Offset: 6205
+Samurai Magazine
+---
+# Offset: 6222
+Weekly Young Magazine
+---
+# Offset: 6244
+Modern Mahjong
+---
+# Offset: 6259
+Shukan Jitsuwa
+---
+# Offset: 6274
+No importa.
+---

@@ -1,0 +1,131 @@
+﻿# Offset: 6747
+¡Oye! ¿Adónde demonios vas?
+---
+# Offset: 6779
+¡Uy, uy! ¡La que he liado!
+---
+# Offset: 6804
+¿Ah?
+---
+# Offset: 6809
+¡Oye! ¡Mira lo que hiciste!
+---
+# Offset: 6833
+Oh, perdón. Tu pastel.
+---
+# Offset: 6855
+Ay, está arruinado. Sé un cielo y ve a comprarme uno nuevo, ¿sí?
+---
+# Offset: 6919
+Eh, sí. Claro.
+---
+# Offset: 6938
+¿Aló? ¡Oh, hola! ¿Comida italiana? ¡Mmm! Claro que quiero ir. ¡Ven
+a buscarme ahora mismo! Así es. ¡Te espero! Chao.
+---
+# Offset: 7057
+¡Traje el pastel! Perdón por tardar tanto.
+---
+# Offset: 7096
+Oh, perdón. Ya no lo necesito.
+---
+# Offset: 7132
+¿Qué?
+---
+# Offset: 7138
+Surgió algo. Nos vemos la próxima vez, ¿vale?
+---
+# Offset: 7187
+¿La próxima vez? Eh, vale.
+---
+# Offset: 7210
+¡Oye! ¡Sin huevos!
+---
+# Offset: 7233
+¿Por qué dejas que una niñata egocéntrica te maneje
+como a un títere?
+---
+# Offset: 7312
+¿Eh?
+---
+# Offset: 7317
+¿Así que vas a hacer todo lo que ella diga, eh?
+---
+# Offset: 7376
+...
+---
+# Offset: 7380
+Esta mierda me enferma.
+---
+# Offset: 7409
+Disculpa.
+---
+# Offset: 7420
+¿Qué, tienes algo que decir?
+---
+# Offset: 7452
+Lo que dijiste hace un momento... Te admiro por eso.<Color:255,200,200,255>⑮<Color:Default>
+---
+# Offset: 7541
+¿Ah?
+---
+# Offset: 7546
+¿Te importa si te pregunto tu nombre?
+---
+# Offset: 7578
+¿Y por qué demonios tengo que decirte mi nombre?
+---
+# Offset: 7619
+Me llamo Saaya. Trabajo en un club llamado Jewel. Está aquí
+cerca. ¿Por qué no vienes a verme algún día?
+---
+# Offset: 7733
+Me estás tomando el pelo, ¿verdad? ¿Por qué voy a pagar buen dinero para beber
+con una mocosa egoísta como tú?
+---
+# Offset: 7827
+Nunca había conocido a un hombre que diga lo que realmente siente como tú
+lo haces. Todos los hombres que he conocido solo me adulan y me hacen la pelota.
+---
+# Offset: 7948
+Así que cuando te escuché gritar así, me sorprendió y me
+intrigó.
+---
+# Offset: 8019
+¿Ah, sí? Llama a los periódicos. ¿Por qué demonios debería importarme?
+A mí no me pagan por hacerte feliz.
+---
+# Offset: 8109
+Solo bebo con chicas que me agradan.
+---
+# Offset: 8141
+Está bien. En ese caso, me convertiré en el tipo de chica que te
+agrada.
+---
+# Offset: 8206
+Bueno, al menos tienes agallas. Eso te lo reconozco. No te
+achicas.
+---
+# Offset: 8275
+Está bien. De acuerdo. Iré a verte algún día.
+---
+# Offset: 8319
+¡¿De verdad?!
+---
+# Offset: 8330
+Pero si me aburres, me largo y no vuelvo más, ¿entendido?
+---
+# Offset: 8397
+¡Entendido! No te decepcionaré. Lo prometo.
+---
+# Offset: 8438
+<Color:8>
+<Color:Default>
+---
+# Offset: 8465
+Has obtenido su tarjeta de presentación.
+---
+# Offset: 8494
+("Jewel. Saaya Kawai." Quizás vaya a verla algún día cuando
+no tenga nada mejor que hacer.)
+---

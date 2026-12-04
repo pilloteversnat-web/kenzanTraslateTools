@@ -1,0 +1,97 @@
+﻿# Offset: 3948
+¿Listo, Majima? No creo que nos dejen tomarnos un descanso
+para ir de compras.
+---
+# Offset: 4030
+Sí, estoy bien.
+---
+# Offset: 4046
+Cuento con eso.
+---
+# Offset: 4068
+¡Señor Majima! ¡Un momentoｽ por favor!
+---
+# Offset: 4100
+¿Eh? ¿Te conozco?
+---
+# Offset: 4119
+Soy residente del Purgatorio. Señor Majimaｽ ¿ha oído
+hablar de ese suero antizombis que anda circulando?
+---
+# Offset: 4211
+Síｽ un tipo andaba vendiéndolo por aquí abajo.
+---
+# Offset: 4252
+No se deje engañarｽ señor. Es una estafa.
+---
+# Offset: 4288
+Han hecho una pequeña fortuna vendiéndoles vitaminas a
+ciudadanos ingenuos.
+---
+# Offset: 4357
+Son escoria de todas formasｽ pero una escoria especialmente
+estúpida si pensaron que se saldrían con la suya aquí abajo.
+---
+# Offset: 4465
+Ahora ya los tenemos huyendoｽ eso sí. Je...
+Buenoｽ cuídeseｽ señor.
+---
+# Offset: 4534
+(Jeｽ me lo imaginaba.)
+---
+# Offset: 4558
+¿Nos vamosｽ entonces?
+---
+# Offset: 4577
+Sí.
+---
+# Offset: 4583
+¡Señor Majima! ¡Un momentoｽ por favor!
+---
+# Offset: 4615
+¿Eh? ¿Te conozco?
+---
+# Offset: 4634
+Soy residente del Purgatorio. Señor Majimaｽ hemos analizado
+el supuesto suero antizombis. Es un simple multivitamínicoｽ
+señor.
+---
+# Offset: 4753
+Puesｽ mierda.
+---
+# Offset: 4765
+Son escoria de todas formasｽ pero una escoria especialmente
+estúpida si pensaron que se saldrían con la suya aquí abajo.
+---
+# Offset: 4874
+Ahora ya los tenemos huyendoｽ eso sí. Je...
+Buenoｽ cuídeseｽ señor.
+---
+# Offset: 4943
+(¿200 mil por unas vitaminas? La inflación es una
+mierda.)
+---
+# Offset: 4991
+¿Majima? ¿Está todo bien?
+---
+# Offset: 5021
+¿Eh? ¡Síｽ estoy bien, maldita sea!
+---
+# Offset: 5049
+Ehｽ genial...? ¿Nos vamosｽ entonces?
+---
+# Offset: 5079
+¡Sí!
+---
+# Offset: 5086
+Espera un segundo.
+---
+# Offset: 5106
+Está bien. Solo avísame cuando termines.
+---
+# Offset: 5152
+Estoy listo.
+---
+# Offset: 5162
+Espera un segundo.
+---

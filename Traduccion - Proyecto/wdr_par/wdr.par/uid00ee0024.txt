@@ -1,0 +1,138 @@
+﻿# Offset: 9280
+Hola. ¿Le tomo la orden?
+---
+# Offset: 9316
+¡Tío Kaz! ¡Quiero un <Color:8>Menú hamburguesa Rey Sonrisa<Color:Default>!
+---
+# Offset: 9383
+(Haruka quiere un <Color:8>Menú hamburguesa Rey Sonrisa<Color:Default>.)
+---
+# Offset: 9448
+De verdad quería un <Color:8>Menú hamburguesa Rey Sonrisa<Color:Default>...
+---
+# Offset: 9515
+Gracias.
+---
+# Offset: 9527
+¡Gracias, tío Kaz! ¡Me muero de hambre!
+---
+# Offset: 9572
+¡Estuvo riquísimo! ¡Eres el mejor, tío Kaz!
+---
+# Offset: 9619
+(Haruka se ve feliz.)
+---
+# Offset: 9646
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 9695
+Obtuviste <Color:8>Collar de Haruka<Color:Default>.
+---
+# Offset: 9749
+¡Graciasｽ tío Kaz! ¡Llévame contigo cuando juegues cho-han
+la próxima vez!
+---
+# Offset: 9819
+Haruka ahora predecirá el resultado en cho-han por ti de vez
+en cuando.
+---
+# Offset: 9894
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 9943
+Obtuviste <Color:8>Almuerzo de Haruka<Color:Default>.
+---
+# Offset: 9994
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 10043
+Obtuviste <Color:8>Botiquín de Haruka<Color:Default>.
+---
+# Offset: 10102
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 10151
+Obtuviste una <Color:8>Joya roja<Color:Default>.
+---
+# Offset: 10199
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 10248
+Obtuviste <Color:8>Amuleto de Haruka<Color:Default>.
+---
+# Offset: 10300
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 10349
+Obtuviste <Color:8>Chocolate de Haruka<Color:Default>.
+---
+# Offset: 10404
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 10453
+Obtuviste <Color:8>Caramelo de Haruka<Color:Default>.
+---
+# Offset: 10504
+Hola. ¿Desea su orden para llevar? ¿O comerá
+aquí?
+---
+# Offset: 10568
+Para llevar.
+---
+# Offset: 10575
+Que sea para llevar.
+---
+# Offset: 10590
+Para llevar.
+---
+# Offset: 10597
+Para llevar.
+---
+# Offset: 10604
+Claro que sí. Aquí tiene el menú.
+---
+# Offset: 10634
+Gracias, y que tenga un buen día.
+---
+# Offset: 10668
+Como aquí.
+---
+# Offset: 10683
+Comer aquí.
+---
+# Offset: 10693
+Como aquí.
+---
+# Offset: 10708
+Como aquí.
+---
+# Offset: 10723
+Claro que sí. Aquí tiene el menú.
+---
+# Offset: 10753
+Gracias, y que tenga un buen día.
+---
+# Offset: 10785
+(Estoy bastante lleno ahora mismo.)
+---
+# Offset: 10815
+Perdón, tengo que ir a un lugar.
+---
+# Offset: 10846
+Perdón, tengo que ir a un lugar.
+---
+# Offset: 10877
+Mala mía. Tengo cosas que hacer.
+---
+# Offset: 10905
+Perdón, ya me tengo que ir.
+---
+# Offset: 10931
+Está bien. Esperamos que vuelva a pasar por aquí algún día.
+---
+# Offset: 10978
+Para llevar.
+---
+# Offset: 10985
+Comer aquí.
+---

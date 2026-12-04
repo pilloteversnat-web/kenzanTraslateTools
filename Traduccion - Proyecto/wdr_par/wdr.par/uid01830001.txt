@@ -1,0 +1,20 @@
+﻿# Offset: 801
+(El bar New Serena. No hay razón para estar aquí ahora.)
+---
+# Offset: 852
+(El bar New Serena... No tiene sentido entrar aquí
+ahora mismo.)
+---
+# Offset: 915
+(Un antro para esos estirados. No es mi tipo de
+lugar.)
+---
+# Offset: 980
+(Parece un sitio bastante elegante. Aunque da la
+impresión de que está cerrado.)
+---
+# Offset: 1055
+(El bar New Serena... Algunos de los clientes
+habituales dan bastante miedo, y es solo para
+socios, así que intimida un poco.)
+---

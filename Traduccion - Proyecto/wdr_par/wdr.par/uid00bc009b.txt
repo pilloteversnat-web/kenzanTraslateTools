@@ -1,0 +1,34 @@
+﻿# Offset: 1562
+¿Higashiyama? ¿Qué demonios estás haciendo parado aquí?
+---
+# Offset: 1617
+¿¡Qu—?! ¡J-Jefe!
+---
+# Offset: 1632
+Creí que te dije que reunieras a los muchachos.
+---
+# Offset: 1676
+¡P-Perdón, jefe! Es Nojiri. El chico ha causado...
+algunos problemas.
+---
+# Offset: 1732
+¿Qué problemas?
+---
+# Offset: 1746
+Salió corriendo más allá del muro diciendo que iba a matar a todos
+los zombis.
+---
+# Offset: 1815
+¿¡Qué demonios?! ¿Y simplemente lo dejaste ir?
+---
+# Offset: 1856
+Voy entrando a buscarlo ahora mismo, jefe.
+¡No sea muy duro conmigo!
+---
+# Offset: 1909
+¿Qué? ¡Espera un momento!
+---
+# Offset: 1928
+(Supongo que ya entró. Genial. Ahora tengo que ir a
+traerlo de vuelta.)
+---

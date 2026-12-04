@@ -1,0 +1,30 @@
+﻿# Offset: 1012
+Estas barricadas son prototipos diseñados originalmente para
+ralentizar al enemigo en caso de una invasión hipotética
+a nuestro propio territorio.
+---
+# Offset: 1142
+Se construyeron para permitir levantar líneas defensivas
+rápidamente ante una emergencia.
+---
+# Offset: 1234
+Aún están en fase de prototipo, sin embargo, según escuché
+no ofrecen la mejor defensa.
+---
+# Offset: 1326
+La zona de cuarentena se expandirá conforme avance la historia.
+
+La situación en su interior también cambia a cada hora,
+así que conviene revisar el mapa constantemente.
+---
+# Offset: 1490
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1644
+Aunque en realidad no debería contarle esto a un civil.
+Haz como que no dije nada.
+---
+# Offset: 1729
+Obtuviste 500 puntos de experiencia.
+---

@@ -1,0 +1,443 @@
+﻿# Offset: 22684
+(No mientras tenga
+compañía...)
+---
+# Offset: 22715
+¡Disculpe!
+---
+# Offset: 22726
+¡Usted, el de ahí! ¡Espere un segundo!
+---
+# Offset: 22756
+¿Eh? ¿Quién demonios son ustedes?
+---
+# Offset: 22778
+¡Okamura! Me llamo Okamura, digo. ¡Hago películas!
+---
+# Offset: 22822
+¡Y yo soy su camarógrafo, Kudo!
+---
+# Offset: 22851
+Usted acaba de dispararle a algunos de esos zombis. ¿Verdad?
+---
+# Offset: 22900
+Tal vez lo hice. ¿A ustedes qué les importa?
+---
+# Offset: 22931
+Entonces... ¿Como a cuántos diría que les ha disparado? En total,
+me refiero.
+---
+# Offset: 22999
+¿Crees que llevo la cuenta? Eh, menos de un millón, más que
+un montón.
+---
+# Offset: 23068
+¡Ajá! ¡Excelente!
+---
+# Offset: 23085
+¡Por fin lo encontramos, señor!
+---
+# Offset: 23112
+¿Todo esto tiene algún sentido?
+---
+# Offset: 23140
+¡He estado buscando a alguien como usted durante mucho tiempo!
+---
+# Offset: 23196
+¿Eh?
+---
+# Offset: 23200
+¿Podría preguntarle su nombre, señor?
+---
+# Offset: 23228
+Es Majima.
+---
+# Offset: 23241
+Sr. Majima. Me gustaría hacerle una oferta, señor.
+---
+# Offset: 23289
+¿Consideraría protagonizar mi película?
+---
+# Offset: 23329
+Oh, vaya. Suena interesante.
+---
+# Offset: 23356
+¿Me escuchará, entonces?
+---
+# Offset: 23384
+Sí, ¿por qué no? Suéltalo.
+---
+# Offset: 23413
+¡Oh, gracias, señor!
+---
+# Offset: 23433
+Llevamos una semana grabando en Kamurocho. Grabando
+una película, quiero decir.
+---
+# Offset: 23507
+Una cinta de acción criminal de bajo presupuesto. Bien violenta.
+---
+# Offset: 23554
+Sin embargo, es mi debut, y yo... me dejé llevar un poco.
+---
+# Offset: 23615
+Me gasté todo el presupuesto en las escenas iniciales y el
+productor va a cancelar el proyecto.
+---
+# Offset: 23702
+Buen trabajo, genio.
+---
+# Offset: 23721
+Es muy amable, pero no, fue una tontería de mi parte.
+---
+# Offset: 23768
+Por fin tuve la oportunidad de dirigir y la eché a perder.
+---
+# Offset: 23819
+Kudo y yo estábamos ahogando nuestras penas, y las cosas se
+salieron un poco de control. Y cuando volvimos en sí...
+---
+# Offset: 23923
+¡La ciudad estaba infestada de zombis!
+---
+# Offset: 23959
+Edificios derrumbados, autos en llamas y una horda de muertos
+vivientes...
+---
+# Offset: 24024
+Sé que soy una persona terrible por esto, pero me emocioné mucho.
+¡Es como tener una segunda oportunidad!
+---
+# Offset: 24117
+¿Cómo así?
+---
+# Offset: 24134
+¡Todo es gratis! ¡Es una superproducción de zombis ya lista!
+---
+# Offset: 24187
+Sin extras a los que pagar, sin sets que construir, sin animación por computadora...
+---
+# Offset: 24242
+¡Kamurocho es un festín de efectos especiales ahora mismo!
+---
+# Offset: 24296
+Ya tengo nuestro nuevo guion. Lo único que nos falta ahora es un protagonista.
+---
+# Offset: 24348
+¡Sr. Majima, lo quiero a usted para el papel!
+---
+# Offset: 24385
+Mierda, de verdad eres una persona terrible, ¿no?
+---
+# Offset: 24435
+¡Me encanta!
+---
+# Offset: 24455
+¡Por favor, señor! ¡Diga que aceptará el trabajo!
+---
+# Offset: 24493
+Sí, bueno, ¿y cómo viene mi tajada?
+---
+# Offset: 24530
+Eh... Como mencioné antes, nuestro presupuesto está agotado.
+---
+# Offset: 24579
+Así que, mm... Uf, qué difícil es decir esto. Sería ad honorem.
+---
+# Offset: 24633
+De verdad eres estúpido. ¿Por qué demonios te ayudaría a ti, pedazo de
+codicioso, gratis?
+---
+# Offset: 24712
+Lo estuve observando mientras destrozaba a toda una manada de
+zombis, señor.
+---
+# Offset: 24781
+Tuvo un brillo en los ojos todo el tiempo. ¡No, un fuego!
+Por eso me acerqué a usted.
+---
+# Offset: 24867
+Supe por instinto que usted estaba hecho para el papel.
+---
+# Offset: 24913
+Entonces, ¿qué dice, Sr. Majima? ¡Se lo ruego! ¿Lo aceptará?
+---
+# Offset: 24978
+¡Claro! ¿Por qué demonios no?
+---
+# Offset: 25002
+¿Lo hará? ¿En serio?!
+---
+# Offset: 25021
+¿¡Lo hará?!
+---
+# Offset: 25036
+Eso sí, te advierto que no hago cosas a medias. Si vamos a hacer
+esto, lo vamos a hacer bien.
+---
+# Offset: 25125
+¡No me conformaría con menos!
+---
+# Offset: 25154
+¡Oh, gracias, Sr. Majima!
+---
+# Offset: 25181
+¡Muy bien! Entonces, ¿por dónde empezamos?
+---
+# Offset: 25213
+¡Escena 34! ¡La pelea en el callejón trasero!
+---
+# Offset: 25245
+¿Ya tienes un callejón elegido?
+---
+# Offset: 25274
+¡Por supuesto! Por aquí, por favor.
+---
+# Offset: 25306
+No tengo tiempo para esto.
+---
+# Offset: 25328
+¿Qué? Pero si usted...
+---
+# Offset: 25345
+Tengo mis propios asuntos que resolver, compadre. Sigue buscando.
+---
+# Offset: 25393
+Es inútil...
+---
+# Offset: 25410
+¿Me estás tomando el pelo? ¿Gratis? Lárgate.
+---
+# Offset: 25455
+Ya... ya veo.
+---
+# Offset: 25467
+De vuelta al punto de partida, supongo.
+---
+# Offset: 25499
+¡Ah! ¡Sr. Majima! ¿Tiene un momento para charlar?
+---
+# Offset: 25545
+Sí, por qué no. Suéltalo.
+---
+# Offset: 25574
+¡Oh, gracias, señor!
+---
+# Offset: 25594
+Llevamos una semana grabando en Kamurocho. Grabando
+una película, quiero decir.
+---
+# Offset: 25668
+Una cinta de acción criminal de bajo presupuesto. Bien violenta.
+---
+# Offset: 25715
+Sin embargo, es mi debut, y yo... me dejé llevar un poco.
+---
+# Offset: 25776
+Me gasté todo el presupuesto en las escenas iniciales y el
+productor va a cancelar el proyecto.
+---
+# Offset: 25863
+Buen trabajo, genio.
+---
+# Offset: 25882
+Es muy amable, pero no, fue una tontería de mi parte.
+---
+# Offset: 25929
+Por fin tuve la oportunidad de dirigir y la eché a perder.
+---
+# Offset: 25980
+Kudo y yo estábamos ahogando nuestras penas, y las cosas se
+salieron un poco de control. Y cuando volvimos en sí...
+---
+# Offset: 26084
+¡La ciudad estaba infestada de zombis!
+---
+# Offset: 26120
+Edificios derrumbados, autos en llamas y una horda de
+muertos vivientes...
+---
+# Offset: 26185
+Sé que soy una persona terrible por esto, pero me emocioné mucho.
+¡Es como tener una segunda oportunidad!
+---
+# Offset: 26278
+¿Cómo así?
+---
+# Offset: 26295
+¡Todo es gratis! ¡Es una superproducción de zombis ya lista!
+---
+# Offset: 26348
+Sin extras a los que pagar, sin sets que construir, sin animación por computadora...
+---
+# Offset: 26403
+¡Kamurocho es un festín de efectos especiales ahora mismo!
+---
+# Offset: 26457
+Ya tengo nuestro nuevo guion. Lo único que nos falta ahora es un protagonista.
+---
+# Offset: 26509
+¡Sr. Majima, lo quiero a usted para el papel!
+---
+# Offset: 26546
+Mierda, de verdad eres una persona terrible.
+---
+# Offset: 26585
+¡Me encanta!
+---
+# Offset: 26605
+¡Por favor, señor! ¡Diga que aceptará el trabajo!
+---
+# Offset: 26643
+Sí, bueno, ¿y cómo viene mi tajada?
+---
+# Offset: 26680
+Eh... Como mencioné antes, nuestro presupuesto está agotado.
+---
+# Offset: 26729
+Así que, mm... Uf, qué difícil es decir esto. Sería ad honorem.
+---
+# Offset: 26783
+De verdad eres estúpido. ¿Por qué demonios te ayudaría a ti,
+pedazo de codicioso, gratis?
+---
+# Offset: 26862
+Lo estuve observando mientras destrozaba a toda una manada de
+zombis, señor.
+---
+# Offset: 26931
+Tuvo un brillo en los ojos todo el tiempo. ¡No, un fuego!
+Por eso me acerqué a usted.
+---
+# Offset: 27017
+Supe por instinto que usted estaba hecho para el papel.
+---
+# Offset: 27063
+Entonces, ¿qué dice, Sr. Majima? ¡Se lo ruego! ¿Lo aceptará?!
+---
+# Offset: 27129
+¡Claro! ¿Por qué demonios no?
+---
+# Offset: 27153
+¿Lo hará? ¿En serio?!
+---
+# Offset: 27172
+¿¡Lo hará?!
+---
+# Offset: 27187
+Eso sí, te advierto que no hago cosas a medias. Si vamos a hacer
+esto, lo vamos a hacer bien.
+---
+# Offset: 27276
+¡No me conformaría con menos!
+---
+# Offset: 27305
+¡Oh, gracias, Sr. Majima!
+---
+# Offset: 27332
+¡Muy bien! Entonces, ¿por dónde empezamos?
+---
+# Offset: 27364
+¡Escena 34! ¡La pelea en el callejón trasero!
+---
+# Offset: 27396
+¿Ya tienes un callejón elegido?
+---
+# Offset: 27425
+¡Por supuesto! Por aquí, por favor.
+---
+# Offset: 27457
+No tengo tiempo para esto.
+---
+# Offset: 27479
+¿Qué? Pero si usted...
+---
+# Offset: 27496
+Tengo mis propios asuntos que resolver, compadre. Sigue buscando.
+---
+# Offset: 27544
+Es inútil...
+---
+# Offset: 27561
+¿Me estás tomando el pelo? ¿Gratis? Lárgate.
+---
+# Offset: 27606
+Ya... ya veo.
+---
+# Offset: 27618
+De vuelta al punto de partida, supongo.
+---
+# Offset: 27654
+¡Ah! ¡Sr. Majima! ¿Hay... hay alguna forma de convencerlo
+de que acepte el papel?
+---
+# Offset: 27737
+¡Claro! ¿Por qué demonios no?
+---
+# Offset: 27761
+¿Lo hará? ¿En serio?!
+---
+# Offset: 27780
+¿¡Lo hará?!
+---
+# Offset: 27795
+Eso sí, te advierto que no hago cosas a medias. Si vamos a hacer
+esto, lo vamos a hacer bien.
+---
+# Offset: 27884
+¡No me conformaría con menos!
+---
+# Offset: 27913
+¡Oh, gracias, Sr. Majima!
+---
+# Offset: 27940
+¡Muy bien! Entonces, ¿por dónde empezamos?
+---
+# Offset: 27972
+¡Escena 34! ¡La pelea en el callejón trasero!
+---
+# Offset: 28004
+¿Ya tienes un callejón elegido?
+---
+# Offset: 28033
+¡Por supuesto! Por aquí, por favor.
+---
+# Offset: 28065
+¿Me estás tomando el pelo? ¿Gratis? Lárgate.
+---
+# Offset: 28110
+Ya... ya veo.
+---
+# Offset: 28122
+De vuelta al punto de partida, supongo.
+---
+# Offset: 28155
+Suéltalo.
+---
+# Offset: 28169
+No tengo tiempo.
+---
+# Offset: 28189
+¡Claro! ¿Por qué demonios no?
+---
+# Offset: 28213
+Lárgate.
+---
+# Offset: 28223
+Suéltalo.
+---
+# Offset: 28237
+No tengo tiempo.
+---
+# Offset: 28257
+¡Claro! ¿Por qué demonios no?
+---
+# Offset: 28281
+Lárgate.
+---
+# Offset: 28291
+¡Claro! ¿Por qué demonios no?
+---
+# Offset: 28315
+Lárgate.
+---

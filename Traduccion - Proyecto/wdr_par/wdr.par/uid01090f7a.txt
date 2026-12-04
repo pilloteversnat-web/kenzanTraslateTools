@@ -1,0 +1,21 @@
+﻿# Offset: 1478
+¡Mierda! ¡Todos, por aquí! ¡Rápido!
+---
+# Offset: 1513
+¡Tú!
+---
+# Offset: 1518
+Ustedes otra vez. ¿Qué pasó? ¿Encontraron al otro equipo?
+---
+# Offset: 1574
+¡No, ya no están! ¡Nos dejaron atrás!
+---
+# Offset: 1613
+Genial... ¡Bueno, síganme!
+---
+# Offset: 1642
+Llevamos civiles con nosotros. No podemos dejarlos.
+---
+# Offset: 1692
+Yo los cubro a todos. ¡Vamos ya!
+---

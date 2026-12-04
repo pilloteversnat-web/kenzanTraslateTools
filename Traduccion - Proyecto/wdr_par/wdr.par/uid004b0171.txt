@@ -1,0 +1,47 @@
+﻿# Offset: 2117
+¡Siento mucho llegar tan tarde! Llevas esperando como
+treinta minutos, ¿verdad?
+---
+# Offset: 2207
+¿Qué? Oh, no pasa nada. No me molesta en lo absoluto.
+---
+# Offset: 2256
+¿Qué estás haciendo ahí?
+---
+# Offset: 2282
+Me estoy divirtiendo un rato en 777 Town.
+---
+# Offset: 2315
+¿777 Town? ¿Qué es eso?
+---
+# Offset: 2338
+Es un sitio web de pachinko. Puedes jugar pachinko o tragamonedas
+las 24 horas del día. ¡Incluso en las máquinas más recientes!
+---
+# Offset: 2431
+Vaya. Suena como una excelente manera de pasar un rato libre.
+Bueno, ¿nos vamos ya?
+---
+# Offset: 2515
+¡No, espera! ¡Esta es la mejor parte! ¿Me das, digamos,
+otros treinta minutos más o menos?
+---
+# Offset: 2601
+¿¡Qué?!
+---
+# Offset: 2608
+(777 Town, ¿eh? Suena como algo de lo que querrían oír
+hablar en el club de anfitrionas.)
+---
+# Offset: 2695
+(777 Town, ¿eh? Suena como algo de lo que querrían oír
+hablar en el club de anfitrionas.)
+---
+# Offset: 2779
+(777 Town, ¿eh? Suena como algo de lo que querrían oír
+hablar en el club de anfitrionas.)
+---
+# Offset: 2863
+(777 Town, ¿eh? Suena como algo de lo que querrían oír
+hablar en el club de anfitrionas.)
+---

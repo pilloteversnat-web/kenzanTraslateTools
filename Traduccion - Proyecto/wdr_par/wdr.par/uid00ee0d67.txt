@@ -1,0 +1,41 @@
+﻿# Offset: 1436
+Lo recuerdo bien... Hace unos años, unos matones empezaron
+a molestarme, y este tipo vino a ayudarme.
+---
+# Offset: 1544
+Tumbó a esa escoria como moscas, uno tras
+otro. Fue todo un espectáculo...
+---
+# Offset: 1633
+Cuando llegues al final de una historia secundaria,
+se mostrará un ícono 完 o 終.
+
+Puedes ver el estado de las historias secundarias que
+hayas jugado en el menú de pausa en
+Misiones > Historias secundarias.
+---
+# Offset: 1818
+完 indica que lograste el mejor final. Si las decisiones que
+tomaste o las acciones que hiciste no fueron suficientes,
+recibirás 終 en esa historia secundaria.
+---
+# Offset: 1976
+Cuando logras el mejor final y obtienes un ícono 完, ganas más
+experiencia y mejores recompensas, pero un resultado 終 igual
+cuenta para tu porcentaje de completado total.
+---
+# Offset: 2144
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 2298
+Quería mostrarle mi agradecimiento, pero se fue sin
+aceptar nada.
+---
+# Offset: 2373
+¿Cuántos años han pasado ya? Kamurocho sí que ha
+cambiado. Y también mi preferencia sexual...
+---
+# Offset: 2471
+Obtuviste 500 puntos de experiencia.
+---

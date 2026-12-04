@@ -1,0 +1,58 @@
+﻿# Offset: 3025
+¡Ja! Bingo.
+---
+# Offset: 3037
+Bueno, hora de recargar y volver a cazar.
+---
+# Offset: 3086
+¿J-Jefe? ¿Eres tú?
+---
+# Offset: 3104
+¿Eh? ¿Qué carajo haces aquí metido?
+---
+# Offset: 3141
+Estaba escondido, jefe. Esas cosas atraparon a todos los demás.
+---
+# Offset: 3194
+Solo me alegra que estés bien.
+---
+# Offset: 3221
+Claro que estoy bien. Algo tan divertido como esto no pasa
+todos los días.
+---
+# Offset: 3289
+¿Crees que voy a palmarla antes de poder disfrutarlo?
+---
+# Offset: 3338
+Tan duro como siempre, jefe...
+---
+# Offset: 3361
+Ah, cierto. Pasó por aquí hace un rato una tipa bien insistente.
+Me dijo que te diera esto.
+---
+# Offset: 3457
+...
+---
+# Offset: 3461
+¿Qué dice?
+---
+# Offset: 3476
+Je, je, je... Supongo que no soy el único divirtiéndose con esto.
+---
+# Offset: 3540
+Dice que si voy a tumbar zombis, hará que valga
+la pena.
+---
+# Offset: 3612
+¿Cómo así?
+---
+# Offset: 3620
+¿A quién le importa? De todos modos, voy a volver a lo mío. Tú sigue
+escondiéndote, o lo que sea que hagas.
+---
+# Offset: 3712
+¡S-Sí, señor! ¡Tenga cuidado ahí afuera, jefe!
+---
+# Offset: 3756
+¡Bueno! ¡Hora de tomar esta munición y volver a la cacería!
+---

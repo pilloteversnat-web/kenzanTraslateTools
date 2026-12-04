@@ -1,0 +1,94 @@
+﻿# Offset: 4746
+Gracias por ir al frente, amigo. Solo llegué hasta aquí porque
+te seguí.
+---
+# Offset: 4818
+Maldito aprovechado.
+---
+# Offset: 4835
+La salida que mencioné está en la calle Suppon. Iré contigo.
+---
+# Offset: 4894
+Solo necesito otro segundo aquí.
+---
+# Offset: 4927
+De acuerdo. Tú solo avisa.
+---
+# Offset: 4957
+Gracias. Guía el camino.
+---
+# Offset: 4974
+Bien, vámonos.
+---
+# Offset: 4991
+Espera, ¿tiraste tus armas?! Escuché rumores de que estabas
+loco, pero caramba...
+---
+# Offset: 5067
+Obtuviste una ｼ<Color:8>Nueva Balalaika<Color:Default>.ｼ
+---
+# Offset: 5120
+Obtuviste una ｼ<Color:8>Pistola Automática Grande<Color:Default>.ｼ
+---
+# Offset: 5181
+Más vale prevenir que lamentar, ¿no? Ahora movámonos.
+---
+# Offset: 5232
+Solo llevar un arma encima no te sirve de nada. Tienes que
+<Color:255,255,0,255>equiparla<Color:Default>.
+---
+# Offset: 5336
+Inténtalo con las armas que acabas de recoger. Nos iremos cuando
+termines.
+---
+# Offset: 5405
+Los objetos equipables se dividen en tres tipos principales: armas, armadura corporal
+y accesorios.
+
+Estos objetos no tienen efecto hasta que se equipan.
+---
+# Offset: 5545
+<Color:255,255,0,255>Equipa<Color:Default> objetos desde el menú de pausa para usarlos u obtener
+el beneficio de sus efectos.
+
+Una vez equipadas, las armas de fuego pueden seleccionarse durante el combate usando los
+botones direccionales.
+---
+# Offset: 5752
+Intenta equipar ahora la "<Color:8>Nueva Balalaika<Color:Default>" o la "<Color:8>Pistola Automática Grande<Color:Default>".
+---
+# Offset: 5867
+Espera, ¿tiraste tus armas?! Escuché rumores de que estabas
+loco, pero caramba...
+---
+# Offset: 5943
+Obtuviste una ｼ<Color:8>Nueva Balalaika<Color:Default>.ｼ
+---
+# Offset: 5996
+Obtuviste una ｼ<Color:8>Pistola Automática Grande<Color:Default>.ｼ
+---
+# Offset: 6057
+Y asegúrate de <Color:255,255,0,255>equiparlas<Color:Default>.
+---
+# Offset: 6121
+Los objetos equipables se dividen en tres tipos principales: armas, armadura corporal
+y accesorios.
+
+Estos objetos no tienen efecto hasta que se equipan.
+---
+# Offset: 6261
+<Color:255,255,0,255>Equipa<Color:Default> objetos desde el menú de pausa para usarlos u obtener
+el beneficio de sus efectos.
+
+Una vez equipadas, las armas de fuego pueden seleccionarse durante el combate usando los
+botones direccionales.
+---
+# Offset: 6468
+Intenta equipar ahora la "<Color:8>Nueva Balalaika<Color:Default>" o la "<Color:8>Pistola Automática Grande<Color:Default>".
+---
+# Offset: 6583
+Gracias.
+---
+# Offset: 6591
+Solo un segundo.
+---

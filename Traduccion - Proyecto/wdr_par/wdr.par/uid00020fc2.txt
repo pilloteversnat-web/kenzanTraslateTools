@@ -1,0 +1,49 @@
+﻿# Offset: 1732
+Buena elección. ¿Sabes mucho sobre armas?
+---
+# Offset: 1772
+Lo mismo que cualquiera, supongo. Solo seguí mi instinto.
+---
+# Offset: 1831
+¿Qué tal si te explico lo más destacado?
+---
+# Offset: 1878
+Primero, tienes la Pistola Automática Grande.
+---
+# Offset: 1922
+Es lenta y patea como una mula, pero cada disparo es
+otra cosa.
+---
+# Offset: 1992
+Probablemente atraviese dos o tres zombis. Además usa
+munición de pistola, así que no te quedarás sin balas.
+---
+# Offset: 2088
+Luego, las Gemelas Macedonias. Un par bastante lindo.
+---
+# Offset: 2135
+Son más de tu estilo que una sola pistola, ¿no? Pueden ser
+tus nuevas armas de confianza.
+---
+# Offset: 2212
+Dispararás mucho más rápido con dos armas que con una, y
+seguirás sin tener que preocuparte por la munición.
+---
+# Offset: 2308
+Por último está la Nueva Balalaika. Un subfusil.
+---
+# Offset: 2356
+No tiene rival en fuego rápido, lo que significa que
+puedes barrer con una multitud o hacer trizas a un
+solo objetivo.
+---
+# Offset: 2464
+Lo malo es que sin modificaciones serias, tiembla como
+un adicto. Además tendrás que alimentarla con Munición de
+Subfusil.
+---
+# Offset: 2588
+Si te quedas sin ella, es inútil, así que vigila tu
+munición, ¿sí? Puedes comprar más o intentar rebuscar
+por ahí.
+---

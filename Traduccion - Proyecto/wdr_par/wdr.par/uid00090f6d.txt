@@ -1,0 +1,39 @@
+﻿# Offset: 1588
+Muchas gracias, señor Goda.
+---
+# Offset: 1617
+No hay problema.
+---
+# Offset: 1628
+Aun así, estoy seguro de que las personas a las que ayudaste valoran lo
+que hiciste.
+---
+# Offset: 1699
+Algunos quizá quieran recompensarte de alguna manera.
+---
+# Offset: 1735
+Ahora, en cuanto a nuestro propio trato, toma.
+---
+# Offset: 1772
+Obtuviste la ｼ<Color:8>Llave del Montacargas<Color:Default>.ｼ
+---
+# Offset: 1825
+¿Una llave?
+---
+# Offset: 1832
+Ve hacia la Torre Millennium, y justo antes del bulevar Taihei
+encontrarás un callejón a tu derecha.
+---
+# Offset: 1932
+Hay un montacargas estacionado ahí. Ya tiene su buen uso,
+pero todavía funciona.
+---
+# Offset: 2013
+Gracias. Entonces me voy.
+---
+# Offset: 2036
+Cuídese, señor Goda.
+---
+# Offset: 2057
+De acuerdo.
+---

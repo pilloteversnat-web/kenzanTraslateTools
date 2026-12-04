@@ -1,0 +1,9 @@
+﻿# Offset: 554
+¡Aaaah!
+---
+# Offset: 561
+¡A-Ayuda! ¡Por favor!
+---
+# Offset: 577
+Ugh, bien. ¡Vamos, síganme!
+---

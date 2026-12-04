@@ -1,0 +1,13 @@
+﻿# Offset: 848
+Conseguiste la <Color:8>Medicina para la fiebre<Color:Default>.
+---
+# Offset: 903
+(Bien, de vuelta a New Serena.)
+---
+# Offset: 932
+(Me preocupa Hana. Mejor me apuro a ir con el doctor.)
+---
+# Offset: 981
+Serias idiota si no le echaras un vistazo a ese traficante
+de armas mientras estas aqui. Solo digo.
+---

@@ -1,0 +1,180 @@
+﻿# Offset: 7322
+Quiero llevar algo de alegría a la gente de esta ciudad con
+la comida de Watamin-chi.
+---
+# Offset: 7402
+¿Qué dices? ¿Nos ayudarás en esta misión?
+---
+# Offset: 7454
+¿Eh? ¡Oh! ¡Bienvenido a Watamin-chi, restaurante de parrilla al carbón!
+---
+# Offset: 7514
+¿Qué fue eso?
+---
+# Offset: 7529
+Oh, disculpe. Fuerza de la costumbre.
+---
+# Offset: 7563
+¿Qué hacen ustedes dos aquí discutiendo, de todos modos? Mejor váyanse
+corriendo, antes de que los atrapen los zombis.
+---
+# Offset: 7654
+¡Eso es lo que he estado tratando de decirle! Eres más razonable
+de lo que pareces, señor.
+---
+# Offset: 7743
+¡Hanada! ¿Cómo puedes ser tan grosero con nuestro cliente?
+---
+# Offset: 7792
+¿¡Cliente!? ¡Esto es una emergencia! ¿O ya olvidaste
+esos zombis que casi nos matan ahí atrás?!
+---
+# Offset: 7904
+Me disculpo, señor. Debí haberlo entrenado mejor que eso.
+Espero que pueda disculparnos.
+---
+# Offset: 7994
+¡Jefe, cuándo lo vas a entender?! ¡No puedes dirigir un
+restaurante en estas condiciones!
+---
+# Offset: 8083
+¿Un restaurante? ¿Aquí? Eso es buscarse la muerte, amigo.
+---
+# Offset: 8137
+Tal vez tengas razón. Solo quería llevar un poco de felicidad
+a los sobrevivientes de aquí.
+---
+# Offset: 8223
+¡Bien! ¡Por fin estás empezando a entrar en razón! ¡Ahora salgamos
+de aquí, jefe!
+---
+# Offset: 8305
+Me temo que tu amigo aquí tiene razón.
+---
+# Offset: 8339
+¡Pero no puedo quedarme de brazos cruzados sin hacer nada! ¡Tiene que haber
+algo que podamos hacer!
+---
+# Offset: 8421
+¡Ya basta! ¡Estoy harto de todo esto!
+---
+# Offset: 8456
+Bueno, ¿qué me dice usted, señor?
+---
+# Offset: 8482
+¿Eh?
+---
+# Offset: 8487
+¿Cree que podría ayudarme?
+---
+# Offset: 8519
+Me doy cuenta por esa mano que tienes para las armas de que no eres un tipo
+cualquiera.
+---
+# Offset: 8589
+¿Qué quieres que haga?
+---
+# Offset: 8612
+Soy el director general de Watamin-chi. Nuestro restaurante de parrilla al carbón
+se basa en tres principios: ambiente, comida deliciosa
+y servicio.
+---
+# Offset: 8745
+De acuerdo...
+---
+# Offset: 8753
+Sin importar las circunstancias, mientras tengamos estas
+tres cosas, podemos abrir un restaurante Watamin-chi.
+---
+# Offset: 8865
+Quiero llevar algo de alegría a la gente de esta ciudad con
+la comida de Watamin-chi.
+---
+# Offset: 8945
+¿Qué dices? ¿Nos ayudarás en esta misión?
+---
+# Offset: 8996
+Lo siento, amigo. Tendrás que buscar a alguien más.
+---
+# Offset: 9043
+¿No? Entiendo. No debí pedirle algo así a un completo
+desconocido. Por favor, discúlpeme.
+---
+# Offset: 9140
+¡Pero si te llevo diciendo, jefe! ¡Tenemos que salir
+de aquí!
+---
+# Offset: 9209
+Suena interesante. Le entro.
+---
+# Offset: 9237
+¿En serio?!
+---
+# Offset: 9255
+¡Muchas gracias, señor! ¿Me permite preguntarle su nombre?
+---
+# Offset: 9302
+Goda. Ryuji Goda. Entonces, ¿por dónde empiezo?
+---
+# Offset: 9341
+Bueno, como dije, Watamin-chi se basa en tres principios:
+ambiente, comida deliciosa y servicio.
+---
+# Offset: 9444
+Me gustaría que empezaras aportando el primero: el ambiente.
+---
+# Offset: 9502
+De acuerdo. ¿Pero cómo?
+---
+# Offset: 9517
+Bueno, nos acaban de atacar unos zombis y me temo que se
+llevaron nuestro letrero de Watamin-chi.
+---
+# Offset: 9614
+¿Letrero? ¿Qué andas haciendo cargando una cosa así?
+---
+# Offset: 9677
+Íbamos a montar un restaurante aquí en la
+zona de cuarentena.
+---
+# Offset: 9744
+Nuestro letrero es la cara familiar que recibe al cliente y
+crea el ambiente. No sería Watamin-chi
+sin él.
+---
+# Offset: 9872
+¡Por eso necesito que lo recuperes de los zombis!
+---
+# Offset: 9927
+De acuerdo. ¿Y dónde está ese letrero ahora?
+---
+# Offset: 9960
+Para ser sincero, no tengo idea. ¡El ataque de los zombis llegó tan
+rápido! Cuando terminó, el letrero ya no estaba.
+---
+# Offset: 10063
+Eso fue en la calle Shichifuku. Tal vez todavía haya alguna
+pista por ahí.
+---
+# Offset: 10131
+Hmm. Está bien. Veré qué puedo hacer.
+---
+# Offset: 10171
+¡Gracias, señor Goda! ¡Contamos con usted!
+---
+# Offset: 10215
+¡El director general y yo lo estaremos esperando justo afuera de la
+zona de cuarentena!
+---
+# Offset: 10290
+Le entro.
+---
+# Offset: 10301
+Busca a alguien más.
+---
+# Offset: 10321
+Le entro.
+---
+# Offset: 10332
+Busca a alguien más.
+---

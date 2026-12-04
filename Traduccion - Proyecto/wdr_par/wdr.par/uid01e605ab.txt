@@ -1,0 +1,69 @@
+﻿# Offset: 3559
+Majima. ¿Dónde demonios te habías metido?
+---
+# Offset: 3602
+Uf, ¿otra vez tú, Azumi?
+---
+# Offset: 3625
+¡Tú estabas a cargo de la seguridad! ¿Cuántos hombres crees
+que hemos perdido?
+---
+# Offset: 3697
+¿Ja? ¿Cómo va a ser culpa mía? Estás ladrando en el árbol
+equivocado, perra.
+---
+# Offset: 3765
+¿De quién es la culpa, entonces? ¿Hum?
+---
+# Offset: 3794
+Del tipo que mandó a los zombis, imbécil.
+---
+# Offset: 3836
+Tú... ¿Te estás burlando de mí?
+---
+# Offset: 3864
+Basta. Este no es el momento.
+---
+# Offset: 3891
+Pero...
+---
+# Offset: 3898
+Es un alivio ver que estás bien, Majima.
+---
+# Offset: 3945
+Tú también, jefe.
+---
+# Offset: 3960
+Hemos perdido casi la mitad de la vieja guardia.
+El Clan Tojo... Todo Kamurocho está al límite.
+---
+# Offset: 4060
+Parece que sí.
+---
+# Offset: 4072
+Y he escuchado rumores inquietantes.
+---
+# Offset: 4109
+¿Oh?
+---
+# Offset: 4113
+Parece que el brote empezó con un ataque a nuestras
+oficinas en Kamurocho.
+---
+# Offset: 4185
+Eso significa que alguien está atacando al Tojo a propósito.
+---
+# Offset: 4239
+Ese mocoso de mierda, Nikaido, pasó a saludarme de camino
+para acá.
+---
+# Offset: 4307
+Con eso queda claro. Goda está detrás de él, y la Alianza Omi.
+---
+# Offset: 4365
+Hum... Incluso si nos quisieran fuera, esto va mucho más allá de una
+guerra territorial.
+---
+# Offset: 4433
+No me imagino al Omi llegando tan lejos.
+---

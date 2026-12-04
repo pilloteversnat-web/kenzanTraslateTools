@@ -1,0 +1,38 @@
+﻿# Offset: 1368
+Oye. Vámonos a casa. He escuchado cosas malas de este
+lugar.
+---
+# Offset: 1431
+No tardaré mucho. Solo necesito pasar por Le Marché,
+y luego recoger algo en Don Quijote.
+---
+# Offset: 1543
+¿No puede esperar para otro día? Mamá me está presionando
+para llegar rápido a casa.
+---
+# Offset: 1613
+¿Por qué no te vas a casa tú solo, entonces? Hay una parada
+de taxis justo al sur de aquí. Anda. Ve a casa con mami.
+---
+# Offset: 1721
+Hay cuatro lugares en Kamurocho donde puedes tomar un taxi.
+Puedes usar los taxis para llegar más rápido a tu destino.
+---
+# Offset: 1853
+También puedes pedir viaje a lugares fuera de Kamurocho.
+Cuando necesites ir a otro lado, intenta ir a una parada
+de taxis.
+---
+# Offset: 1973
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 2127
+¿C-Cómo sabías que le digo "mami"?
+---
+# Offset: 2166
+Uf, vaya que sé elegirlos.
+---
+# Offset: 2202
+Obtuviste 500 puntos de experiencia.
+---

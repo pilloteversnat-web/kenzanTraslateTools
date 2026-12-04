@@ -1,0 +1,48 @@
+﻿# Offset: 3048
+¿Está el doctor Emoto?
+---
+# Offset: 3065
+Salió por urgencia. Yo cuidando consulta.
+---
+# Offset: 3105
+Mierda.
+---
+# Offset: 3117
+Oye, ustedes guardan reservas de fármacos, ¿no? Eh,
+¿medicinas? ¿Dónde medicina?
+---
+# Offset: 3192
+No puedo decir. Doctor afuera.
+---
+# Offset: 3222
+Vamos, ¿por favor?
+---
+# Offset: 3239
+Es una emergencia. Mi ayudante está demasiado mal como
+para moverse.
+---
+# Offset: 3291
+Si doctor entera...
+---
+# Offset: 3313
+¡No lo hará! Será nuestro secreto. Y aun si se enterara,
+seguro que no se enojaría.
+---
+# Offset: 3395
+Tienes razón. Bien, yo ayudar. ¿Qué medicina necesitar?
+---
+# Offset: 3448
+Algo para bajar la fiebre. Cuanto más rápido, mejor.
+---
+# Offset: 3498
+Esta bien.
+---
+# Offset: 3508
+¿Esto funciona?
+---
+# Offset: 3526
+Como magia. Conozco a Hana. Espero se sienta mejor.
+---
+# Offset: 3575
+Eso haré. ¡Te debo una!
+---

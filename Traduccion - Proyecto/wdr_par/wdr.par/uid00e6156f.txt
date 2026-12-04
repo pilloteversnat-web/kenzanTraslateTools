@@ -1,0 +1,139 @@
+﻿# Offset: 5069
+(Ahora mismo llevo a Kendo conmigo...
+Supongo que debería ir al estacionamiento
+de Shichifuku antes que a ningún otro lado.)
+---
+# Offset: 5177
+(Volveré cuando esté solo.)
+---
+# Offset: 5215
+Oh, señor Akiyama. ¿Se dirige a la zona de cuarentena?
+---
+# Offset: 5273
+No, todavía no estoy del todo listo.
+---
+# Offset: 5302
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 5381
+Sí, ¿me dejas pasar?
+---
+# Offset: 5411
+Sin problema. Tenga cuidado ahí adentro.
+---
+# Offset: 5445
+Oh, señor Akiyama. ¿Se dirige a la zona de cuarentena?
+---
+# Offset: 5503
+No. No puedo entrar ahí ahora mismo.
+---
+# Offset: 5538
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 5617
+Sí, ¿me dejas pasar?
+---
+# Offset: 5647
+Por supuesto. ¿Llevará a alguien con usted?
+---
+# Offset: 5694
+(¿Debería llamar a alguien?)
+---
+# Offset: 5720
+(¿A quién debería llamar?)
+---
+# Offset: 5741
+(¿A quién debería llamar?)
+---
+# Offset: 5762
+No, entro solo.
+---
+# Offset: 5788
+Ya veo. Bueno, tenga cuidado ahí adentro.
+---
+# Offset: 5822
+De acuerdo. Pasaré el aviso y se reunirán con usted ahí adentro.
+---
+# Offset: 5881
+Genial. Gracias.
+---
+# Offset: 5896
+Cuídese las espaldas ahí adentro.
+---
+# Offset: 5923
+Entrar.
+---
+# Offset: 5930
+Quedarme aquí.
+---
+# Offset: 5941
+Entrar.
+---
+# Offset: 5948
+Quedarme aquí.
+---
+# Offset: 5959
+Entrar solo.
+---
+# Offset: 5972
+Hacer equipo con alguien.
+---
+# Offset: 5997
+Déjalo así.
+---
+# Offset: 6008
+Kazuto Arase
+---
+# Offset: 6021
+Guy Kendo
+---
+# Offset: 6031
+Makoto Date
+---
+# Offset: 6043
+Junya
+---
+# Offset: 6049
+Kurotaka
+---
+# Offset: 6058
+Marina
+---
+# Offset: 6065
+Bob Utsunomiya
+---
+# Offset: 6080
+Una anfitriona
+---
+# Offset: 6090
+Entrar solo después de todo.
+---
+# Offset: 6113
+Yuna
+---
+# Offset: 6118
+Saaya Kawai
+---
+# Offset: 6130
+Hina Sakuragi
+---
+# Offset: 6144
+Miyabi Tateishi
+---
+# Offset: 6160
+Erika Mizushima
+---
+# Offset: 6176
+Ai Sakura
+---
+# Offset: 6186
+Yuria Hayashida
+---
+# Offset: 6202
+Atrás.
+---
+# Offset: 6208
+Entrar solo después de todo.
+---

@@ -1,0 +1,29 @@
+﻿# Offset: 1400
+Con esto termina tu entrenamiento de combate zombi.
+
+¡Ahora a patearles el trasero a esos zombis!
+---
+# Offset: 1474
+<KeyConf:1>Presiona <Sign:0> cerca de objetos con un <Sign:23> encima
+para <Color:255,255,0,255>agarrarlos<Color:Default>, luego presiona <Sign:2> para usarlos como arma.
+
+
+<KeyConf:0>
+---
+# Offset: 1654
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1809
+<KeyConf:1>Presiona <Sign:0> cuando no haya nada a tus pies, o mientras
+te desplazas lateralmente (<Sign:4>) para <Color:255,255,0,255>patear<Color:Default>.
+
+Aunque las patadas no pueden matar enemigos, los harán retrocederｷútil
+cuando los rivales se hayan acercado demasiado como para detenerlos solo con balas.
+
+<KeyConf:0>
+---
+# Offset: 2090
+Presiona <Sign:3> para <Color:255,255,0,255>esquivar<Color:Default> rápido hacia atrás, o indica
+una dirección usando <Sign:12>.
+---

@@ -1,0 +1,150 @@
+﻿# Offset: 11120
+¡Muchas gracias! ¡Gracias a ti podemos volver a abrir
+el negocio!
+---
+# Offset: 11189
+En estas circunstancias probablemente deberíamos seguir cerrados,
+¡pero alguien tiene que alimentar a la gente! ¡Espero volver a verte
+por aquí!
+---
+# Offset: 11312
+Hola. ¿Puedo tomar tu orden?
+---
+# Offset: 11349
+¡Tío Kaz! ¡Quiero un <Color:8>Menú de cerdo al jengibre<Color:Default>!
+---
+# Offset: 11415
+(Haruka quiere un <Color:8>Menú de cerdo al jengibre<Color:Default>.)
+---
+# Offset: 11479
+Gracias y que tenga un buen día.
+---
+# Offset: 11511
+De verdad quería un <Color:8>Menú de cerdo al jengibre<Color:Default>...
+---
+# Offset: 11578
+¡Gracias, tío Kaz! ¡A comer!
+---
+# Offset: 11621
+¡Estuvo increíble!
+---
+# Offset: 11639
+(Haruka se ve feliz.)
+---
+# Offset: 11662
+¡Tío Kaz! ¡Me encantaría un <Color:8>Menú de hamburguesa en salsa demiglace<Color:Default>
+<Color:8>con huevo<Color:Default>!
+---
+# Offset: 11779
+(Haruka quiere un <Color:8>Menú de hamburguesa en salsa demiglace<Color:Default>
+<Color:8>con huevo<Color:Default>.)
+---
+# Offset: 11892
+Gracias y que tenga un buen día.
+---
+# Offset: 11924
+¡De verdad quería un <Color:8>Menú de hamburguesa en salsa demiglace<Color:Default>
+<Color:8>con huevo<Color:Default>!
+---
+# Offset: 12038
+¡Gracias, tío Kaz! ¡A comer!
+---
+# Offset: 12081
+¡No podría comer ni un bocado más!
+---
+# Offset: 12110
+(Haruka se ve feliz.)
+---
+# Offset: 12137
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 12186
+Obtuviste <Color:8>Collar de Haruka<Color:Default>.
+---
+# Offset: 12240
+¡Graciasｽ tío Kaz! ¡Llévame contigo cuando juegues cho-han
+la próxima vez!
+---
+# Offset: 12310
+Haruka ahora predecirá el resultado en cho-han por ti de vez
+en cuando.
+---
+# Offset: 12385
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 12434
+Obtuviste <Color:8>Almuerzo de Haruka<Color:Default>.
+---
+# Offset: 12485
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 12534
+Obtuviste <Color:8>Botiquín de Haruka<Color:Default>.
+---
+# Offset: 12593
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 12642
+Obtuviste una <Color:8>Joya roja<Color:Default>.
+---
+# Offset: 12690
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 12739
+Obtuviste <Color:8>Amuleto de Haruka<Color:Default>.
+---
+# Offset: 12791
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 12840
+Obtuviste <Color:8>Chocolate de Haruka<Color:Default>.
+---
+# Offset: 12895
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 12944
+Obtuviste <Color:8>Caramelo de Haruka<Color:Default>.
+---
+# Offset: 12995
+Hola. ¿Puedo tomar tu orden?
+---
+# Offset: 13031
+(Estoy bastante lleno ahora mismo.)
+---
+# Offset: 13061
+Perdón, tengo que ir a algún lado.
+---
+# Offset: 13092
+Perdón, tengo que ir a algún lado.
+---
+# Offset: 13123
+Mala mía. Tengo lugares a donde ir.
+---
+# Offset: 13151
+Perdón, ya me tengo que ir.
+---
+# Offset: 13177
+De acuerdo. Esperamos que vuelva a pasar en otro momento.
+---
+# Offset: 13224
+Hola. ¿Puedo tomar tu orden?
+---
+# Offset: 13262
+Bien hecho, señor. Ya probó todo lo que hay en nuestro menú.
+---
+# Offset: 13319
+Nos gustaría que acepte esto como muestra de agradecimiento
+por su preferencia.
+---
+# Offset: 13398
+Obtuviste una ｼ<Color:8>Pulsera gourmet<Color:Default>.ｼ
+---
+# Offset: 13453
+Gracias y que tenga un buen día.
+---
+# Offset: 13485
+Lo siento. Acabo de recordar que tengo que ir a algún lado.
+---
+# Offset: 13534
+Por supuesto. Vuelva cuando quiera.
+---

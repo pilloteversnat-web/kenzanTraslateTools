@@ -1,0 +1,24 @@
+﻿# Offset: 1900
+(Traigo a Kendo conmigo ahora mismo...
+Supongo que debería ir al Estacionamiento
+Shichifuku antes que nada.)
+---
+# Offset: 2009
+(No me alcanza para el pasaje. Mejor ahorro 710 yenes.)
+---
+# Offset: 2059
+La tarifa base es de 710 yenes. ¿A dónde te diriges?
+---
+# Offset: 2106
+Espera. No traes suficiente efectivo, ¿verdad? Tal vez en
+otra ocasión.
+---
+# Offset: 2175
+Entendido.
+---
+# Offset: 2189
+Tal vez en otra ocasión, entonces.
+---
+# Offset: 2218
+Perdón, estoy fuera de servicio, así que no te puedo llevar.
+---

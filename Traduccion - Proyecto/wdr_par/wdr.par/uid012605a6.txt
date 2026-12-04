@@ -1,0 +1,25 @@
+﻿# Offset: 1152
+(¿A quién le tocaba cobro hoy?)
+---
+# Offset: 1190
+...
+---
+# Offset: 1194
+(Mi memoria no es tan buena. Será mejor que busque el registro de clientes
+de <Color:255,200,200,255>Sky Finance<Color:Default>.)
+---
+# Offset: 1311
+(¿Listo para ir a buscar ese registro?)
+---
+# Offset: 1347
+(Ahora no es el momento.)
+---
+# Offset: 1369
+(Vale. Siguiente parada, Sky Finance.)
+---
+# Offset: 1402
+Ahora no es el momento.
+---
+# Offset: 1422
+Sí.
+---

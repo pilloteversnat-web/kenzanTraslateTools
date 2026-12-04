@@ -1,0 +1,71 @@
+﻿# Offset: 3357
+¡Ey, qué tal! Soy Igita, colega de Kamiyama.
+---
+# Offset: 3395
+Oye, hermano, ¿tienes un minuto? Es que me peleé con mi
+chica y estoy en problemas.
+---
+# Offset: 3486
+Así que me estoy quedando aquí con mi compa Kamiyama. Pero el
+tipo dice que quiere mi flaco trasero fuera de aquí de inmediato. Bien
+helado, ¿no crees? ¡Me está dejando vendido!
+---
+# Offset: 3654
+¡Oye, se me ocurrió una idea! ¿Puedes hablar bien de mí con
+Kamiyama? Yo te consigo cosas. Ya sabes,
+COSAS.
+---
+# Offset: 3775
+¡Ey, qué tal! ¿Qué haces por aquí?
+---
+# Offset: 3806
+Ey, te conseguiré cosas que "recolecté" del almacén
+de Kamiyama. Jeje, tengo cosas que son la bomba.
+---
+# Offset: 3918
+Ey, puedes usar los extras que descargaste para hacer que tu
+anfitriona sea TODO lo que puede ser. Siiiiii, ya sabes a qué
+me refiero.
+---
+# Offset: 4042
+Ey, ¿ya terminaste?
+---
+# Offset: 4058
+Ey, ¿no quieres nada? Pues vuelve cuando tu trasero
+esté listo.
+---
+# Offset: 4127
+Ey, no tengo nada que darte. Lo siento, hermano.
+---
+# Offset: 4171
+Ey, dales buen uso, hermano.
+---
+# Offset: 4205
+Ey, ¿qué le hiciste...? Nada, hermano, yo no
+dije nada.
+---
+# Offset: 4276
+Ey, perdón, pero aún no tienes contacto con ninguna
+anfitriona.
+---
+# Offset: 4342
+Ey, gracias, vuelve pronto. ¡¡No olvides guardar!!
+---
+# Offset: 4392
+Extras
+---
+# Offset: 4400
+Cambiar atuendo de anfitriona
+---
+# Offset: 4422
+Cancelar
+---
+# Offset: 4429
+Extras
+---
+# Offset: 4437
+Cambiar atuendo de anfitriona
+---
+# Offset: 4459
+Cancelar
+---

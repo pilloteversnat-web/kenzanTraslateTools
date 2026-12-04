@@ -1,0 +1,24 @@
+﻿# Offset: 1016
+Ay, caramba...
+---
+# Offset: 1026
+Oye, amigo. ¿Sabías que hay una forma de echar un buen
+vistazo a cualquier cosa que te llame la atención?
+---
+# Offset: 1126
+Presiona <KeyConf:1><Sign:5><KeyConf:0> durante tu aventura para entrar en modo en primera persona.
+
+Esto te permite ver objetos de cerca y mirar hacia arriba para
+ver cosas que normalmente pasarías por alto.
+---
+# Offset: 1304
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1458
+No puedo esperar para volver a ver a esa preciosura... Ay,
+qué emoción...
+---
+# Offset: 1528
+Obtuviste 500 puntos de experiencia.
+---

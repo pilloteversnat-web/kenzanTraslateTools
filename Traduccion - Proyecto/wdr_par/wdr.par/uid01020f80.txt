@@ -1,0 +1,36 @@
+﻿# Offset: 2231
+¿Qué está pasando, Jefe? ¿Quiénes...
+Qué eran esas personas?!
+---
+# Offset: 2288
+Oye, yo también estoy igual de perdido que tu.
+---
+# Offset: 2321
+¿Entonces qué hacemos ahora?
+---
+# Offset: 2343
+Bueno, volvamos a la oficina por ahora.
+---
+# Offset: 2388
+Estaremos a salvo allí mientras intentamos resolver este lío.
+---
+# Offset: 2444
+De acuerdo. Con tal de alejarme de aquí me conformo.
+---
+# Offset: 2494
+Ahora, vámonos. Nuestro primer cliente está en el
+Distrito Hotelero.
+---
+# Offset: 2547
+¿Qué, vienes conmigo?
+---
+# Offset: 2573
+¡Obvio! No voy a dejar que te escapes de esto.
+---
+# Offset: 2624
+Aun así... ¿tú y yo caminando junto a todos esos hoteles de
+mala muerte? ¿Estas segura?
+---
+# Offset: 2688
+¡Oh, madura! ¡Esto es trabajo!
+---

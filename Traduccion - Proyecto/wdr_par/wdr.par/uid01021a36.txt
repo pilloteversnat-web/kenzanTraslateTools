@@ -1,0 +1,29 @@
+﻿# Offset: 1381
+El Disparo Heat cooperativo está listo para activarse.
+Pulsa <Sign:1> para entrar en modo Francotirador y luego selecciona
+el Disparo Heat cooperativo.
+
+Encontrarás más información sobre los distintos tipos
+de Disparo Heat cooperativo en la pantalla Habilidades
+del menú de Pausa.
+---
+# Offset: 1623
+Genial, otra horda más.
+---
+# Offset: 1646
+Acabaremos con ellos enseguida, juntos.
+---
+# Offset: 1689
+Tú concéntrate. Cuando te dé la señal, dispara.
+---
+# Offset: 1743
+En algunas situaciones, puedes unirte a tu compañero para realizar
+un <Color:255,255,0,255>Disparo Heat<Color:Default> cooperativo.
+
+Cuando esté disponible, aparecerá un icono <Sign:40> junto a su
+retrato a la izquierda.
+---
+# Offset: 1927
+Si el jugador también cumple los requisitos para el ataque, ese icono
+cambiará a <Sign:41>, indicando que el Disparo Heat puede usarse.
+---

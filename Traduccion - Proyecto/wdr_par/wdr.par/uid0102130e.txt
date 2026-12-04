@@ -1,0 +1,54 @@
+﻿# Offset: 2988
+¿Todo <Color:255,255,0,255>equipado<Color:Default>? Se ve bien.
+---
+# Offset: 3050
+Solo di la palabra y salimos.
+---
+# Offset: 3089
+¿Todo <Color:255,255,0,255>equipado<Color:Default>? Se ve bien.
+---
+# Offset: 3151
+Solo di la palabra y salimos.
+---
+# Offset: 3190
+Los objetos equipables se dividen en tres tipos principales:
+armas, blindaje corporal y accesorios.
+
+Estos objetos no tienen efecto hasta que se equipan.
+---
+# Offset: 3330
+<Color:255,255,0,255>Equipa<Color:Default> objetos desde el menú de pausa para usarlos u obtener
+el beneficio de sus efectos.
+
+Una vez equipadas, las armas de fuego se pueden seleccionar durante el combate usando
+los botones direccionales.
+---
+# Offset: 3537
+Intenta equipar ahora la "<Color:8>Nueva Balalaika<Color:Default>" o la "<Color:8>Pistola automática grande<Color:Default>".
+---
+# Offset: 3653
+Hmm, iré por...
+---
+# Offset: 3674
+La Pistola de gánster se convirtió en las "<Color:8>Gemelas macedonias<Color:Default>".
+---
+# Offset: 3751
+Has obtenido la "<Color:8>Nueva Balalaika<Color:Default>".
+---
+# Offset: 3804
+Has obtenido la "<Color:8>Pistola automática grande<Color:Default>".
+---
+# Offset: 3866
+Has obtenido ｼ<Color:8>Munición de subfusil<Color:Default>.ｼ
+---
+# Offset: 3923
+¿Ya elegiste?
+---
+# Offset: 3942
+Solo cargar con un arma encima no te sirve de nada. Tienes que
+<Color:255,255,0,255>equiparla<Color:Default>.
+---
+# Offset: 4046
+Inténtalo con las armas que acabas de recoger. Nos vamos cuando
+hayas terminado.
+---

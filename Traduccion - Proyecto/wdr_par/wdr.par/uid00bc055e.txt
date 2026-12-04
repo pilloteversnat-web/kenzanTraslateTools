@@ -1,0 +1,377 @@
+﻿# Offset: 15540
+Muy bien...
+---
+# Offset: 15553
+¡E-Espera un segundo!
+---
+# Offset: 15576
+¿Eh? ¿Qué pasa?
+---
+# Offset: 15597
+¡E-Espera un segundo! Saliste de la alcantarilla cerca del
+estacionamiento de Shichifuku, ¿verdad?
+---
+# Offset: 15688
+(Este tipo parece problemas. Le daré largas.)
+---
+# Offset: 15748
+Creo que te equivocaste de persona. ¿Acaso parezco un
+empleado de mantenimiento de alcantarillas?
+---
+# Offset: 15820
+No te hagas el tonto. Te vi salir de ahí con ese tipo de
+aspecto aterrador.
+---
+# Offset: 15904
+Ah, sí... algo así pudo haber pasado.
+---
+# Offset: 15954
+¿Pero a ti qué te importa?
+---
+# Offset: 15976
+¿Crees que existen las alcantarillas malditas?
+---
+# Offset: 16019
+Eh, ¿malditas?
+---
+# Offset: 16032
+Soy escritor de una revista de ocultismo llamada:
+Archivos del Terror Real.
+---
+# Offset: 16098
+Estoy investigando una leyenda urbana sobre <Color:200,255,200,255>una alcantarilla maldita<Color:Default>.
+---
+# Offset: 16194
+Ajá. Bueno... ¿Y qué dice la leyenda?
+---
+# Offset: 16233
+Dicen que todos los que entran en la alcantarilla se
+encuentran en un lugar extraño donde su sentido de la
+realidad se distorsiona.
+---
+# Offset: 16355
+¿Y eso qué significa exactamente?
+---
+# Offset: 16385
+Terminan saliendo por otro lado o vuelven a aparecer donde
+empezaron. Es muy raro.
+---
+# Offset: 16487
+Debe ser obra de alguna entidad que acecha dentro de la
+alcantarilla.
+---
+# Offset: 16550
+Entiendo...
+---
+# Offset: 16560
+Se dice que esta alcantarilla está aquí mismo, en Kamurocho.
+---
+# Offset: 16620
+¿En serio?
+---
+# Offset: 16631
+Sí. Y acabo de rastrear su ubicación.
+---
+# Offset: 16677
+Vine a Kamurocho para comprobarlo por mí mismo, pero como
+puedes ver, estoy un poco atascado.
+---
+# Offset: 16769
+Claro.
+---
+# Offset: 16776
+Y ahí es donde entras tú.
+---
+# Offset: 16806
+¿Eh? ¿Por qué yo?
+---
+# Offset: 16819
+¿No lo entiendes? Acabas de salir de esa alcantarilla, ¿no?
+---
+# Offset: 16879
+La ciudad está en cuarentena, así que no puedo ir a
+donde necesito.
+---
+# Offset: 16943
+Necesito que vayas a explorar la alcantarilla por mí.
+¿Puedes hacerlo?
+---
+# Offset: 17003
+Ni hablar. Tengo cosas que hacer.
+---
+# Offset: 17030
+Oye, no te pido que lo dejes todo. Puedes hacerlo
+cuando encuentres tiempo.
+---
+# Offset: 17113
+¿Puedes ir a echarle un vistazo por mí? Te recompensaré por
+las molestias.
+---
+# Offset: 17182
+Bien, vale, lo que sea. Cuando tenga tiempo, ¿de acuerdo?
+---
+# Offset: 17228
+Espera, ¿lo harás? ¿En serio?
+---
+# Offset: 17256
+Sí. Pero no me eches ninguna maldición ni nada si no lo hago
+lo suficientemente pronto.
+---
+# Offset: 17344
+¡Sabía que podía contar contigo!
+---
+# Offset: 17373
+La alcantarilla está en <Color:255,200,200,255>La Avenida del Teatro<Color:Default>.
+Te daré una nota para que puedas ver la ubicación.
+---
+# Offset: 17496
+Sí, entendido.
+---
+# Offset: 17510
+Me llamo Kine. Te esperaré aquí. ¡Buena suerte!
+---
+# Offset: 17568
+Ah, y necesitarás esto cuando bajes a la alcantarilla.
+---
+# Offset: 17623
+Obtuviste una ｼ<Color:8>Pila<Color:Default>.ｼ
+---
+# Offset: 17669
+¿Qué es esto?
+---
+# Offset: 17682
+Es una pila para linterna. Si te quedas sin pilas, podrías
+perderte en la oscuridad.
+---
+# Offset: 17771
+Sí, supongo, ¿eh?
+---
+# Offset: 17791
+Si te preocupa, quizá quieras comprar algunas pilas extra
+por tu cuenta.
+---
+# Offset: 17864
+Hmm...
+---
+# Offset: 17871
+Ten cuidado ahí abajo. Mencionaban algo más
+en esa leyenda urbana.
+---
+# Offset: 17951
+Las linternas a veces dejan de funcionar dentro de la
+alcantarilla maldita hagas lo que hagas.
+---
+# Offset: 18036
+¿Eh? Espera un momento...
+---
+# Offset: 18058
+Bueno, ¡entonces buena suerte! Ahora que lo pienso,
+todavía no sé tu nombre.
+---
+# Offset: 18144
+Soy Akiyama.
+---
+# Offset: 18158
+Sr. Akiyama, entendido. ¡Espero que todo salga bien!
+---
+# Offset: 18208
+(¿En qué me he metido ahora? Supongo que igual puedo echarle
+un vistazo a la alcantarilla en La Avenida del Teatro si
+tengo tiempo.)
+---
+# Offset: 18329
+La alcantarilla está en <Color:255,200,200,255>La Avenida del Teatro<Color:Default>,
+Sr. Akiyama. ¡Cuento con usted!
+---
+# Offset: 18440
+¡Volvió de una pieza, Sr. Akiyama! ¿Y bien? ¿Encontró
+algo?
+---
+# Offset: 18508
+Nada de nada.
+---
+# Offset: 18521
+¡No me diga!
+---
+# Offset: 18529
+Bueno, no exactamente al menos. Nada que ver con su leyenda
+urbana, pero encontré esto.
+---
+# Offset: 18615
+¿Qué es?
+---
+# Offset: 18627
+Quién sabe. Parece algún tipo de orden de
+trabajo.
+---
+# Offset: 18698
+Raro encontrar algo así bajo tierra, ¿no le
+parece?
+---
+# Offset: 18765
+¿A qué se refiere?
+---
+# Offset: 18783
+Déjeme hacerle una pregunta. ¿Cómo era ahí abajo?
+---
+# Offset: 18839
+Había hordas de zombis...
+---
+# Offset: 18871
+¿Y los túneles en sí?
+---
+# Offset: 18906
+Sí parecía que estaban haciendo algún trabajo de construcción.
+---
+# Offset: 18963
+¡Lo sabía! ¡Creo que está sobre la pista de algo!
+---
+# Offset: 19009
+Espera un segundo. Sigo sin entenderlo.
+---
+# Offset: 19049
+¡Vamos, Sr. Akiyama! ¡Una obra bajo tierra!
+¿No lo ve?
+---
+# Offset: 19120
+No, no le sigo el ritmo.
+---
+# Offset: 19142
+Investigaré esta orden de trabajo. El tal Miyata que dice que
+estaba a cargo quizá sepa más.
+---
+# Offset: 19229
+...
+---
+# Offset: 19233
+Perdón por pedirle esto, Sr. Akiyama, pero ¿puede explorar un
+poco más? Podría encontrar algo más.
+---
+# Offset: 19333
+¿¡Qué?! ¿Quiere que baje ahí otra vez? ¡No me sobra el
+tiempo, ¿sabes?!
+---
+# Offset: 19409
+Subiré su recompensa. Vamos, ¿por favor?
+---
+# Offset: 19447
+Bien, pero esta es la última vez, ¿de acuerdo?
+---
+# Offset: 19486
+¡Trato hecho! Volvamos a vernos aquí. ¡Hasta luego!
+---
+# Offset: 19532
+Oh, es usted, Sr. Akiyama.
+---
+# Offset: 19559
+¿Ya volvió?
+---
+# Offset: 19572
+Sí, acabo de llegar. ¡Di en el clavo!
+---
+# Offset: 19618
+Fui a ver a Miyata después de nuestra última reunión.
+---
+# Offset: 19658
+¿El tipo de Miyata Engineering de esa orden?
+---
+# Offset: 19705
+Sí, ese mismo. Al principio no quería hablar.
+---
+# Offset: 19754
+Pero cambió de actitud cuando le mostré la orden de trabajo.
+Supongo que supo que estaba acorralado.
+---
+# Offset: 19842
+Me contó todo lo que sabía.
+---
+# Offset: 19873
+¿Sabía que antes había otros planes para una línea de metro
+debajo de Kamurocho?
+---
+# Offset: 19960
+No, es la primera vez que lo escucho.
+---
+# Offset: 19988
+Al parecer, Miyata Engineering estuvo a cargo del trabajo inicial
+de refuerzo para ello.
+---
+# Offset: 20075
+¿Eh? ¿No tienen que excavar el túnel primero?
+---
+# Offset: 20121
+Normalmente, sí. Pero parece que los túneles subterráneos ahí
+existían antes de que empezaran las obras del metro.
+---
+# Offset: 20237
+¿Para qué estaban ahí entonces?
+---
+# Offset: 20269
+Miyata no tenía ni idea. Dice que los altos mandos esquivaron
+el tema cuando preguntó.
+---
+# Offset: 20346
+Raro, ¿eh? Pero se pone más raro.
+---
+# Offset: 20379
+¿Sí?
+---
+# Offset: 20385
+Cuando empezaron a reforzar los túneles, empezaron a pasar
+cosas malas con los trabajadores.
+---
+# Offset: 20474
+Me suena a cuentos chinos.
+---
+# Offset: 20504
+Bueno, ya sabes esas historias sobre expediciones malditas.
+Esta vez pasó de verdad.
+---
+# Offset: 20590
+Oye, encontré esto mientras estaba ahí abajo.
+---
+# Offset: 20633
+¿Una copa? ¿Sabes lo que es esto?! ¡Debe de ser uno de esos
+tesoros que guardan en un santuario!
+---
+# Offset: 20719
+Eso mismo pensé. ¿Crees que tenga algo que ver con
+esa maldición tuya?
+---
+# Offset: 20797
+¡Tiene que tenerlo! Usan estas cosas como ofrendas para evitar
+que pasen cosas malas.
+---
+# Offset: 20873
+Sí, podrías tener razón.
+---
+# Offset: 20899
+Esto ya no es ninguna leyenda urbana. ¡Para nada!
+---
+# Offset: 20942
+¿Me puedo quedar con esta copa, Sr. Akiyama?
+---
+# Offset: 20976
+¿Eh? Ah, claro.
+---
+# Offset: 20991
+¡Pues eso lo confirma! ¡Tenemos que llegar al fondo de
+este misterio!
+---
+# Offset: 21063
+Eh... ¿Kine?
+---
+# Offset: 21075
+Me ha sido de muchísima ayuda, Sr. Akiyama. ¡No olvidaré
+todo lo que ha hecho por mí!
+---
+# Offset: 21164
+Ahí se va...
+---
+# Offset: 21181
+No me atreví a contarle sobre la voz espeluznante
+que escuché ahí abajo.
+---
+# Offset: 21261
+Bueno, qué más da. De todas formas, probablemente fue mi imaginación.
+---

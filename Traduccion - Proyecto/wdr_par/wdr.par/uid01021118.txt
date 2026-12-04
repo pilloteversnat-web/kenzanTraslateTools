@@ -1,0 +1,7 @@
+﻿# Offset: 1001
+Los puntos de suministro a veces contienen armas además de objetos como
+munición y medicinas de recuperación.
+
+Al acceder a un punto de suministro, puedes presionar <Sign:4> o <Sign:6> para cambiar
+entre las categorías de objetos y armas en la ventana que aparece.
+---

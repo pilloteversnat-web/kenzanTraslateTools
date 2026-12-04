@@ -1,0 +1,63 @@
+﻿# Offset: 3340
+(Perdónｽ Hana. Un último desvío. Mejor me apuro a esa tienda bajo
+el teatro.)
+---
+# Offset: 3419
+Qué buen vecinoｽ pero me quedo con esta pistola.
+---
+# Offset: 3469
+Poco puedo hacer por tiｽ entonces.
+---
+# Offset: 3502
+La salida está plagada de ellos.
+---
+# Offset: 3535
+¿Y quiénes son exactamente ｼellosｼ?
+---
+# Offset: 3559
+¿Me vas a hacer decirlo? Los zombis.
+---
+# Offset: 3601
+¿Yｽ qué? ¿Ya terminamos aquí?
+---
+# Offset: 3629
+Un segundo, jefe. Sé dónde puedes conseguir
+otra arma.
+---
+# Offset: 3693
+Podrías traérmela.
+---
+# Offset: 3719
+¿Quéｽ yo? ¿Ir solo?
+---
+# Offset: 3739
+Tú eres el que anda armado.
+---
+# Offset: 3763
+Qué bien. Buen yakuza estás hecho.
+---
+# Offset: 3790
+¿Qué quieres? No soy Kazuma Kiryu.
+---
+# Offset: 3829
+Je, la leyenda. El Dragón de Dojima.
+---
+# Offset: 3868
+¿Has oído hablar de élｽ entonces?
+---
+# Offset: 3892
+De acuerdoｽ ¿dónde queda ese lugar que conoces?
+---
+# Offset: 3932
+Avenida Theater. Una tiendita de DVD bajo el teatro. Tienen armas
+escondidas en el mostrador...
+---
+# Offset: 4020
+Si logras pasar entre todos los zombis.
+---
+# Offset: 4058
+Me muero de ganas.
+---
+# Offset: 4071
+(El consultorio del Doc Emoto está en el bulevar Taihei Oeste.)
+---

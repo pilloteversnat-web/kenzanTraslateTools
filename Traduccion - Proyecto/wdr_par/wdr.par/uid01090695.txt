@@ -1,0 +1,20 @@
+﻿# Offset: 1591
+Uf... ja... Lo logramos...
+---
+# Offset: 1620
+Intentaremos rastrear al otro equipo. Gracias por toda
+tu ayuda.
+---
+# Offset: 1687
+Debería haber una reserva de munición en ese camión.
+Buena suerte ahí fuera.
+---
+# Offset: 1757
+Gracias, muchachos. Ustedes tampoco se vayan a morir.
+---
+# Offset: 1799
+Hasta luego.
+---
+# Offset: 1812
+Muy bien. Vamos.
+---

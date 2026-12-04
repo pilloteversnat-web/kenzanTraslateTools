@@ -1,0 +1,7 @@
+﻿# Offset: 478
+¡Uh! ¡Es todo un bufé! ¡Sí, señor!
+---
+# Offset: 526
+Hora de buscar algo más de munición. Debería haber algo
+en <Color:7>el almacén de arriba<Color:Default>.
+---

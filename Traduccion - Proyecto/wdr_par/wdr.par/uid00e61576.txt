@@ -1,0 +1,524 @@
+﻿# Offset: 17497
+(Volveré cuando esté solo.)
+---
+# Offset: 17534
+(Volveré cuando esté solo.)
+---
+# Offset: 17571
+Señor Majima, ¿verdad? La señorita Hasegawa me habló de usted.
+---
+# Offset: 17622
+¿Eres amigo de esa loca, eh? Tiene gente en
+todas partes.
+---
+# Offset: 17691
+Esta es una entrada trasera a la zona de cuarentena. Puede entrar
+y salir cuando quiera.
+---
+# Offset: 17780
+Cuando tenga tiempo y quiera echar un vistazo adentro, solo
+hable con alguno de nosotros. Estaremos esperando en las entradas
+traseras.
+---
+# Offset: 17902
+¿O sea que solo tengo que decir la palabra a alguno de ustedes y tengo
+carta blanca en la cuarentena? Qué bien.
+---
+# Offset: 17989
+Así es. ¡Ayúdenos a devolver la paz a Kamurocho!
+---
+# Offset: 18037
+La paz no es realmente lo mío, si me entiendes. Pero me divierte
+mucho aplastar a esos zombis.
+---
+# Offset: 18131
+Espero que todo salga bien. ¿Entrará ahora a la
+zona de cuarentena?
+---
+# Offset: 18205
+Nah. No tengo tiempo ahora mismo.
+---
+# Offset: 18229
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 18308
+Sí, ¿me dejas pasar?
+---
+# Offset: 18337
+Por supuesto. ¿Llevará a alguien con usted?
+---
+# Offset: 18384
+(¿Debería pedir ayuda?)
+---
+# Offset: 18411
+¿A quién debería llamar?
+---
+# Offset: 18430
+¿A quién debería llamar?
+---
+# Offset: 18449
+Nah, estaré bien yo solo.
+---
+# Offset: 18478
+Ya veo. Bueno, tenga cuidado ahí adentro.
+---
+# Offset: 18512
+De acuerdo. Pasaré el aviso y se reunirán con usted ahí adentro.
+---
+# Offset: 18571
+Haz eso.
+---
+# Offset: 18584
+Cuídese las espaldas ahí adentro.
+---
+# Offset: 18611
+Oh, señor Majima. ¿Entra a la zona de cuarentena?
+---
+# Offset: 18668
+No. No tengo tiempo ahora mismo.
+---
+# Offset: 18695
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 18774
+Sí, quizá solo le dé un vistazo.
+---
+# Offset: 18806
+Por supuesto. ¿Llevará a alguien con usted?
+---
+# Offset: 18853
+(¿Debería pedir ayuda?)
+---
+# Offset: 18880
+¿A quién debería llamar?
+---
+# Offset: 18899
+(¿A quién debería llamar?)
+---
+# Offset: 18920
+Nah, estaré bien yo solo.
+---
+# Offset: 18949
+Ya veo. Bueno, tenga cuidado ahí adentro.
+---
+# Offset: 18983
+De acuerdo. Pasaré el aviso y se reunirán con usted ahí adentro.
+---
+# Offset: 19042
+Haz eso.
+---
+# Offset: 19055
+Cuídese las espaldas ahí adentro.
+---
+# Offset: 19082
+Señor Kiryu, ¿verdad? La señorita Hasegawa me habló de usted.
+---
+# Offset: 19132
+¿Eres del Escudo Carmesí? Cierto, trabajas con
+Hasegawa.
+---
+# Offset: 19202
+Sí. De hecho, ella es la única razón por la que podemos seguir
+luchando.
+---
+# Offset: 19267
+¿Hasegawa? ¿Qué es lo que tramará exactamente?
+---
+# Offset: 19304
+¿Quién sabe? No hablamos mucho de detalles.
+---
+# Offset: 19349
+Pero creo que quiere devolver Kamurocho a la normalidad tanto
+como nosotros.
+---
+# Offset: 19426
+¿Qué te hace pensar eso?
+---
+# Offset: 19453
+Lo disimula bien, pero tengo la sensación de que se siente responsable
+de esto de alguna manera.
+---
+# Offset: 19535
+Si tienes razón, supongo que será mejor que ayude. Al fin y al cabo, todos
+queremos lo mismo.
+---
+# Offset: 19620
+Gracias.
+---
+# Offset: 19631
+Esta es una entrada trasera a la zona de cuarentena. Puede entrar
+y salir cuando quiera.
+---
+# Offset: 19720
+La mayor parte de Kamurocho ya está en cuarentena.
+---
+# Offset: 19768
+Espero que pueda encontrar tiempo para ayudar a quienes
+quedaron atrapados cuando se levantaron las barreras.
+---
+# Offset: 19849
+Bien. Entendido.
+---
+# Offset: 19863
+Usted es la última esperanza de Kamurocho, señor Kiryu.
+Puede que no sea mucho, pero haremos todo lo posible por
+ayudarlo a hacer su trabajo.
+---
+# Offset: 19974
+¿Entrará ahora a la zona de cuarentena?
+---
+# Offset: 20022
+No. No tengo planes de entrar ahora.
+---
+# Offset: 20049
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 20128
+Sí. Déjame pasar por aquí.
+---
+# Offset: 20155
+Por supuesto. ¿Llevará a alguien con usted?
+---
+# Offset: 20202
+(¿Debería pedir ayuda?)
+---
+# Offset: 20229
+(¿A quién debería llamar?)
+---
+# Offset: 20250
+(¿A quién debería llamar?)
+---
+# Offset: 20271
+No, esta vez iré solo.
+---
+# Offset: 20303
+Ya veo. Bueno, tenga cuidado ahí adentro.
+---
+# Offset: 20337
+De acuerdo. Pasaré el aviso y se reunirán con usted ahí adentro.
+---
+# Offset: 20396
+Bien. Gracias.
+---
+# Offset: 20410
+Cuídese las espaldas ahí adentro.
+---
+# Offset: 20437
+Oh, señor Kiryu. ¿Se dirige a la zona de cuarentena?
+---
+# Offset: 20493
+No. No tengo planes de entrar ahora.
+---
+# Offset: 20520
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 20599
+Sí. Déjame pasar por aquí.
+---
+# Offset: 20626
+Por supuesto. ¿Llevará a alguien con usted?
+---
+# Offset: 20673
+(¿Debería pedir ayuda?)
+---
+# Offset: 20700
+(¿A quién debería llamar?)
+---
+# Offset: 20721
+(¿A quién debería llamar?)
+---
+# Offset: 20742
+No, esta vez iré solo.
+---
+# Offset: 20774
+Ya veo. Bueno, tenga cuidado ahí adentro.
+---
+# Offset: 20808
+De acuerdo. Pasaré el aviso y se reunirán con usted ahí adentro.
+---
+# Offset: 20867
+Bien. Gracias.
+---
+# Offset: 20881
+Cuídese las espaldas ahí adentro.
+---
+# Offset: 20908
+Entrar.
+---
+# Offset: 20915
+Quedarme aquí.
+---
+# Offset: 20926
+Entrar solo.
+---
+# Offset: 20939
+Hacer equipo con alguien.
+---
+# Offset: 20964
+Déjalo así.
+---
+# Offset: 20975
+Kazuto Arase
+---
+# Offset: 20988
+Guy Kendo
+---
+# Offset: 20998
+Makoto Date
+---
+# Offset: 21010
+Junya
+---
+# Offset: 21016
+Kurotaka
+---
+# Offset: 21025
+Marina
+---
+# Offset: 21032
+Bob Utsunomiya
+---
+# Offset: 21047
+Una anfitriona
+---
+# Offset: 21057
+Entrar solo después de todo.
+---
+# Offset: 21080
+Yuna
+---
+# Offset: 21085
+Saaya Kawai
+---
+# Offset: 21097
+Hina Sakuragi
+---
+# Offset: 21111
+Miyabi Tateishi
+---
+# Offset: 21127
+Erika Mizushima
+---
+# Offset: 21143
+Ai Sakura
+---
+# Offset: 21153
+Yuria Hayashida
+---
+# Offset: 21169
+Atrás.
+---
+# Offset: 21175
+Entrar solo después de todo.
+---
+# Offset: 21198
+Entrar.
+---
+# Offset: 21205
+Quedarme aquí.
+---
+# Offset: 21216
+Entrar solo.
+---
+# Offset: 21229
+Hacer equipo con alguien.
+---
+# Offset: 21254
+Déjalo así.
+---
+# Offset: 21265
+Kazuto Arase
+---
+# Offset: 21278
+Guy Kendo
+---
+# Offset: 21288
+Makoto Date
+---
+# Offset: 21300
+Junya
+---
+# Offset: 21306
+Kurotaka
+---
+# Offset: 21315
+Marina
+---
+# Offset: 21322
+Bob Utsunomiya
+---
+# Offset: 21337
+Una anfitriona
+---
+# Offset: 21347
+Entrar solo después de todo.
+---
+# Offset: 21370
+Yuna
+---
+# Offset: 21375
+Saaya Kawai
+---
+# Offset: 21387
+Hina Sakuragi
+---
+# Offset: 21401
+Miyabi Tateishi
+---
+# Offset: 21417
+Erika Mizushima
+---
+# Offset: 21433
+Ai Sakura
+---
+# Offset: 21443
+Yuria Hayashida
+---
+# Offset: 21459
+Atrás.
+---
+# Offset: 21465
+Entrar solo después de todo.
+---
+# Offset: 21488
+Entrar.
+---
+# Offset: 21495
+Quedarme aquí.
+---
+# Offset: 21506
+Entrar solo.
+---
+# Offset: 21519
+Hacer equipo con alguien.
+---
+# Offset: 21544
+Déjalo así.
+---
+# Offset: 21555
+Kazuto Arase
+---
+# Offset: 21568
+Guy Kendo
+---
+# Offset: 21578
+Makoto Date
+---
+# Offset: 21590
+Junya
+---
+# Offset: 21596
+Kurotaka
+---
+# Offset: 21605
+Marina
+---
+# Offset: 21612
+Bob Utsunomiya
+---
+# Offset: 21627
+Una anfitriona
+---
+# Offset: 21637
+Entrar solo después de todo.
+---
+# Offset: 21660
+Yuna
+---
+# Offset: 21665
+Saaya Kawai
+---
+# Offset: 21677
+Hina Sakuragi
+---
+# Offset: 21691
+Miyabi Tateishi
+---
+# Offset: 21707
+Erika Mizushima
+---
+# Offset: 21723
+Ai Sakura
+---
+# Offset: 21733
+Yuria Hayashida
+---
+# Offset: 21749
+Atrás.
+---
+# Offset: 21755
+Entrar solo después de todo.
+---
+# Offset: 21778
+Entrar.
+---
+# Offset: 21785
+Quedarme aquí.
+---
+# Offset: 21796
+Entrar solo.
+---
+# Offset: 21809
+Hacer equipo con alguien.
+---
+# Offset: 21834
+Déjalo así.
+---
+# Offset: 21845
+Kazuto Arase
+---
+# Offset: 21858
+Guy Kendo
+---
+# Offset: 21868
+Makoto Date
+---
+# Offset: 21880
+Junya
+---
+# Offset: 21886
+Kurotaka
+---
+# Offset: 21895
+Marina
+---
+# Offset: 21902
+Bob Utsunomiya
+---
+# Offset: 21917
+Una anfitriona
+---
+# Offset: 21927
+Entrar solo después de todo.
+---
+# Offset: 21950
+Yuna
+---
+# Offset: 21955
+Saaya Kawai
+---
+# Offset: 21967
+Hina Sakuragi
+---
+# Offset: 21981
+Miyabi Tateishi
+---
+# Offset: 21997
+Erika Mizushima
+---
+# Offset: 22013
+Ai Sakura
+---
+# Offset: 22023
+Yuria Hayashida
+---
+# Offset: 22039
+Atrás.
+---
+# Offset: 22045
+Entrar solo después de todo.
+---

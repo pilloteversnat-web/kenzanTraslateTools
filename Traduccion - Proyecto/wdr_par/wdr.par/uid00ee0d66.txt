@@ -1,0 +1,41 @@
+﻿# Offset: 1464
+¡Maldita sea! ¿Dónde dejé mi cartera?
+---
+# Offset: 1510
+Me pregunto si la dejé en el tren. ¿O tal vez me la
+robaron?
+---
+# Offset: 1573
+A veces hablar con la gente por la ciudad activará una
+historia secundaria. No hace falta completar las
+historias secundarias para avanzar en el juego.
+---
+# Offset: 1699
+Pero si les das seguimiento, podrías recibir recompensas y
+conocer más sobre la ciudad que te rodea. También podrías
+ganar experiencia o incluso encontrar compañeros con quienes
+hacer equipo.
+---
+# Offset: 1870
+Conviene explorar lo más posible y probar las distintas
+historias secundarias.
+---
+# Offset: 1964
+Actualmente estás en el modo Aventura Libre Premium, así que
+no se activarán historias secundarias.
+---
+# Offset: 2052
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 2206
+¡Ah, es cierto! Decidí no traer mi cartera
+conmigo.
+---
+# Offset: 2267
+Hoy en día me arreglo con solo un celular. ¡Uf!
+¡Qué alivio!
+---
+# Offset: 2341
+Obtuviste 500 puntos de experiencia.
+---

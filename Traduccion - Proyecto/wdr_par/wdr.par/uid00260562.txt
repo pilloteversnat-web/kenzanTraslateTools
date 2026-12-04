@@ -1,0 +1,35 @@
+﻿# Offset: 1650
+¿Eh? ¿Sigues aquí, jefe? Deberías ir a Elise
+y echar un vistazo.
+---
+# Offset: 1731
+Hola, jefe. ¿Cómo andas?
+---
+# Offset: 1756
+¿Qué pasa? Escuché que estabas murmurando ahí atrás.
+---
+# Offset: 1800
+Bueno... Estaba pensando que parece algo incorrecto
+estar haciendo esto justo ahora.
+---
+# Offset: 1878
+¿Haciendo qué? ¿Te refieres a hacer tu trabajo? Es bastante
+atrevido decir eso en la cara de tu jefe.
+---
+# Offset: 1973
+No quise decirlo así. Es solo que hay un problema
+en el club.
+---
+# Offset: 2044
+¿En Elise? ¿Qué ocurre?
+---
+# Offset: 2073
+Bueno, ni yo tengo todos los detalles. Tal vez deberías
+ir a verlo por ti mismo.
+---
+# Offset: 2160
+Sería mucho más rápido que tratar de explicarlo.
+---
+# Offset: 2209
+(¿No es ese uno de los reclutadores de mi club?)
+---

@@ -1,0 +1,14 @@
+﻿# Offset: 460
+¿Mh? El ascensor está roto.
+---
+# Offset: 483
+Bah. Igual conviene ir al almacén por algo
+más de munición.
+---
+# Offset: 546
+El ascensor se detuvo. Maldita inútil...
+---
+# Offset: 586
+Igual sigue funcionando en los pisos de abajo.
+Mejor bajo y veo.
+---

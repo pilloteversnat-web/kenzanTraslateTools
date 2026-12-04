@@ -1,0 +1,22 @@
+﻿# Offset: 924
+A todos nos da curiosidad nuestro potencial oculto, ¿verdad?
+Sería genial saber siempre cuáles son nuestras opciones...
+---
+# Offset: 1023
+Comandos como Hablar o Salir aparecen en la esquina superior
+derecha de la pantalla cuando es posible realizar estas acciones.
+A estos se les llama "<Color:14>íconos de acción<Color:Default>".
+
+Presiona el botón para realizar la acción que se muestra.
+---
+# Offset: 1236
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1390
+En momentos como este, de verdad necesitamos saber cuáles son
+todas nuestras opciones para salir adelante...
+---
+# Offset: 1483
+Obtuviste 500 puntos de experiencia.
+---

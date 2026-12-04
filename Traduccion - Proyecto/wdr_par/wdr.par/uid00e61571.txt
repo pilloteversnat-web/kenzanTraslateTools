@@ -1,0 +1,247 @@
+﻿# Offset: 8329
+(Volveré cuando esté solo.)
+---
+# Offset: 8366
+Señor Majima, ¿verdad? La señorita Hasegawa me habló de usted.
+---
+# Offset: 8417
+¿Eres amigo de esa loca, eh? Tiene gente en
+todas partes.
+---
+# Offset: 8486
+Esta es una entrada trasera a la zona de cuarentena.
+---
+# Offset: 8532
+Cuando tenga tiempo de entrar, solo hable con alguno de
+nuestros hombres frente a una entrada trasera.
+---
+# Offset: 8619
+¿O sea que solo tengo que decir la palabra a alguno de ustedes y tengo
+carta blanca en la cuarentena? Qué bien.
+---
+# Offset: 8706
+Así es. ¡Ayúdenos a devolver la paz a Kamurocho!
+---
+# Offset: 8754
+La paz no es realmente lo mío, si me entiendes. Pero me divierte
+mucho aplastar a esos zombis.
+---
+# Offset: 8848
+Espero que todo salga bien. ¿Entrará ahora a la
+zona de cuarentena?
+---
+# Offset: 8922
+No. No tengo tiempo ahora mismo.
+---
+# Offset: 8949
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 9028
+Sí, ¿me dejas pasar?
+---
+# Offset: 9057
+Por supuesto. ¿Llevará a alguien con usted?
+---
+# Offset: 9104
+(¿Debería pedir ayuda?)
+---
+# Offset: 9131
+(¿A quién debería llamar?)
+---
+# Offset: 9152
+(¿A quién debería llamar?)
+---
+# Offset: 9173
+Nah, estaré bien yo solo.
+---
+# Offset: 9202
+Ya veo. Bueno, tenga cuidado ahí adentro.
+---
+# Offset: 9236
+De acuerdo. Pasaré el aviso y se reunirán con usted ahí adentro.
+---
+# Offset: 9295
+Haz eso.
+---
+# Offset: 9308
+Cuídese las espaldas ahí adentro.
+---
+# Offset: 9335
+Oh, señor Majima. ¿Entra a la zona de cuarentena?
+---
+# Offset: 9392
+No. No tengo tiempo ahora mismo.
+---
+# Offset: 9419
+Ya veo. Bueno, cuando quiera entrar a la zona de cuarentena,
+solo avise.
+---
+# Offset: 9498
+Sí, quizá solo le dé un vistazo.
+---
+# Offset: 9530
+Por supuesto. ¿Llevará a alguien con usted?
+---
+# Offset: 9577
+(¿Debería pedir ayuda?)
+---
+# Offset: 9604
+(¿A quién debería llamar?)
+---
+# Offset: 9625
+(¿A quién debería llamar?)
+---
+# Offset: 9646
+Nah, estaré bien yo solo.
+---
+# Offset: 9675
+Ya veo. Bueno, tenga cuidado ahí adentro.
+---
+# Offset: 9709
+De acuerdo. Pasaré el aviso y se reunirán con usted ahí adentro.
+---
+# Offset: 9768
+Haz eso.
+---
+# Offset: 9781
+Cuídese las espaldas ahí adentro.
+---
+# Offset: 9808
+Entrar.
+---
+# Offset: 9815
+Quedarme aquí.
+---
+# Offset: 9826
+Entrar solo.
+---
+# Offset: 9839
+Hacer equipo con alguien.
+---
+# Offset: 9864
+Déjalo así.
+---
+# Offset: 9875
+Kazuto Arase
+---
+# Offset: 9888
+Guy Kendo
+---
+# Offset: 9898
+Makoto Date
+---
+# Offset: 9910
+Junya
+---
+# Offset: 9916
+Kurotaka
+---
+# Offset: 9925
+Marina
+---
+# Offset: 9932
+Bob Utsunomiya
+---
+# Offset: 9947
+Una anfitriona
+---
+# Offset: 9957
+Entrar solo después de todo.
+---
+# Offset: 9980
+Yuna
+---
+# Offset: 9985
+Saaya Kawai
+---
+# Offset: 9997
+Hina Sakuragi
+---
+# Offset: 10011
+Miyabi Tateishi
+---
+# Offset: 10027
+Erika Mizushima
+---
+# Offset: 10043
+Ai Sakura
+---
+# Offset: 10053
+Yuria Hayashida
+---
+# Offset: 10069
+Atrás.
+---
+# Offset: 10075
+Entrar solo después de todo.
+---
+# Offset: 10098
+Entrar.
+---
+# Offset: 10105
+Quedarme aquí.
+---
+# Offset: 10116
+Entrar solo.
+---
+# Offset: 10129
+Hacer equipo con alguien.
+---
+# Offset: 10154
+Déjalo así.
+---
+# Offset: 10165
+Kazuto Arase
+---
+# Offset: 10178
+Guy Kendo
+---
+# Offset: 10188
+Makoto Date
+---
+# Offset: 10200
+Junya
+---
+# Offset: 10206
+Kurotaka
+---
+# Offset: 10215
+Marina
+---
+# Offset: 10222
+Bob Utsunomiya
+---
+# Offset: 10237
+Una anfitriona
+---
+# Offset: 10247
+Entrar solo después de todo.
+---
+# Offset: 10270
+Yuna
+---
+# Offset: 10275
+Saaya Kawai
+---
+# Offset: 10287
+Hina Sakuragi
+---
+# Offset: 10301
+Miyabi Tateishi
+---
+# Offset: 10317
+Erika Mizushima
+---
+# Offset: 10333
+Ai Sakura
+---
+# Offset: 10343
+Yuria Hayashida
+---
+# Offset: 10359
+Atrás.
+---
+# Offset: 10365
+Entrar solo después de todo.
+---

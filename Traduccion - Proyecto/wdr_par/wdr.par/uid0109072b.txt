@@ -1,0 +1,16 @@
+﻿# Offset: 897
+¿Eh?
+---
+# Offset: 903
+¡Aaah! ¡Que alguien me ayude!
+---
+# Offset: 927
+Supongo que hay gente que se quedó atrás.
+---
+# Offset: 968
+¡Buuaah! ¡Por favor! ¡Alguien!
+---
+# Offset: 993
+(Este es el desastre de Tetsu.
+Supongo que me toca limpiarlo.)
+---

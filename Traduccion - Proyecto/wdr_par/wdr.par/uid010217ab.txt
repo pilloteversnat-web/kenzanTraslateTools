@@ -1,0 +1,10 @@
+﻿# Offset: 540
+Las reservas de munición de las SDF salpican la ciudad y ofrecen balas y
+botiquines para ayudarte a resistir ante la horda que avanza.
+
+Presiona <Sign:D> para acceder a ellas.
+---
+# Offset: 699
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---

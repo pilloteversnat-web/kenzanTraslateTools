@@ -1,0 +1,75 @@
+﻿# Offset: 5832
+¿Como estas?
+---
+# Offset: 5851
+¡Tio Kaz! ¿Puedes comprarme una <Color:8>Camiseta de Fisica Magica<Color:Default>?
+---
+# Offset: 5922
+(Haruka quiere que le compre una <Color:8>Camiseta de Fisica Magica<Color:Default>.)
+---
+# Offset: 5997
+¿Eso seria todo? Esperamos verte de nuevo.
+---
+# Offset: 6044
+De verdad queria una <Color:8>Camiseta de Fisica Magica<Color:Default>...
+---
+# Offset: 6108
+¡Gracias, tio Kaz!
+---
+# Offset: 6127
+(Haruka parece estar feliz.)
+---
+# Offset: 6154
+¡Gracias, tio Kaz! ¡Te dare esto a cambio!
+---
+# Offset: 6203
+Has obtenido el <Color:8>Collar de Haruka<Color:Default>.
+---
+# Offset: 6257
+¡Gracias, tio Kaz! ¡Llevame contigo la proxima vez que juegues cho-han!
+---
+# Offset: 6327
+De vez en cuando, Haruka predecira por ti el resultado del cho-han.
+---
+# Offset: 6402
+¡Gracias, tio Kaz! ¡Te dare esto a cambio!
+---
+# Offset: 6451
+Has obtenido el <Color:8>Almuerzo de Haruka<Color:Default>.
+---
+# Offset: 6502
+¡Gracias, tio Kaz! ¡Te dare esto a cambio!
+---
+# Offset: 6551
+Has obtenido el <Color:8>Botiquin de Haruka<Color:Default>.
+---
+# Offset: 6610
+¡Gracias, tio Kaz! ¡Te dare esto a cambio!
+---
+# Offset: 6659
+Has obtenido una <Color:8>Joya Roja<Color:Default>.
+---
+# Offset: 6707
+¡Gracias, tio Kaz! ¡Te dare esto a cambio!
+---
+# Offset: 6756
+Has obtenido el <Color:8>Amuleto de Haruka<Color:Default>.
+---
+# Offset: 6808
+¡Gracias, tio Kaz! ¡Te dare esto a cambio!
+---
+# Offset: 6857
+Has obtenido el <Color:8>Chocolate de Haruka<Color:Default>.
+---
+# Offset: 6912
+¡Gracias, tio Kaz! ¡Te dare esto a cambio!
+---
+# Offset: 6961
+Has obtenido el <Color:8>Caramelo de Haruka<Color:Default>.
+---
+# Offset: 7012
+¿Como estas?
+---
+# Offset: 7032
+Gracias por venir.
+---

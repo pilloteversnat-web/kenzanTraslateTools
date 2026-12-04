@@ -1,0 +1,161 @@
+﻿# Offset: 6629
+¿Mm? ¿Qué pasa?
+---
+# Offset: 6644
+¿Acabas de decir zombis?
+---
+# Offset: 6670
+Sí. ¿Sabes algo al respecto? ¡Dicen que Kamurocho está
+infestado de ellos!
+---
+# Offset: 6748
+¿Dónde escuchaste eso?
+---
+# Offset: 6771
+En Yakker. Justo estaba revisando mi teléfono.
+---
+# Offset: 6812
+¿Yakker?
+---
+# Offset: 6820
+Sí. ¿Nunca habías oído hablar de eso?
+---
+# Offset: 6849
+Noｽ ¿qué es Yakker?
+---
+# Offset: 6868
+Es como un blog donde puedes publicar pequeñas notas y enlaces
+para que la gente los vea en línea.
+---
+# Offset: 6953
+Ya sabesｽ tonterías como ｼComí pizza en el almuerzoｼ o ｼAcabo de ver
+a alguien famoso.ｼ Ese tipo de cosas.
+---
+# Offset: 7058
+Es más fácil entrarle que a un blogｽ porque leer y
+publicar no toma mucho tiempo.
+---
+# Offset: 7151
+¿Y?
+---
+# Offset: 7156
+Y... eso es todo. El punto es mantenerlo simple.
+---
+# Offset: 7212
+Mucha gente bastante famosa lo usaｽ así que puedes echar un vistazo a
+sus vidas. Solo puedes escribir hasta 256 caracteres.
+---
+# Offset: 7325
+A eso le llaman un ｼyak.ｼ Eso es todoｽ Yakker
+y los yaks.
+---
+# Offset: 7391
+Entiendo.
+---
+# Offset: 7399
+¿Así que así fue como te enteraste de los zombis?
+---
+# Offset: 7442
+Alguien a quien sigo en Yakker dijo que había zombis
+en Kamurocho.
+---
+# Offset: 7509
+Síｽ ya sé lo que es Yakker.
+---
+# Offset: 7538
+Eso me ahorra la explicación. Una de las personas que sigo publicó un yak
+diciendo que los zombis habían tomado Kamurocho.
+---
+# Offset: 7638
+Ya veo... ¿Y conoces a esta persona?
+---
+# Offset: 7672
+Para nadaｽ nunca la he visto en mi vida. Dice que quedó atrapada
+en la zona de cuarentena establecida por las Fuerzas de Autodefensa.
+---
+# Offset: 7787
+Está bastante buenaｽ o al menos ella cree que lo está.
+---
+# Offset: 7836
+Quien la salve tiene muchas posibilidades de ligar con ella.
+Le debería la vida.
+---
+# Offset: 7922
+Eso suena muy optimista.
+---
+# Offset: 7946
+Ya hay mucha gente que vio el yak diciendo que van en
+camino. Yo también voy para alláｽ.
+---
+# Offset: 8041
+Espera un segundo. ¿Ya te olvidaste de los zombis?
+---
+# Offset: 8090
+Oyeｽ viejo. Hay una chica preciosa allá afuera esperando
+a que la salven.
+---
+# Offset: 8162
+Leí un yak que decía que se puede entrar a la zona de cuarentena
+usando el elevador detrás de la Torre Millennium.
+---
+# Offset: 8264
+Je. Supongo que Yakker lo tiene todo cubiertoｽ ¿eh?
+---
+# Offset: 8313
+¿Tú también vasｽ? Te paso su cuenta si quieres.
+Así verás lo que está pasando.
+---
+# Offset: 8406
+Síｽ gracias.
+---
+# Offset: 8420
+No hay problema. Préstame tu teléfono un segundo.
+---
+# Offset: 8461
+(Está escondida en la calle Tenkaichiｽ ¿eh? Me da curiosidad
+ver cómo es.)
+---
+# Offset: 8548
+Noｽ no tengo tiempo ahora mismo.
+---
+# Offset: 8581
+¿Ah, sí? Tú te lo pierdes. Nos vemos.
+---
+# Offset: 8610
+¿Eh? Ohｽ eres tú otra vez. ¿Decidiste revisar su
+perfil de Yakker después de todo?
+---
+# Offset: 8693
+Síｽ gracias.
+---
+# Offset: 8707
+No hay problema. Préstame tu teléfono un segundo.
+---
+# Offset: 8748
+(Está escondida en la calle Tenkaichiｽ ¿eh? Me da curiosidad
+ver cómo es.)
+---
+# Offset: 8835
+Noｽ no tengo tiempo ahora mismo.
+---
+# Offset: 8868
+¿Ah, sí? Tú te lo pierdes. Nos vemos.
+---
+# Offset: 8897
+Noｽ ¿qué es Yakker?
+---
+# Offset: 8916
+Síｽ ya sé lo que es Yakker.
+---
+# Offset: 8945
+Síｽ gracias.
+---
+# Offset: 8959
+Noｽ no tengo tiempo ahora mismo.
+---
+# Offset: 8992
+Síｽ gracias.
+---
+# Offset: 9006
+Noｽ no tengo tiempo ahora mismo.
+---

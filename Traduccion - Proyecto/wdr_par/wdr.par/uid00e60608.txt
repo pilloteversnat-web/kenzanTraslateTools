@@ -1,0 +1,48 @@
+﻿# Offset: 2620
+No es asunto tuyo, ¿o si?
+---
+# Offset: 2655
+Te noto bastante tenso.
+¿Que tal si vamos a divertirnos un rato?
+---
+# Offset: 2710
+¿Quieres desahogarte un poco?
+---
+# Offset: 2735
+¿A que viene eso?
+---
+# Offset: 2762
+Estaba pensando... ¿que tal si vamos a las jaulas de bateo?
+---
+# Offset: 2804
+Me lo imaginaba. No puedo. El presidente me tiene
+bajo estricta vigilancia.
+---
+# Offset: 2860
+No puedo desobedecer una orden asi como asi.
+---
+# Offset: 2894
+Si, supongo que no. Es decir... No, tienes razon.
+---
+# Offset: 2942
+Claro que si. Pero me convenciste.
+---
+# Offset: 2979
+Esta bien, te acompañare.
+---
+# Offset: 3001
+Sabia que aceptarias.
+---
+# Offset: 3028
+Pero...
+---
+# Offset: 3035
+¿Pero que?
+---
+# Offset: 3045
+Puede que sea un viaje sin retorno.
+---
+# Offset: 3073
+Te esperare afuera del centro de bateo.
+Ven cuando estes listo.
+---

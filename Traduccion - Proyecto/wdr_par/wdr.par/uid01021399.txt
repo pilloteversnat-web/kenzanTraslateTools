@@ -1,0 +1,11 @@
+﻿# Offset: 681
+Algunos objetos explotan al recibir disparos, infligiendo daño masivo a
+todos los objetivos cercanos.
+
+¡Mantente atento a los barriles de aceite y
+otros explosivos que pueda haber cerca!
+---
+# Offset: 834
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---

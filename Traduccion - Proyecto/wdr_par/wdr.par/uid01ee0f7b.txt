@@ -1,0 +1,49 @@
+﻿# Offset: 2394
+Tú, si tu, espera un momento.
+---
+# Offset: 2423
+¿Eh? ¿Puedo ayudarle en algo?
+---
+# Offset: 2456
+¿No te acuerdas de mí? Soy Sotaro Komaki.
+---
+# Offset: 2499
+No, lo siento. ¿Qué quiere de mí, Sr. Komaki?
+---
+# Offset: 2557
+Siento una gran energía despertando en tu interior.
+Por eso supe que tenía que hablarte.
+---
+# Offset: 2640
+Eh... Déjeme detenerlo ahí mismo. Esto no es una de esas
+cosas religiosas, ¿verdad? Lo siento, pero no tengo tiempo
+para eso ahora mismo.
+---
+# Offset: 2775
+No temas. Estoy aquí para ayudarte a aliviar la carga de los
+problemas que enfrentas. Toma esto.
+---
+# Offset: 2871
+Obtuviste «<Color:8>Notas<Color:Default>».
+---
+# Offset: 2912
+Consulta las <Color:14>Notas<Color:Default> abriendo el menú de pausa con <Sign:21>.
+Las <Color:14>Notas<Color:Default> se añaden a medida que avanzas en la historia y
+hablas con la gente por la ciudad.
+---
+# Offset: 3104
+Las <Color:14>Notas<Color:Default> contienen todo tipo de información útil para ayudarte durante
+tu estancia en Kamurocho. Intenta conseguirlas todas en tus viajes.
+---
+# Offset: 3267
+Harías bien en buscar consejo de personas de todo tipo.
+El simple hecho de escuchar a los demás puede sumar a
+tus experiencias.
+---
+# Offset: 3389
+Mm, de acuerdo. No estoy muy seguro de lo que quiere decir,
+pero se la aceptaré.
+---
+# Offset: 3467
+Obtuviste 50 puntos de experiencia.
+---

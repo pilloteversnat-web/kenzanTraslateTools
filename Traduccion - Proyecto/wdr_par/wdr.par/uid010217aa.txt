@@ -1,0 +1,8 @@
+﻿# Offset: 464
+Algunos obstáculos que bloquean el paso parpadean en blanco,
+indicando que pueden destruirse con disparos o patadas.
+---
+# Offset: 571
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---

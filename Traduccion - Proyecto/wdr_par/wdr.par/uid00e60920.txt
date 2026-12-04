@@ -1,0 +1,23 @@
+﻿# Offset: 1080
+Reunimos todo lo que parecía útil. Sírvase,
+señor. Y si necesita vender algo, mandaremos
+un recadero-kun.
+---
+# Offset: 1205
+Solo diga la palabra, jefe. A la hora que sea.
+---
+# Offset: 1240
+Comprar objetos.
+---
+# Offset: 1256
+Comprar armas.
+---
+# Offset: 1274
+Vender objetos.
+---
+# Offset: 1286
+Vender armas.
+---
+# Offset: 1300
+Cancelar
+---

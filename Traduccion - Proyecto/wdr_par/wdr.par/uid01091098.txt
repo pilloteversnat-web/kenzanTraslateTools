@@ -1,0 +1,12 @@
+﻿# Offset: 773
+Te estaba esperando.
+---
+# Offset: 800
+¿Tú otra vez?
+---
+# Offset: 811
+Oye, no suenes tan emocionado. En fin, ven conmigo.
+---
+# Offset: 862
+Sí, sí. Tú mandas.
+---

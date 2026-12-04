@@ -1,0 +1,13 @@
+﻿# Offset: 790
+<KeyConf:1>Usa <Sign:12> mientras mantienes <Sign:5> para apuntar y luego presiona <Sign:2> para
+<Color:255,255,0,255>disparar al objetivo<Color:Default>.
+
+Esto te permite dar a objetivos por encima o por debajo del
+alcance normal, o apuntar directamente a los puntos débiles
+de los enemigos.
+<KeyConf:0>
+---
+# Offset: 1039
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---

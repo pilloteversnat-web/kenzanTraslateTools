@@ -1,0 +1,27 @@
+﻿# Offset: 1492
+Esta alcantarilla lleva hacia afuera de la cuarentena.
+---
+# Offset: 1535
+Pero mantente alerta. Este lugar está infestado de monstruos.
+---
+# Offset: 1591
+Uf. Por supuesto que lo está.
+---
+# Offset: 1613
+Está bastante oscuro, ¿no?
+---
+# Offset: 1637
+Te tengo cubierto, jefe. Es un poco rudimentaria, pero funciona.
+---
+# Offset: 1697
+Conseguiste una <Color:8>Luz LED rudimentaria<Color:Default>.
+---
+# Offset: 1753
+La verdad es que marca una gran diferencia.
+---
+# Offset: 1793
+No salgas de casa sin ella. Je, considéralo un regalo.
+---
+# Offset: 1849
+Sigamos avanzando.
+---

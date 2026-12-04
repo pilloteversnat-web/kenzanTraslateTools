@@ -1,0 +1,32 @@
+﻿# Offset: 1589
+El <Color:255,255,0,255>Disparo Certero<Color:Default> consume el indicador de puntería
+para realizar disparos de precisión increíbles que provocan
+explosiones gigantescas, destruyen obstáculos que de otro
+modo son impenetrables y causan un daño masivo a los enemigos.
+---
+# Offset: 1808
+<KeyConf:1>Presiona <Sign:1> para entrar al modo de puntería, luego selecciona un
+objetivo y presiona <Sign:2> para hacer el disparo.<KeyConf:0>
+
+Los objetivos a los que puedes aplicar un disparo certero en
+este momento mostrarán este <Color:255,255,0,255>ícono de Disparo Certero<Color:Default> (<Sign:33>).
+---
+# Offset: 2051
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 2207
+¿Tienen que ser tantos?
+---
+# Offset: 2236
+Ahí, ese auto. Concéntrate, ahora.
+---
+# Offset: 2265
+El <Color:255,255,0,255>indicador de puntería<Color:Default> en la esquina superior izquierda
+de la pantalla se llena con el tiempo, o al atacar a los enemigos.
+Una vez que se llena, puedes desatar ataques mortales de
+<Color:255,255,0,255>Disparo Certero<Color:Default>.
+
+Al ampliar el indicador de puntería en la pantalla de Habilidades,
+obtendrás acceso a ataques nuevos y más devastadores.
+---

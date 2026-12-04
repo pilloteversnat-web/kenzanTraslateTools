@@ -1,0 +1,87 @@
+﻿# Offset: 7565
+Están a salvo aquí. Pasen.
+---
+# Offset: 7595
+Ya les debemos dos. Gracias.
+---
+# Offset: 7639
+Dos grupos más...
+---
+# Offset: 7658
+Falta un grupo.
+---
+# Offset: 7675
+Deberían ser todos. Hora de hablar con Ibuki.
+---
+# Offset: 7721
+(Ibuki quería que trajera a todos al lugar donde está
+acampado.)
+---
+# Offset: 7791
+(Mejor los acompaño hasta la entrada, para asegurarme de que
+lleguen.)
+---
+# Offset: 7857
+Buen trabajo. Lo logramos. Pregúntenle a un tipo llamado Ibuki
+ahí dentro qué hacer después.
+---
+# Offset: 7930
+Vale, gracias. Nunca lo voy a olvidar. En serio.
+---
+# Offset: 7979
+Espera, ¿no vienes?
+---
+# Offset: 8004
+Todavía queda gente por aquí afuera. También tengo que reunirlos.
+---
+# Offset: 8065
+Maldición, tío. Bueno, solo ten cuidado, ¿sí?
+---
+# Offset: 8114
+Dos grupos más...
+---
+# Offset: 8133
+Falta un grupo.
+---
+# Offset: 8150
+Deberían ser todos. Hora de hablar con Ibuki.
+---
+# Offset: 8196
+(Ibuki quería que trajera a todos al lugar donde está
+acampado.)
+---
+# Offset: 8266
+(Mejor los acompaño hasta la entrada,
+para asegurarme de que lleguen.)
+---
+# Offset: 8333
+Ahí dentro es seguro. Vayan a descansar.
+---
+# Offset: 8363
+Oh, gracias. Por un momento había perdido toda esperanza.
+---
+# Offset: 8422
+Dos grupos más...
+---
+# Offset: 8441
+Falta un grupo.
+---
+# Offset: 8458
+Deberían ser todos. Hora de hablar con Ibuki.
+---
+# Offset: 8504
+(Ibuki quería que trajera a todos al lugar donde está
+acampado.)
+---
+# Offset: 8574
+(Mejor los acompaño hasta la entrada, para asegurarme
+de que lleguen.)
+---
+# Offset: 8634
+(Ibuki quería que trajera a todos al lugar donde está
+acampado.)
+---
+# Offset: 8704
+(Mejor los acompaño hasta la entrada, para
+asegurarme de que lleguen.)
+---

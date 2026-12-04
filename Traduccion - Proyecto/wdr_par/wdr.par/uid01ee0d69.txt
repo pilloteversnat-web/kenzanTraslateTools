@@ -1,0 +1,12 @@
+﻿# Offset: 452
+Es posible que pases por puntos de control mientras te abres
+paso luchando. Si mueres en combate, podrás regresar al último
+punto de control por el que pasaste.
+
+Si mueres, selecciona "<Color:14>Reintentar desde el último punto de control<Color:Default>" para
+empezar de nuevo desde ese punto.
+---
+# Offset: 701
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de Pausa con <Sign:21>.
+---

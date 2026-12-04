@@ -1,0 +1,310 @@
+﻿# Offset: 35933
+Hola, qué tal.
+---
+# Offset: 35946
+Por aquí, por favor.
+---
+# Offset: 35968
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 36013
+(Supongo que debería pedir yo.)
+---
+# Offset: 36054
+¿Desea ordenar, señor?
+---
+# Offset: 36096
+¿Eh? Al menos deberías pedir algo de comer.
+---
+# Offset: 36140
+Sí...
+---
+# Offset: 36151
+Aquí tiene su cuenta, señor.
+---
+# Offset: 36176
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 36221
+Hola, qué tal.
+---
+# Offset: 36234
+Por aquí, por favor.
+---
+# Offset: 36256
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 36301
+(Supongo que debería pedir yo.)
+---
+# Offset: 36342
+¿Desea ordenar, señor?
+---
+# Offset: 36384
+¿Qué? Pidamos algo de comer.
+---
+# Offset: 36411
+Sí...
+---
+# Offset: 36422
+Aquí tiene su cuenta, señor.
+---
+# Offset: 36447
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 36492
+Hola, qué tal.
+---
+# Offset: 36505
+Por aquí, por favor.
+---
+# Offset: 36527
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 36572
+(Supongo que debería pedir.)
+---
+# Offset: 36601
+¿Desea ordenar, señor?
+---
+# Offset: 36643
+¡Por favor, que tengo hambre aquí! ¡Ya me cansé de esperar!
+---
+# Offset: 36694
+Bueno, bueno, espera un segundo.
+---
+# Offset: 36724
+Aquí tiene su cuenta, señor.
+---
+# Offset: 36749
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 36794
+Hola, qué tal.
+---
+# Offset: 36807
+Por aquí, por favor.
+---
+# Offset: 36829
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 36874
+(Supongo que debería pedir.)
+---
+# Offset: 36903
+¿Desea ordenar, señor?
+---
+# Offset: 36945
+¿Eh? ¿No deberías pedir al menos algo de comer?
+---
+# Offset: 36990
+Supongo que sí.
+---
+# Offset: 37003
+Aquí tiene su cuenta, señor.
+---
+# Offset: 37028
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 37073
+Hola, qué tal.
+---
+# Offset: 37086
+Por aquí, por favor.
+---
+# Offset: 37108
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 37153
+(Supongo que debería pedir.)
+---
+# Offset: 37182
+¿Desea ordenar, señor?
+---
+# Offset: 37224
+¿Qué pasa? Apúrate y pide algo.
+---
+# Offset: 37268
+Está bien...
+---
+# Offset: 37279
+Aquí tiene su cuenta, señor.
+---
+# Offset: 37304
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 37349
+Hola, qué tal.
+---
+# Offset: 37362
+Por aquí, por favor.
+---
+# Offset: 37384
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 37429
+(Supongo que debería pedir yo.)
+---
+# Offset: 37470
+¿Desea ordenar, señor?
+---
+# Offset: 37512
+Eh, ¿entonces me estás diciendo que no me vas a pedir nada de comer?
+Qué lástima...
+---
+# Offset: 37591
+No, solo estoy pensando qué pedir. Espera.
+---
+# Offset: 37646
+Aquí tiene su cuenta, señor.
+---
+# Offset: 37671
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 37716
+Hola, qué tal.
+---
+# Offset: 37729
+Por aquí, por favor.
+---
+# Offset: 37751
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 37796
+(Supongo que debería pedir yo.)
+---
+# Offset: 37837
+¿Desea ordenar, señor?
+---
+# Offset: 37879
+¿Qué pasa? ¿No te puedes decidir?
+---
+# Offset: 37918
+No tardo mucho.
+---
+# Offset: 37945
+Aquí tiene su cuenta, señor.
+---
+# Offset: 37970
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 38015
+Hola, qué tal.
+---
+# Offset: 38030
+(No traigo suficiente efectivo conmigo.)
+---
+# Offset: 38065
+(Ahora no tengo hambre.)
+---
+# Offset: 38088
+Perdón, tengo que ir a algún lado.
+---
+# Offset: 38119
+Perdón, tengo que ir a algún lado.
+---
+# Offset: 38150
+Mala mía. Tengo cosas que hacer.
+---
+# Offset: 38178
+Perdón, ya me tengo que ir.
+---
+# Offset: 38204
+Está bien. Esperamos que pase por aquí de nuevo algún día.
+---
+# Offset: 38252
+Por aquí, por favor.
+---
+# Offset: 38274
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 38320
+¿Puedo tomar su orden?
+---
+# Offset: 38346
+¿Puedo tomar su orden?
+---
+# Offset: 38373
+Perdón, me tengo que ir. Me vas a tener que disculpar.
+---
+# Offset: 38427
+Perdón, me tengo que ir. Adiós.
+---
+# Offset: 38460
+Perdón, me tengo que ir. Nos vemos.
+---
+# Offset: 38495
+Perdón, tengo cosas que hacer. Nos vemos.
+---
+# Offset: 38529
+Está bien. Vuelva otro día.
+---
+# Offset: 38565
+Aquí tiene su cuenta, señor.
+---
+# Offset: 38590
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 38638
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 38683
+Hola, qué tal.
+---
+# Offset: 38698
+(No traigo suficiente efectivo.)
+---
+# Offset: 38727
+(Ahora no tengo hambre.)
+---
+# Offset: 38750
+Perdón, tengo que ir a algún lado.
+---
+# Offset: 38781
+Perdón, tengo que ir a algún lado.
+---
+# Offset: 38812
+Mala mía. Tengo cosas que hacer.
+---
+# Offset: 38840
+Perdón, ya me tengo que ir.
+---
+# Offset: 38866
+Está bien. Esperamos que pase por aquí de nuevo algún día.
+---
+# Offset: 38914
+Por aquí, por favor.
+---
+# Offset: 38936
+Hola. ¿Le gustaría empezar con algo de tomar?
+---
+# Offset: 38982
+¿Puedo tomar su orden?
+---
+# Offset: 39008
+¿Puedo tomar su orden?
+---
+# Offset: 39035
+Perdón, me tengo que ir. Me vas a tener que disculpar.
+---
+# Offset: 39089
+Perdón, me tengo que ir. Adiós.
+---
+# Offset: 39122
+Perdón, me tengo que ir. Nos vemos.
+---
+# Offset: 39157
+Perdón, tengo cosas que hacer. Nos vemos.
+---
+# Offset: 39191
+Está bien. Vuelva otro día.
+---
+# Offset: 39227
+Aquí tiene su cuenta, señor.
+---
+# Offset: 39252
+Gracias. Esperamos volver a verlo pronto.
+---
+# Offset: 39300
+Gracias. Esperamos volver a verlo pronto.
+---

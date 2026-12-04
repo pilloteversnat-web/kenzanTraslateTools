@@ -1,0 +1,81 @@
+﻿# Offset: 3602
+¡Oye! Espera un minuto.
+---
+# Offset: 3625
+¿Quién eres?
+---
+# Offset: 3637
+Perdón, me llamo Ibuki. Acabo de ver cómo acababas con
+esos monstruos.
+---
+# Offset: 3704
+¿Sí? ¿Tienes algo que decir, Ibuki?
+---
+# Offset: 3734
+Quisiera pedirte ayuda. Acaban de levantar las barricadas alrededor
+de esta zona, y todavía hay gente atrapada adentro.
+---
+# Offset: 3852
+Estoy intentando reunirlos y mantenerlos a salvo hasta que llegue
+ayuda, pero soy solo un hombre.
+---
+# Offset: 3941
+Hay un límite de lo que puede hacer un tipo.
+---
+# Offset: 3968
+Sé que es una locura pedir algo así cuando ni siquiera
+sé tu nombre, pero...
+---
+# Offset: 4055
+Sí, eso no es lo más loco que he visto hoy. Haré lo que
+pueda.
+---
+# Offset: 4128
+Gracias. Te lo agradezco.
+---
+# Offset: 4156
+Por cierto, ¿puedo preguntar a dónde vas?
+---
+# Offset: 4198
+Un camión de las SDF cayó no muy lejos de aquí. Espero que
+llevara proyectiles de tanque.
+---
+# Offset: 4286
+Ese debe haber sido el estruendo enorme que se escuchó. Sonó
+bastante cerca. ¿Así que planeabas cargar proyectiles de tanque?
+---
+# Offset: 4404
+Sí, ¿por qué?
+---
+# Offset: 4415
+Ya veo. Si me ayudas, a cambio te proporcionaré los medios para
+transportar esos proyectiles de tanque.
+---
+# Offset: 4504
+Arrastrar una caja de proyectiles de tanque por las calles mientras
+te defiendes de los zombis sería demasiado. Incluso para ti.
+---
+# Offset: 4616
+Está bien. Trato hecho.
+---
+# Offset: 4633
+Excelente.
+---
+# Offset: 4644
+Te esperaré aquí adentro. Buena suerte ahí afuera.
+---
+# Offset: 4692
+Entendido. Y yo soy Goda. Ryuji Goda.
+---
+# Offset: 4726
+Comprendido, Sr. Goda. Y gracias de nuevo.
+---
+# Offset: 4769
+¡Ah!
+---
+# Offset: 4777
+¡Tch! Déjalos por mi cuenta. Tú súbete a ese transporte por mí.
+---
+# Offset: 4834
+¡Entendido, señor!
+---

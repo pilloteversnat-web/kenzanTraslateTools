@@ -1,0 +1,23 @@
+﻿# Offset: 1420
+Puedes Guardar o Mover Objetos en los teléfonos.
+---
+# Offset: 1463
+Puedes usar <Color:14>los teléfonos<Color:Default> por la ciudad para guardar tu partida. También puedes
+mover objetos entre inventarios.
+---
+# Offset: 1588
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1744
+Obtuviste 500 puntos de experiencia.
+---
+# Offset: 1779
+Guardar
+---
+# Offset: 1784
+Mover Objetos
+---
+# Offset: 1795
+Cancelar
+---

@@ -1,0 +1,27 @@
+﻿# Offset: 1240
+¿Qué, planeas traer a un amigo?
+---
+# Offset: 1281
+No, yo... eh... volveré solo.
+---
+# Offset: 1318
+¿Todo listo?
+---
+# Offset: 1327
+Todavía no. Solo unos cuantos cabos sueltos que atar.
+---
+# Offset: 1371
+Está bien. Solo di la palabra.
+---
+# Offset: 1401
+Sí, estoy listo.
+---
+# Offset: 1418
+Entonces no te entretengo más.
+---
+# Offset: 1451
+Todavía no.
+---
+# Offset: 1462
+Sí, estoy listo.
+---

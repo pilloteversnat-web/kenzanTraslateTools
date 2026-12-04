@@ -1,0 +1,14 @@
+﻿# Offset: 548
+Puedes recuperar salud usando los objetos que recoges.
+
+Para recuperar la salud perdida en combate, puedes:
+1. Comer o beber en un restaurante.
+2. Relajarte en las aguas termales, etc.
+3. Comer un alimento.
+4. Usar una bebida energética como Staminan X.
+5. Descansar en tu escondite, una vez que esté disponible.
+---
+# Offset: 819
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de Pausa con <Sign:21>.
+---

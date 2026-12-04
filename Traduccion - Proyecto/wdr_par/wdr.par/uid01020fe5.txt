@@ -1,0 +1,22 @@
+﻿# Offset: 980
+(Bien, hora de bajar por esa alcantarilla.)
+---
+# Offset: 1018
+(Espera, mejor hago esto por mi cuenta.)
+---
+# Offset: 1056
+(Bien, hora de bajar por esa alcantarilla.)
+---
+# Offset: 1094
+(No, todavía tengo unas cosas que resolver. Apuesto a que
+está plagado de ellos ahí abajo. Debería prepararme primero.)
+---
+# Offset: 1209
+(Hana me está esperando. Muy bien, hagámoslo.)
+---
+# Offset: 1261
+Todavía no estoy listo.
+---
+# Offset: 1276
+Entrar.
+---

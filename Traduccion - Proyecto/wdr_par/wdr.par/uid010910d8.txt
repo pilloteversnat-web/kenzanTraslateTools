@@ -1,0 +1,21 @@
+﻿# Offset: 914
+(Así que a esto lleva.)
+---
+# Offset: 946
+(Podré recorrer Kamurocho libremente si entro a la zona
+de cuarentena por aquí.)
+---
+# Offset: 1031
+Todavía hay gente atrapada y tiendas que necesitan ayuda en la
+zona de cuarentena.
+
+Haz lo posible por ayudar a quienes están en apuros.
+---
+# Offset: 1155
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 1309
+(Por ahora solo necesitaba encontrar el camino. Será mejor
+que vuelva con Hasegawa.)
+---

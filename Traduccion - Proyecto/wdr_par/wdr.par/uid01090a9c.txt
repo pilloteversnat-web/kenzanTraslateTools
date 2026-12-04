@@ -1,0 +1,177 @@
+﻿# Offset: 8896
+¡Disculpe!
+---
+# Offset: 8907
+¿Podemos preguntarle algo?
+---
+# Offset: 8933
+¿Eh? ¿Qué quieren?
+---
+# Offset: 8952
+Me llamo Okamura. Soy director de cine.
+---
+# Offset: 8994
+Y yo soy su camarógrafo, Kudo.
+---
+# Offset: 9023
+Perdone el atrevimiento, pero ¿podríamos echarle un vistazo a esa mano
+derecha suya?
+---
+# Offset: 9099
+Oigan, ¿qué les pasa?
+---
+# Offset: 9125
+¡P-Por favor, no se enoje! Verá, hace un momento estábamos en la
+zona de cuarentena.
+---
+# Offset: 9202
+Y desde nuestros escondites, lo vimos disparando a los zombis.
+---
+# Offset: 9259
+¿Estaban en la zona de cuarentena? ¿Por qué?
+---
+# Offset: 9297
+Estábamos rodando una película.
+---
+# Offset: 9325
+Sabemos que es totalmente inapropiado, pero consideramos esta
+situación en Kamurocho una oportunidad de oro para nosotros.
+---
+# Offset: 9438
+¿Para hacer qué?
+---
+# Offset: 9450
+Para hacer una película de zombis gratis. ¡Sin efectos especiales ni
+gráficos por computadora!
+---
+# Offset: 9526
+Por supuesto, todo arriesgando nuestras vidas. ¡No puedo ni decirle
+cuántas veces quise empacarlo todo y salir corriendo!
+---
+# Offset: 9636
+¡Pero entonces lo encontramos a usted, la estrella perfecta para nuestra película!
+---
+# Offset: 9691
+¡Quedamos fascinados con usted en cuanto lo vimos acribillar a los
+zombis con esa ametralladora suya!
+---
+# Offset: 9792
+¿Nos diría su nombre?
+---
+# Offset: 9815
+Es Goda. Ryuji Goda.
+---
+# Offset: 9838
+¿Ryuji Goda? ¡Qué gran nombre! ¡Es magnífico, perfecto!
+---
+# Offset: 9896
+¡Mejor que cualquier nombre artístico!
+---
+# Offset: 9924
+¿Qué dice, Sr. Goda? ¿Podemos hablar un poco más
+sobre esto?
+---
+# Offset: 9990
+Bien. Hablemos.
+---
+# Offset: 10008
+¡Oh, gracias!
+---
+# Offset: 10023
+Trabajábamos para cierta productora, pero quedó
+arrasada cuando estalló todo este alboroto.
+---
+# Offset: 10132
+Así que ahora no tenemos presupuesto, y no podemos gastar ni un solo
+yen más para terminar nuestra película.
+---
+# Offset: 10221
+Así que me temo que no podemos pagarle por aparecer en ella.
+---
+# Offset: 10269
+Es un trato bastante desigual. ¿Por qué diablos debería hacerlo?
+---
+# Offset: 10324
+Me temo que lo único que podemos ofrecerle es nuestra pasión
+y entusiasmo por hacer cine.
+---
+# Offset: 10418
+Usted es el único indicado. Se lo rogamos, Sr. Goda.
+---
+# Offset: 10478
+...
+---
+# Offset: 10482
+¿No aceptará protagonizar nuestra película, por favor?
+---
+# Offset: 10518
+Está bien. Lo haré.
+---
+# Offset: 10541
+¿D-De verdad?!
+---
+# Offset: 10554
+¿En serio?!
+---
+# Offset: 10563
+Puedo sentir la pasión que tienen por su arte. Me inspiraron.
+---
+# Offset: 10622
+¡Esto significa muchísimo para nosotros!
+---
+# Offset: 10648
+¡Muchas gracias!
+---
+# Offset: 10669
+Pero soy perfeccionista. Si vamos a hacer esto, tenemos que hacerlo
+bien.
+---
+# Offset: 10741
+¡Oh, por supuesto! ¡No podría estar más de acuerdo!
+---
+# Offset: 10777
+¡Gracias de nuevo!
+---
+# Offset: 10794
+¿Y por dónde empezamos?
+---
+# Offset: 10816
+Comencemos con la escena 46. Necesitaremos un poco de tiempo para prepararnos.
+---
+# Offset: 10879
+Por favor, venga a Tenkaichi Street un poco más tarde.
+---
+# Offset: 10927
+De acuerdo, bien.
+---
+# Offset: 10939
+¡Gracias por hacer esto! Nos vemos pronto.
+---
+# Offset: 10986
+No tengo tiempo para eso.
+---
+# Offset: 11018
+¿Ni siquiera para escucharnos? Qué lástima.
+---
+# Offset: 11058
+No tengo tiempo para eso. Y ni siquiera me van a
+pagar.
+---
+# Offset: 11125
+¿No? Qué lástima. ¡Pero no nos rendiremos!
+---
+# Offset: 11165
+¡Aquí estaremos hasta que diga que sí!
+---
+# Offset: 11210
+Bien. Hablemos.
+---
+# Offset: 11228
+No tengo tiempo para eso.
+---
+# Offset: 11260
+Está bien. Lo haré.
+---
+# Offset: 11283
+No tengo tiempo para eso.
+---

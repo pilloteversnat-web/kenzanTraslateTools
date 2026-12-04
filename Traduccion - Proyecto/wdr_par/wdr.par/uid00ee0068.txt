@@ -1,0 +1,108 @@
+﻿# Offset: 8080
+Gracias. Ha sido de gran ayuda.
+---
+# Offset: 8115
+Ahora podemos volver a trabajar. Pase a visitarnos cuando
+quiera.
+---
+# Offset: 8184
+Hola. ¿Le tomo la orden?
+---
+# Offset: 8220
+¡Tío Kaz! ¡Quiero un <Color:8>Helado de tres bolas<Color:Default>!
+---
+# Offset: 8278
+(Haruka quiere que le consiga un <Color:8>Helado de tres bolas<Color:Default>.)
+---
+# Offset: 8348
+De verdad quería un <Color:8>Helado de tres bolas<Color:Default>...
+---
+# Offset: 8406
+Gracias, y que tenga un buen día.
+---
+# Offset: 8439
+¡Gracias, tío Kaz!
+---
+# Offset: 8469
+¡Eso dio en el clavo!
+---
+# Offset: 8488
+(Haruka se ve feliz.)
+---
+# Offset: 8515
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 8564
+Obtuviste <Color:8>Collar de Haruka<Color:Default>.
+---
+# Offset: 8618
+¡Graciasｽ tío Kaz! ¡Llévame contigo cuando juegues cho-han
+la próxima vez!
+---
+# Offset: 8688
+Haruka ahora predecirá el resultado en cho-han por ti de vez
+en cuando.
+---
+# Offset: 8763
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 8812
+Obtuviste <Color:8>Almuerzo de Haruka<Color:Default>.
+---
+# Offset: 8863
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 8912
+Obtuviste <Color:8>Botiquín de Haruka<Color:Default>.
+---
+# Offset: 8971
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 9020
+Obtuviste una <Color:8>Joya roja<Color:Default>.
+---
+# Offset: 9068
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 9117
+Obtuviste <Color:8>Amuleto de Haruka<Color:Default>.
+---
+# Offset: 9169
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 9218
+Obtuviste <Color:8>Chocolate de Haruka<Color:Default>.
+---
+# Offset: 9273
+¡Graciasｽ tío Kaz! ¡Te daré esto a cambio!
+---
+# Offset: 9322
+Obtuviste <Color:8>Caramelo de Haruka<Color:Default>.
+---
+# Offset: 9373
+Hola. ¿Le tomo la orden?
+---
+# Offset: 9411
+Gracias, y que tenga un buen día.
+---
+# Offset: 9443
+Gracias, y que tenga un buen día.
+---
+# Offset: 9475
+(Estoy bastante lleno ahora mismo.)
+---
+# Offset: 9505
+Perdón, tengo que ir a un lugar.
+---
+# Offset: 9536
+Perdón, tengo que ir a un lugar.
+---
+# Offset: 9567
+Mala mía. Tengo cosas que hacer.
+---
+# Offset: 9595
+Perdón, ya me tengo que ir.
+---
+# Offset: 9621
+Está bien. Esperamos que vuelva a pasar por aquí algún día.
+---

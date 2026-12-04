@@ -1,0 +1,39 @@
+﻿# Offset: 2056
+Toma, Akiyama.
+---
+# Offset: 2071
+¿Esto lleva adentro?
+---
+# Offset: 2090
+Sí. Por aquí puedes entrar al Oriental. Estará
+bien. No te perderás.
+---
+# Offset: 2173
+Desde luego que conoces bien la ciudad.
+---
+# Offset: 2218
+Ayuda cuando te persiguen. Viene con el oficio.
+Yo mismo he pasado por aquí un montón de veces.
+---
+# Offset: 2325
+Menos mal para mí.
+---
+# Offset: 2339
+Nos vemos. Salúdame a tu asistente.
+---
+# Offset: 2386
+¿Me mandas solo? Qué frío, ｼcompañero.ｼ
+---
+# Offset: 2438
+Perdón, pero soy un hombre ocupado.
+¿Seguro que no se te olvida nada?
+---
+# Offset: 2507
+¿Como qué?
+---
+# Offset: 2518
+No sé, ¿ya hiciste tu testamento?
+---
+# Offset: 2553
+Si te queda algo por hacer, mejor hazlo ahora, jefe.
+---

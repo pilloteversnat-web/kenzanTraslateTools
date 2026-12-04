@@ -1,0 +1,7 @@
+﻿# Offset: 539
+Cajas de suministros de las SDF, parece. Hay espacio suficiente
+para pasar entre ellas.
+---
+# Offset: 613
+Esto debería llevarme a Calle Pink.
+---

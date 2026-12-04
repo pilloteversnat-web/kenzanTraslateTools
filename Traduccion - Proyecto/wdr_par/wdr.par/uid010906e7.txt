@@ -1,0 +1,22 @@
+﻿# Offset: 1272
+Por fin estamos a salvo.
+---
+# Offset: 1299
+Uff, gracias.
+---
+# Offset: 1316
+Sí, no es para menos.
+---
+# Offset: 1334
+No te preocupes. Conozco a un tipo que ayuda a gente como tú.
+Te llevaré con él.
+---
+# Offset: 1414
+¿En serio? ¡Qué bien!
+---
+# Offset: 1439
+Entonces vámonos.
+---
+# Offset: 1454
+Mierda... Está muerto.
+---

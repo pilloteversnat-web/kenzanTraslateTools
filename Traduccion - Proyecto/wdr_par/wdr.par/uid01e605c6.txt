@@ -1,0 +1,28 @@
+﻿# Offset: 1212
+(Igual conviene ver qué anda diciendo la gente antes de
+volver a reventar zombis.)
+---
+# Offset: 1291
+Pronto será de noche, Majima. ¿Por qué no descansas un poco?
+---
+# Offset: 1349
+(No es mala idea, si es que no tengo nada más que hacer.)
+---
+# Offset: 1403
+Todavía aguanto. Primero tengo un poco más por ver.
+---
+# Offset: 1448
+Ya veo. Bueno, si te cansas, solo avísame.
+---
+# Offset: 1497
+Sí, supongo que te tomaré la palabra.
+---
+# Offset: 1538
+Ve al fondo, entonces.
+---
+# Offset: 1563
+Todavía no.
+---
+# Offset: 1572
+Sí, me voy a tirar un rato.
+---

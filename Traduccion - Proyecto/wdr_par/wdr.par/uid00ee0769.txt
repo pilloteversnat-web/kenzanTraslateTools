@@ -1,0 +1,63 @@
+﻿# Offset: 2708
+¡Oye, tú!
+---
+# Offset: 2718
+¿Eh? ¿Yo?
+---
+# Offset: 2727
+¿Quién crees?! ¿Ves a alguien más?!
+---
+# Offset: 2768
+Eh, no. ¿Cuál es el problema?
+---
+# Offset: 2796
+Traes algo encima, ¿verdad? Me doy cuenta.
+---
+# Offset: 2840
+...
+---
+# Offset: 2844
+No te preocupes. No busco que te arresten ni nada.
+No haría eso.
+---
+# Offset: 2921
+Bien, supongo... ¿Y bien? ¿Qué quieres conmigo?
+---
+# Offset: 2968
+Sé lo que está pasando por aquí. Así que pensé que necesitabas
+mi ayuda. Puedo darte entrenamiento.
+---
+# Offset: 3061
+¿Entrenamiento?
+---
+# Offset: 3071
+Sí. Todos entrenan de donde vengo. Pero en Japón
+este tipo de entrenamiento es... difícil.
+---
+# Offset: 3165
+No podemos hablar aquí. Ven al campo de entrenamiento.
+---
+# Offset: 3212
+¿Eh? Espera. Tengo otras cosas que hacer.
+---
+# Offset: 3255
+Ni siquiera te conozco. No voy a seguirte a
+quién sabe dónde.
+---
+# Offset: 3331
+No seas así, Sr. Akiyama. Esto es por tu propio
+bien.
+---
+# Offset: 3392
+¿Cómo sabes mi nombre?
+---
+# Offset: 3417
+Je, je. Te dejé con la curiosidad, ¿eh? Solo ven.
+---
+# Offset: 3462
+¡Oye, espera!
+---
+# Offset: 3473
+(¡Maldita sea! Aunque parece bastante inofensivo. Tal vez le eche
+un vistazo...)
+---

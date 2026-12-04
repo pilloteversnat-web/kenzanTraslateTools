@@ -1,0 +1,105 @@
+﻿# Offset: 5273
+¿Eh? ¿Quién está haciendo takoyaki en un lugar como este?
+---
+# Offset: 5322
+¡Ah, qué demonios?! ¡Esa es nuestra plancha de takoyaki!
+---
+# Offset: 5367
+Puaj, ese takoyaki se ve horrible. Seguro que no es obra
+del viejo.
+---
+# Offset: 5434
+¿Mmm?
+---
+# Offset: 5441
+¡Oye, perdedor! Quédate ahí quieto. ¡Un movimiento en
+falso y te mueres!
+---
+# Offset: 5507
+Está genial esa arma que traes ahí. ¡La quiero!
+---
+# Offset: 5553
+¡Y si no quieres morir, entrégala y lárgate!
+---
+# Offset: 5614
+No es tan fácil «entregarla». Además, no sabrían qué
+hacer con ella.
+---
+# Offset: 5697
+¿Qué tal si me dejas decidir eso a mí, idiota? Ahora dámela,
+o vas a desayunar una bala.
+---
+# Offset: 5794
+¿Alguna vez le han disparado a alguien, muchachos?
+---
+# Offset: 5834
+¿Y qué si no lo hemos hecho? ¿Dices que no podemos hacerlo?
+---
+# Offset: 5881
+Hum. Como sea. Supongo que no necesitan que les dé un sermón.
+---
+# Offset: 5937
+Ese brazo armado... ¿Quién demonios eres tú, de todos modos?
+¿Cómo te llamas?
+---
+# Offset: 6008
+Si van a andar preguntando nombres, deberían presentarse
+primero.
+---
+# Offset: 6090
+¡Uy, este tipo tiene actitud! Está bien, de acuerdo.
+Soy Yuto. Y estos son mis buenos amigos.
+---
+# Offset: 6182
+Claro. Como si me importara una mierda.
+---
+# Offset: 6209
+¡Tú fuiste el que nos dijo que nos presentáramos!
+---
+# Offset: 6260
+¿Quién cocinó este takoyaki? ¿Fueron ustedes?
+---
+# Offset: 6303
+Sí. ¿Y qué con eso?
+---
+# Offset: 6321
+¿Qué hacen con esta plancha de takoyaki?
+---
+# Offset: 6363
+¿¡De dónde la sacaron?!
+---
+# Offset: 6383
+En la calle Tenkaichi. La noche en que aparecieron
+los zombis.
+---
+# Offset: 6438
+¿Y qué hay del dueño? ¿Un anciano gruñón?
+---
+# Offset: 6479
+¿¡Dónde está el viejo?! ¿¡Está bien?!
+---
+# Offset: 6519
+¿¡Cuál demonios es tu problema, loco?!
+---
+# Offset: 6560
+¡C-Cuidado, Yuto! ¡Ahí vienen los zombis!
+---
+# Offset: 6602
+¿¡Hablas en serio?!
+---
+# Offset: 6617
+¡Mierda! ¡Vámonos de aquí!
+---
+# Offset: 6649
+¿¡Pero qué hay del takoyaki?!
+---
+# Offset: 6679
+¡Déjalo! ¡Tenemos que correr!
+---
+# Offset: 6708
+¡Hijo de perra!
+---
+# Offset: 6726
+(¿Esos tipos conocen al viejo? Mierda.
+Primero hay que encargarse de esto.)
+---

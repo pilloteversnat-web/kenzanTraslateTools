@@ -1,0 +1,36 @@
+﻿# Offset: 1624
+Gracias. Pero, ¿quién eres tú, a todo esto?
+---
+# Offset: 1657
+¿Yo? Vengo del Purgatorio.
+---
+# Offset: 1681
+¿El Purgatorio? ¿No es eso...?
+---
+# Offset: 1706
+Estoy seguro de que Majima podría contártelo
+todo al respecto.
+---
+# Offset: 1751
+Sí. Es el patio de recreo de ese gordito mirón.
+---
+# Offset: 1793
+El Floristaｷ El jefe no es ningún mirón. Es un traficante de
+información. El mejor de la ciudad.
+---
+# Offset: 1882
+Sí, cuéntame otra.
+---
+# Offset: 1909
+Entonces el Purgatorio sigue abierto.
+---
+# Offset: 1945
+El Florista desea hablar con ustedes dos. ¿Puedo pedirles que
+me acompañen?
+---
+# Offset: 2019
+Está bien. Guía el camino.
+---
+# Offset: 2044
+Sí, lo que sea.
+---

@@ -1,0 +1,36 @@
+﻿# Offset: 1524
+Con esto termina tu entrenamiento de combate zombi.
+
+¡Ahora a patearles el trasero a esos zombis!
+---
+# Offset: 1598
+<KeyConf:1>
+Mantén <Sign:4> para preparar tu arma.
+
+Esto también hace que la cámara se fije detrás del jugador,
+lo que lo convierte en una forma útil de <Color:255,255,0,255>ver rápido lo que tienes delante<Color:Default>.
+
+<KeyConf:0>
+---
+# Offset: 1812
+<KeyConf:1>
+Usa <Sign:12> mientras mantienes <Sign:4> para <Color:255,255,0,255>desplazarte lateralmente<Color:Default>.
+
+
+Esto es muy útil para mantener a los enemigos
+frente a ti mientras te mueves.<KeyConf:0>
+---
+# Offset: 2000
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta las <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
+---
+# Offset: 2155
+<KeyConf:1>Presiona <Sign:6> para <Color:255,255,0,255>recargar<Color:Default> rápido tu arma.
+
+Presionar <Sign:2> con el cargador vacío también recargará, pero tardará
+un poco más.<KeyConf:0>
+---
+# Offset: 2353
+<KeyConf:1>Presiona <Sign:2> para <Color:255,255,0,255>disparar<Color:Default> tu arma.
+Oriéntate hacia los objetivos para apuntarles automáticamente.<KeyConf:0>
+---

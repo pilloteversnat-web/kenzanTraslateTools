@@ -1,0 +1,34 @@
+﻿# Offset: 1969
+(Tanques, pistolas, da lo mismo.)
+---
+# Offset: 2007
+(Aprietas el gatillo y salen las balas.)
+---
+# Offset: 2056
+(¿Qué, sin munición? Esta maldita cosa marca cero.)
+---
+# Offset: 2102
+Atención a todas las unidades. Tenemos un camión de
+municiones caído en Calle Pink.
+---
+# Offset: 2174
+Hay orden de búsqueda y rescate para la tripulación.
+Si se transformaron... se concede permiso para usar
+fuerza letal.
+---
+# Offset: 2283
+Repito, tenemos un camión de suministros caído...
+---
+# Offset: 2322
+(¿Suministro de municiones, eh? Igual lleva proyectiles
+de tanque.)
+---
+# Offset: 2377
+(Vale la pena darse una vuelta por Calle Pink para averiguarlo.)
+---
+# Offset: 2430
+Calle Pink queda por ahí.
+---
+# Offset: 2454
+Hora de despejar el camino.
+---

@@ -1,0 +1,62 @@
+﻿# Offset: 2380
+B-Bueno, hola, señor Akiyama. Ha pasado tiempo.
+---
+# Offset: 2432
+Oh... Hola. Perdón, ¿quién eras?
+---
+# Offset: 2468
+S-Soy yo, Kamiyama. Nos c-conocimos hace un año.
+---
+# Offset: 2510
+Ah, sí. Ya me acuerdo. Me modificaste algunas armas.
+---
+# Offset: 2568
+Oh, e-eso fue mi hermano. Y-Yo me encargaba de la parte
+del equipo.
+---
+# Offset: 2634
+Ah... Cierto. Claro. Perdón.
+---
+# Offset: 2665
+Oye, un tal Nagahama que conozco mencionó a un Kamiyama que
+modifica armas de fuego. ¿Es tu hermano?
+---
+# Offset: 2755
+A-Así es.
+---
+# Offset: 2772
+No me digas... Supongo que no hacía falta pagarle por la info
+después de todo.
+---
+# Offset: 2842
+¿Eh? ¿Q-Qué quieres decir?
+---
+# Offset: 2868
+Ah, no importa. Solo hablaba conmigo mismo. Así que sigues
+modificando, ¿eh?
+---
+# Offset: 2939
+D-De eso ni dudarlo. E-Este es nuestro momento de brillar,
+por así decirlo.
+---
+# Offset: 2995
+Je. Parece que ya sabes qué está pasando por aquí.
+---
+# Offset: 3052
+Solo sé que a-algún tipo de m-monstruos están sembrando
+el caos por la ciudad.
+---
+# Offset: 3130
+A-Así que déjanos encargarnos de todas tus necesidades de
+modificación de armas.
+---
+# Offset: 3189
+Ahora trabajamos desde una camioneta. C-Con todo lo que
+pasa pensamos que sería mejor m-mantenernos móviles.
+---
+# Offset: 3293
+Vaya... Qué buena instalación se armaron. ¡Ja!
+---
+# Offset: 3331
+D-Déjame mostrarte el lugar. M-Mi hermano está justo por allá.
+---

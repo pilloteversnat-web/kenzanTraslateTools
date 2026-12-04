@@ -1,0 +1,61 @@
+﻿# Offset: 2360
+Sé de tres grupos de personas que se quedaron atrás.
+Me gustaría que traigas a cada uno aquí a este edificio.
+De uno en uno está bien.
+---
+# Offset: 2495
+Eres su única esperanza, señor. Buena suerte.
+---
+# Offset: 2535
+Perfecto. Te estaba esperando.
+---
+# Offset: 2571
+Los tengo a todos. Y vivos, además.
+---
+# Offset: 2598
+Tienes mi agradecimiento por eso.
+---
+# Offset: 2627
+Me alegra que estés bien.
+---
+# Offset: 2654
+Y yo que tú, hermano.
+---
+# Offset: 2680
+Por ahora todos deberían estar a salvo.
+---
+# Offset: 2714
+Ojalá fuera así, Sr. Goda. Me temo que aún queda mucha
+gente atrás en la zona de cuarentena.
+---
+# Offset: 2809
+A riesgo de parecer desagradecido por todo lo que ya has hecho,
+¿podría pedirte un poco más de ayuda?
+---
+# Offset: 2912
+...
+---
+# Offset: 2916
+Bien. ¿Qué quieres que haga?
+---
+# Offset: 2952
+Eres demasiado amable.
+---
+# Offset: 2969
+Me ha llegado aviso de que unos tres grupos más se han quedado
+atrás en la zona.
+---
+# Offset: 3053
+Me gustaría que los traigas a todos a este edificio. De uno en
+uno está bien.
+---
+# Offset: 3132
+¿Tres grupos más, dijiste? Muy bien, los traeré aquí.
+---
+# Offset: 3189
+Gracias, señor. Siéntete libre de usar este espacio para
+prepararte antes de salir.
+---
+# Offset: 3266
+Muy bien, eso haré.
+---

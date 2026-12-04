@@ -1,0 +1,88 @@
+﻿# Offset: 8930
+(Está soldado. No hay forma de pasar por aquí.)
+---
+# Offset: 8975
+(Está soldado. No hay forma de pasar por aquí.)
+---
+# Offset: 9020
+(Bien soldado. No se mueve ni un poco.)
+---
+# Offset: 9049
+(Bien soldado. No se mueve ni un poco.)
+---
+# Offset: 9078
+(No puedo salir ahora mismo.)
+---
+# Offset: 9105
+(Mejor no regresar ahora mismo.)
+---
+# Offset: 9149
+(¿Salir de la zona de cuarentena?)
+---
+# Offset: 9178
+(No, todavía no.)
+---
+# Offset: 9198
+(Sí, ya me largo de aquí.)
+---
+# Offset: 9229
+Tal vez volvamos a hacer esto si me aburro. Nos vemos.
+---
+# Offset: 9281
+¡Llámame cuando quieras! Vendré corriendo.
+---
+# Offset: 9320
+Esto apesta, pero vales la pena. Solo avísame si me
+necesitas de nuevo.
+---
+# Offset: 9396
+¿Ya me puedo ir a casa? ¿No? Oh...
+---
+# Offset: 9424
+Estuvo bien. Si alguna vez quieres echar otra ronda,
+llámame.
+---
+# Offset: 9490
+Buen trabajo, señor. Avíseme si alguna vez puedo ayudar.
+---
+# Offset: 9541
+...Nos vemos.
+---
+# Offset: 9554
+Bien hecho. Siempre me alegra ayudar, si me quieres contigo.
+---
+# Offset: 9615
+¡Sí! Eso estuvo increíble. Nos vemos pronto, ¿de acuerdo?
+¡Llámame!
+---
+# Offset: 9687
+¡Eres muy bueno en esto! Con gusto te acompaño cuando
+quieras. ¡Avísame!
+---
+# Offset: 9774
+¡Uf, vaya locura de viaje! Un poco descabellado, claro,
+pero me apunto para más si me necesitas.
+---
+# Offset: 9874
+¡Eso estuvo súper divertido! Dame un toque si alguna
+vez quieres ir de nuevo.
+---
+# Offset: 9943
+Buen trabajo ahí adentro. ¡Me siento como la heroína
+de un anime o algo así! Solo avísame si me necesitas
+de nuevo.
+---
+# Offset: 10056
+¡Sí, terminamos! Creo que estoy mejorando en esto,
+¿no crees? En fin, ¡llámame!
+---
+# Offset: 10144
+(Hay una salida de alcantarilla más adelante.
+Aunque la tapa es demasiado pesada para levantarla.)
+---
+# Offset: 10219
+Quedarse
+---
+# Offset: 10224
+Salir
+---

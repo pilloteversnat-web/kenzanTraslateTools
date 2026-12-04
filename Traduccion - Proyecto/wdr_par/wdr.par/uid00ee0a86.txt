@@ -1,0 +1,37 @@
+﻿# Offset: 1884
+¡Oh, señor Goda! ¿Le gustaría comer algo?
+Invita la casa, por supuesto.
+---
+# Offset: 1958
+(No tengo hambre ahora.)
+---
+# Offset: 1980
+Lo siento. Acabo de recordar que tengo otros asuntos.
+---
+# Offset: 2028
+De acuerdo. Esperamos que vuelva a pasar en otro momento.
+---
+# Offset: 2075
+¡Quédese a comer algo la próxima vez, señor Goda!
+---
+# Offset: 2116
+Gracias y que tenga un buen día.
+---
+# Offset: 2148
+Bienvenido a Watamin-chi. ¿Puedo tomar su orden?
+---
+# Offset: 2196
+(No tengo hambre ahora.)
+---
+# Offset: 2218
+Lo siento. Acabo de recordar que tengo otros asuntos.
+---
+# Offset: 2266
+De acuerdo. Esperamos que vuelva a pasar en otro momento.
+---
+# Offset: 2313
+Quédese a comer algo la próxima vez.
+---
+# Offset: 2344
+Gracias y que tenga un buen día.
+---
