@@ -28,13 +28,13 @@ Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta 
 abriendo el menú de Pausa con <Sign:21>.
 ---
 # Offset: 2598
-El mapa circular que se muestra en la parte inferior izquierda de la pantalla de juego se
-llama minimapa.
+El mapa circular que se muestra en la parte inferior izquierda
+de la pantalla de juego se llama minimapa.
 
 Muestra tus alrededores, así como los destinos objetivo, etc.
-Los lugares que aún no has visitado aparecen de color azul. Los detalles de estas
-zonas inexploradas son desconocidos, y puede haber callejones sin salida o
-atajos ocultos allí.
+Los lugares que aún no has visitado aparecen de color azul.
+Los detalles de estas zonas inexploradas son desconocidos, y
+puede haber callejones sin salida o atajos ocultos allí.
 ---
 # Offset: 2909
 La opción Mapa en el menú de Pausa que se abre con <Sign:21> muestra

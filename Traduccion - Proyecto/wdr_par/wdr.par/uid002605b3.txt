@@ -8,7 +8,7 @@ Alicia! Where are you?
 Kyosuke Hanaoka (30)
 
 Loan amount:
-  \1,000,000
+  1,000,000 yens
 
 Reason for loan:
   Repayment of debt. Hanaoka is a cat lover who lived with 15 of the
@@ -97,7 +97,7 @@ Alicia! Where are you?
 Kyosuke Hanaoka (30)
 
 Loan amount:
-  \1,000,000
+  1,000,000 yens
 
 Reason for loan:
   Repayment of debt. Hanaoka is a cat lover who lived with 15 of the

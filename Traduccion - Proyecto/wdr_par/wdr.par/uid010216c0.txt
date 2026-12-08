@@ -19,7 +19,8 @@ abriendo el menú de pausa con <Sign:21>.
 te desplazas lateralmente (<Sign:4>) para <Color:255,255,0,255>patear<Color:Default>.
 
 Aunque las patadas no pueden matar enemigos, los harán retrocederｷútil
-cuando los rivales se hayan acercado demasiado como para detenerlos solo con balas.
+cuando los zombis se hayan acercado demasiado como para detenerlos solo
+con balas.
 
 <KeyConf:0>
 ---

@@ -1,26 +1,26 @@
 ﻿# Offset: 1280
-What's the plan?
+¿Cuál es el plan?
 ---
 # Offset: 1297
-Second floor... The bar. New Serena.
+Ir al Segundo piso... Del bar New Serena.
 ---
 # Offset: 1334
-Right?
+¿De verdad?
 ---
 # Offset: 1341
-We'll hide you there.
+Te esconderemos allí.
 ---
 # Offset: 1364
-Hana... Have you lost weight?
+Hana... ¿Has bajado de peso?
 ---
 # Offset: 1394
-I was down two pounds Thursday.
+Había bajado dos kilos el jueves.
 ---
 # Offset: 1426
-I can tell.
+Se nota.
 ---
 # Offset: 1438
-Then I was up five yesterday.
+Luego subí cinco ayer.
 ---
 # Offset: 1468
 Ah.

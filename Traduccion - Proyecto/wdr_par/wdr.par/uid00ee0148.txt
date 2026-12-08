@@ -47,13 +47,13 @@ Buy 50 chips for \5,000.
 Buy 100 chips for \10,000.
 ---
 # Offset: 3912
-Buy 500 chips for \50,000.
+Buy 500 chips for 50,000 yens.
 ---
 # Offset: 3939
-Buy 1,000 chips for \100,000.
+Buy 1,000 chips for 100,000 yens.
 ---
 # Offset: 3969
-Buy 10,000 chips for \1,000,000.
+Buy 10,000 chips for 1,000,000 yens.
 ---
 # Offset: 4002
 Never mind.

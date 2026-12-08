@@ -204,7 +204,7 @@ Everyone who's anyone in the mahjong scene is playing in
 it.
 ---
 # Offset: 53941
-It's \50,000 to sign up for ranked matches. Once you're
+It's 50,000 yens to sign up for ranked matches. Once you're
 signed up, you can play anytime.
 ---
 # Offset: 54031
@@ -222,7 +222,7 @@ How about it? Want to see if you can make it to the top?
 Yeah, guess I'll sign up.
 ---
 # Offset: 54267
-Okay, the sign-up fee is \50,000. You'll have to pay in
+Okay, the sign-up fee is 50,000 yens. You'll have to pay in
 advance.
 ---
 # Offset: 54334
@@ -424,7 +424,7 @@ Everyone who's anyone in the mahjong scene is playing in
 it.
 ---
 # Offset: 57139
-It's \50,000 to sign up for ranked matches. Once you're
+It's 50,000 yens to sign up for ranked matches. Once you're
 signed up, you can play anytime.
 ---
 # Offset: 57229
@@ -442,7 +442,7 @@ How about it? Want to see if you can make it to the top?
 Hmm... I guess I'll sign up.
 ---
 # Offset: 57468
-Okay, the sign-up fee is \50,000. You'll have to pay in
+Okay, the sign-up fee is 50,000 yens. You'll have to pay in
 advance.
 ---
 # Offset: 57535
@@ -644,7 +644,7 @@ Everyone who's anyone in the mahjong scene is playing in
 it.
 ---
 # Offset: 60326
-It's \50,000 to sign up for ranked matches. Once you're
+It's 50,000 yens to sign up for ranked matches. Once you're
 signed up, you can play anytime.
 ---
 # Offset: 60416
@@ -662,7 +662,7 @@ How about it? Want to see if you can make it to the top?
 Yeah... I'll sign up to be ranked.
 ---
 # Offset: 60661
-Okay, the sign-up fee is \50,000. You'll have to pay in
+Okay, the sign-up fee is 50,000 yens. You'll have to pay in
 advance.
 ---
 # Offset: 60728
@@ -864,7 +864,7 @@ Everyone who's anyone in the mahjong scene is playing in
 it.
 ---
 # Offset: 63512
-It's \50,000 to sign up for ranked matches. Once you're
+It's 50,000 yens to sign up for ranked matches. Once you're
 signed up, you can play anytime.
 ---
 # Offset: 63602
@@ -882,7 +882,7 @@ How about it? Want to see if you can make it to the top?
 Hmm... I guess I'll sign up.
 ---
 # Offset: 63841
-Okay, the sign-up fee is \50,000. You'll have to pay in
+Okay, the sign-up fee is 50,000 yens. You'll have to pay in
 advance.
 ---
 # Offset: 63908

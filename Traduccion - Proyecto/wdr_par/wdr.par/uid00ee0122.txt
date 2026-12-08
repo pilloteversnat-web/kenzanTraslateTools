@@ -1,1204 +1,1203 @@
 ﻿# Offset: 53566
-Still at it, huh? You got some balls.
+¿Sigues en eso, eh? Tienes agallas.
 ---
 # Offset: 53604
-This isn't going to work. I can't do b-business like this.
+Esto no va a funcionar. No puedo hacer n-negocios así.
 ---
 # Offset: 53664
-What's up?
+¿Qué pasa?
 ---
 # Offset: 53675
-Th-This guy says he wants me to lend him a gun free of
-charge.
+E-Este tipo dice que quiere que le preste un arma gratis.
 ---
 # Offset: 53739
-Hey, can you talk to this guy for me?! Someone's life is at
-stake here!
+¡Oye, ¿puedes hablar con este tipo por mí?! ¡Hay una vida en
+juego aquí!
 ---
 # Offset: 53812
-Same goes for lots people these days. Ain't nobody safe
-around here.
+Lo mismo pasa con mucha gente en estos días. Nadie está a
+salvo por acá.
 ---
 # Offset: 53882
-I just need it for a little while! I gotta act quick or my
-boy's done for!
+¡Solo la necesito por un rato! ¡Tengo que actuar rápido o mi
+amigo es hombre muerto!
 ---
 # Offset: 53958
-Please! I'm begging you! Do something! If I had a gun,
-I could help him out!
+¡Por favor! ¡Te lo ruego! ¡Haz algo! ¡Si tuviera un arma,
+podría ayudarlo!
 ---
 # Offset: 54036
-This isn't going to work. I can't do b-business like this.
+Esto no va a funcionar. No puedo hacer n-negocios así.
 ---
 # Offset: 54095
-I'll buy this guy a piece, then. Gimme your cheapest one.
+Pues le compro un fierro a este tipo. Dame el más barato que tengas.
 ---
 # Offset: 54153
-Yeah? Even the cheapest c-costs \32,000, you know? That
-okay?
+¿Sí? Hasta el más barato c-cuesta 32,000 yenes, ¿sabes? ¿Está
+bien así?
 ---
 # Offset: 54216
-Gotta get this guy outta my way, right? No sweat as long as
-you got nothin' cheaper.
+Hay que quitarme a este tipo de encima, ¿no? Sin problema mientras
+no tengas nada más barato.
 ---
 # Offset: 54303
-I'm s-sorry... Even my cheapest model costs more than you
-have.
+L-Lo siento... Hasta mi modelo más barato cuesta más de lo que
+tienes.
 ---
 # Offset: 54368
-Yeah? My bad.
+¿Sí? Mala mía.
 ---
 # Offset: 54382
-That'll be \32,000, then. A-Are you sure you're okay with
-this?
+Entonces serán 32,000 yenes. ¿E-Estás seguro de que estás bien con
+esto?
 ---
 # Offset: 54447
-Yeah, no problem.
+Sí, sin problema.
 ---
 # Offset: 54465
-You paid ｼ<Color:8>\32ｽ000<Color:Default>.ｼ
+Pagaste ｼ<Color:8>32ｽ000 yenes<Color:Default>.ｼ
 ---
 # Offset: 54509
-Thanks a lot!
+¡Muchas gracias!
 ---
 # Offset: 54523
-Eh, it's nothing. Go on. Go help your boy.
+Eh, no es nada. Anda. Ve a ayudar a tu amigo.
 ---
 # Offset: 54566
-Oh, I'm Junya by the way. I'm a host at a place called
+Oh, por cierto, soy Junya. Trabajo de anfitrión en un lugar llamado
 Stardust.
 ---
 # Offset: 54632
-I won't forget this! I owe you big!
+¡No voy a olvidar esto! ¡Te debo una enorme!
 ---
 # Offset: 54673
-Y-You're very generous.
+E-Eres muy generoso.
 ---
 # Offset: 54697
-Nah, I changed my mind.
+Na, cambié de opinión.
 ---
 # Offset: 54721
-R-Right, of course...
+C-Claro, por supuesto...
 ---
 # Offset: 54743
-Hey...
+Oye...
 ---
 # Offset: 54750
-Now get rid of this punk.
+Ahora quítate de encima a este mocoso.
 ---
 # Offset: 54776
-I've tried, but... Anyway, back to work.
+Lo intenté, pero... En fin, de vuelta al trabajo.
 ---
 # Offset: 54817
-What'll it be today?
+¿Qué va a ser hoy?
 ---
 # Offset: 54838
-What do you want to mod?
+¿Qué quieres modificar?
 ---
 # Offset: 54863
-What do you need?
+¿Qué necesitas?
 ---
 # Offset: 54881
-What do want to sell?
+¿Qué quieres vender?
 ---
 # Offset: 54910
-Oh, it seems you're out of cash. M-Maybe some other time...
+Oh, parece que te quedaste sin efectivo. T-Tal vez en otra ocasión...
 ---
 # Offset: 54970
-Of course... S-Stop by again when you have the chance.
+Por supuesto... P-Pasa de nuevo cuando tengas oportunidad.
 ---
 # Offset: 55025
-Thanks for helping out.
+Gracias por echar una mano.
 ---
 # Offset: 55049
-S-So far you've invested %s... I can give the
-truck an overhaul once it hits \100,000. How much do you
-want to invest this time?
+H-Hasta ahora has invertido %s... Puedo hacerle una renovación
+al camión cuando llegue a 100,000 yenes. ¿Cuánto quieres
+invertir esta vez?
 ---
 # Offset: 55181
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 55229
-Once I have \100,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 100,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 55334
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 55357
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 55429
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 55475
-This'll help me work faster, so just say the word and I can
-mod your partners' equipment as well.
+Esto me ayudará a trabajar más rápido, así que solo avisa y puedo
+modificar el equipo de tus compañeros también.
 ---
 # Offset: 55574
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 55679
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 55706
-So far you've invested %s... I can overhaul the truck once
-it hits \300,000. How much do you want to invest this time?
+Hasta ahora has invertido %s... Puedo renovar el camión cuando
+llegue a 300,000 yenes. ¿Cuánto quieres invertir esta vez?
 ---
 # Offset: 55827
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 55875
-Once I have \300,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 300,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 55980
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 56003
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 56075
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 56121
-Because I can work faster now, I think I can offer mods
-at a lower price, too.
+Como ahora puedo trabajar más rápido, creo que también puedo ofrecer
+modificaciones a un precio más bajo.
 ---
 # Offset: 56201
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 56306
-Thanks for helping out.
+Gracias por echar una mano.
 ---
 # Offset: 56330
-S-So far you've invested %s... I can overhaul the truck once
-it hits \1,000,000. How much do you want to invest this time?
+H-Hasta ahora has invertido %s... Puedo renovar el camión cuando
+llegue a 1,000,000 de yenes. ¿Cuánto quieres invertir esta vez?
 ---
 # Offset: 56455
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 56527
-N-Now I can make the highest grade equipment!
+A-Ahora puedo fabricar equipo de la más alta calidad.
 ---
 # Offset: 56573
-As a token of my appreciation, I'll give you a discount on
-my wares.
+Como muestra de agradecimiento, te haré un descuento en
+mi mercancía.
 ---
 # Offset: 56643
-Check them out when you have some time. Y-You're a great
-customer.
+Échales un vistazo cuando tengas algo de tiempo. E-Eres un gran
+cliente.
 ---
 # Offset: 56711
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 56759
-Once I have \1,000,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 1,000,000 de yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 56866
-Th-Thank you so much. Stop by anytime.
+M-Muchas gracias. Pasa cuando quieras.
 ---
 # Offset: 56905
-Wow, that's quite a collection... You looking to start a war
-or something?
+Vaya, vaya colección... ¿Buscas empezar una guerra
+o algo así?
 ---
 # Offset: 56981
-I-I think it's gonna turn into a warzone soon enough.
-I'm sure you have an idea of what I'm t-talking about,
-Mr. Akiyama.
+Y-Yo creo que esto se va a volver zona de guerra muy pronto.
+Seguro te das una idea de de qué e-estoy hablando,
+señor Akiyama.
 ---
 # Offset: 57105
 ...
 ---
 # Offset: 57109
-Th-This truck may look like overkill, but I'm sure it'll
-come in handy.
+E-Este camión puede parecer excesivo, pero seguro que será
+muy útil.
 ---
 # Offset: 57182
-W-We go way back, Mr. Akiyama. I-I'll be here to help
-when you need me.
+N-Nos conocemos de hace tiempo, señor Akiyama. E-Estaré aquí
+para ayudarte cuando me necesites.
 ---
 # Offset: 57255
-Help?
+¿Ayuda?
 ---
 # Offset: 57261
-R-Right. I can t-tune up your weapons as usual, and sell
-you equipment.
+S-Sí. Puedo a-ajustar tus armas como siempre y venderte
+equipo.
 ---
 # Offset: 57334
-I-I'll even take anything you don't want off your hands for
-a fair price.
+I-Incluso te compro lo que no quieras por un precio
+justo.
 ---
 # Offset: 57409
-Like a pawnshop, you mean? That could come in handy.
+¿Como una casa de empeño, dices? Eso puede venir bien.
 ---
 # Offset: 57462
-Y-Yeah. I'll pay good money even for things you couldn't
-pawn if it looks like I could use them for modding.
+S-Sí. Te pagaré buen dinero incluso por cosas que no podrías
+empeñar si parece que me sirven para modificar.
 ---
 # Offset: 57572
-B-But you might get better cash at a pawnshop for things
-they deal in.
+P-Pero podrías sacar mejor plata en una casa de empeño por cosas
+de las que ellos manejan.
 ---
 # Offset: 57644
-You can even stay the night here if you want. Take a break
-here when you need a rest.
+Incluso puedes pasar la noche aquí si quieres. Descansa aquí
+cuando necesites un respiro.
 ---
 # Offset: 57731
-Hmm... You mean like a hideout?
+Mmm... ¿Te refieres a algo como un escondite?
 ---
 # Offset: 57763
-Yeah, I guess. Make yourself at home, Mr. Akiyama.
+Sí, supongo. Ponte cómodo, señor Akiyama.
 ---
 # Offset: 57814
-You now have a hideout to use.
+Ahora tienes un escondite para usar.
 ---
 # Offset: 57845
-This makes it possible to Save, Move Items, Reminisce,
-and see Results.
+Esto permite Guardar, Mover objetos, Recordar
+y ver Resultados.
 ---
 # Offset: 57918
-You recover health while in your hideout.
+Recuperas salud mientras estás en tu escondite.
 ---
 # Offset: 57960
-U-Use it whenever you want. J-Just go right in the door.
+U-Úsalo cuando quieras. S-Solo entra directo por la puerta.
 ---
 # Offset: 58017
-This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
-by displaying the Pause menu with <Sign:21>.
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
 ---
 # Offset: 58171
-S-So, what can I do for you today? A-Anything I can help you
-with?
+E-Entonces, ¿qué puedo hacer por ti hoy? ¿H-Hay algo en lo que pueda
+ayudarte?
 ---
 # Offset: 58239
-Wh-What do you want to mod?
+¿Q-Qué quieres modificar?
 ---
 # Offset: 58267
-Wh-What do you need?
+¿Q-Qué necesitas?
 ---
 # Offset: 58288
-Wh-What do you have to offer?
+¿Q-Qué tienes para ofrecer?
 ---
 # Offset: 58325
-Oh, it s-seems you're out of cash. M-Maybe some other time...
+Oh, p-parece que te quedaste sin efectivo. T-Tal vez en otra ocasión...
 ---
 # Offset: 58387
-Of course... S-Stop by again when you have the chance.
+Por supuesto... P-Pasa de nuevo cuando tengas oportunidad.
 ---
 # Offset: 58442
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 58469
-S-So far you've invested %s... I can get a new kit
-once it hits \100,000. How much do you want to invest
-this time?
+H-Hasta ahora has invertido %s... Puedo conseguir un kit nuevo
+cuando llegue a 100,000 yenes. ¿Cuánto quieres invertir
+esta vez?
 ---
 # Offset: 58588
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 58636
-Once I have \100,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 100,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 58741
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 58764
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 58836
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 58882
-This'll h-help me work faster, so just say the word and
-I can mod your buddies' equipment as well.
+Esto me a-ayudará a trabajar más rápido, así que solo avisa y
+puedo modificar el equipo de tus compañeros también.
 ---
 # Offset: 58982
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 59087
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 59114
-S-So far you've invested %s... I can get a new kit
-once it hits \300,000. How much do you want to invest
-this time?
+H-Hasta ahora has invertido %s... Puedo conseguir un kit nuevo
+cuando llegue a 300,000 yenes. ¿Cuánto quieres invertir
+esta vez?
 ---
 # Offset: 59233
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 59281
-Once I have \300,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 300,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 59386
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 59409
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 59481
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 59527
-Because I can work faster now, I th-think I can offer mods
-at a lower price.
+Como ahora puedo trabajar más rápido, c-creo que también puedo ofrecer
+modificaciones a un precio más bajo.
 ---
 # Offset: 59605
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 59710
-Th-Thanks for helping out.
+M-Muchas gracias por echar una mano.
 ---
 # Offset: 59737
-S-So far you've invested %s... I can get a new kit
-once it hits \1,000,000. How much do you want to invest
-this time?
+H-Hasta ahora has invertido %s... Puedo conseguir un kit nuevo
+cuando llegue a 1,000,000 de yenes. ¿Cuánto quieres invertir
+esta vez?
 ---
 # Offset: 59858
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 59930
-N-Now I can make the highest grade equipment!
+A-Ahora puedo fabricar equipo de la más alta calidad.
 ---
 # Offset: 59976
-As a token of my appreciation, I'll give you a discount on
-my wares.
+Como muestra de agradecimiento, te haré un descuento en
+mi mercancía.
 ---
 # Offset: 60046
-Check them out when you have some time. Y-You're a great
-customer.
+Échales un vistazo cuando tengas algo de tiempo. E-Eres un gran
+cliente.
 ---
 # Offset: 60114
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 60162
-Once I have \1,000,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 1,000,000 de yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 60269
-Th-Th-Thank you so much. Oh, one other thing. I'm still
-not happy with the gear on this truck.
+M-M-Muchas gracias. Ah, una cosa más. Todavía
+no estoy conforme con el equipo de este camión.
 ---
 # Offset: 60365
-I-If I could give it an overhaul, I reckon I could do some
-more advanced modding and maybe stock up on some
-better gear.
+S-Si pudiera hacerle una renovación, calculo que podría hacer
+modificaciones más avanzadas y tal vez surtir mejor
+equipo.
 ---
 # Offset: 60488
-But I'm strapped for cash... So I'm asking for donations
-for the cause. I-I'd appreciate any cash you can spare.
+Pero ando corto de efectivo... Así que estoy pidiendo donaciones
+para la causa. A-Agradecería cualquier plata que puedas dar.
 ---
 # Offset: 60602
-Oh, M-Mr. Kiryu. It's been a while.
+Oh, s-señor Kiryu. Cuánto tiempo.
 ---
 # Offset: 60638
-F-Feel free to take anything you find in the hideout.
-Kamurocho needs your help.
+S-Siéntete libre de tomar lo que encuentres en el escondite.
+Kamurocho necesita tu ayuda.
 ---
 # Offset: 60720
-S-So, what can I do for you today? Anything I can help you
-with?
+E-Entonces, ¿qué puedo hacer por ti hoy? ¿Hay algo en lo que pueda
+ayudarte?
 ---
 # Offset: 60786
-What do you want to mod?
+¿Qué quieres modificar?
 ---
 # Offset: 60811
-What do you need?
+¿Qué necesitas?
 ---
 # Offset: 60829
-What do you have to offer?
+¿Qué tienes para ofrecer?
 ---
 # Offset: 60863
-Oh, it seems you're out of cash. M-Maybe some other time...
+Oh, parece que te quedaste sin efectivo. T-Tal vez en otra ocasión...
 ---
 # Offset: 60923
-Of course... S-Stop by again when you have the chance.
+Por supuesto... P-Pasa de nuevo cuando tengas oportunidad.
 ---
 # Offset: 60978
-Thanks for helping out.
+Gracias por echar una mano.
 ---
 # Offset: 61002
-S-So far you've invested %s... I can overhaul the truck once
-it hits \100,000. How much do you want to invest this time?
+H-Hasta ahora has invertido %s... Puedo renovar el camión cuando
+llegue a 100,000 yenes. ¿Cuánto quieres invertir esta vez?
 ---
 # Offset: 61125
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 61173
-Once I have \100,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 100,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 61278
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 61301
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 61373
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 61419
-This'll help me work faster, so just say the word and I can
-mod your partners' equipment as well.
+Esto me ayudará a trabajar más rápido, así que solo avisa y puedo
+modificar el equipo de tus compañeros también.
 ---
 # Offset: 61518
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 61623
-Thanks for helping out.
+Gracias por echar una mano.
 ---
 # Offset: 61647
-S-So far you've invested %s... I can overhaul the truck once
-it hits \300,000. How much do you want to invest this time?
+H-Hasta ahora has invertido %s... Puedo renovar el camión cuando
+llegue a 300,000 yenes. ¿Cuánto quieres invertir esta vez?
 ---
 # Offset: 61770
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 61818
-Once I have \300,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 300,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 61923
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 61946
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 62018
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 62064
-Because I can work faster now, I th-think I can offer mods
-at a lower price.
+Como ahora puedo trabajar más rápido, c-creo que también puedo ofrecer
+modificaciones a un precio más bajo.
 ---
 # Offset: 62142
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 62247
-Thanks for helping out.
+Gracias por echar una mano.
 ---
 # Offset: 62271
-S-So far you've invested %s... I can overhaul the truck once
-it hits \1,000,000. How much do you want to invest this time?
+H-Hasta ahora has invertido %s... Puedo renovar el camión cuando
+llegue a 1,000,000 de yenes. ¿Cuánto quieres invertir esta vez?
 ---
 # Offset: 62396
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 62468
-N-Now I can make the highest grade equipment!
+A-Ahora puedo fabricar equipo de la más alta calidad.
 ---
 # Offset: 62514
-As a token of my appreciation, I'll give you a discount on
-my wares.
+Como muestra de agradecimiento, te haré un descuento en
+mi mercancía.
 ---
 # Offset: 62584
-Check them out when you have some time. Y-You're a great
-customer.
+Échales un vistazo cuando tengas algo de tiempo. E-Eres un gran
+cliente.
 ---
 # Offset: 62652
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 62700
-Once I have \1,000,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 1,000,000 de yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 62807
-Th-Thank you so much. Stop by anytime.
+M-Muchas gracias. Pasa cuando quieras.
 ---
 # Offset: 62846
-Mr. Majima, isn't it? I-I've heard a lot about you.
+Señor Majima, ¿verdad? H-He oído hablar mucho de usted.
 ---
 # Offset: 62898
-F-Feel free to take anything you find in the hideout.
-It'll come in handy defending Kamurocho.
+S-Siéntase libre de tomar lo que encuentre en el escondite.
+Le será muy útil para defender Kamurocho.
 ---
 # Offset: 62994
-S-So, what can I do for you today? Anything I can help you
-with?
+E-Entonces, ¿qué puedo hacer por usted hoy? ¿Hay algo en lo que pueda
+ayudarle?
 ---
 # Offset: 63060
-What do you want to mod?
+¿Qué quiere modificar?
 ---
 # Offset: 63085
-What do you need?
+¿Qué necesita?
 ---
 # Offset: 63103
-What do you want to sell?
+¿Qué quiere vender?
 ---
 # Offset: 63136
-Oh, it seems you're out of cash. M-Maybe some other time...
+Oh, parece que no trae efectivo. T-Tal vez en otra ocasión...
 ---
 # Offset: 63196
-Of course... S-Stop by again when you have the chance.
+Por supuesto... P-Pasa de nuevo cuando tenga oportunidad.
 ---
 # Offset: 63251
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 63278
-So far you've invested %s... I can overhaul the truck once
-it hits \100,000. How much do you want to invest this time?
+Hasta ahora ha invertido %s... Puedo renovar el camión cuando
+llegue a 100,000 yenes. ¿Cuánto quiere invertir esta vez?
 ---
 # Offset: 63399
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Ha invertido %s en total...
 ---
 # Offset: 63447
-Once I have \100,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 100,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 63552
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 63575
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 63647
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 63693
-This'll help me work faster, so just say the word and I can
-mod your partners' equipment as well.
+Esto me ayudará a trabajar más rápido, así que solo avisa y puedo
+modificar el equipo de sus compañeros también.
 ---
 # Offset: 63792
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Écheles un vistazo cuando
+tenga algo de tiempo. E-Es un gran cliente.
 ---
 # Offset: 63897
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 63924
-So far you've invested %s... I can overhaul the truck once
-it hits \300,000. How much do you want to invest this time?
+Hasta ahora ha invertido %s... Puedo renovar el camión cuando
+llegue a 300,000 yenes. ¿Cuánto quiere invertir esta vez?
 ---
 # Offset: 64045
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Ha invertido %s en total...
 ---
 # Offset: 64093
-Once I have \300,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 300,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 64198
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 64221
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 64293
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 64339
-Because I can work faster now, I th-think I can offer mods
-at a lower price, too.
+Como ahora puedo trabajar más rápido, c-creo que también puedo ofrecer
+modificaciones a un precio más bajo.
 ---
 # Offset: 64422
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Écheles un vistazo cuando
+tenga algo de tiempo. E-Es un gran cliente.
 ---
 # Offset: 64527
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 64554
-So far you've invested %s... I can overhaul the truck once
-it hits \1,000,000. How much do you want to invest this time?
+Hasta ahora ha invertido %s... Puedo renovar el camión cuando
+llegue a 1,000,000 de yenes. ¿Cuánto quiere invertir esta vez?
 ---
 # Offset: 64677
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 64749
-N-Now I can make the highest grade equipment!
+A-Ahora puedo fabricar equipo de la más alta calidad.
 ---
 # Offset: 64795
-As a token of my appreciation, I'll give you a discount on
-my wares.
+Como muestra de agradecimiento, le haré un descuento en
+mi mercancía.
 ---
 # Offset: 64865
-Check them out when you have some time. Y-You're a great
-customer.
+Écheles un vistazo cuando tenga algo de tiempo. E-Es un gran
+cliente.
 ---
 # Offset: 64933
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Ha invertido %s en total...
 ---
 # Offset: 64981
-Once I have \1,000,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 1,000,000 de yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 65088
-Th-Thank you so much. Stop by anytime.
+M-Muchas gracias. Pase cuando quiera.
 ---
 # Offset: 65127
-You're Mr. Goda, aren't you? You're fighting to protect
-this town as well, I hear.
+Usted es el señor Goda, ¿verdad? Escuché que también está
+peleando por proteger este barrio.
 ---
 # Offset: 65211
-F-Feel free to take anything you find in the hideout.
-It'll come in handy defending Kamurocho.
+S-Siéntase libre de tomar lo que encuentre en el escondite.
+Le será muy útil para defender Kamurocho.
 ---
 # Offset: 65307
-S-So, what can I do for you today? Anything I can help you
-with?
+E-Entonces, ¿qué puedo hacer por usted hoy? ¿Hay algo en lo que pueda
+ayudarle?
 ---
 # Offset: 65373
-What do you want to mod?
+¿Qué quiere modificar?
 ---
 # Offset: 65398
-What do you need?
+¿Qué necesita?
 ---
 # Offset: 65416
-What do you have to offer?
+¿Qué tiene para ofrecer?
 ---
 # Offset: 65450
-Oh, it s-seems you're out of cash. M-Maybe some other time...
+Oh, p-parece que no trae efectivo. T-Tal vez en otra ocasión...
 ---
 # Offset: 65512
-Of course... S-Stop by again when you have the chance.
+Por supuesto... P-Pasa de nuevo cuando tenga oportunidad.
 ---
 # Offset: 65567
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 65594
-So far you've invested %s... I can overhaul the truck once
-it hits \100,000. How much do you want to invest this time?
+Hasta ahora ha invertido %s... Puedo renovar el camión cuando
+llegue a 100,000 yenes. ¿Cuánto quiere invertir esta vez?
 ---
 # Offset: 65715
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Ha invertido %s en total...
 ---
 # Offset: 65763
-Once I have \100,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 100,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 65868
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 65891
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 65963
-N-Now I can make the highest grade equipment!
+A-Ahora puedo fabricar equipo de la más alta calidad.
 ---
 # Offset: 66009
-This'll help me work faster, so just say the word and I can
-mod your partners' equipment as well.
+Esto me ayudará a trabajar más rápido, así que solo avisa y puedo
+modificar el equipo de tus compañeros también.
 ---
 # Offset: 66108
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Écheles un vistazo cuando
+tenga algo de tiempo. E-Es un gran cliente.
 ---
 # Offset: 66213
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 66240
-So far you've invested %s... I can overhaul the truck once
-it hits \300,000. How much do you want to invest this time?
+Hasta ahora ha invertido %s... Puedo renovar el camión cuando
+llegue a 300,000 yenes. ¿Cuánto quiere invertir esta vez?
 ---
 # Offset: 66361
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Ha invertido %s en total...
 ---
 # Offset: 66409
-Once I have \300,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 300,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 66514
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 66537
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 66609
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 66655
-Because I can work faster now, I th-think I can offer mods
-at a lower price, too.
+Como ahora puedo trabajar más rápido, c-creo que también puedo ofrecer
+modificaciones a un precio más bajo.
 ---
 # Offset: 66738
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 66843
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 66870
-So far you've invested %s... I can overhaul the truck once
-it hits \1,000,000. How much do you want to invest this time?
+Hasta ahora has invertido %s... Puedo renovar el camión cuando
+llegue a 1,000,000 de yenes. ¿Cuánto quieres invertir esta vez?
 ---
 # Offset: 66993
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 67065
-N-Now I can make the highest grade equipment!
+A-Ahora puedo fabricar equipo de la más alta calidad.
 ---
 # Offset: 67111
-As a token of my appreciation, I'll give you a discount on
-my wares.
+Como muestra de agradecimiento, te haré un descuento en
+mi mercancía.
 ---
 # Offset: 67181
-Check them out when you have some time. Y-You're a great
-customer.
+Échales un vistazo cuando tengas algo de tiempo. E-Eres un gran
+cliente.
 ---
 # Offset: 67249
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 67297
-Once I have \1,000,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 1,000,000 de yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 67404
-Th-Thank you so much. Stop by anytime.
+M-Muchas gracias. Pasa cuando quieras.
 ---
 # Offset: 67443
-Mr. %s, I'm just wondering... H-Have you equipped your
-weapons and gear?
+Señor %s, me preguntaba... ¿Y-Ya equipaste tus
+armas y equipo?
 ---
 # Offset: 67517
-Items that can be equipped include weapons, gear, and accessories.
-These equippable items have no effect on your abilities while you
-are just carrying them. By equipping them on the left-hand side of
-the Items menu you can use them or activate effects.
+Los objetos que se pueden equipar incluyen armas, equipo y accesorios.
+Estos objetos equipables no tienen efecto en tus habilidades mientras solo
+los cargues encima. Si los equipas en el lado izquierdo del
+menú de Objetos podrás usarlos o activar sus efectos.
 ---
 # Offset: 67773
-Equipment may have a variety of effects.
+El equipo puede tener una variedad de efectos.
 
-You may come across items in unexpected places, buy them at the
-Kamiyama Gunworks, or mod new items by collecting materials, so try a
-range of approaches to build up your collection.
+Puedes toparte con objetos en lugares inesperados, comprarlos en
+Kamiyama Gunworks o modificar objetos nuevos recolectando materiales, así que prueba
+distintas opciones para armar tu colección.
 ---
 # Offset: 68002
-This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
-by displaying the Pause menu with <Sign:21>.
+Esta información se ha añadido a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
 ---
 # Offset: 68156
-I-I guess that goes w-without saying...
+S-Supongo que eso v-va sin decirlo...
 ---
 # Offset: 68198
-You got 500 experience points.
+Obtuviste 500 puntos de experiencia.
 ---
 # Offset: 68230
-Say, isn't that...? Mr. %s, I-It's one of those
-rare figures!
+Oye, ¿eso no es...? Señor %s, ¡e-es una de esas
+figuras raras!
 ---
 # Offset: 68293
-I-I've been collecting the series, but I could never get
-hold of that one!
+H-He estado coleccionando la serie, ¡pero nunca pude conseguir
+esa!
 ---
 # Offset: 68369
-Y-You couldn't sell me it, could you? I-I'll pay a good
-price for it...
+¿N-No me la venderías? P-Pagaré un buen
+precio por ella...
 ---
 # Offset: 68442
-\50,000 for the "<Color:8>Cutie Girl Figure<Color:Default>." Or \150,000 for the
-"<Color:8>SR Love Shine Figure<Color:Default>."
+50,000 yenes por la "<Color:8>Figura Cutie Girl<Color:Default>". O 150,000 yenes por la
+"<Color:8>Figura SR Love Shine<Color:Default>".
 ---
 # Offset: 68572
-I-I doubt anyplace else would recognize their value, s-so
-I hope you'll sell them to me!
+D-Dudo que en otro lado reconozcan su valor, a-así que
+espero que me las vendas.
 ---
 # Offset: 68662
-W-Welcome. What can I do for you?
+B-Bienvenido. ¿En qué puedo ayudarte?
 ---
 # Offset: 68696
-Wh-What do you want to mod?
+¿Q-Qué quieres modificar?
 ---
 # Offset: 68724
-Wh-What do you need?
+¿Q-Qué necesitas?
 ---
 # Offset: 68745
-Wh-What do you have to offer?
+¿Q-Qué tienes para ofrecer?
 ---
 # Offset: 68782
-Oh, it s-seems you're out of cash. M-Maybe some other time...
+Oh, p-parece que te quedaste sin efectivo. T-Tal vez en otra ocasión...
 ---
 # Offset: 68844
-Of course... S-Stop by again when you have the chance.
+Por supuesto... P-Pasa de nuevo cuando tengas oportunidad.
 ---
 # Offset: 68899
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 68926
-S-So far you've invested %s... I can get a new kit
-once it hits \100,000. How much do you want to invest
-this time?
+H-Hasta ahora has invertido %s... Puedo conseguir un kit nuevo
+cuando llegue a 100,000 yenes. ¿Cuánto quieres invertir
+esta vez?
 ---
 # Offset: 69045
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 69093
-Once I have \100,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 100,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 69198
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 69221
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 69293
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 69339
-This'll h-help me work faster, so just say the word and I
-can mod your buddies' equipment as well.
+Esto me a-ayudará a trabajar más rápido, así que solo avisa y
+puedo modificar el equipo de tus compañeros también.
 ---
 # Offset: 69439
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 69544
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 69571
-S-So far you've invested %s... I can get a new kit
-once it hits \300,000. How much do you want to invest
-this time?
+H-Hasta ahora has invertido %s... Puedo conseguir un kit nuevo
+cuando llegue a 300,000 yenes. ¿Cuánto quieres invertir
+esta vez?
 ---
 # Offset: 69690
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 69738
-Once I have \300,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 300,000 yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 69843
-Catch you later, then.
+Nos vemos luego, entonces.
 ---
 # Offset: 69866
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 69938
-N-Now I can mod even more advanced equipment.
+A-Ahora puedo modificar equipo todavía más avanzado.
 ---
 # Offset: 69984
-Because I can work faster now, I th-think I can offer mods
-at a lower price.
+Como ahora puedo trabajar más rápido, c-creo que también puedo ofrecer
+modificaciones a un precio más bajo.
 ---
 # Offset: 70062
-I also stocked up on some new items. Check them out when
-you have some time. Y-You're a great customer.
+También surtí algunos artículos nuevos. Échales un vistazo cuando
+tengas algo de tiempo. E-Eres un gran cliente.
 ---
 # Offset: 70167
-Th-Thanks for helping out.
+G-Gracias por echar una mano.
 ---
 # Offset: 70194
-S-So far you've invested %s... I can get a new kit
-once it hits \1,000,000. How much do you want to invest
-this time?
+H-Hasta ahora has invertido %s... Puedo conseguir un kit nuevo
+cuando llegue a 1,000,000 de yenes. ¿Cuánto quieres invertir
+esta vez?
 ---
 # Offset: 70315
-W-With this I can get some new equipment! I'll have it ready
-soon.
+C-Con esto puedo conseguir equipo nuevo. Lo tendré listo
+pronto.
 ---
 # Offset: 70387
-N-Now I can make the highest grade equipment!
+A-Ahora puedo fabricar equipo de la más alta calidad.
 ---
 # Offset: 70433
-As a token of my appreciation, I'll give you a discount on
-my wares.
+Como muestra de agradecimiento, te haré un descuento en
+mi mercancía.
 ---
 # Offset: 70503
-Check them out when you have some time. Y-You're a great
-customer.
+Échales un vistazo cuando tengas algo de tiempo. E-Eres un gran
+cliente.
 ---
 # Offset: 70571
-Th-Thanks a lot! You've invested %s in total...
+M-Muchas gracias... Has invertido %s en total...
 ---
 # Offset: 70619
-Once I have \1,000,000, I can give this truck an overhaul.
-Th-That should let me offer some new services.
+Cuando tenga 1,000,000 de yenes, podré hacerle una renovación a este camión.
+E-Eso debería permitirme ofrecer algunos servicios nuevos.
 ---
 # Offset: 70726
-I-I see... W-Well, come by again sometime...
+Y-Ya veo... B-Bueno, pasa de nuevo algún día...
 ---
 # Offset: 70772
-I'll buy this guy a piece.
+Le compro un fierro a este tipo.
 ---
 # Offset: 70799
-Get rid of him already.
+Quítate de encima a este tipo ya.
 ---
 # Offset: 70823
-I'll buy this guy a piece.
+Le compro un fierro a este tipo.
 ---
 # Offset: 70850
-Get rid of him already.
+Quítate de encima a este tipo ya.
 ---
 # Offset: 70874
-Yeah, no problem.
+Sí, sin problema.
 ---
 # Offset: 70892
-Nah, I changed my mind.
+Na, cambié de opinión.
 ---
 # Offset: 70916
-Mod equipment.
+Modificar equipo.
 ---
 # Offset: 70931
-Buy something.
+Comprar algo.
 ---
 # Offset: 70946
-Sell something.
+Vender algo.
 ---
 # Offset: 70962
-Invest in the place.
+Invertir en el lugar.
 ---
 # Offset: 70983
-Never mind.
+Déjalo así.
 ---
 # Offset: 70995
-Mod weapon.
+Modificar arma.
 ---
 # Offset: 71007
-Mod armor.
+Modificar armadura.
 ---
 # Offset: 71018
-Never mind.
+Déjalo así.
 ---
 # Offset: 71030
-Buy items.
+Comprar objetos.
 ---
 # Offset: 71041
-Buy weapons.
+Comprar armas.
 ---
 # Offset: 71054
-Never mind.
+Déjalo así.
 ---
 # Offset: 71066
-Sell items.
+Vender objetos.
 ---
 # Offset: 71078
-Sell weapons.
+Vender armas.
 ---
 # Offset: 71092
-Never mind.
+Déjalo así.
 ---
 # Offset: 71104
-Mod equipment.
+Modificar equipo.
 ---
 # Offset: 71119
-Buy something.
+Comprar algo.
 ---
 # Offset: 71134
-Sell something.
+Vender algo.
 ---
 # Offset: 71150
-Invest in the place.
+Invertir en el lugar.
 ---
 # Offset: 71171
-Never mind.
+Déjalo así.
 ---
 # Offset: 71183
-Mod weapon.
+Modificar arma.
 ---
 # Offset: 71195
-Mod gear.
+Modificar equipo.
 ---
 # Offset: 71205
-Never mind.
+Déjalo así.
 ---
 # Offset: 71217
-I want to buy items.
+Quiero comprar objetos.
 ---
 # Offset: 71238
-I want to buy weapons.
+Quiero comprar armas.
 ---
 # Offset: 71261
-Never mind.
+Déjalo así.
 ---
 # Offset: 71273
-I want to sell items.
+Quiero vender objetos.
 ---
 # Offset: 71295
-I want to sell weapons.
+Quiero vender armas.
 ---
 # Offset: 71319
-Never mind.
+Déjalo así.
 ---
 # Offset: 71331
-Mod equipment.
+Modificar equipo.
 ---
 # Offset: 71346
-Buy something.
+Comprar algo.
 ---
 # Offset: 71361
-Sell something.
+Vender algo.
 ---
 # Offset: 71377
-Invest in the place.
+Invertir en el lugar.
 ---
 # Offset: 71398
-Never mind.
+Déjalo así.
 ---
 # Offset: 71410
-Mod weapon.
+Modificar arma.
 ---
 # Offset: 71422
-Mod armor.
+Modificar armadura.
 ---
 # Offset: 71433
-Never mind.
+Déjalo así.
 ---
 # Offset: 71445
-Buy items.
+Comprar objetos.
 ---
 # Offset: 71456
-Buy weapons.
+Comprar armas.
 ---
 # Offset: 71469
-Never mind.
+Déjalo así.
 ---
 # Offset: 71481
-Sell items.
+Vender objetos.
 ---
 # Offset: 71493
-Sell weapons.
+Vender armas.
 ---
 # Offset: 71507
-Never mind.
+Déjalo así.
 ---
 # Offset: 71519
-Mod equipment.
+Modificar equipo.
 ---
 # Offset: 71534
-Buy something.
+Comprar algo.
 ---
 # Offset: 71549
-Sell something.
+Vender algo.
 ---
 # Offset: 71565
-Invest in the place.
+Invertir en el lugar.
 ---
 # Offset: 71586
-Never mind.
+Déjalo así.
 ---
 # Offset: 71598
-Mod weapon.
+Modificar arma.
 ---
 # Offset: 71610
-Mod armor.
+Modificar armadura.
 ---
 # Offset: 71621
-Never mind.
+Déjalo así.
 ---
 # Offset: 71633
-Buy items.
+Comprar objetos.
 ---
 # Offset: 71644
-Buy weapons.
+Comprar armas.
 ---
 # Offset: 71657
-Never mind.
+Déjalo así.
 ---
 # Offset: 71669
-Sell items.
+Vender objetos.
 ---
 # Offset: 71681
-Sell weapons.
+Vender armas.
 ---
 # Offset: 71695
-Never mind.
+No importa.
 ---
 # Offset: 71707
-Mod equipment.
+Modificar equipo.
 ---
 # Offset: 71722
-Buy something.
+Comprar algo.
 ---
 # Offset: 71737
-Sell something.
+Vender algo.
 ---
 # Offset: 71753
-Invest in the place.
+Invertir en el negocio.
 ---
 # Offset: 71774
-Never mind.
+No importa.
 ---
 # Offset: 71786
-Mod weapon.
+Modificar arma.
 ---
 # Offset: 71798
-Mod armor.
+Modificar armadura.
 ---
 # Offset: 71809
-Never mind.
+No importa.
 ---
 # Offset: 71821
-Buy items.
+Comprar objetos.
 ---
 # Offset: 71832
-Buy weapons.
+Comprar armas.
 ---
 # Offset: 71845
-Never mind.
+No importa.
 ---
 # Offset: 71857
-Sell items.
+Vender objetos.
 ---
 # Offset: 71869
-Sell weapons.
+Vender armas.
 ---
 # Offset: 71883
-Never mind.
+No importa.
 ---
 # Offset: 71895
-Mod equipment.
+Modificar equipo.
 ---
 # Offset: 71910
-Buy something.
+Comprar algo.
 ---
 # Offset: 71925
-Sell something.
+Vender algo.
 ---
 # Offset: 71941
-Invest in the place.
+Invertir en el negocio.
 ---
 # Offset: 71962
-Never mind.
+No importa.
 ---
 # Offset: 71974
-Mod weapon.
+Modificar arma.
 ---
 # Offset: 71986
-Mod gear.
+Modificar equipo.
 ---
 # Offset: 71996
-Never mind.
+No importa.
 ---
 # Offset: 72008
-I want to buy items.
+Quiero comprar objetos.
 ---
 # Offset: 72029
-I want to buy weapons.
+Quiero comprar armas.
 ---
 # Offset: 72052
-Never mind.
+No importa.
 ---
 # Offset: 72064
-I want to sell items.
+Quiero vender objetos.
 ---
 # Offset: 72086
-I want to sell weapons.
+Quiero vender armas.
 ---
 # Offset: 72110
-Never mind.
+No importa.
 ---

@@ -187,13 +187,13 @@ You got <Color:8>\150,000.<Color:Default>
 Congratulations! Here is your prize money.
 ---
 # Offset: 88670
-You got<Color:8>\100,000.<Color:Default>
+You got<Color:8>100,000 yens.<Color:Default>
 ---
 # Offset: 88711
 Congratulations! Here is your prize money.
 ---
 # Offset: 88754
-You got<Color:8>\50,000.<Color:Default>
+You got<Color:8>50,000 yens.<Color:Default>
 ---
 # Offset: 88794
 Thank you. The golf course is open during daylight hours.

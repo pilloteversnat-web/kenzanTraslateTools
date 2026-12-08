@@ -12,7 +12,7 @@ Reason for loan:
 ---
 # Offset: 3655
 Loan condition:
-  To turn \100,000 into \500,000 within two days.
+  To turn 100,000 yens into \500,000 within two days.
 
 
 Notes:
