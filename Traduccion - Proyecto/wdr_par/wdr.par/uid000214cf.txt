@@ -1,21 +1,21 @@
 ﻿# Offset: 1088
-Ready, Mr. Akiyama? Let's get outta here!
+¿Listo, señor Akiyama? ¡Salgamos de aquí!
 ---
 # Offset: 1130
-Not yet. Hold on a bit longer.
+Todavía no. Aguanta un poco más.
 ---
 # Offset: 1161
-Just hit me up when you're good to go, then.
+Solo avísame cuando estés listo para irnos, entonces.
 ---
 # Offset: 1206
-Yeah, follow me.
+Sí, sígueme.
 ---
 # Offset: 1223
-Sure.
+Claro.
 ---
 # Offset: 1231
-Yeah.
+Sí.
 ---
 # Offset: 1237
-Not yet.
+Todavía no.
 ---

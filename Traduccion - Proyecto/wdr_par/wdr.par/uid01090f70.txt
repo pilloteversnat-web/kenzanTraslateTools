@@ -1,15 +1,15 @@
 ﻿# Offset: 684
-(Awright, all ready to go?)
+(Muy bien, ¿todo listo para salir?)
 ---
 # Offset: 712
-Hmm, not quite.
+Mmm, todavía no.
 ---
 # Offset: 728
-Yeah, looks good.
+Sí, se ve bien.
 ---
 # Offset: 747
-Not quite.
+Todavía no.
 ---
 # Offset: 758
-Yeah.
+Sí.
 ---

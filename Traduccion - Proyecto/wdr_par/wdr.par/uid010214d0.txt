@@ -1,7 +1,7 @@
 ﻿# Offset: 381
-(Okay, let's head back.)
+(Muy bien, regresemos.)
 ---
 # Offset: 406
-(Down the escalators in the theater should be the
-quickest way.)
+(Bajar por las escaleras eléctricas en el teatro debería ser
+el camino más rápido.)
 ---

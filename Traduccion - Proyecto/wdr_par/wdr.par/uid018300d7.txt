@@ -1,11 +1,12 @@
 ﻿# Offset: 1032
-Go to Kamurocho Hills?
+¿Ir a Kamurocho Hills?
 ---
 # Offset: 1058
-(The stairs are closed off. Looks like a dead end.)
+(Las escaleras están cerradas.
+Parece un callejón sin salida.)
 ---
 # Offset: 1114
-Yes
+Sí
 ---
 # Offset: 1118
 No

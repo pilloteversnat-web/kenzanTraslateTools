@@ -1,32 +1,33 @@
 ﻿# Offset: 1873
-Whew, thanks. Are you headed to Theater Square? It's seriously
-rough out there.
+Uf, gracias. ¿Vas rumbo a La Plaza del Teatro? La cosa está
+bien pesada por allá.
 ---
 # Offset: 1954
-That don't mean I still don't gotta go.
+Eso no quita que igual tenga que ir.
 ---
 # Offset: 1994
-If you're dead set on it, take us with you. Please!
+Si estás decidido a hacerlo, llévanos contigo. ¡Por favor!
 ---
 # Offset: 2046
-Haw?
+¿Ah?
 ---
 # Offset: 2051
-Another team was stationed on Tenkaichi Street.
+Otro equipo estaba apostado en la calle Tenkaichi.
 ---
 # Offset: 2099
-We've got to rendezvous with them, but that means crossing
-the square.
+Tenemos que reunirnos con ellos, pero eso implica cruzar
+la plaza.
 ---
 # Offset: 2171
-Just don't get crazy out there.
+Solo no hagan ninguna locura allá afuera.
 ---
 # Offset: 2203
-Thank you! We'll do all we can to support you.
+¡Muchas gracias! Haremos todo lo posible por apoyarte.
 ---
 # Offset: 2250
-If it gets ugly, don't screw around. Just run.
+Si la cosa se pone fea, no se queden dando vueltas.
+Solo corran.
 ---
 # Offset: 2300
-Now let's go.
+Ahora vámonos.
 ---

@@ -1,34 +1,34 @@
 ﻿# Offset: 1280
-Hey. You know, a few drinks'll take away your worries
-even in a shit storm like this.
+Oye. Sabes, unos tragos te quitan las preocupaciones
+incluso en un desmadre como este.
 ---
 # Offset: 1367
-Did you know that liquor does more than just make you
-feel happy?
+¿Sabías que el alcohol hace algo más que solo ponerte
+contento?
 ---
 # Offset: 1434
-When you drink alcohol, your character will become drunk.
+Cuando tomas alcohol, tu personaje se emborrachará.
 
-The duration depends on the amount consumed. Being drunk has the
-following effects.
+La duración depende de la cantidad consumida.
+Estar borracho tiene los siguientes efectos.
 ---
 # Offset: 1580
-1. Your Snipe Gauge fills up faster.
-2. Zombies attack more violently.
-3. Your hands are unsteady when playing darts.
-4. You can concentrate more when playing pool.
+1. Tu indicador de puntería se llena más rápido.
+2. Los zombis atacan con mayor violencia.
+3. Te tiembla el pulso al jugar dardos.
+4. Puedes concentrarte más al jugar billar.
 ---
 # Offset: 1748
-There are also items that cause you to become sober. Enjoy your
-liquor while weighing the benefits and drawbacks.
+También hay objetos que hacen que se te pase la borrachera.
+Disfruta de tu trago sopesando las ventajas y las desventajas.
 ---
 # Offset: 1863
-This information has been added to your <Color:14>Memos<Color:Default>. View <Color:14>Memos<Color:Default>
-by displaying the Pause menu with <Sign:21>.
+Esta información se ha agregado a tus <Color:14>Notas<Color:Default>. Consulta <Color:14>Notas<Color:Default>
+abriendo el menú de pausa con <Sign:21>.
 ---
 # Offset: 2017
-Hoo-wee! I'm gonna hit another bar. Later!
+¡Vaya! Voy a caerle a otro bar. ¡Nos vemos!
 ---
 # Offset: 2062
-You got 500 experience points.
+Obtuviste 500 puntos de experiencia.
 ---

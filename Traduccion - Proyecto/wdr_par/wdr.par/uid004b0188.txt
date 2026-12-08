@@ -1,24 +1,25 @@
 ﻿# Offset: 1025
-There's trouble, boss! Word is our office was attacked by
-zombies, and all the officers got taken out. Even the
-patriarch!
+¡Hay problemas, jefe! Corre el rumor de que nuestra oficina
+fue atacada por zombis y acabaron con todos los oficiales.
+¡Incluso con el patriarca!
 ---
 # Offset: 1150
-What?! You sure someone's not talking shit?
+¡¿Qué?! ¿Seguro que no es alguien hablando pura mierda?
 ---
 # Offset: 1194
-Pretty sure! Just heard about it on the phone from a
-reliable source.
+¡Bastante seguro! Me acaban de avisar por teléfono de una
+fuente confiable.
 ---
 # Offset: 1265
-If it's true, they got bigger problems than our dues. Maybe
-we can make a break for it, then! Could be our lucky day!
+Si es verdad, tienen problemas más grandes que nuestras cuotas.
+¡Tal vez podamos pelarnos, entonces! ¡Podría ser nuestro día
+de suerte!
 ---
 # Offset: 1384
-What?! Are you saying it's good that the patriarch kicked
-it?
+¡¿Qué?! ¿Estás diciendo que es bueno que el patriarca haya
+estirado la pata?
 ---
 # Offset: 1447
-Shut your face! It's dog eat dog in this here world! Come
-on, please be dead, old man!
+¡Cierra el hocico! ¡En este mundo es perro come perro!
+¡Vamos, por favor muérete de una vez, viejo!
 ---
